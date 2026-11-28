@@ -1,0 +1,517 @@
+{
+  "episode": 313,
+  "title": "東京の物価2.9%上がる、お米は過去最大の値下がり",
+  "titleZh": "东京物价上涨2.9%，大米创最大降幅",
+  "titleEn": "Tokyo prices up 2.9%, while rice sees its biggest drop on record",
+  "date": "2026-11-29",
+  "source": "日本経済新聞、共同通信、テレ東BIZ、NHK",
+  "level": "N5-N4",
+  "contentVersion": "2026112901",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "物価",
+      "reading": "ぶっか",
+      "en": "prices; cost of living",
+      "zh": "物价"
+    },
+    {
+      "ja": "除く",
+      "reading": "のぞく",
+      "en": "to leave out; to exclude",
+      "zh": "除去；不算"
+    },
+    {
+      "ja": "続ける",
+      "reading": "つづける",
+      "en": "to continue",
+      "zh": "继续；连续"
+    },
+    {
+      "ja": "理由",
+      "reading": "りゆう",
+      "en": "reason",
+      "zh": "理由；原因"
+    },
+    {
+      "ja": "補助",
+      "reading": "ほじょ",
+      "en": "financial help; subsidy",
+      "zh": "补贴；补助"
+    },
+    {
+      "ja": "一方で",
+      "reading": "いっぽうで",
+      "en": "on the other hand",
+      "zh": "另一方面"
+    },
+    {
+      "ja": "比べる",
+      "reading": "くらべる",
+      "en": "to compare",
+      "zh": "比较"
+    },
+    {
+      "ja": "残る",
+      "reading": "のこる",
+      "en": "to remain; to be left over",
+      "zh": "剩下；留下"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜と",
+      "meaning": "if / when ~ (then naturally)",
+      "meaningZh": "如果……就……；一……就……",
+      "formation": "Verb dictionary form + と",
+      "example": "値段がよく変わる食べ物を除くと、物価は去年の11月より2.9%上がりました。",
+      "translation": "Leaving out foods whose prices often change, prices rose 2.9% from last November.",
+      "note": "Shows that when the first thing happens, the result follows.",
+      "noteZh": "表示前项成立时，自然会出现后项的结果。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ため（に）",
+      "meaning": "because of ~",
+      "meaningZh": "因为……；由于……",
+      "formation": "Verb plain past + ため / Noun + のため",
+      "example": "国の補助が終わったため、ガス代は13.7%上がりました。",
+      "translation": "Because the government's subsidies ended, gas bills rose 13.7%.",
+      "note": "A slightly formal way to give a reason, common in the news.",
+      "noteZh": "比较正式的表示原因的说法，新闻里很常用。",
+      "level": "N4"
+    },
+    {
+      "pattern": "数量 + も",
+      "meaning": "as much as ~ (surprise at a large amount)",
+      "meaningZh": "竟然……之多（强调数量大）",
+      "formation": "Number + counter + も",
+      "example": "から揚げ弁当が44%も高くなりました。",
+      "translation": "Fried chicken bento boxes became as much as 44% more expensive.",
+      "note": "After a number, も shows the amount feels large.",
+      "noteZh": "接在数量词后，表示说话人觉得数量很多。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ことができる",
+      "meaning": "can ~; be able to ~",
+      "meaningZh": "能够……；可以……",
+      "formation": "Verb dictionary form + ことができる",
+      "example": "比べることができる1971年からで、いちばん大きく下がりました。",
+      "translation": "It was the biggest fall since 1971, when comparison is possible.",
+      "note": "Expresses possibility or ability.",
+      "noteZh": "表示可能或能力。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "総務省は、11月27日、東京23区の11月の物価を発表しました。\n总务省于11月27日公布了东京23区11月的物价。\n物価 = prices; cost of living",
+    "野菜や魚など、値段がよく変わる食べ物を除くと、物価は去年の11月より2.9%上がりました。\n除去蔬菜、鱼等价格经常变动的食品后，物价比去年11月上涨了2.9%。\n除く = to leave out; to exclude",
+    "2%より大きく上がったのは、これで3か月続けてです。\n涨幅超过2%，这已经是连续第3个月了。\n続ける = to continue",
+    "いちばん大きな理由は、電気代とガス代です。\n最主要的原因是电费和燃气费。\n理由 = reason",
+    "国の補助が終わったため、ガス代は13.7%、電気代は9.5%上がりました。\n由于国家的补贴结束，燃气费上涨了13.7%，电费上涨了9.5%。\n補助 = financial help; subsidy",
+    "食べ物では、から揚げ弁当が44%も高くなりました。\n食品方面，炸鸡便当贵了多达44%。",
+    "ハンバーガーも、16.4%上がりました。\n汉堡也上涨了16.4%。",
+    "一方で、お米は33.8%安くなりました。\n另一方面，大米便宜了33.8%。\n一方で = on the other hand",
+    "比べることができる1971年からで、いちばん大きく下がりました。\n这是自有可比数据的1971年以来最大的降幅。\n比べる = to compare",
+    "お米がたくさん残っていて、値段が下がっているためです。\n这是因为大米库存很多，价格在下降。\n残る = to remain; to be left over"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, November twenty-ninth: prices in Tokyo keep going up, but rice has become much cheaper. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "総務省は、11月27日、東京23区の11月の物価を発表しました。",
+      "zh": "总务省于11月27日公布了东京23区11月的物价。",
+      "en": "On November 27, the Ministry of Internal Affairs and Communications announced prices for November in Tokyo's 23 wards.",
+      "tts": "総務省は、11月27日、東京にじゅうさんくの11月の物価を発表しました。",
+      "ruby": "<ruby>総務<rt>そうむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、11<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>23<ruby>区<rt>く</rt></ruby>の11<ruby>月<rt>がつ</rt></ruby>の<span class=\"vw\" data-ja=\"物価\" data-reading=\"ぶっか\" data-en=\"prices; cost of living\"><ruby>物価<rt>ぶっか</rt></ruby></span>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "野菜や魚など、値段がよく変わる食べ物を除くと、物価は去年の11月より2.9%上がりました。",
+      "zh": "除去蔬菜、鱼等价格经常变动的食品后，物价比去年11月上涨了2.9%。",
+      "en": "Leaving out foods whose prices often change, such as vegetables and fish, prices rose 2.9% from November last year.",
+      "ruby": "<ruby>野菜<rt>やさい</rt></ruby>や<ruby>魚<rt>さかな</rt></ruby>など、<ruby>値段<rt>ねだん</rt></ruby>がよく<ruby>変わ<rt>かわ</rt></ruby>る<ruby>食べ物<rt>たべもの</rt></ruby>を<span class=\"vw\" data-ja=\"除く\" data-reading=\"のぞく\" data-en=\"to leave out; to exclude\"><ruby>除く<rt>のぞく</rt></ruby></span>と、<span class=\"vw\" data-ja=\"物価\" data-reading=\"ぶっか\" data-en=\"prices; cost of living\"><ruby>物価<rt>ぶっか</rt></ruby></span>は<ruby>去年<rt>きょねん</rt></ruby>の11<ruby>月<rt>がつ</rt></ruby>より2.9%<ruby>上が<rt>あが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "2%より大きく上がったのは、これで3か月続けてです。",
+      "zh": "涨幅超过2%，这已经是连续第3个月了。",
+      "en": "This is the 3rd month in a row that prices have risen by more than 2%.",
+      "tts": "2%より大きく上がったのは、これでさんかげつ続けてです。",
+      "ruby": "2%より<ruby>大きく<rt>おおきく</rt></ruby><ruby>上が<rt>あが</rt></ruby>ったのは、これで3か<ruby>月<rt>げつ</rt></ruby><ruby>続け<rt>つづけ</rt></ruby>てです。"
+    },
+    {
+      "speaker": "news",
+      "text": "いちばん大きな理由は、電気代とガス代です。",
+      "zh": "最主要的原因是电费和燃气费。",
+      "en": "The biggest reason is electricity and gas bills.",
+      "ruby": "いちばん<ruby>大き<rt>おおき</rt></ruby>な<span class=\"vw\" data-ja=\"理由\" data-reading=\"りゆう\" data-en=\"reason\"><ruby>理由<rt>りゆう</rt></ruby></span>は、<ruby>電気代<rt>でんきだい</rt></ruby>とガス<ruby>代<rt>だい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "国の補助が終わったため、ガス代は13.7%、電気代は9.5%上がりました。",
+      "zh": "由于国家的补贴结束，燃气费上涨了13.7%，电费上涨了9.5%。",
+      "en": "Because the government's subsidies ended, gas bills rose 13.7% and electricity bills rose 9.5%.",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>の<span class=\"vw\" data-ja=\"補助\" data-reading=\"ほじょ\" data-en=\"financial help; subsidy\"><ruby>補助<rt>ほじょ</rt></ruby></span>が<ruby>終わ<rt>おわ</rt></ruby>ったため、ガス<ruby>代<rt>だい</rt></ruby>は13.7%、<ruby>電気代<rt>でんきだい</rt></ruby>は9.5%<ruby>上が<rt>あが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "食べ物では、から揚げ弁当が44%も高くなりました。",
+      "zh": "食品方面，炸鸡便当贵了多达44%。",
+      "en": "Among foods, fried chicken bento boxes became as much as 44% more expensive.",
+      "ruby": "<ruby>食べ物<rt>たべもの</rt></ruby>では、から<ruby>揚げ<rt>あげ</rt></ruby><ruby>弁当<rt>べんとう</rt></ruby>が44%も<ruby>高く<rt>たかく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ハンバーガーも、16.4%上がりました。",
+      "zh": "汉堡也上涨了16.4%。",
+      "en": "Hamburgers also rose 16.4%.",
+      "ruby": "ハンバーガーも、16.4%<ruby>上が<rt>あが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "一方で、お米は33.8%安くなりました。",
+      "zh": "另一方面，大米便宜了33.8%。",
+      "en": "On the other hand, rice became 33.8% cheaper.",
+      "ruby": "<span class=\"vw\" data-ja=\"一方で\" data-reading=\"いっぽうで\" data-en=\"on the other hand\"><ruby>一方<rt>いっぽう</rt></ruby>で</span>、お<ruby>米<rt>こめ</rt></ruby>は33.8%<ruby>安く<rt>やすく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "比べることができる1971年からで、いちばん大きく下がりました。",
+      "zh": "这是自有可比数据的1971年以来最大的降幅。",
+      "en": "It was the biggest fall since 1971, when comparable records began.",
+      "ruby": "<span class=\"vw\" data-ja=\"比べる\" data-reading=\"くらべる\" data-en=\"to compare\"><ruby>比べ<rt>くらべ</rt></ruby>ることができる</span>1971<ruby>年<rt>ねん</rt></ruby>からで、いちばん<ruby>大きく<rt>おおきく</rt></ruby><ruby>下が<rt>さが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "お米がたくさん残っていて、値段が下がっているためです。",
+      "zh": "这是因为大米库存很多，价格在下降。",
+      "en": "This is because a lot of rice is left over, and its price is going down.",
+      "ruby": "お<ruby>米<rt>こめ</rt></ruby>がたくさん<ruby>残っ<rt>のこっ</rt></ruby>ていて、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>下が<rt>さが</rt></ruby>っているためです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "総務省は、11月27日、東京23区の11月の物価を発表しました。",
+      "tts": "総務省は、11月27日、東京にじゅうさんくの11月の物価を発表しました。",
+      "ruby": "<ruby>総務<rt>そうむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、11<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>23<ruby>区<rt>く</rt></ruby>の11<ruby>月<rt>がつ</rt></ruby>の<span class=\"vw\" data-ja=\"物価\" data-reading=\"ぶっか\" data-en=\"prices; cost of living\"><ruby>物価<rt>ぶっか</rt></ruby></span>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Japan's government announced November prices for central Tokyo on November twenty-seventh."
+    },
+    {
+      "speaker": "vocab",
+      "text": "物価",
+      "ruby": "<span class=\"vw\" data-ja=\"物価\" data-reading=\"ぶっか\" data-en=\"prices; cost of living\"><ruby>物価<rt>ぶっか</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means prices in general, the cost of living."
+    },
+    {
+      "speaker": "slow",
+      "text": "野菜や魚など、値段がよく変わる食べ物を除くと、物価は去年の11月より2.9%上がりました。",
+      "ruby": "<ruby>野菜<rt>やさい</rt></ruby>や<ruby>魚<rt>さかな</rt></ruby>など、<ruby>値段<rt>ねだん</rt></ruby>がよく<ruby>変わ<rt>かわ</rt></ruby>る<ruby>食べ物<rt>たべもの</rt></ruby>を<span class=\"vw\" data-ja=\"除く\" data-reading=\"のぞく\" data-en=\"to leave out; to exclude\"><ruby>除く<rt>のぞく</rt></ruby></span>と、<span class=\"vw\" data-ja=\"物価\" data-reading=\"ぶっか\" data-en=\"prices; cost of living\"><ruby>物価<rt>ぶっか</rt></ruby></span>は<ruby>去年<rt>きょねん</rt></ruby>の11<ruby>月<rt>がつ</rt></ruby>より2.9%<ruby>上が<rt>あが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Leaving out foods like vegetables and fish, whose prices often change, prices rose two point nine percent from last November."
+    },
+    {
+      "speaker": "vocab",
+      "text": "除く",
+      "ruby": "<span class=\"vw\" data-ja=\"除く\" data-reading=\"のぞく\" data-en=\"to leave out; to exclude\"><ruby>除く<rt>のぞく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to leave out or to not count something."
+    },
+    {
+      "speaker": "slow",
+      "text": "2%より大きく上がったのは、これで3か月続けてです。",
+      "tts": "2%より大きく上がったのは、これでさんかげつ続けてです。",
+      "ruby": "2%より<ruby>大きく<rt>おおきく</rt></ruby><ruby>上が<rt>あが</rt></ruby>ったのは、これで3か<ruby>月<rt>げつ</rt></ruby><ruby>続け<rt>つづけ</rt></ruby>てです。"
+    },
+    {
+      "speaker": "host",
+      "text": "This is the third month in a row that prices rose by more than two percent."
+    },
+    {
+      "speaker": "vocab",
+      "text": "続ける",
+      "ruby": "<span class=\"vw\" data-ja=\"続ける\" data-reading=\"つづける\" data-en=\"to continue\"><ruby>続け<rt>つづけ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to continue. Here, it means in a row."
+    },
+    {
+      "speaker": "slow",
+      "text": "いちばん大きな理由は、電気代とガス代です。",
+      "ruby": "いちばん<ruby>大き<rt>おおき</rt></ruby>な<span class=\"vw\" data-ja=\"理由\" data-reading=\"りゆう\" data-en=\"reason\"><ruby>理由<rt>りゆう</rt></ruby></span>は、<ruby>電気代<rt>でんきだい</rt></ruby>とガス<ruby>代<rt>だい</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The biggest reason is electricity and gas bills."
+    },
+    {
+      "speaker": "vocab",
+      "text": "理由",
+      "ruby": "<span class=\"vw\" data-ja=\"理由\" data-reading=\"りゆう\" data-en=\"reason\"><ruby>理由<rt>りゆう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means reason."
+    },
+    {
+      "speaker": "slow",
+      "text": "国の補助が終わったため、ガス代は13.7%、電気代は9.5%上がりました。",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>の<span class=\"vw\" data-ja=\"補助\" data-reading=\"ほじょ\" data-en=\"financial help; subsidy\"><ruby>補助<rt>ほじょ</rt></ruby></span>が<ruby>終わ<rt>おわ</rt></ruby>ったため、ガス<ruby>代<rt>だい</rt></ruby>は13.7%、<ruby>電気代<rt>でんきだい</rt></ruby>は9.5%<ruby>上が<rt>あが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The government's help with these bills ended, so gas rose thirteen point seven percent, and electricity nine point five percent."
+    },
+    {
+      "speaker": "vocab",
+      "text": "補助",
+      "ruby": "<span class=\"vw\" data-ja=\"補助\" data-reading=\"ほじょ\" data-en=\"financial help; subsidy\"><ruby>補助<rt>ほじょ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means financial help or a subsidy."
+    },
+    {
+      "speaker": "slow",
+      "text": "食べ物では、から揚げ弁当が44%も高くなりました。",
+      "ruby": "<ruby>食べ物<rt>たべもの</rt></ruby>では、から<ruby>揚げ<rt>あげ</rt></ruby><ruby>弁当<rt>べんとう</rt></ruby>が44%も<ruby>高く<rt>たかく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Among foods, fried chicken bento boxes became forty-four percent more expensive."
+    },
+    {
+      "speaker": "slow",
+      "text": "ハンバーガーも、16.4%上がりました。",
+      "ruby": "ハンバーガーも、16.4%<ruby>上が<rt>あが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Hamburgers also went up sixteen point four percent."
+    },
+    {
+      "speaker": "slow",
+      "text": "一方で、お米は33.8%安くなりました。",
+      "ruby": "<span class=\"vw\" data-ja=\"一方で\" data-reading=\"いっぽうで\" data-en=\"on the other hand\"><ruby>一方<rt>いっぽう</rt></ruby>で</span>、お<ruby>米<rt>こめ</rt></ruby>は33.8%<ruby>安く<rt>やすく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the other hand, rice became thirty-three point eight percent cheaper."
+    },
+    {
+      "speaker": "vocab",
+      "text": "一方で",
+      "ruby": "<span class=\"vw\" data-ja=\"一方で\" data-reading=\"いっぽうで\" data-en=\"on the other hand\"><ruby>一方<rt>いっぽう</rt></ruby>で</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means on the other hand."
+    },
+    {
+      "speaker": "slow",
+      "text": "比べることができる1971年からで、いちばん大きく下がりました。",
+      "ruby": "<span class=\"vw\" data-ja=\"比べる\" data-reading=\"くらべる\" data-en=\"to compare\"><ruby>比べ<rt>くらべ</rt></ruby>ることができる</span>1971<ruby>年<rt>ねん</rt></ruby>からで、いちばん<ruby>大きく<rt>おおきく</rt></ruby><ruby>下が<rt>さが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "host",
+      "text": "That is the biggest drop since nineteen seventy-one, when the records can be compared."
+    },
+    {
+      "speaker": "vocab",
+      "text": "比べる",
+      "ruby": "<span class=\"vw\" data-ja=\"比べる\" data-reading=\"くらべる\" data-en=\"to compare\"><ruby>比べ<rt>くらべ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to compare."
+    },
+    {
+      "speaker": "slow",
+      "text": "お米がたくさん残っていて、値段が下がっているためです。",
+      "ruby": "お<ruby>米<rt>こめ</rt></ruby>がたくさん<ruby>残っ<rt>のこっ</rt></ruby>ていて、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>下が<rt>さが</rt></ruby>っているためです。"
+    },
+    {
+      "speaker": "host",
+      "text": "This is because a lot of rice is left over, and the price is going down."
+    },
+    {
+      "speaker": "vocab",
+      "text": "残る",
+      "ruby": "<span class=\"vw\" data-ja=\"残る\" data-reading=\"のこる\" data-en=\"to remain; to be left over\"><ruby>残る<rt>のこる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to remain or be left over."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "総務省は、11月27日、東京23区の11月の物価を発表しました。",
+      "zh": "总务省于11月27日公布了东京23区11月的物价。",
+      "en": "On November 27, the Ministry of Internal Affairs and Communications announced prices for November in Tokyo's 23 wards.",
+      "tts": "総務省は、11月27日、東京にじゅうさんくの11月の物価を発表しました。",
+      "ruby": "<ruby>総務<rt>そうむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、11<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>23<ruby>区<rt>く</rt></ruby>の11<ruby>月<rt>がつ</rt></ruby>の<span class=\"vw\" data-ja=\"物価\" data-reading=\"ぶっか\" data-en=\"prices; cost of living\"><ruby>物価<rt>ぶっか</rt></ruby></span>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "野菜や魚など、値段がよく変わる食べ物を除くと、物価は去年の11月より2.9%上がりました。",
+      "zh": "除去蔬菜、鱼等价格经常变动的食品后，物价比去年11月上涨了2.9%。",
+      "en": "Leaving out foods whose prices often change, such as vegetables and fish, prices rose 2.9% from November last year.",
+      "ruby": "<ruby>野菜<rt>やさい</rt></ruby>や<ruby>魚<rt>さかな</rt></ruby>など、<ruby>値段<rt>ねだん</rt></ruby>がよく<ruby>変わ<rt>かわ</rt></ruby>る<ruby>食べ物<rt>たべもの</rt></ruby>を<span class=\"vw\" data-ja=\"除く\" data-reading=\"のぞく\" data-en=\"to leave out; to exclude\"><ruby>除く<rt>のぞく</rt></ruby></span>と、<span class=\"vw\" data-ja=\"物価\" data-reading=\"ぶっか\" data-en=\"prices; cost of living\"><ruby>物価<rt>ぶっか</rt></ruby></span>は<ruby>去年<rt>きょねん</rt></ruby>の11<ruby>月<rt>がつ</rt></ruby>より2.9%<ruby>上が<rt>あが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "2%より大きく上がったのは、これで3か月続けてです。",
+      "zh": "涨幅超过2%，这已经是连续第3个月了。",
+      "en": "This is the 3rd month in a row that prices have risen by more than 2%.",
+      "tts": "2%より大きく上がったのは、これでさんかげつ続けてです。",
+      "ruby": "2%より<ruby>大きく<rt>おおきく</rt></ruby><ruby>上が<rt>あが</rt></ruby>ったのは、これで3か<ruby>月<rt>げつ</rt></ruby><ruby>続け<rt>つづけ</rt></ruby>てです。"
+    },
+    {
+      "speaker": "news",
+      "text": "いちばん大きな理由は、電気代とガス代です。",
+      "zh": "最主要的原因是电费和燃气费。",
+      "en": "The biggest reason is electricity and gas bills.",
+      "ruby": "いちばん<ruby>大き<rt>おおき</rt></ruby>な<span class=\"vw\" data-ja=\"理由\" data-reading=\"りゆう\" data-en=\"reason\"><ruby>理由<rt>りゆう</rt></ruby></span>は、<ruby>電気代<rt>でんきだい</rt></ruby>とガス<ruby>代<rt>だい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "国の補助が終わったため、ガス代は13.7%、電気代は9.5%上がりました。",
+      "zh": "由于国家的补贴结束，燃气费上涨了13.7%，电费上涨了9.5%。",
+      "en": "Because the government's subsidies ended, gas bills rose 13.7% and electricity bills rose 9.5%.",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>の<span class=\"vw\" data-ja=\"補助\" data-reading=\"ほじょ\" data-en=\"financial help; subsidy\"><ruby>補助<rt>ほじょ</rt></ruby></span>が<ruby>終わ<rt>おわ</rt></ruby>ったため、ガス<ruby>代<rt>だい</rt></ruby>は13.7%、<ruby>電気代<rt>でんきだい</rt></ruby>は9.5%<ruby>上が<rt>あが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "食べ物では、から揚げ弁当が44%も高くなりました。",
+      "zh": "食品方面，炸鸡便当贵了多达44%。",
+      "en": "Among foods, fried chicken bento boxes became as much as 44% more expensive.",
+      "ruby": "<ruby>食べ物<rt>たべもの</rt></ruby>では、から<ruby>揚げ<rt>あげ</rt></ruby><ruby>弁当<rt>べんとう</rt></ruby>が44%も<ruby>高く<rt>たかく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ハンバーガーも、16.4%上がりました。",
+      "zh": "汉堡也上涨了16.4%。",
+      "en": "Hamburgers also rose 16.4%.",
+      "ruby": "ハンバーガーも、16.4%<ruby>上が<rt>あが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "一方で、お米は33.8%安くなりました。",
+      "zh": "另一方面，大米便宜了33.8%。",
+      "en": "On the other hand, rice became 33.8% cheaper.",
+      "ruby": "<span class=\"vw\" data-ja=\"一方で\" data-reading=\"いっぽうで\" data-en=\"on the other hand\"><ruby>一方<rt>いっぽう</rt></ruby>で</span>、お<ruby>米<rt>こめ</rt></ruby>は33.8%<ruby>安く<rt>やすく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "比べることができる1971年からで、いちばん大きく下がりました。",
+      "zh": "这是自有可比数据的1971年以来最大的降幅。",
+      "en": "It was the biggest fall since 1971, when comparable records began.",
+      "ruby": "<span class=\"vw\" data-ja=\"比べる\" data-reading=\"くらべる\" data-en=\"to compare\"><ruby>比べ<rt>くらべ</rt></ruby>ることができる</span>1971<ruby>年<rt>ねん</rt></ruby>からで、いちばん<ruby>大きく<rt>おおきく</rt></ruby><ruby>下が<rt>さが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "お米がたくさん残っていて、値段が下がっているためです。",
+      "zh": "这是因为大米库存很多，价格在下降。",
+      "en": "This is because a lot of rice is left over, and its price is going down.",
+      "ruby": "お<ruby>米<rt>こめ</rt></ruby>がたくさん<ruby>残っ<rt>のこっ</rt></ruby>ていて、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>下が<rt>さが</rt></ruby>っているためです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "東京23区の物価は、去年の11月より何%上がりましたか。",
+      "tts": "東京にじゅうさんくの物価は、去年の11月よりなんパーセント上がりましたか。",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>23<ruby>区<rt>く</rt></ruby>の<span class=\"vw\" data-ja=\"物価\" data-reading=\"ぶっか\" data-en=\"prices; cost of living\"><ruby>物価<rt>ぶっか</rt></ruby></span>は、<ruby>去年<rt>きょねん</rt></ruby>の11<ruby>月<rt>がつ</rt></ruby>より<ruby>何<rt>なん</rt></ruby>%<ruby>上が<rt>あが</rt></ruby>りましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Two point nine percent."
+    },
+    {
+      "speaker": "slow",
+      "text": "物価が上がったいちばん大きな理由は、何ですか。",
+      "ruby": "<span class=\"vw\" data-ja=\"物価\" data-reading=\"ぶっか\" data-en=\"prices; cost of living\"><ruby>物価<rt>ぶっか</rt></ruby></span>が<ruby>上が<rt>あが</rt></ruby>ったいちばん<ruby>大き<rt>おおき</rt></ruby>な<span class=\"vw\" data-ja=\"理由\" data-reading=\"りゆう\" data-en=\"reason\"><ruby>理由<rt>りゆう</rt></ruby></span>は、<ruby>何<rt>なん</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Electricity and gas bills."
+    },
+    {
+      "speaker": "slow",
+      "text": "から揚げ弁当は、何%高くなりましたか。",
+      "ruby": "から<ruby>揚げ<rt>あげ</rt></ruby><ruby>弁当<rt>べんとう</rt></ruby>は、<ruby>何<rt>なん</rt></ruby>%<ruby>高く<rt>たかく</rt></ruby>なりましたか。",
+      "tts": "から揚げ弁当は、なんパーセント高くなりましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Forty-four percent."
+    },
+    {
+      "speaker": "slow",
+      "text": "お米は、どうして安くなりましたか。",
+      "ruby": "お<ruby>米<rt>こめ</rt></ruby>は、どうして<ruby>安く<rt>やすく</rt></ruby>なりましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "A lot of rice is left over, so the price is going down."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
