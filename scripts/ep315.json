@@ -1,0 +1,497 @@
+{
+  "episode": 315,
+  "title": "秋田・横手の雪まつり、姫路城の近くに氷のかまくら",
+  "titleZh": "秋田横手雪节来到姬路城，冰做的雪屋亮相",
+  "titleEn": "Akita's Yokote snow festival comes to Himeji Castle with an ice kamakura",
+  "date": "2026-11-30",
+  "source": "朝日新聞、サンテレビ、横手市、はりまっぷ",
+  "level": "N5-N4",
+  "contentVersion": "2026113001",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "きっかけ",
+      "reading": "きっかけ",
+      "en": "trigger; the thing that starts something",
+      "zh": "契机；起因"
+    },
+    {
+      "ja": "歴史",
+      "reading": "れきし",
+      "en": "history",
+      "zh": "历史"
+    },
+    {
+      "ja": "職人",
+      "reading": "しょくにん",
+      "en": "craftsman; artisan",
+      "zh": "工匠；手艺人"
+    },
+    {
+      "ja": "うらやましい",
+      "reading": "うらやましい",
+      "en": "envious; jealous",
+      "zh": "羡慕"
+    },
+    {
+      "ja": "並ぶ",
+      "reading": "ならぶ",
+      "en": "to line up; to stand in a row",
+      "zh": "排队；排列"
+    },
+    {
+      "ja": "会場",
+      "reading": "かいじょう",
+      "en": "venue; event site",
+      "zh": "会场"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜のような",
+      "meaning": "like ~; similar to ~",
+      "meaningZh": "像……一样的",
+      "formation": "Noun + のような + Noun",
+      "example": "「かまくら」は、雪で作る小さな家のような物です。",
+      "translation": "A kamakura is something like a small house made of snow.",
+      "note": "Compares one thing to another that it looks or feels like.",
+      "noteZh": "把一样东西比作另一样相似的东西。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ために",
+      "meaning": "in order to ~",
+      "meaningZh": "为了……",
+      "formation": "Verb dictionary form + ために",
+      "example": "28日は、かまくらに入るために、たくさんの人が並びました。",
+      "translation": "On the 28th, many people lined up to go inside the kamakura.",
+      "note": "Shows the purpose of an action.",
+      "noteZh": "表示动作的目的。",
+      "level": "N4"
+    },
+    {
+      "pattern": "い-adjective → 〜くする",
+      "meaning": "to make something ~",
+      "meaningZh": "把……弄得……",
+      "formation": "い-adjective stem + く + する",
+      "example": "職人が、氷を細かくして、かまくらを作りました。",
+      "translation": "The craftsmen crushed the ice into small pieces and made a kamakura.",
+      "note": "Changes the state of something on purpose: 細かい (small, fine) → 細かくする (to make fine).",
+      "noteZh": "表示有意改变事物的状态：細かい→細かくする（弄碎）。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜がきっかけで",
+      "meaning": "because ~ started it; triggered by ~",
+      "meaningZh": "以……为契机",
+      "formation": "Noun + がきっかけで",
+      "example": "去年の大阪・関西万博がきっかけで、一緒にこのお祭りを開きました。",
+      "translation": "Starting from last year's Osaka-Kansai Expo, they held this festival together.",
+      "note": "Names the event that led to something new.",
+      "noteZh": "说明引发某件事的起因或机会。",
+      "level": "N3"
+    }
+  ],
+  "practiceZh": [
+    "秋田県横手市の「雪まつり」が、11月28日と29日、兵庫県の姫路城の近くの公園で開かれました。\n秋田县横手市的“雪节”于11月28日和29日在兵库县姬路城附近的公园举行。",
+    "姫路市と横手市は、去年の大阪・関西万博がきっかけで、一緒にこのお祭りを開きました。\n以去年的大阪·关西世博会为契机，姬路市和横手市一起举办了这次活动。\nきっかけ = trigger; the thing that starts something",
+    "「かまくら」は、雪で作る小さな家のような物です。\n“雪屋（kamakura）”是一种用雪做成的、像小房子一样的东西。",
+    "横手市のかまくらには、およそ450年の歴史があります。\n横手市的雪屋大约有450年的历史。\n歴史 = history",
+    "27日、横手市の職人が、氷を細かくして、高さ3メートルのかまくらを作りました。\n27日，横手市的工匠把冰弄碎，做了一个高3米的雪屋。\n職人 = craftsman; artisan",
+    "職人は「関西は暖かい。うらやましい」と話していました。\n工匠说：“关西很暖和，真羡慕。”\nうらやましい = envious; jealous",
+    "28日は、かまくらに入るために、たくさんの人が並びました。\n28日，很多人排队想进雪屋。\n並ぶ = to line up",
+    "会場には雪のすべり台もあって、子どもたちが雪で遊びました。\n会场还有雪滑梯，孩子们玩起了雪。\n会場 = venue; event site",
+    "秋田の「なまはげ」も来て、会場を歩きました。\n秋田的“生剥鬼（namahage）”也来了，在会场里走动。",
+    "横手やきそばなど、秋田の食べ物の店も出ました。\n还有横手炒面等秋田美食的摊位。"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, November thirtieth: a snow festival from the snowy north came to Himeji Castle in western Japan, complete with a house made of ice. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "秋田県横手市の「雪まつり」が、11月28日と29日、兵庫県の姫路城の近くの公園で開かれました。",
+      "zh": "秋田县横手市的“雪节”于11月28日和29日在兵库县姬路城附近的公园举行。",
+      "en": "Yokote City in Akita Prefecture held its \"Snow Festival\" on November 28 and 29 at a park near Himeji Castle in Hyogo Prefecture.",
+      "tts": "秋田県よこて市の「雪まつり」が、11月28日と29日、兵庫県の姫路城の近くの公園で開かれました。",
+      "ruby": "<ruby>秋田県<rt>あきたけん</rt></ruby><ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>の「<ruby>雪<rt>ゆき</rt></ruby>まつり」が、11<ruby>月<rt>がつ</rt></ruby>28<ruby>日<rt>にち</rt></ruby>と29<ruby>日<rt>にち</rt></ruby>、<ruby>兵庫県<rt>ひょうごけん</rt></ruby>の<ruby>姫路城<rt>ひめじじょう</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>の<ruby>公園<rt>こうえん</rt></ruby>で<ruby>開か<rt>ひらか</rt></ruby>れました。"
+    },
+    {
+      "speaker": "news",
+      "text": "姫路市と横手市は、去年の大阪・関西万博がきっかけで、一緒にこのお祭りを開きました。",
+      "zh": "以去年的大阪·关西世博会为契机，姬路市和横手市一起举办了这次活动。",
+      "en": "Himeji and Yokote held this festival together, after getting to know each other at last year's Osaka-Kansai Expo.",
+      "tts": "姫路市とよこて市は、去年の大阪・関西万博がきっかけで、一緒にこのお祭りを開きました。",
+      "ruby": "<ruby>姫路市<rt>ひめじし</rt></ruby>と<ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>大阪<rt>おおさか</rt></ruby>・<ruby>関西<rt>かんさい</rt></ruby><ruby>万博<rt>ばんぱく</rt></ruby>がきっかけで、<ruby>一緒に<rt>いっしょに</rt></ruby>このお<ruby>祭り<rt>まつり</rt></ruby>を<ruby>開き<rt>ひらき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "「かまくら」は、雪で作る小さな家のような物です。",
+      "zh": "“雪屋（kamakura）”是一种用雪做成的、像小房子一样的东西。",
+      "en": "A \"kamakura\" is something like a small house made of snow.",
+      "ruby": "「かまくら」は、<ruby>雪<rt>ゆき</rt></ruby>で<ruby>作る<rt>つくる</rt></ruby><ruby>小さ<rt>ちいさ</rt></ruby>な<ruby>家<rt>いえ</rt></ruby>のような<ruby>物<rt>もの</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "横手市のかまくらには、およそ450年の歴史があります。",
+      "zh": "横手市的雪屋大约有450年的历史。",
+      "en": "Yokote's kamakura have a history of about 450 years.",
+      "tts": "よこて市のかまくらには、およそ450年の歴史があります。",
+      "ruby": "<ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>のかまくらには、およそ450<ruby>年<rt>ねん</rt></ruby>の<span class=\"vw\" data-ja=\"歴史\" data-reading=\"れきし\" data-en=\"history\"><ruby>歴史<rt>れきし</rt></ruby></span>があります。"
+    },
+    {
+      "speaker": "news",
+      "text": "27日、横手市の職人が、氷を細かくして、高さ3メートルのかまくらを作りました。",
+      "zh": "27日，横手市的工匠把冰弄碎，做了一个高3米的雪屋。",
+      "en": "On the 27th, craftsmen from Yokote crushed ice into small pieces and made a kamakura 3 meters tall.",
+      "tts": "27日、よこて市の職人が、氷を細かくして、高さ3メートルのかまくらを作りました。",
+      "ruby": "27<ruby>日<rt>にち</rt></ruby>、<ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>の<span class=\"vw\" data-ja=\"職人\" data-reading=\"しょくにん\" data-en=\"craftsman; artisan\"><ruby>職人<rt>しょくにん</rt></ruby></span>が、<ruby>氷<rt>こおり</rt></ruby>を<ruby>細かく<rt>こまかく</rt></ruby>して、<ruby>高さ<rt>たかさ</rt></ruby>3メートルのかまくらを<ruby>作り<rt>つくり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "職人は「関西は暖かい。うらやましい」と話していました。",
+      "zh": "工匠说：“关西很暖和，真羡慕。”",
+      "en": "One craftsman said, \"Kansai is warm. I'm jealous.\"",
+      "ruby": "<span class=\"vw\" data-ja=\"職人\" data-reading=\"しょくにん\" data-en=\"craftsman; artisan\"><ruby>職人<rt>しょくにん</rt></ruby></span>は「<ruby>関西<rt>かんさい</rt></ruby>は<ruby>暖かい<rt>あたたかい</rt></ruby>。<span class=\"vw\" data-ja=\"うらやましい\" data-reading=\"うらやましい\" data-en=\"envious; jealous\">うらやましい</span>」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "28日は、かまくらに入るために、たくさんの人が並びました。",
+      "zh": "28日，很多人排队想进雪屋。",
+      "en": "On the 28th, many people lined up to go inside the kamakura.",
+      "ruby": "28<ruby>日<rt>にち</rt></ruby>は、かまくらに<ruby>入る<rt>はいる</rt></ruby>ために、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>並び<rt>ならび</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "会場には雪のすべり台もあって、子どもたちが雪で遊びました。",
+      "zh": "会场还有雪滑梯，孩子们玩起了雪。",
+      "en": "There was also a snow slide at the venue, and children played in the snow.",
+      "ruby": "<span class=\"vw\" data-ja=\"会場\" data-reading=\"かいじょう\" data-en=\"venue; event site\"><ruby>会場<rt>かいじょう</rt></ruby></span>には<ruby>雪<rt>ゆき</rt></ruby>のすべり<ruby>台<rt>だい</rt></ruby>もあって、<ruby>子ども<rt>こども</rt></ruby>たちが<ruby>雪<rt>ゆき</rt></ruby>で<ruby>遊び<rt>あそび</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "秋田の「なまはげ」も来て、会場を歩きました。",
+      "zh": "秋田的“生剥鬼（namahage）”也来了，在会场里走动。",
+      "en": "Akita's \"namahage\" demons also came and walked around the venue.",
+      "ruby": "<ruby>秋田<rt>あきた</rt></ruby>の「なまはげ」も<ruby>来て<rt>きて</rt></ruby>、<span class=\"vw\" data-ja=\"会場\" data-reading=\"かいじょう\" data-en=\"venue; event site\"><ruby>会場<rt>かいじょう</rt></ruby></span>を<ruby>歩き<rt>あるき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "横手やきそばなど、秋田の食べ物の店も出ました。",
+      "zh": "还有横手炒面等秋田美食的摊位。",
+      "en": "There were also stalls selling Akita food, such as Yokote yakisoba.",
+      "tts": "よこてやきそばなど、秋田の食べ物の店も出ました。",
+      "ruby": "<ruby>横手<rt>よこて</rt></ruby>やきそばなど、<ruby>秋田<rt>あきた</rt></ruby>の<ruby>食べ物<rt>たべもの</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>も<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "秋田県横手市の「雪まつり」が、11月28日と29日、兵庫県の姫路城の近くの公園で開かれました。",
+      "tts": "秋田県よこて市の「雪まつり」が、11月28日と29日、兵庫県の姫路城の近くの公園で開かれました。",
+      "ruby": "<ruby>秋田県<rt>あきたけん</rt></ruby><ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>の「<ruby>雪<rt>ゆき</rt></ruby>まつり」が、11<ruby>月<rt>がつ</rt></ruby>28<ruby>日<rt>にち</rt></ruby>と29<ruby>日<rt>にち</rt></ruby>、<ruby>兵庫県<rt>ひょうごけん</rt></ruby>の<ruby>姫路城<rt>ひめじじょう</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>の<ruby>公園<rt>こうえん</rt></ruby>で<ruby>開か<rt>ひらか</rt></ruby>れました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Yokote City in Akita held its snow festival on November twenty-eighth and twenty-ninth, at a park near Himeji Castle in Hyogo."
+    },
+    {
+      "speaker": "slow",
+      "text": "姫路市と横手市は、去年の大阪・関西万博がきっかけで、一緒にこのお祭りを開きました。",
+      "tts": "姫路市とよこて市は、去年の大阪・関西万博がきっかけで、一緒にこのお祭りを開きました。",
+      "ruby": "<ruby>姫路市<rt>ひめじし</rt></ruby>と<ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>大阪<rt>おおさか</rt></ruby>・<ruby>関西<rt>かんさい</rt></ruby><ruby>万博<rt>ばんぱく</rt></ruby>がきっかけで、<ruby>一緒に<rt>いっしょに</rt></ruby>このお<ruby>祭り<rt>まつり</rt></ruby>を<ruby>開き<rt>ひらき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The two cities held this festival together. It all started at last year's world expo in Osaka."
+    },
+    {
+      "speaker": "vocab",
+      "text": "きっかけ",
+      "ruby": "<span class=\"vw\" data-ja=\"きっかけ\" data-reading=\"きっかけ\" data-en=\"trigger; the thing that starts something\">きっかけ</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means the thing that starts something, a trigger or a chance."
+    },
+    {
+      "speaker": "slow",
+      "text": "「かまくら」は、雪で作る小さな家のような物です。",
+      "ruby": "「かまくら」は、<ruby>雪<rt>ゆき</rt></ruby>で<ruby>作る<rt>つくる</rt></ruby><ruby>小さ<rt>ちいさ</rt></ruby>な<ruby>家<rt>いえ</rt></ruby>のような<ruby>物<rt>もの</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "A kamakura is something like a small house made of snow."
+    },
+    {
+      "speaker": "slow",
+      "text": "横手市のかまくらには、およそ450年の歴史があります。",
+      "tts": "よこて市のかまくらには、およそ450年の歴史があります。",
+      "ruby": "<ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>のかまくらには、およそ450<ruby>年<rt>ねん</rt></ruby>の<span class=\"vw\" data-ja=\"歴史\" data-reading=\"れきし\" data-en=\"history\"><ruby>歴史<rt>れきし</rt></ruby></span>があります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Yokote's snow houses have a history of about four hundred fifty years."
+    },
+    {
+      "speaker": "vocab",
+      "text": "歴史",
+      "ruby": "<span class=\"vw\" data-ja=\"歴史\" data-reading=\"れきし\" data-en=\"history\"><ruby>歴史<rt>れきし</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means history."
+    },
+    {
+      "speaker": "slow",
+      "text": "27日、横手市の職人が、氷を細かくして、高さ3メートルのかまくらを作りました。",
+      "tts": "27日、よこて市の職人が、氷を細かくして、高さ3メートルのかまくらを作りました。",
+      "ruby": "27<ruby>日<rt>にち</rt></ruby>、<ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>の<span class=\"vw\" data-ja=\"職人\" data-reading=\"しょくにん\" data-en=\"craftsman; artisan\"><ruby>職人<rt>しょくにん</rt></ruby></span>が、<ruby>氷<rt>こおり</rt></ruby>を<ruby>細かく<rt>こまかく</rt></ruby>して、<ruby>高さ<rt>たかさ</rt></ruby>3メートルのかまくらを<ruby>作り<rt>つくり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the twenty-seventh, craftsmen from Yokote crushed ice into small pieces and built a snow house three meters tall."
+    },
+    {
+      "speaker": "vocab",
+      "text": "職人",
+      "ruby": "<span class=\"vw\" data-ja=\"職人\" data-reading=\"しょくにん\" data-en=\"craftsman; artisan\"><ruby>職人<rt>しょくにん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a craftsman, a skilled worker who makes things by hand."
+    },
+    {
+      "speaker": "slow",
+      "text": "職人は「関西は暖かい。うらやましい」と話していました。",
+      "ruby": "<span class=\"vw\" data-ja=\"職人\" data-reading=\"しょくにん\" data-en=\"craftsman; artisan\"><ruby>職人<rt>しょくにん</rt></ruby></span>は「<ruby>関西<rt>かんさい</rt></ruby>は<ruby>暖かい<rt>あたたかい</rt></ruby>。<span class=\"vw\" data-ja=\"うらやましい\" data-reading=\"うらやましい\" data-en=\"envious; jealous\">うらやましい</span>」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "One craftsman said: Kansai is warm, I'm jealous. Kansai is the region around Osaka, and it gets little snow."
+    },
+    {
+      "speaker": "vocab",
+      "text": "うらやましい",
+      "ruby": "<span class=\"vw\" data-ja=\"うらやましい\" data-reading=\"うらやましい\" data-en=\"envious; jealous\">うらやましい</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means jealous or envious, in a friendly way."
+    },
+    {
+      "speaker": "slow",
+      "text": "28日は、かまくらに入るために、たくさんの人が並びました。",
+      "ruby": "28<ruby>日<rt>にち</rt></ruby>は、かまくらに<ruby>入る<rt>はいる</rt></ruby>ために、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>並び<rt>ならび</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the twenty-eighth, many people lined up to go inside the snow house."
+    },
+    {
+      "speaker": "vocab",
+      "text": "並ぶ",
+      "ruby": "<span class=\"vw\" data-ja=\"並ぶ\" data-reading=\"ならぶ\" data-en=\"to line up; to stand in a row\"><ruby>並ぶ<rt>ならぶ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to line up or stand in a row."
+    },
+    {
+      "speaker": "slow",
+      "text": "会場には雪のすべり台もあって、子どもたちが雪で遊びました。",
+      "ruby": "<span class=\"vw\" data-ja=\"会場\" data-reading=\"かいじょう\" data-en=\"venue; event site\"><ruby>会場<rt>かいじょう</rt></ruby></span>には<ruby>雪<rt>ゆき</rt></ruby>のすべり<ruby>台<rt>だい</rt></ruby>もあって、<ruby>子ども<rt>こども</rt></ruby>たちが<ruby>雪<rt>ゆき</rt></ruby>で<ruby>遊び<rt>あそび</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "There was also a snow slide at the venue, and children played in the snow."
+    },
+    {
+      "speaker": "vocab",
+      "text": "会場",
+      "ruby": "<span class=\"vw\" data-ja=\"会場\" data-reading=\"かいじょう\" data-en=\"venue; event site\"><ruby>会場<rt>かいじょう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means the place where an event is held, the venue."
+    },
+    {
+      "speaker": "slow",
+      "text": "秋田の「なまはげ」も来て、会場を歩きました。",
+      "ruby": "<ruby>秋田<rt>あきた</rt></ruby>の「なまはげ」も<ruby>来て<rt>きて</rt></ruby>、<span class=\"vw\" data-ja=\"会場\" data-reading=\"かいじょう\" data-en=\"venue; event site\"><ruby>会場<rt>かいじょう</rt></ruby></span>を<ruby>歩き<rt>あるき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Namahage, the scary demon figures from Akita, also came and walked around the venue."
+    },
+    {
+      "speaker": "slow",
+      "text": "横手やきそばなど、秋田の食べ物の店も出ました。",
+      "tts": "よこてやきそばなど、秋田の食べ物の店も出ました。",
+      "ruby": "<ruby>横手<rt>よこて</rt></ruby>やきそばなど、<ruby>秋田<rt>あきた</rt></ruby>の<ruby>食べ物<rt>たべもの</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>も<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "host",
+      "text": "There were also food stalls with dishes from Akita, like Yokote's fried noodles."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "秋田県横手市の「雪まつり」が、11月28日と29日、兵庫県の姫路城の近くの公園で開かれました。",
+      "zh": "秋田县横手市的“雪节”于11月28日和29日在兵库县姬路城附近的公园举行。",
+      "en": "Yokote City in Akita Prefecture held its \"Snow Festival\" on November 28 and 29 at a park near Himeji Castle in Hyogo Prefecture.",
+      "tts": "秋田県よこて市の「雪まつり」が、11月28日と29日、兵庫県の姫路城の近くの公園で開かれました。",
+      "ruby": "<ruby>秋田県<rt>あきたけん</rt></ruby><ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>の「<ruby>雪<rt>ゆき</rt></ruby>まつり」が、11<ruby>月<rt>がつ</rt></ruby>28<ruby>日<rt>にち</rt></ruby>と29<ruby>日<rt>にち</rt></ruby>、<ruby>兵庫県<rt>ひょうごけん</rt></ruby>の<ruby>姫路城<rt>ひめじじょう</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>の<ruby>公園<rt>こうえん</rt></ruby>で<ruby>開か<rt>ひらか</rt></ruby>れました。"
+    },
+    {
+      "speaker": "news",
+      "text": "姫路市と横手市は、去年の大阪・関西万博がきっかけで、一緒にこのお祭りを開きました。",
+      "zh": "以去年的大阪·关西世博会为契机，姬路市和横手市一起举办了这次活动。",
+      "en": "Himeji and Yokote held this festival together, after getting to know each other at last year's Osaka-Kansai Expo.",
+      "tts": "姫路市とよこて市は、去年の大阪・関西万博がきっかけで、一緒にこのお祭りを開きました。",
+      "ruby": "<ruby>姫路市<rt>ひめじし</rt></ruby>と<ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>大阪<rt>おおさか</rt></ruby>・<ruby>関西<rt>かんさい</rt></ruby><ruby>万博<rt>ばんぱく</rt></ruby>がきっかけで、<ruby>一緒に<rt>いっしょに</rt></ruby>このお<ruby>祭り<rt>まつり</rt></ruby>を<ruby>開き<rt>ひらき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "「かまくら」は、雪で作る小さな家のような物です。",
+      "zh": "“雪屋（kamakura）”是一种用雪做成的、像小房子一样的东西。",
+      "en": "A \"kamakura\" is something like a small house made of snow.",
+      "ruby": "「かまくら」は、<ruby>雪<rt>ゆき</rt></ruby>で<ruby>作る<rt>つくる</rt></ruby><ruby>小さ<rt>ちいさ</rt></ruby>な<ruby>家<rt>いえ</rt></ruby>のような<ruby>物<rt>もの</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "横手市のかまくらには、およそ450年の歴史があります。",
+      "zh": "横手市的雪屋大约有450年的历史。",
+      "en": "Yokote's kamakura have a history of about 450 years.",
+      "tts": "よこて市のかまくらには、およそ450年の歴史があります。",
+      "ruby": "<ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>のかまくらには、およそ450<ruby>年<rt>ねん</rt></ruby>の<span class=\"vw\" data-ja=\"歴史\" data-reading=\"れきし\" data-en=\"history\"><ruby>歴史<rt>れきし</rt></ruby></span>があります。"
+    },
+    {
+      "speaker": "news",
+      "text": "27日、横手市の職人が、氷を細かくして、高さ3メートルのかまくらを作りました。",
+      "zh": "27日，横手市的工匠把冰弄碎，做了一个高3米的雪屋。",
+      "en": "On the 27th, craftsmen from Yokote crushed ice into small pieces and made a kamakura 3 meters tall.",
+      "tts": "27日、よこて市の職人が、氷を細かくして、高さ3メートルのかまくらを作りました。",
+      "ruby": "27<ruby>日<rt>にち</rt></ruby>、<ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>の<span class=\"vw\" data-ja=\"職人\" data-reading=\"しょくにん\" data-en=\"craftsman; artisan\"><ruby>職人<rt>しょくにん</rt></ruby></span>が、<ruby>氷<rt>こおり</rt></ruby>を<ruby>細かく<rt>こまかく</rt></ruby>して、<ruby>高さ<rt>たかさ</rt></ruby>3メートルのかまくらを<ruby>作り<rt>つくり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "職人は「関西は暖かい。うらやましい」と話していました。",
+      "zh": "工匠说：“关西很暖和，真羡慕。”",
+      "en": "One craftsman said, \"Kansai is warm. I'm jealous.\"",
+      "ruby": "<span class=\"vw\" data-ja=\"職人\" data-reading=\"しょくにん\" data-en=\"craftsman; artisan\"><ruby>職人<rt>しょくにん</rt></ruby></span>は「<ruby>関西<rt>かんさい</rt></ruby>は<ruby>暖かい<rt>あたたかい</rt></ruby>。<span class=\"vw\" data-ja=\"うらやましい\" data-reading=\"うらやましい\" data-en=\"envious; jealous\">うらやましい</span>」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "28日は、かまくらに入るために、たくさんの人が並びました。",
+      "zh": "28日，很多人排队想进雪屋。",
+      "en": "On the 28th, many people lined up to go inside the kamakura.",
+      "ruby": "28<ruby>日<rt>にち</rt></ruby>は、かまくらに<ruby>入る<rt>はいる</rt></ruby>ために、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>並び<rt>ならび</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "会場には雪のすべり台もあって、子どもたちが雪で遊びました。",
+      "zh": "会场还有雪滑梯，孩子们玩起了雪。",
+      "en": "There was also a snow slide at the venue, and children played in the snow.",
+      "ruby": "<span class=\"vw\" data-ja=\"会場\" data-reading=\"かいじょう\" data-en=\"venue; event site\"><ruby>会場<rt>かいじょう</rt></ruby></span>には<ruby>雪<rt>ゆき</rt></ruby>のすべり<ruby>台<rt>だい</rt></ruby>もあって、<ruby>子ども<rt>こども</rt></ruby>たちが<ruby>雪<rt>ゆき</rt></ruby>で<ruby>遊び<rt>あそび</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "秋田の「なまはげ」も来て、会場を歩きました。",
+      "zh": "秋田的“生剥鬼（namahage）”也来了，在会场里走动。",
+      "en": "Akita's \"namahage\" demons also came and walked around the venue.",
+      "ruby": "<ruby>秋田<rt>あきた</rt></ruby>の「なまはげ」も<ruby>来て<rt>きて</rt></ruby>、<span class=\"vw\" data-ja=\"会場\" data-reading=\"かいじょう\" data-en=\"venue; event site\"><ruby>会場<rt>かいじょう</rt></ruby></span>を<ruby>歩き<rt>あるき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "横手やきそばなど、秋田の食べ物の店も出ました。",
+      "zh": "还有横手炒面等秋田美食的摊位。",
+      "en": "There were also stalls selling Akita food, such as Yokote yakisoba.",
+      "tts": "よこてやきそばなど、秋田の食べ物の店も出ました。",
+      "ruby": "<ruby>横手<rt>よこて</rt></ruby>やきそばなど、<ruby>秋田<rt>あきた</rt></ruby>の<ruby>食べ物<rt>たべもの</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>も<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "雪まつりは、どこで開かれましたか。",
+      "ruby": "<ruby>雪<rt>ゆき</rt></ruby>まつりは、どこで<ruby>開か<rt>ひらか</rt></ruby>れましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "At a park near Himeji Castle, in Hyogo Prefecture."
+    },
+    {
+      "speaker": "slow",
+      "text": "職人は、何でかまくらを作りましたか。",
+      "ruby": "<span class=\"vw\" data-ja=\"職人\" data-reading=\"しょくにん\" data-en=\"craftsman; artisan\"><ruby>職人<rt>しょくにん</rt></ruby></span>は、<ruby>何<rt>なに</rt></ruby>でかまくらを<ruby>作り<rt>つくり</rt></ruby>ましたか。",
+      "tts": "職人は、なにでかまくらを作りましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "With ice, crushed into small pieces."
+    },
+    {
+      "speaker": "slow",
+      "text": "かまくらの高さは、何メートルですか。",
+      "tts": "かまくらの高さは、なんメートルですか。",
+      "ruby": "かまくらの<ruby>高さ<rt>たかさ</rt></ruby>は、<ruby>何<rt>なに</rt></ruby>メートルですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Three meters."
+    },
+    {
+      "speaker": "slow",
+      "text": "職人は、関西について何と言いましたか。",
+      "tts": "職人は、関西についてなんと言いましたか。",
+      "ruby": "<span class=\"vw\" data-ja=\"職人\" data-reading=\"しょくにん\" data-en=\"craftsman; artisan\"><ruby>職人<rt>しょくにん</rt></ruby></span>は、<ruby>関西<rt>かんさい</rt></ruby>について<ruby>何と<rt>なんと</rt></ruby><ruby>言い<rt>いい</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "That Kansai is warm, and they are jealous."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
