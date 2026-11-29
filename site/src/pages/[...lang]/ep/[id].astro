@@ -982,7 +982,7 @@ const segmentsForClient = segs.map(s => ({
     }
 
     // ===== Floating lyrics (2026-11-30) =====
-    // Desktop Chrome / Edge: 悬浮歌词 opens an always-on-top little window (Document
+    // Desktop Chrome / Edge: 浮窗字幕 (floating captions) opens an always-on-top little window (Document
     // Picture-in-Picture) with the sentence being read — furigana, translation —
     // and prev / play / next, like a music player's desktop lyrics, in dim fixed colours. The lock screen
     // already shows the sentence (Media Session, above). The window outlives
@@ -995,7 +995,7 @@ const segmentsForClient = segs.map(s => ({
       var zh = document.documentElement.getAttribute('data-lang') === 'zh';
       var b = document.createElement('button');
       b.type = 'button'; b.className = 'speed-btn lyr-btn';
-      b.textContent = zh ? '悬浮歌词' : 'Lyrics';
+      b.textContent = zh ? '浮窗字幕' : 'Captions';
       b.title = zh ? '在桌面上浮一个小窗显示正在念的句子，切到别的窗口也看得到' : 'A small always-on-top window with the sentence being read';
       ctl.appendChild(b);
       function pressed() { var x = document.querySelector('.lyr-btn'); if (x) x.classList.toggle('active', !!L.w); }
