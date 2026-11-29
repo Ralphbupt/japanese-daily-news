@@ -984,7 +984,7 @@ const segmentsForClient = segs.map(s => ({
     // ===== Floating lyrics (2026-11-30) =====
     // Desktop Chrome / Edge: 悬浮歌词 opens an always-on-top little window (Document
     // Picture-in-Picture) with the sentence being read — furigana, translation —
-    // and prev / play / next, like a music player's desktop lyrics. The lock screen
+    // and prev / play / next, like a music player's desktop lyrics, in dim fixed colours. The lock screen
     // already shows the sentence (Media Session, above). The window outlives
     // episode swaps (window.__lyr); the button is made again with each player.
     (function lyrics() {
@@ -1020,13 +1020,12 @@ const segmentsForClient = segs.map(s => ({
         if (L.w) { L.w.close(); return; }
         documentPictureInPicture.requestWindow({ width: 520, height: 180 }).then(function(w) {
           L.w = w;
-          var cs = getComputedStyle(document.documentElement), v = function(n, f) { return cs.getPropertyValue(n).trim() || f; };
           var st = w.document.createElement('style');
-          st.textContent = 'html,body{margin:0;height:100%;background:' + v('--bg', '#fff') + ';color:' + v('--text', '#222') + ';font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","PingFang SC","Microsoft YaHei",sans-serif}' +
+          st.textContent = 'html,body{margin:0;height:100%;background:#17171a;color:#a9a9b0;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","PingFang SC","Microsoft YaHei",sans-serif}' +
             'body{display:flex;flex-direction:column;justify-content:center;gap:.35rem;padding:.7rem 1rem;box-sizing:border-box}' +
-            '#m{font-size:1.35rem;line-height:1.9}#m rt{font-size:.5em;opacity:.75}#m .vw{text-decoration:none}' +
-            '#s{font-size:1rem;color:' + v('--text-muted', '#666') + '}' +
-            '.c{display:flex;gap:.5rem;margin-top:.2rem}.c button{font:inherit;font-size:.9rem;padding:.2rem .7rem;border-radius:7px;border:1px solid ' + v('--border', '#ccc') + ';background:transparent;color:inherit;cursor:pointer}';
+            '#m{font-size:1.35rem;line-height:1.9}#m rt{font-size:.5em;opacity:.6}#m .vw{text-decoration:none}' +
+            '#s{font-size:1rem;color:#6e6e76}' +
+            '.c{display:flex;gap:.5rem;margin-top:.2rem;opacity:.45}.c:hover{opacity:1}.c button{font:inherit;font-size:.9rem;padding:.2rem .7rem;border-radius:7px;border:1px solid #2c2c31;background:transparent;color:#8a8a92;cursor:pointer}';
           w.document.head.appendChild(st);
           w.document.title = dataEl.getAttribute('data-title') || 'Japanese Daily News';
           w.document.body.innerHTML = '<div id="m"></div><div id="s"></div><div class="c"><button id="pv">⏮</button><button id="pp"></button><button id="nx">⏭</button></div>';
