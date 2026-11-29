@@ -355,6 +355,9 @@ const segmentsForClient = segs.map(s => ({
       </a>
     )}
 
+    <!-- Comments: jpnotes.dev's comment box in a frame (filled by the script below) -->
+    <section class="ep-comments" id="comments" aria-label={lang === 'zh' ? '评论' : 'Comments'}></section>
+
     <!-- Prev / Next -->
     <nav class="ep-nav">
       {prevEp ? (
@@ -963,6 +966,7 @@ const segmentsForClient = segs.map(s => ({
           }
         }
         activeIndex = newActive;
+        if (window.__lyr && window.__lyr.draw) window.__lyr.draw();
       }
     }
 
@@ -976,6 +980,127 @@ const segmentsForClient = segs.map(s => ({
         });
       })(k);
     }
+
+    // ===== Floating lyrics (2026-11-30) =====
+    // Desktop Chrome / Edge: 悬浮歌词 opens an always-on-top little window (Document
+    // Picture-in-Picture) with the sentence being read — furigana, translation —
+    // and prev / play / next, like a music player's desktop lyrics. The lock screen
+    // already shows the sentence (Media Session, above). The window outlives
+    // episode swaps (window.__lyr); the button is made again with each player.
+    (function lyrics() {
+      if (!('documentPictureInPicture' in window)) return;
+      var L = window.__lyr || (window.__lyr = { w: null });
+      var ctl = document.querySelector('.player-controls');
+      if (!ctl || ctl.querySelector('.lyr-btn')) return;
+      var zh = document.documentElement.getAttribute('data-lang') === 'zh';
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'speed-btn lyr-btn';
+      b.textContent = zh ? '悬浮歌词' : 'Lyrics';
+      b.title = zh ? '在桌面上浮一个小窗显示正在念的句子，切到别的窗口也看得到' : 'A small always-on-top window with the sentence being read';
+      ctl.appendChild(b);
+      function pressed() { var x = document.querySelector('.lyr-btn'); if (x) x.classList.toggle('active', !!L.w); }
+      pressed();
+      L.draw = function() {
+        if (!L.w) return;
+        var d = L.w.document, el = segmentEls[activeIndex];
+        var tx = el && el.querySelector('.segment-text'), tr = el && el.querySelector('.segment-tr');
+        d.getElementById('m').innerHTML = tx ? tx.innerHTML : (dataEl.getAttribute('data-title') || '');
+        d.getElementById('s').textContent = tr ? tr.textContent : '';
+        d.getElementById('pp').textContent = audio.paused ? '▶' : '❚❚';
+      };
+      L.step = function(dir) {
+        var j = activeIndex + dir;
+        if (!segments[j]) return;
+        audio.currentTime = segments[j].start;
+        if (audio.paused) tryPlay();
+      };
+      audio.addEventListener('play', function() { L.draw(); }, sig);
+      audio.addEventListener('pause', function() { L.draw(); }, sig);
+      b.addEventListener('click', function() {
+        if (L.w) { L.w.close(); return; }
+        documentPictureInPicture.requestWindow({ width: 520, height: 180 }).then(function(w) {
+          L.w = w;
+          var cs = getComputedStyle(document.documentElement), v = function(n, f) { return cs.getPropertyValue(n).trim() || f; };
+          var st = w.document.createElement('style');
+          st.textContent = 'html,body{margin:0;height:100%;background:' + v('--bg', '#fff') + ';color:' + v('--text', '#222') + ';font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","PingFang SC","Microsoft YaHei",sans-serif}' +
+            'body{display:flex;flex-direction:column;justify-content:center;gap:.35rem;padding:.7rem 1rem;box-sizing:border-box}' +
+            '#m{font-size:1.35rem;line-height:1.9}#m rt{font-size:.5em;opacity:.75}#m .vw{text-decoration:none}' +
+            '#s{font-size:1rem;color:' + v('--text-muted', '#666') + '}' +
+            '.c{display:flex;gap:.5rem;margin-top:.2rem}.c button{font:inherit;font-size:.9rem;padding:.2rem .7rem;border-radius:7px;border:1px solid ' + v('--border', '#ccc') + ';background:transparent;color:inherit;cursor:pointer}';
+          w.document.head.appendChild(st);
+          w.document.title = dataEl.getAttribute('data-title') || 'Japanese Daily News';
+          w.document.body.innerHTML = '<div id="m"></div><div id="s"></div><div class="c"><button id="pv">⏮</button><button id="pp"></button><button id="nx">⏭</button></div>';
+          // Each handler goes through window.__lyr, so it reaches the episode now on screen.
+          w.document.getElementById('pv').onclick = function() { window.__lyr.step(-1); };
+          w.document.getElementById('nx').onclick = function() { window.__lyr.step(1); };
+          w.document.getElementById('pp').onclick = function() { var au = document.getElementById('audio'); if (au.paused) au.play().catch(function() {}); else au.pause(); };
+          w.addEventListener('pagehide', function() { L.w = null; pressed(); });
+          pressed(); L.draw();
+          ga('lyrics_pip', {});
+        }).catch(function() {});
+      });
+    })();
+
+    // ===== Comments (2026-11-30) =====
+    // Each episode's comment section is jpnotes.dev's own (notes service: sign-in,
+    // AI + owner moderation, private feedback when not ticked public), shown in a
+    // frame of https://jpnotes.dev/bridge/comments/ (jpnotes site/podcomments.js).
+    // Made when the section comes near the screen; the frame reports its height,
+    // takes this page's colours, and hands its GA events to ga() here.
+    // Scope p:pod-NNN / p:pod-n-NNN (all-Japanese show), '-zh' on Chinese pages.
+    (function comments() {
+      var sec = document.getElementById('comments');
+      if (!sec) return;
+      var JPC = /[?&]bridge=local\b/.test(location.search) ? 'http://localhost:8765' : 'https://jpnotes.dev';
+      var zh = document.documentElement.getAttribute('data-lang') === 'zh';
+      var num = String(dataEl.getAttribute('data-num') || '').replace(/^0+/, '');
+      var scope = 'pod-' + (isNihongo ? 'n-' : '') + num + (zh ? '-zh' : '');
+      var src = JPC + '/bridge/comments/?s=' + scope + '&ep=' + encodeURIComponent(location.pathname) + (/[?&]notes=local\b/.test(location.search) ? '&notes=local' : '');
+      var C = window.__jpc || (window.__jpc = { f: null, seen: {} });
+      C.want = src;   // the episode on screen now (an older observer may fire after a swap)
+      function theme() {
+        if (!C.f || !C.f.contentWindow) return;
+        var cs = getComputedStyle(document.documentElement), v = function(n) { return cs.getPropertyValue(n).trim(); };
+        var t = document.documentElement.getAttribute('data-theme');
+        var dark = t === 'dark' || (!t && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+        C.f.contentWindow.postMessage({ jpc: 1, op: 'theme', v: { bg: v('--bg'), text: v('--text'), muted: v('--text-muted'), border: v('--border'), accent: v('--accent'), accentSoft: v('--accent-soft'), onAccent: v('--text-inverse') || '#fff', alt: v('--bg-alt'), dark: dark } }, JPC);
+      }
+      function make() {
+        if (C.f && C.f.isConnected) { if (C.src !== C.want) { C.src = C.want; C.f.src = C.want; } return; }
+        var f = C.f = document.createElement('iframe');
+        C.src = C.want; f.src = C.want;
+        f.title = zh ? '评论' : 'Comments';
+        f.loading = 'lazy';
+        f.style.cssText = 'display:block;width:100%;height:220px;border:0;background:transparent;opacity:0;transition:opacity .2s';   // shown once it has this page's colours
+        f.setAttribute('allowtransparency', 'true');
+        sec.appendChild(f);
+        setTimeout(function() { f.style.opacity = '1'; }, 3000);   // in case 'ready' never comes
+        if (C.wired) return;
+        C.wired = 1;
+        window.addEventListener('message', function(e) {
+          if (e.origin !== JPC || !C.f || e.source !== C.f.contentWindow) return;
+          var m = e.data;
+          if (!m || m.jpc !== 1) return;
+          if (m.op === 'ready') { theme(); setTimeout(function() { C.f.style.opacity = '1'; }, 60); }
+          else if (m.op === 'h' && m.h > 0) C.f.style.height = Math.min(Math.max(m.h, 120), 20000) + 'px';
+          else if (m.op === 'ga' && /^(note|feedback)_[a-z_]{1,30}$/.test(m.n)) {
+            var p = {};
+            Object.keys(m.p || {}).slice(0, 12).forEach(function(k) { var x = m.p[k]; if (/^[a-z_]{1,24}$/.test(k) && (typeof x === 'number' || (typeof x === 'string' && x.length <= 80))) p[k] = x; });
+            ga(m.n, p);
+          }
+        });
+        new MutationObserver(theme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+        if (window.matchMedia) try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', theme); } catch (e) {}
+      }
+      if (C.f && C.f.isConnected) { make(); return; }
+      if (!('IntersectionObserver' in window)) { make(); return; }
+      var io = new IntersectionObserver(function(es) {
+        if (!es.some(function(x) { return x.isIntersecting; })) return;
+        io.disconnect(); make();
+        if (!C.seen[scope]) { C.seen[scope] = 1; ga('comments_view', {}); }
+      }, { rootMargin: '600px 0px' });
+      io.observe(sec);
+    })();
 
     // ===== Word list: jpnotes.dev's 生词本 (2026-11-30) =====
     // A hidden iframe of https://jpnotes.dev/bridge/ (made once per page, on the first

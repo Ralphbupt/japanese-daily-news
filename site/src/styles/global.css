@@ -952,6 +952,9 @@ body {
 }
 
 /* --- Episode Prev/Next Nav --- */
+/* Comments: a frame of jpnotes.dev/bridge/comments/ (sized by its own messages) */
+.ep-comments { margin: 2.5rem 0 1.5rem; min-height: 120px; }
+
 .ep-nav {
   display: flex;
   justify-content: space-between;
