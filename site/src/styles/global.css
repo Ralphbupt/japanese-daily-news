@@ -1304,17 +1304,23 @@ ruby rt {
   padding: 0.5rem 0.75rem;
   box-shadow: 0 4px 16px rgba(0,0,0,0.2);
   transform: translateX(-50%);
-  pointer-events: none;
-  white-space: nowrap;
+  max-width: min(18rem, calc(100vw - 24px));
   font-size: 0.8125rem;
   line-height: 1.5;
 }
+/* Word list button (2026-11-30): saves to jpnotes.dev's 生词本 through /bridge/. */
+.tt-acts { margin-top: 0.4rem; }
+.tt-save { font: inherit; font-size: 0.8125rem; padding: 0.3rem 0.7rem; min-height: 32px; border-radius: 999px; border: 1px solid var(--border, rgba(127,127,127,.4)); background: var(--bg); color: var(--text); cursor: pointer; }
+.tt-save[aria-pressed="true"] { background: var(--accent, #c0392b); border-color: var(--accent, #c0392b); color: #fff; }
+.tt-save:disabled { opacity: .6; cursor: default; }
+.tt-acct { margin-top: 0.35rem; font-size: 0.75rem; opacity: 0.85; white-space: normal; }
+.tt-acct a { color: inherit; text-decoration: underline; }
 
 .vocab-tooltip::before {
   content: '';
   position: absolute;
   top: -5px;
-  left: 50%;
+  left: var(--tt-arrow, 50%);
   transform: translateX(-50%);
   border: 5px solid transparent;
   border-bottom-color: var(--bg-alt);
