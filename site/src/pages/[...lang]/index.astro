@@ -221,7 +221,10 @@ const websiteJsonLd = {
 
   <script is:inline>
     document.querySelectorAll('.channel-tab').forEach(function(a) {
-      a.addEventListener('click', function() { localStorage.setItem('jdn-channel', a.getAttribute('data-channel')); });
+      a.addEventListener('click', function() {
+        localStorage.setItem('jdn-channel', a.getAttribute('data-channel'));
+        if (window.jdnEvent) window.jdnEvent('channel_switch', { to: a.getAttribute('data-channel') });
+      });
     });
     try {
       var progress = JSON.parse(localStorage.getItem('jdn-progress') || '{}');

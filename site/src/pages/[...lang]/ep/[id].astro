@@ -774,8 +774,20 @@ const segmentsForClient = segs.map(s => ({
 
     function tryPlay() {
       var p = audio.play();
-      if (p && p.catch) p.catch(function() {});
+      // A refused play: AbortError = interrupted by a pause / new seek, NotAllowedError =
+      // autoplay blocked — both normal. Anything else is a failure worth counting.
+      if (p && p.catch) p.catch(function(e) {
+        var n = (e && e.name) || 'error';
+        if (n !== 'AbortError' && n !== 'NotAllowedError') ga('audio_error', { code: 'play:' + n });
+      });
     }
+    // The mp3 didn't load or decode (code 1 aborted, 2 network, 3 decode, 4 not supported).
+    // The first episode's file is a <source> child, whose error doesn't bubble: listen in
+    // the capture phase (source:… = that one failed; later episodes set audio.src).
+    audio.addEventListener('error', function(e) {
+      var src = e.target && e.target.tagName === 'SOURCE';
+      ga('audio_error', { code: src ? 'source' : 'media:' + ((audio.error && audio.error.code) || 0) });
+    }, { capture: true, signal: ctrl.signal });
 
     // ===== Play / Pause =====
     playBtn.addEventListener('click', function() {
@@ -956,6 +968,7 @@ const segmentsForClient = segs.map(s => ({
       (function(idx) {
         segmentEls[idx].addEventListener('click', function(e) {
           if (e.target.closest('.vw')) return;
+          ga('segment_click');
           seek(segments[idx].start);
           tryPlay();
         });
@@ -1055,12 +1068,14 @@ const segmentsForClient = segs.map(s => ({
       tryPlay();
     }
 
-    pracReplay.addEventListener('click', function() { playPractice(practiceIdx); });
-    pracText.addEventListener('click', function() { playPractice(practiceIdx); });
-    pracPrev.addEventListener('click', function() { if (practiceIdx > 0) playPractice(practiceIdx - 1); });
-    pracNext.addEventListener('click', function() { if (practiceIdx < practicePairs.length - 1) playPractice(practiceIdx + 1); });
+    // practice_nav act: replay (button or sentence) / prev / next / explain (opened the explanation).
+    pracReplay.addEventListener('click', function() { ga('practice_nav', { act: 'replay' }); playPractice(practiceIdx); });
+    pracText.addEventListener('click', function() { ga('practice_nav', { act: 'replay' }); playPractice(practiceIdx); });
+    pracPrev.addEventListener('click', function() { if (practiceIdx > 0) { ga('practice_nav', { act: 'prev' }); playPractice(practiceIdx - 1); } });
+    pracNext.addEventListener('click', function() { if (practiceIdx < practicePairs.length - 1) { ga('practice_nav', { act: 'next' }); playPractice(practiceIdx + 1); } });
     pracToggle.addEventListener('click', function() {
       var open = pracExplanation.classList.toggle('open');
+      if (open) ga('practice_nav', { act: 'explain' });
       pracToggle.innerHTML = open
         ? '<span class="i18n-en">Hide explanation</span><span class="i18n-zh">隐藏解释</span> &uarr;'
         : '<span class="i18n-en">Show explanation</span><span class="i18n-zh">显示解释</span> &darr;';
