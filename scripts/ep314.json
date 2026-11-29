@@ -1,0 +1,581 @@
+{
+  "episode": 314,
+  "title": "くら寿司、すし22品を値上げ　飲み物などは値下げ",
+  "titleZh": "藏寿司22种寿司涨价，饮料等降价",
+  "titleEn": "Kura Sushi raises prices on 22 items, cuts drinks and desserts",
+  "date": "2026-11-29",
+  "source": "グルメWatch、Yahoo!ニュース、熊本日日新聞",
+  "level": "N4-N3",
+  "contentVersion": "2026112901",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "値上げ",
+      "reading": "ねあげ",
+      "en": "price increase; to raise prices",
+      "zh": "涨价"
+    },
+    {
+      "ja": "中心",
+      "reading": "ちゅうしん",
+      "en": "center; mainly (〜を中心に)",
+      "zh": "中心；以……为主"
+    },
+    {
+      "ja": "材料",
+      "reading": "ざいりょう",
+      "en": "ingredients; materials",
+      "zh": "材料；原料"
+    },
+    {
+      "ja": "燃料",
+      "reading": "ねんりょう",
+      "en": "fuel",
+      "zh": "燃料"
+    },
+    {
+      "ja": "家族連れ",
+      "reading": "かぞくづれ",
+      "en": "families; people out with their family",
+      "zh": "带着家人的人；家庭客"
+    },
+    {
+      "ja": "気軽に",
+      "reading": "きがるに",
+      "en": "casually; without hesitation",
+      "zh": "轻松地；随意地"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜を中心に",
+      "meaning": "mainly ~; centered on ~",
+      "meaningZh": "以……为中心；以……为主",
+      "formation": "Noun + を中心に",
+      "example": "すしを中心に、22の商品を、10円から30円値上げしました。",
+      "translation": "It raised the prices of 22 items, mainly sushi, by 10 to 30 yen.",
+      "note": "Shows the main part of a group or action.",
+      "noteZh": "表示一组事物或行为的主要部分。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜からです",
+      "meaning": "it is because ~",
+      "meaningZh": "是因为……",
+      "formation": "Plain form + からです",
+      "example": "理由は、材料になる魚や貝の値段が、大きく上がっているからです。",
+      "translation": "The reason is that the prices of fish and shellfish are rising sharply.",
+      "note": "Gives the reason at the end of the sentence, often after 理由は.",
+      "noteZh": "在句末说明理由，常与「理由は」搭配。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜てほしい",
+      "meaning": "want (someone) to ~",
+      "meaningZh": "希望（别人）……",
+      "formation": "Verb て-form + ほしい",
+      "example": "もっと気軽に来てほしいと説明しています。",
+      "translation": "It explains that it wants people to come more casually.",
+      "note": "Expresses a wish for someone else to do something.",
+      "noteZh": "表示希望别人做某事。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜によって違う",
+      "meaning": "differs depending on ~",
+      "meaningZh": "因……而不同",
+      "formation": "Noun + によって違う",
+      "example": "値段は店によって違います。",
+      "translation": "Prices differ by store.",
+      "note": "Shows that something changes depending on the noun.",
+      "noteZh": "表示根据前面的名词不同而有所不同。",
+      "level": "N3"
+    }
+  ],
+  "practiceZh": [
+    "回転ずしの「くら寿司」は、11月27日から、メニューの値段を変えました。\n回转寿司连锁店“藏寿司”从11月27日起调整了菜单价格。",
+    "すしを中心に、22の商品を、10円から30円値上げしました。\n以寿司为主，22种商品涨价10日元到30日元。\n値上げ = price increase; to raise prices\n中心 = center; mainly (〜を中心に)",
+    "たとえば、「熟成まぐろ」は120円から135円に、「サーモン」は120円から140円になりました。\n例如，“熟成金枪鱼”从120日元涨到135日元，“三文鱼”从120日元涨到140日元。",
+    "「真いわし」は120円から150円に、30円上がりました。\n“真沙丁鱼”从120日元涨到150日元，涨了30日元。",
+    "「えび天にぎり」は、180円から200円になりました。\n“天妇罗虾握寿司”从180日元涨到了200日元。",
+    "理由は、材料になる魚や貝の値段が、大きく上がっているからです。\n原因是作为原料的鱼和贝类价格大幅上涨。\n材料 = ingredients; materials",
+    "9月に値段を変えたあとも、燃料の値段や、働く人の給料が上がっています。\n9月调整价格之后，燃料价格和员工工资也在上涨。\n燃料 = fuel",
+    "一方で、飲み物やデザートなど34の商品は、10円から70円値下げしました。\n另一方面，饮料和甜点等34种商品降价10日元到70日元。",
+    "「りんご」と「オレンジ」のドリンクは、250円から180円になりました。\n“苹果”和“橙子”饮料从250日元降到了180日元。",
+    "「赤だし」と「みそ汁」は、210円から170円に下がりました。\n“红味噌汤”和“味噌汤”从210日元降到了170日元。",
+    "生ビールも、630円から590円に安くなりました。\n生啤酒也从630日元降到了590日元。",
+    "会社は、お客さんの中心は家族連れなので、もっと気軽に来てほしいと説明しています。\n公司解释说，顾客以家庭为主，所以希望大家能更轻松地来店。\n家族連れ = families; people out with their family\n気軽に = casually; without hesitation",
+    "9月の値段の変更では、いちばん安いすしを、115円から110円に下げていました。\n在9月的价格调整中，最便宜的寿司从115日元降到了110日元。",
+    "値段は店によって違い、ここで紹介した値段は、いちばん安いすしが110円の店のものです。\n价格因店而异，这里介绍的是最便宜的寿司为110日元的店铺的价格。"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, November twenty-ninth: a big sushi chain raised prices on sushi, but cut prices on drinks. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "回転ずしの「くら寿司」は、11月27日から、メニューの値段を変えました。",
+      "zh": "回转寿司连锁店“藏寿司”从11月27日起调整了菜单价格。",
+      "en": "The conveyor-belt sushi chain Kura Sushi changed its menu prices from November 27.",
+      "ruby": "<ruby>回転<rt>かいてん</rt></ruby>ずしの「くら<ruby>寿司<rt>すし</rt></ruby>」は、11<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>から、メニューの<ruby>値段<rt>ねだん</rt></ruby>を<ruby>変え<rt>かえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "すしを中心に、22の商品を、10円から30円値上げしました。",
+      "zh": "以寿司为主，22种商品涨价10日元到30日元。",
+      "en": "It raised the prices of 22 items, mainly sushi, by 10 to 30 yen.",
+      "ruby": "すしを<span class=\"vw\" data-ja=\"中心\" data-reading=\"ちゅうしん\" data-en=\"center; mainly (〜を中心に)\"><ruby>中心<rt>ちゅうしん</rt></ruby></span>に、22の<ruby>商品<rt>しょうひん</rt></ruby>を、10<ruby>円<rt>えん</rt></ruby>から30<ruby>円<rt>えん</rt></ruby><span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; to raise prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "たとえば、「熟成まぐろ」は120円から135円に、「サーモン」は120円から140円になりました。",
+      "zh": "例如，“熟成金枪鱼”从120日元涨到135日元，“三文鱼”从120日元涨到140日元。",
+      "en": "For example, aged tuna went from 120 yen to 135 yen, and salmon from 120 yen to 140 yen.",
+      "ruby": "たとえば、「<ruby>熟成<rt>じゅくせい</rt></ruby>まぐろ」は120<ruby>円<rt>えん</rt></ruby>から135<ruby>円<rt>えん</rt></ruby>に、「サーモン」は120<ruby>円<rt>えん</rt></ruby>から140<ruby>円<rt>えん</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "「真いわし」は120円から150円に、30円上がりました。",
+      "zh": "“真沙丁鱼”从120日元涨到150日元，涨了30日元。",
+      "en": "Sardine went up 30 yen, from 120 yen to 150 yen.",
+      "tts": "「まいわし」は120円から150円に、30円上がりました。",
+      "ruby": "「<ruby>真<rt>ま</rt></ruby>いわし」は120<ruby>円<rt>えん</rt></ruby>から150<ruby>円<rt>えん</rt></ruby>に、30<ruby>円<rt>えん</rt></ruby><ruby>上<rt>あ</rt></ruby>がりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "「えび天にぎり」は、180円から200円になりました。",
+      "zh": "“天妇罗虾握寿司”从180日元涨到了200日元。",
+      "en": "Shrimp tempura nigiri went from 180 yen to 200 yen.",
+      "tts": "「えびてんにぎり」は、180円から200円になりました。",
+      "ruby": "「えび<ruby>天<rt>てん</rt></ruby>にぎり」は、180<ruby>円<rt>えん</rt></ruby>から200<ruby>円<rt>えん</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "理由は、材料になる魚や貝の値段が、大きく上がっているからです。",
+      "zh": "原因是作为原料的鱼和贝类价格大幅上涨。",
+      "en": "The reason is that the prices of the fish and shellfish used as ingredients are rising sharply.",
+      "ruby": "<ruby>理由<rt>りゆう</rt></ruby>は、<span class=\"vw\" data-ja=\"材料\" data-reading=\"ざいりょう\" data-en=\"ingredients; materials\"><ruby>材料<rt>ざいりょう</rt></ruby></span>になる<ruby>魚<rt>さかな</rt></ruby>や<ruby>貝<rt>かい</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が、<ruby>大きく<rt>おおきく</rt></ruby><ruby>上が<rt>あが</rt></ruby>っているからです。"
+    },
+    {
+      "speaker": "news",
+      "text": "9月に値段を変えたあとも、燃料の値段や、働く人の給料が上がっています。",
+      "zh": "9月调整价格之后，燃料价格和员工工资也在上涨。",
+      "en": "Even after it changed prices in September, fuel prices and workers' wages have kept rising.",
+      "ruby": "9<ruby>月<rt>がつ</rt></ruby>に<ruby>値段<rt>ねだん</rt></ruby>を<ruby>変え<rt>かえ</rt></ruby>たあとも、<span class=\"vw\" data-ja=\"燃料\" data-reading=\"ねんりょう\" data-en=\"fuel\"><ruby>燃料<rt>ねんりょう</rt></ruby></span>の<ruby>値段<rt>ねだん</rt></ruby>や、<ruby>働く<rt>はたらく</rt></ruby><ruby>人<rt>ひと</rt></ruby>の<ruby>給料<rt>きゅうりょう</rt></ruby>が<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "一方で、飲み物やデザートなど34の商品は、10円から70円値下げしました。",
+      "zh": "另一方面，饮料和甜点等34种商品降价10日元到70日元。",
+      "en": "On the other hand, it cut the prices of 34 items, such as drinks and desserts, by 10 to 70 yen.",
+      "ruby": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>飲み物<rt>のみもの</rt></ruby>やデザートなど34の<ruby>商品<rt>しょうひん</rt></ruby>は、10<ruby>円<rt>えん</rt></ruby>から70<ruby>円<rt>えん</rt></ruby><ruby>値下げ<rt>ねさげ</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "「りんご」と「オレンジ」のドリンクは、250円から180円になりました。",
+      "zh": "“苹果”和“橙子”饮料从250日元降到了180日元。",
+      "en": "The apple and orange drinks went from 250 yen to 180 yen.",
+      "ruby": "「りんご」と「オレンジ」のドリンクは、250<ruby>円<rt>えん</rt></ruby>から180<ruby>円<rt>えん</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "「赤だし」と「みそ汁」は、210円から170円に下がりました。",
+      "zh": "“红味噌汤”和“味噌汤”从210日元降到了170日元。",
+      "en": "Red miso soup and miso soup went down from 210 yen to 170 yen.",
+      "ruby": "「<ruby>赤<rt>あか</rt></ruby>だし」と「みそ<ruby>汁<rt>じる</rt></ruby>」は、210<ruby>円<rt>えん</rt></ruby>から170<ruby>円<rt>えん</rt></ruby>に<ruby>下が<rt>さが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "生ビールも、630円から590円に安くなりました。",
+      "zh": "生啤酒也从630日元降到了590日元。",
+      "en": "Draft beer also got cheaper, from 630 yen to 590 yen.",
+      "ruby": "<ruby>生<rt>なま</rt></ruby>ビールも、630<ruby>円<rt>えん</rt></ruby>から590<ruby>円<rt>えん</rt></ruby>に<ruby>安く<rt>やすく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は、お客さんの中心は家族連れなので、もっと気軽に来てほしいと説明しています。",
+      "zh": "公司解释说，顾客以家庭为主，所以希望大家能更轻松地来店。",
+      "en": "The company explained that its customers are mainly families, so it wants them to come in more casually.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、お<ruby>客<rt>きゃく</rt></ruby>さんの<span class=\"vw\" data-ja=\"中心\" data-reading=\"ちゅうしん\" data-en=\"center; mainly (〜を中心に)\"><ruby>中心<rt>ちゅうしん</rt></ruby></span>は<span class=\"vw\" data-ja=\"家族連れ\" data-reading=\"かぞくづれ\" data-en=\"families; people out with their family\"><ruby>家族連れ<rt>かぞくづれ</rt></ruby></span>なので、もっと<span class=\"vw\" data-ja=\"気軽に\" data-reading=\"きがるに\" data-en=\"casually; without hesitation\"><ruby>気軽<rt>きがる</rt></ruby>に</span><ruby>来て<rt>きて</rt></ruby>ほしいと<ruby>説明し<rt>せつめいし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "9月の値段の変更では、いちばん安いすしを、115円から110円に下げていました。",
+      "zh": "在9月的价格调整中，最便宜的寿司从115日元降到了110日元。",
+      "en": "In the September price change, the cheapest sushi was lowered from 115 yen to 110 yen.",
+      "ruby": "9<ruby>月<rt>がつ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>の<ruby>変更<rt>へんこう</rt></ruby>では、いちばん<ruby>安い<rt>やすい</rt></ruby>すしを、115<ruby>円<rt>えん</rt></ruby>から110<ruby>円<rt>えん</rt></ruby>に<ruby>下げ<rt>さげ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "値段は店によって違い、ここで紹介した値段は、いちばん安いすしが110円の店のものです。",
+      "zh": "价格因店而异，这里介绍的是最便宜的寿司为110日元的店铺的价格。",
+      "en": "Prices differ by store; the prices given here are for stores where the cheapest sushi is 110 yen.",
+      "ruby": "<ruby>値段<rt>ねだん</rt></ruby>は<ruby>店<rt>みせ</rt></ruby>によって<ruby>違い<rt>ちがい</rt></ruby>、ここで<ruby>紹介<rt>しょうかい</rt></ruby>した<ruby>値段<rt>ねだん</rt></ruby>は、いちばん<ruby>安い<rt>やすい</rt></ruby>すしが110<ruby>円<rt>えん</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>のものです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "回転ずしの「くら寿司」は、11月27日から、メニューの値段を変えました。",
+      "ruby": "<ruby>回転<rt>かいてん</rt></ruby>ずしの「くら<ruby>寿司<rt>すし</rt></ruby>」は、11<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>から、メニューの<ruby>値段<rt>ねだん</rt></ruby>を<ruby>変え<rt>かえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The conveyor-belt sushi chain Kura Sushi changed its menu prices from November twenty-seventh."
+    },
+    {
+      "speaker": "slow",
+      "text": "すしを中心に、22の商品を、10円から30円値上げしました。",
+      "ruby": "すしを<span class=\"vw\" data-ja=\"中心\" data-reading=\"ちゅうしん\" data-en=\"center; mainly (〜を中心に)\"><ruby>中心<rt>ちゅうしん</rt></ruby></span>に、22の<ruby>商品<rt>しょうひん</rt></ruby>を、10<ruby>円<rt>えん</rt></ruby>から30<ruby>円<rt>えん</rt></ruby><span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; to raise prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "It raised the prices of twenty-two items, mainly sushi, by ten to thirty yen."
+    },
+    {
+      "speaker": "vocab",
+      "text": "値上げ",
+      "ruby": "<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; to raise prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a price increase."
+    },
+    {
+      "speaker": "vocab",
+      "text": "中心",
+      "ruby": "<span class=\"vw\" data-ja=\"中心\" data-reading=\"ちゅうしん\" data-en=\"center; mainly (〜を中心に)\"><ruby>中心<rt>ちゅうしん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means center. Here, it means mainly."
+    },
+    {
+      "speaker": "slow",
+      "text": "たとえば、「熟成まぐろ」は120円から135円に、「サーモン」は120円から140円になりました。",
+      "ruby": "たとえば、「<ruby>熟成<rt>じゅくせい</rt></ruby>まぐろ」は120<ruby>円<rt>えん</rt></ruby>から135<ruby>円<rt>えん</rt></ruby>に、「サーモン」は120<ruby>円<rt>えん</rt></ruby>から140<ruby>円<rt>えん</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "For example, aged tuna went from one hundred twenty yen to one hundred thirty-five, and salmon to one hundred forty."
+    },
+    {
+      "speaker": "slow",
+      "text": "「真いわし」は120円から150円に、30円上がりました。",
+      "tts": "「まいわし」は120円から150円に、30円上がりました。",
+      "ruby": "「<ruby>真<rt>ま</rt></ruby>いわし」は120<ruby>円<rt>えん</rt></ruby>から150<ruby>円<rt>えん</rt></ruby>に、30<ruby>円<rt>えん</rt></ruby><ruby>上<rt>あ</rt></ruby>がりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Sardine went up thirty yen, from one hundred twenty to one hundred fifty."
+    },
+    {
+      "speaker": "slow",
+      "text": "「えび天にぎり」は、180円から200円になりました。",
+      "tts": "「えびてんにぎり」は、180円から200円になりました。",
+      "ruby": "「えび<ruby>天<rt>てん</rt></ruby>にぎり」は、180<ruby>円<rt>えん</rt></ruby>から200<ruby>円<rt>えん</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Shrimp tempura sushi went from one hundred eighty yen to two hundred."
+    },
+    {
+      "speaker": "slow",
+      "text": "理由は、材料になる魚や貝の値段が、大きく上がっているからです。",
+      "ruby": "<ruby>理由<rt>りゆう</rt></ruby>は、<span class=\"vw\" data-ja=\"材料\" data-reading=\"ざいりょう\" data-en=\"ingredients; materials\"><ruby>材料<rt>ざいりょう</rt></ruby></span>になる<ruby>魚<rt>さかな</rt></ruby>や<ruby>貝<rt>かい</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が、<ruby>大きく<rt>おおきく</rt></ruby><ruby>上が<rt>あが</rt></ruby>っているからです。"
+    },
+    {
+      "speaker": "host",
+      "text": "The reason is that the fish and shellfish they use are getting much more expensive."
+    },
+    {
+      "speaker": "vocab",
+      "text": "材料",
+      "ruby": "<span class=\"vw\" data-ja=\"材料\" data-reading=\"ざいりょう\" data-en=\"ingredients; materials\"><ruby>材料<rt>ざいりょう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means ingredients or materials."
+    },
+    {
+      "speaker": "slow",
+      "text": "9月に値段を変えたあとも、燃料の値段や、働く人の給料が上がっています。",
+      "ruby": "9<ruby>月<rt>がつ</rt></ruby>に<ruby>値段<rt>ねだん</rt></ruby>を<ruby>変え<rt>かえ</rt></ruby>たあとも、<span class=\"vw\" data-ja=\"燃料\" data-reading=\"ねんりょう\" data-en=\"fuel\"><ruby>燃料<rt>ねんりょう</rt></ruby></span>の<ruby>値段<rt>ねだん</rt></ruby>や、<ruby>働く<rt>はたらく</rt></ruby><ruby>人<rt>ひと</rt></ruby>の<ruby>給料<rt>きゅうりょう</rt></ruby>が<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Even after the last price change in September, fuel prices and workers' pay have gone up."
+    },
+    {
+      "speaker": "vocab",
+      "text": "燃料",
+      "ruby": "<span class=\"vw\" data-ja=\"燃料\" data-reading=\"ねんりょう\" data-en=\"fuel\"><ruby>燃料<rt>ねんりょう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means fuel."
+    },
+    {
+      "speaker": "slow",
+      "text": "一方で、飲み物やデザートなど34の商品は、10円から70円値下げしました。",
+      "ruby": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>飲み物<rt>のみもの</rt></ruby>やデザートなど34の<ruby>商品<rt>しょうひん</rt></ruby>は、10<ruby>円<rt>えん</rt></ruby>から70<ruby>円<rt>えん</rt></ruby><ruby>値下げ<rt>ねさげ</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the other hand, it cut the prices of thirty-four items, like drinks and desserts, by ten to seventy yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "「りんご」と「オレンジ」のドリンクは、250円から180円になりました。",
+      "ruby": "「りんご」と「オレンジ」のドリンクは、250<ruby>円<rt>えん</rt></ruby>から180<ruby>円<rt>えん</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The apple and orange drinks went from two hundred fifty yen to one hundred eighty."
+    },
+    {
+      "speaker": "slow",
+      "text": "「赤だし」と「みそ汁」は、210円から170円に下がりました。",
+      "ruby": "「<ruby>赤<rt>あか</rt></ruby>だし」と「みそ<ruby>汁<rt>じる</rt></ruby>」は、210<ruby>円<rt>えん</rt></ruby>から170<ruby>円<rt>えん</rt></ruby>に<ruby>下が<rt>さが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Two kinds of miso soup went down from two hundred ten yen to one hundred seventy."
+    },
+    {
+      "speaker": "slow",
+      "text": "生ビールも、630円から590円に安くなりました。",
+      "ruby": "<ruby>生<rt>なま</rt></ruby>ビールも、630<ruby>円<rt>えん</rt></ruby>から590<ruby>円<rt>えん</rt></ruby>に<ruby>安く<rt>やすく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Draft beer also got cheaper, from six hundred thirty yen to five hundred ninety."
+    },
+    {
+      "speaker": "slow",
+      "text": "会社は、お客さんの中心は家族連れなので、もっと気軽に来てほしいと説明しています。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、お<ruby>客<rt>きゃく</rt></ruby>さんの<span class=\"vw\" data-ja=\"中心\" data-reading=\"ちゅうしん\" data-en=\"center; mainly (〜を中心に)\"><ruby>中心<rt>ちゅうしん</rt></ruby></span>は<span class=\"vw\" data-ja=\"家族連れ\" data-reading=\"かぞくづれ\" data-en=\"families; people out with their family\"><ruby>家族連れ<rt>かぞくづれ</rt></ruby></span>なので、もっと<span class=\"vw\" data-ja=\"気軽に\" data-reading=\"きがるに\" data-en=\"casually; without hesitation\"><ruby>気軽<rt>きがる</rt></ruby>に</span><ruby>来て<rt>きて</rt></ruby>ほしいと<ruby>説明し<rt>せつめいし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The company says most of its customers are families, and it wants them to come more casually."
+    },
+    {
+      "speaker": "vocab",
+      "text": "家族連れ",
+      "ruby": "<span class=\"vw\" data-ja=\"家族連れ\" data-reading=\"かぞくづれ\" data-en=\"families; people out with their family\"><ruby>家族連れ<rt>かぞくづれ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means families, people out with their family."
+    },
+    {
+      "speaker": "vocab",
+      "text": "気軽に",
+      "ruby": "<span class=\"vw\" data-ja=\"気軽に\" data-reading=\"きがるに\" data-en=\"casually; without hesitation\"><ruby>気軽<rt>きがる</rt></ruby>に</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means casually, without thinking too hard."
+    },
+    {
+      "speaker": "slow",
+      "text": "9月の値段の変更では、いちばん安いすしを、115円から110円に下げていました。",
+      "ruby": "9<ruby>月<rt>がつ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>の<ruby>変更<rt>へんこう</rt></ruby>では、いちばん<ruby>安い<rt>やすい</rt></ruby>すしを、115<ruby>円<rt>えん</rt></ruby>から110<ruby>円<rt>えん</rt></ruby>に<ruby>下げ<rt>さげ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "In September, the cheapest sushi was lowered from one hundred fifteen yen to one hundred ten."
+    },
+    {
+      "speaker": "slow",
+      "text": "値段は店によって違い、ここで紹介した値段は、いちばん安いすしが110円の店のものです。",
+      "ruby": "<ruby>値段<rt>ねだん</rt></ruby>は<ruby>店<rt>みせ</rt></ruby>によって<ruby>違い<rt>ちがい</rt></ruby>、ここで<ruby>紹介<rt>しょうかい</rt></ruby>した<ruby>値段<rt>ねだん</rt></ruby>は、いちばん<ruby>安い<rt>やすい</rt></ruby>すしが110<ruby>円<rt>えん</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>のものです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Prices differ by store. These prices are for stores where the cheapest sushi costs one hundred ten yen."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "回転ずしの「くら寿司」は、11月27日から、メニューの値段を変えました。",
+      "zh": "回转寿司连锁店“藏寿司”从11月27日起调整了菜单价格。",
+      "en": "The conveyor-belt sushi chain Kura Sushi changed its menu prices from November 27.",
+      "ruby": "<ruby>回転<rt>かいてん</rt></ruby>ずしの「くら<ruby>寿司<rt>すし</rt></ruby>」は、11<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>から、メニューの<ruby>値段<rt>ねだん</rt></ruby>を<ruby>変え<rt>かえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "すしを中心に、22の商品を、10円から30円値上げしました。",
+      "zh": "以寿司为主，22种商品涨价10日元到30日元。",
+      "en": "It raised the prices of 22 items, mainly sushi, by 10 to 30 yen.",
+      "ruby": "すしを<span class=\"vw\" data-ja=\"中心\" data-reading=\"ちゅうしん\" data-en=\"center; mainly (〜を中心に)\"><ruby>中心<rt>ちゅうしん</rt></ruby></span>に、22の<ruby>商品<rt>しょうひん</rt></ruby>を、10<ruby>円<rt>えん</rt></ruby>から30<ruby>円<rt>えん</rt></ruby><span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; to raise prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "たとえば、「熟成まぐろ」は120円から135円に、「サーモン」は120円から140円になりました。",
+      "zh": "例如，“熟成金枪鱼”从120日元涨到135日元，“三文鱼”从120日元涨到140日元。",
+      "en": "For example, aged tuna went from 120 yen to 135 yen, and salmon from 120 yen to 140 yen.",
+      "ruby": "たとえば、「<ruby>熟成<rt>じゅくせい</rt></ruby>まぐろ」は120<ruby>円<rt>えん</rt></ruby>から135<ruby>円<rt>えん</rt></ruby>に、「サーモン」は120<ruby>円<rt>えん</rt></ruby>から140<ruby>円<rt>えん</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "「真いわし」は120円から150円に、30円上がりました。",
+      "zh": "“真沙丁鱼”从120日元涨到150日元，涨了30日元。",
+      "en": "Sardine went up 30 yen, from 120 yen to 150 yen.",
+      "tts": "「まいわし」は120円から150円に、30円上がりました。",
+      "ruby": "「<ruby>真<rt>ま</rt></ruby>いわし」は120<ruby>円<rt>えん</rt></ruby>から150<ruby>円<rt>えん</rt></ruby>に、30<ruby>円<rt>えん</rt></ruby><ruby>上<rt>あ</rt></ruby>がりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "「えび天にぎり」は、180円から200円になりました。",
+      "zh": "“天妇罗虾握寿司”从180日元涨到了200日元。",
+      "en": "Shrimp tempura nigiri went from 180 yen to 200 yen.",
+      "tts": "「えびてんにぎり」は、180円から200円になりました。",
+      "ruby": "「えび<ruby>天<rt>てん</rt></ruby>にぎり」は、180<ruby>円<rt>えん</rt></ruby>から200<ruby>円<rt>えん</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "理由は、材料になる魚や貝の値段が、大きく上がっているからです。",
+      "zh": "原因是作为原料的鱼和贝类价格大幅上涨。",
+      "en": "The reason is that the prices of the fish and shellfish used as ingredients are rising sharply.",
+      "ruby": "<ruby>理由<rt>りゆう</rt></ruby>は、<span class=\"vw\" data-ja=\"材料\" data-reading=\"ざいりょう\" data-en=\"ingredients; materials\"><ruby>材料<rt>ざいりょう</rt></ruby></span>になる<ruby>魚<rt>さかな</rt></ruby>や<ruby>貝<rt>かい</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が、<ruby>大きく<rt>おおきく</rt></ruby><ruby>上が<rt>あが</rt></ruby>っているからです。"
+    },
+    {
+      "speaker": "news",
+      "text": "9月に値段を変えたあとも、燃料の値段や、働く人の給料が上がっています。",
+      "zh": "9月调整价格之后，燃料价格和员工工资也在上涨。",
+      "en": "Even after it changed prices in September, fuel prices and workers' wages have kept rising.",
+      "ruby": "9<ruby>月<rt>がつ</rt></ruby>に<ruby>値段<rt>ねだん</rt></ruby>を<ruby>変え<rt>かえ</rt></ruby>たあとも、<span class=\"vw\" data-ja=\"燃料\" data-reading=\"ねんりょう\" data-en=\"fuel\"><ruby>燃料<rt>ねんりょう</rt></ruby></span>の<ruby>値段<rt>ねだん</rt></ruby>や、<ruby>働く<rt>はたらく</rt></ruby><ruby>人<rt>ひと</rt></ruby>の<ruby>給料<rt>きゅうりょう</rt></ruby>が<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "一方で、飲み物やデザートなど34の商品は、10円から70円値下げしました。",
+      "zh": "另一方面，饮料和甜点等34种商品降价10日元到70日元。",
+      "en": "On the other hand, it cut the prices of 34 items, such as drinks and desserts, by 10 to 70 yen.",
+      "ruby": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>飲み物<rt>のみもの</rt></ruby>やデザートなど34の<ruby>商品<rt>しょうひん</rt></ruby>は、10<ruby>円<rt>えん</rt></ruby>から70<ruby>円<rt>えん</rt></ruby><ruby>値下げ<rt>ねさげ</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "「りんご」と「オレンジ」のドリンクは、250円から180円になりました。",
+      "zh": "“苹果”和“橙子”饮料从250日元降到了180日元。",
+      "en": "The apple and orange drinks went from 250 yen to 180 yen.",
+      "ruby": "「りんご」と「オレンジ」のドリンクは、250<ruby>円<rt>えん</rt></ruby>から180<ruby>円<rt>えん</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "「赤だし」と「みそ汁」は、210円から170円に下がりました。",
+      "zh": "“红味噌汤”和“味噌汤”从210日元降到了170日元。",
+      "en": "Red miso soup and miso soup went down from 210 yen to 170 yen.",
+      "ruby": "「<ruby>赤<rt>あか</rt></ruby>だし」と「みそ<ruby>汁<rt>じる</rt></ruby>」は、210<ruby>円<rt>えん</rt></ruby>から170<ruby>円<rt>えん</rt></ruby>に<ruby>下が<rt>さが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "生ビールも、630円から590円に安くなりました。",
+      "zh": "生啤酒也从630日元降到了590日元。",
+      "en": "Draft beer also got cheaper, from 630 yen to 590 yen.",
+      "ruby": "<ruby>生<rt>なま</rt></ruby>ビールも、630<ruby>円<rt>えん</rt></ruby>から590<ruby>円<rt>えん</rt></ruby>に<ruby>安く<rt>やすく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は、お客さんの中心は家族連れなので、もっと気軽に来てほしいと説明しています。",
+      "zh": "公司解释说，顾客以家庭为主，所以希望大家能更轻松地来店。",
+      "en": "The company explained that its customers are mainly families, so it wants them to come in more casually.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、お<ruby>客<rt>きゃく</rt></ruby>さんの<span class=\"vw\" data-ja=\"中心\" data-reading=\"ちゅうしん\" data-en=\"center; mainly (〜を中心に)\"><ruby>中心<rt>ちゅうしん</rt></ruby></span>は<span class=\"vw\" data-ja=\"家族連れ\" data-reading=\"かぞくづれ\" data-en=\"families; people out with their family\"><ruby>家族連れ<rt>かぞくづれ</rt></ruby></span>なので、もっと<span class=\"vw\" data-ja=\"気軽に\" data-reading=\"きがるに\" data-en=\"casually; without hesitation\"><ruby>気軽<rt>きがる</rt></ruby>に</span><ruby>来て<rt>きて</rt></ruby>ほしいと<ruby>説明し<rt>せつめいし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "9月の値段の変更では、いちばん安いすしを、115円から110円に下げていました。",
+      "zh": "在9月的价格调整中，最便宜的寿司从115日元降到了110日元。",
+      "en": "In the September price change, the cheapest sushi was lowered from 115 yen to 110 yen.",
+      "ruby": "9<ruby>月<rt>がつ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>の<ruby>変更<rt>へんこう</rt></ruby>では、いちばん<ruby>安い<rt>やすい</rt></ruby>すしを、115<ruby>円<rt>えん</rt></ruby>から110<ruby>円<rt>えん</rt></ruby>に<ruby>下げ<rt>さげ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "値段は店によって違い、ここで紹介した値段は、いちばん安いすしが110円の店のものです。",
+      "zh": "价格因店而异，这里介绍的是最便宜的寿司为110日元的店铺的价格。",
+      "en": "Prices differ by store; the prices given here are for stores where the cheapest sushi is 110 yen.",
+      "ruby": "<ruby>値段<rt>ねだん</rt></ruby>は<ruby>店<rt>みせ</rt></ruby>によって<ruby>違い<rt>ちがい</rt></ruby>、ここで<ruby>紹介<rt>しょうかい</rt></ruby>した<ruby>値段<rt>ねだん</rt></ruby>は、いちばん<ruby>安い<rt>やすい</rt></ruby>すしが110<ruby>円<rt>えん</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>のものです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "くら寿司は、いくつの商品を値上げしましたか。",
+      "ruby": "くら<ruby>寿司<rt>すし</rt></ruby>は、いくつの<ruby>商品<rt>しょうひん</rt></ruby>を<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; to raise prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>しましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Twenty-two items."
+    },
+    {
+      "speaker": "slow",
+      "text": "「サーモン」は、いくらになりましたか。",
+      "ruby": "「サーモン」は、いくらになりましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "One hundred forty yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "すしの値段が上がった理由は、何ですか。",
+      "ruby": "すしの<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上が<rt>あが</rt></ruby>った<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>何<rt>なん</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "The fish and shellfish they use became much more expensive."
+    },
+    {
+      "speaker": "slow",
+      "text": "「りんご」のドリンクは、いくらになりましたか。",
+      "ruby": "「りんご」のドリンクは、いくらになりましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "One hundred eighty yen."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
