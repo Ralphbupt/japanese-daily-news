@@ -1,0 +1,486 @@
+{
+  "episode": 317,
+  "title": "津軽鉄道の「ストーブ列車」、12月1日からまた走る",
+  "titleZh": "津轻铁道“暖炉列车”12月1日起恢复运行",
+  "titleEn": "Tsugaru Railway's stove train runs again from December 1",
+  "date": "2026-12-01",
+  "source": "青森放送、津軽鉄道、Dive Aomori",
+  "level": "N5-N4",
+  "contentVersion": "2026120101",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "焼く",
+      "reading": "やく",
+      "en": "to grill; to bake; to roast",
+      "zh": "烤；烧"
+    },
+    {
+      "ja": "つなぐ",
+      "reading": "つなぐ",
+      "en": "to connect; to join",
+      "zh": "连接；接上"
+    },
+    {
+      "ja": "減る",
+      "reading": "へる",
+      "en": "to decrease; to go down",
+      "zh": "减少"
+    },
+    {
+      "ja": "原因",
+      "reading": "げんいん",
+      "en": "cause; reason",
+      "zh": "原因"
+    },
+    {
+      "ja": "往復",
+      "reading": "おうふく",
+      "en": "round trip; there and back",
+      "zh": "往返"
+    },
+    {
+      "ja": "必要",
+      "reading": "ひつよう",
+      "en": "necessary; needed",
+      "zh": "必要；需要"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ことができる",
+      "meaning": "can ~; be able to ~",
+      "meaningZh": "能……；可以……",
+      "formation": "Verb dictionary form + ことができる",
+      "example": "乗った人は、ストーブで焼いたスルメを食べることができます。",
+      "translation": "Passengers can eat dried squid grilled on the stove.",
+      "note": "Says that something is possible. The past negative ことができませんでした means 'could not'.",
+      "noteZh": "表示能够做某事。过去否定形「ことができませんでした」表示“没能……”。",
+      "level": "N4"
+    },
+    {
+      "pattern": "そのため",
+      "meaning": "because of that; for that reason",
+      "meaningZh": "因此；所以",
+      "formation": "Sentence. + そのため、+ result",
+      "example": "そのため、ストーブ列車は3か月以上、走ることができませんでした。",
+      "translation": "Because of that, the stove train could not run for more than 3 months.",
+      "note": "Starts a sentence that gives the result of what was just said. Common in news.",
+      "noteZh": "放在句首，引出前面所说事情的结果。新闻中很常用。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜より",
+      "meaning": "than ~",
+      "meaningZh": "比……",
+      "formation": "Noun + より",
+      "example": "駅の近くのある店では、売り上げが、いつもより3割ぐらい減りました。",
+      "translation": "At one shop near a station, sales fell by about 30% compared with usual.",
+      "note": "Marks the thing being compared against.",
+      "noteZh": "表示比较的对象。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜のほかに",
+      "meaning": "besides ~; in addition to ~",
+      "meaningZh": "除了……以外（还）",
+      "formation": "Noun + のほかに",
+      "example": "乗るときは、ふつうの運賃のほかに、1000円が必要です。",
+      "translation": "To ride it, you need 1,000 yen on top of the regular fare.",
+      "note": "Adds something on top of the noun before it.",
+      "noteZh": "表示在前面名词之外再加上别的。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "青森県の津軽鉄道で、12月1日から「ストーブ列車」がまた走ります。\n青森县的津轻铁道从12月1日起，“暖炉列车”将再次运行。",
+    "ストーブ列車は、古い客車の中に、石炭のストーブがある列車です。\n暖炉列车是一种在老式客车车厢里装有烧煤暖炉的列车。",
+    "乗った人は、ストーブで焼いたスルメを食べることができます。\n乘客可以吃到在暖炉上烤的鱿鱼干。\n焼く = to grill; to bake; to roast",
+    "でも、去年の12月の終わりに、車両と車両をつなぐところで、トラブルがありました。\n但是，去年12月底，车厢与车厢之间的连接处出了故障。\nつなぐ = to connect; to join",
+    "そのため、ストーブ列車は3か月以上、走ることができませんでした。\n因此，暖炉列车三个多月都无法运行。",
+    "駅の近くのある店では、売り上げが、いつもより3割ぐらい減りました。\n车站附近的一家店，销售额比平时减少了大约三成。\n減る = to decrease; to go down",
+    "鉄道会社は、トラブルの原因を調べて、安全を確認しました。\n铁路公司调查了故障原因，并确认了安全。\n原因 = cause; reason",
+    "今年のストーブ列車は、来年の3月31日まで、毎日3往復走ります。\n今年的暖炉列车将运行到明年3月31日，每天往返3趟。\n往復 = round trip; there and back",
+    "乗るときは、ふつうの運賃のほかに、1000円が必要です。\n乘坐时，除了普通车费以外，还需要1000日元。\n必要 = necessary; needed",
+    "1日は、列車が出発する駅で、津軽三味線の演奏などがあります。\n1日，在列车出发的车站，将有津轻三味线演奏等活动。"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December first: in snowy Aomori, an old train with coal stoves inside starts running again after a long break. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "青森県の津軽鉄道で、12月1日から「ストーブ列車」がまた走ります。",
+      "zh": "青森县的津轻铁道从12月1日起，“暖炉列车”将再次运行。",
+      "en": "On the Tsugaru Railway in Aomori Prefecture, the \"stove train\" runs again from December 1.",
+      "tts": "青森県のつがる鉄道で、12月1日から「ストーブ列車」がまた走ります。",
+      "ruby": "<ruby>青森県<rt>あおもりけん</rt></ruby>の<ruby>津軽<rt>つがる</rt></ruby><ruby>鉄道<rt>てつどう</rt></ruby>で、12<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から「ストーブ<ruby>列車<rt>れっしゃ</rt></ruby>」がまた<ruby>走り<rt>はしり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "ストーブ列車は、古い客車の中に、石炭のストーブがある列車です。",
+      "zh": "暖炉列车是一种在老式客车车厢里装有烧煤暖炉的列车。",
+      "en": "The stove train is a train with coal stoves inside its old passenger cars.",
+      "ruby": "ストーブ<ruby>列車<rt>れっしゃ</rt></ruby>は、<ruby>古い<rt>ふるい</rt></ruby><ruby>客車<rt>きゃくしゃ</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby>、<ruby>石炭<rt>せきたん</rt></ruby>のストーブがある<ruby>列車<rt>れっしゃ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "乗った人は、ストーブで焼いたスルメを食べることができます。",
+      "zh": "乘客可以吃到在暖炉上烤的鱿鱼干。",
+      "en": "Passengers can eat dried squid grilled on the stove.",
+      "ruby": "<ruby>乗っ<rt>のっ</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は、ストーブで<ruby>焼い<rt>やい</rt></ruby>たスルメを<ruby>食べ<rt>たべ</rt></ruby>ることができます。"
+    },
+    {
+      "speaker": "news",
+      "text": "でも、去年の12月の終わりに、車両と車両をつなぐところで、トラブルがありました。",
+      "zh": "但是，去年12月底，车厢与车厢之间的连接处出了故障。",
+      "en": "But at the end of last December, there was a problem where the cars are connected to each other.",
+      "ruby": "でも、<ruby>去年<rt>きょねん</rt></ruby>の12<ruby>月<rt>がつ</rt></ruby>の<ruby>終わり<rt>おわり</rt></ruby>に、<ruby>車両<rt>しゃりょう</rt></ruby>と<ruby>車両<rt>しゃりょう</rt></ruby>をつなぐところで、トラブルがありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "そのため、ストーブ列車は3か月以上、走ることができませんでした。",
+      "zh": "因此，暖炉列车三个多月都无法运行。",
+      "en": "Because of that, the stove train could not run for more than 3 months.",
+      "ruby": "そのため、ストーブ<ruby>列車<rt>れっしゃ</rt></ruby>は3か<ruby>月<rt>げつ</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>、<ruby>走る<rt>はしる</rt></ruby>ことができませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "駅の近くのある店では、売り上げが、いつもより3割ぐらい減りました。",
+      "zh": "车站附近的一家店，销售额比平时减少了大约三成。",
+      "en": "At one shop near a station, sales fell by about 30% compared with usual.",
+      "ruby": "<ruby>駅<rt>えき</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>のある<ruby>店<rt>みせ</rt></ruby>では、<ruby>売り上げ<rt>うりあげ</rt></ruby>が、いつもより3<ruby>割<rt>わり</rt></ruby>ぐらい<ruby>減り<rt>へり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "鉄道会社は、トラブルの原因を調べて、安全を確認しました。",
+      "zh": "铁路公司调查了故障原因，并确认了安全。",
+      "en": "The railway company looked into the cause of the problem and checked that the train was safe.",
+      "ruby": "<ruby>鉄道会社<rt>てつどうがいしゃ</rt></ruby>は、トラブルの<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause; reason\"><ruby>原因<rt>げんいん</rt></ruby></span>を<ruby>調べ<rt>しらべ</rt></ruby>て、<ruby>安全<rt>あんぜん</rt></ruby>を<ruby>確認し<rt>かくにんし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年のストーブ列車は、来年の3月31日まで、毎日3往復走ります。",
+      "zh": "今年的暖炉列车将运行到明年3月31日，每天往返3趟。",
+      "en": "This season's stove train will run 3 round trips every day until March 31 next year.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>のストーブ<ruby>列車<rt>れっしゃ</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>まで、<ruby>毎日<rt>まいにち</rt></ruby>3<span class=\"vw\" data-ja=\"往復\" data-reading=\"おうふく\" data-en=\"round trip; there and back\"><ruby>往復<rt>おうふく</rt></ruby></span><ruby>走り<rt>はしり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "乗るときは、ふつうの運賃のほかに、1000円が必要です。",
+      "zh": "乘坐时，除了普通车费以外，还需要1000日元。",
+      "en": "To ride it, you need 1,000 yen on top of the regular fare.",
+      "ruby": "<ruby>乗る<rt>のる</rt></ruby>ときは、ふつうの<ruby>運賃<rt>うんちん</rt></ruby>のほかに、1000<ruby>円<rt>えん</rt></ruby>が<span class=\"vw\" data-ja=\"必要\" data-reading=\"ひつよう\" data-en=\"necessary; needed\"><ruby>必要<rt>ひつよう</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "1日は、列車が出発する駅で、津軽三味線の演奏などがあります。",
+      "zh": "1日，在列车出发的车站，将有津轻三味线演奏等活动。",
+      "en": "On the 1st, there will be Tsugaru shamisen music and more at the station where the train departs.",
+      "tts": "ついたちは、列車が出発する駅で、つがるじゃみせんの演奏などがあります。",
+      "ruby": "<ruby>1日<rt>ついたち</rt></ruby>は、<ruby>列車<rt>れっしゃ</rt></ruby>が<ruby>出発<rt>しゅっぱつ</rt></ruby>する<ruby>駅<rt>えき</rt></ruby>で、<ruby>津軽三味線<rt>つがるじゃみせん</rt></ruby>の<ruby>演奏<rt>えんそう</rt></ruby>などがあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "青森県の津軽鉄道で、12月1日から「ストーブ列車」がまた走ります。",
+      "tts": "青森県のつがる鉄道で、12月1日から「ストーブ列車」がまた走ります。",
+      "ruby": "<ruby>青森県<rt>あおもりけん</rt></ruby>の<ruby>津軽<rt>つがる</rt></ruby><ruby>鉄道<rt>てつどう</rt></ruby>で、12<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から「ストーブ<ruby>列車<rt>れっしゃ</rt></ruby>」がまた<ruby>走り<rt>はしり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "The stove train on the Tsugaru Railway in Aomori runs again from December first."
+    },
+    {
+      "speaker": "slow",
+      "text": "ストーブ列車は、古い客車の中に、石炭のストーブがある列車です。",
+      "ruby": "ストーブ<ruby>列車<rt>れっしゃ</rt></ruby>は、<ruby>古い<rt>ふるい</rt></ruby><ruby>客車<rt>きゃくしゃ</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby>、<ruby>石炭<rt>せきたん</rt></ruby>のストーブがある<ruby>列車<rt>れっしゃ</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The stove train has coal stoves inside its old passenger cars."
+    },
+    {
+      "speaker": "slow",
+      "text": "乗った人は、ストーブで焼いたスルメを食べることができます。",
+      "ruby": "<ruby>乗っ<rt>のっ</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は、ストーブで<ruby>焼い<rt>やい</rt></ruby>たスルメを<ruby>食べ<rt>たべ</rt></ruby>ることができます。"
+    },
+    {
+      "speaker": "host",
+      "text": "People who ride can eat dried squid grilled on the stove."
+    },
+    {
+      "speaker": "vocab",
+      "text": "焼く",
+      "ruby": "<span class=\"vw\" data-ja=\"焼く\" data-reading=\"やく\" data-en=\"to grill; to bake; to roast\"><ruby>焼く<rt>やく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to grill, bake or roast."
+    },
+    {
+      "speaker": "slow",
+      "text": "でも、去年の12月の終わりに、車両と車両をつなぐところで、トラブルがありました。",
+      "ruby": "でも、<ruby>去年<rt>きょねん</rt></ruby>の12<ruby>月<rt>がつ</rt></ruby>の<ruby>終わり<rt>おわり</rt></ruby>に、<ruby>車両<rt>しゃりょう</rt></ruby>と<ruby>車両<rt>しゃりょう</rt></ruby>をつなぐところで、トラブルがありました。"
+    },
+    {
+      "speaker": "host",
+      "text": "But at the end of last December, there was a problem at the part that connects one car to the next."
+    },
+    {
+      "speaker": "vocab",
+      "text": "つなぐ",
+      "ruby": "<span class=\"vw\" data-ja=\"つなぐ\" data-reading=\"つなぐ\" data-en=\"to connect; to join\">つなぐ</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to connect or join two things."
+    },
+    {
+      "speaker": "slow",
+      "text": "そのため、ストーブ列車は3か月以上、走ることができませんでした。",
+      "ruby": "そのため、ストーブ<ruby>列車<rt>れっしゃ</rt></ruby>は3か<ruby>月<rt>げつ</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>、<ruby>走る<rt>はしる</rt></ruby>ことができませんでした。"
+    },
+    {
+      "speaker": "host",
+      "text": "Because of that, the stove train could not run for more than three months."
+    },
+    {
+      "speaker": "slow",
+      "text": "駅の近くのある店では、売り上げが、いつもより3割ぐらい減りました。",
+      "ruby": "<ruby>駅<rt>えき</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>のある<ruby>店<rt>みせ</rt></ruby>では、<ruby>売り上げ<rt>うりあげ</rt></ruby>が、いつもより3<ruby>割<rt>わり</rt></ruby>ぐらい<ruby>減り<rt>へり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "At one shop near a station, sales fell about thirty percent compared with a normal year."
+    },
+    {
+      "speaker": "vocab",
+      "text": "減る",
+      "ruby": "<span class=\"vw\" data-ja=\"減る\" data-reading=\"へる\" data-en=\"to decrease; to go down\"><ruby>減る<rt>へる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to decrease or go down."
+    },
+    {
+      "speaker": "slow",
+      "text": "鉄道会社は、トラブルの原因を調べて、安全を確認しました。",
+      "ruby": "<ruby>鉄道会社<rt>てつどうがいしゃ</rt></ruby>は、トラブルの<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause; reason\"><ruby>原因<rt>げんいん</rt></ruby></span>を<ruby>調べ<rt>しらべ</rt></ruby>て、<ruby>安全<rt>あんぜん</rt></ruby>を<ruby>確認し<rt>かくにんし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The railway company looked into the cause of the problem and checked that it was safe."
+    },
+    {
+      "speaker": "vocab",
+      "text": "原因",
+      "ruby": "<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause; reason\"><ruby>原因<rt>げんいん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means cause, the reason something happened."
+    },
+    {
+      "speaker": "slow",
+      "text": "今年のストーブ列車は、来年の3月31日まで、毎日3往復走ります。",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>のストーブ<ruby>列車<rt>れっしゃ</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>まで、<ruby>毎日<rt>まいにち</rt></ruby>3<span class=\"vw\" data-ja=\"往復\" data-reading=\"おうふく\" data-en=\"round trip; there and back\"><ruby>往復<rt>おうふく</rt></ruby></span><ruby>走り<rt>はしり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "This season, the stove train runs three round trips every day until March thirty-first next year."
+    },
+    {
+      "speaker": "vocab",
+      "text": "往復",
+      "ruby": "<span class=\"vw\" data-ja=\"往復\" data-reading=\"おうふく\" data-en=\"round trip; there and back\"><ruby>往復<rt>おうふく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a round trip, going there and coming back."
+    },
+    {
+      "speaker": "slow",
+      "text": "乗るときは、ふつうの運賃のほかに、1000円が必要です。",
+      "ruby": "<ruby>乗る<rt>のる</rt></ruby>ときは、ふつうの<ruby>運賃<rt>うんちん</rt></ruby>のほかに、1000<ruby>円<rt>えん</rt></ruby>が<span class=\"vw\" data-ja=\"必要\" data-reading=\"ひつよう\" data-en=\"necessary; needed\"><ruby>必要<rt>ひつよう</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "To ride it, you need one thousand yen on top of the regular fare."
+    },
+    {
+      "speaker": "vocab",
+      "text": "必要",
+      "ruby": "<span class=\"vw\" data-ja=\"必要\" data-reading=\"ひつよう\" data-en=\"necessary; needed\"><ruby>必要<rt>ひつよう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means necessary, or needed."
+    },
+    {
+      "speaker": "slow",
+      "text": "1日は、列車が出発する駅で、津軽三味線の演奏などがあります。",
+      "tts": "ついたちは、列車が出発する駅で、つがるじゃみせんの演奏などがあります。",
+      "ruby": "<ruby>1日<rt>ついたち</rt></ruby>は、<ruby>列車<rt>れっしゃ</rt></ruby>が<ruby>出発<rt>しゅっぱつ</rt></ruby>する<ruby>駅<rt>えき</rt></ruby>で、<ruby>津軽三味線<rt>つがるじゃみせん</rt></ruby>の<ruby>演奏<rt>えんそう</rt></ruby>などがあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the first, there will be music on the shamisen, a three-stringed instrument, at the station where the train starts."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "青森県の津軽鉄道で、12月1日から「ストーブ列車」がまた走ります。",
+      "zh": "青森县的津轻铁道从12月1日起，“暖炉列车”将再次运行。",
+      "en": "On the Tsugaru Railway in Aomori Prefecture, the \"stove train\" runs again from December 1.",
+      "tts": "青森県のつがる鉄道で、12月1日から「ストーブ列車」がまた走ります。",
+      "ruby": "<ruby>青森県<rt>あおもりけん</rt></ruby>の<ruby>津軽<rt>つがる</rt></ruby><ruby>鉄道<rt>てつどう</rt></ruby>で、12<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から「ストーブ<ruby>列車<rt>れっしゃ</rt></ruby>」がまた<ruby>走り<rt>はしり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "ストーブ列車は、古い客車の中に、石炭のストーブがある列車です。",
+      "zh": "暖炉列车是一种在老式客车车厢里装有烧煤暖炉的列车。",
+      "en": "The stove train is a train with coal stoves inside its old passenger cars.",
+      "ruby": "ストーブ<ruby>列車<rt>れっしゃ</rt></ruby>は、<ruby>古い<rt>ふるい</rt></ruby><ruby>客車<rt>きゃくしゃ</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby>、<ruby>石炭<rt>せきたん</rt></ruby>のストーブがある<ruby>列車<rt>れっしゃ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "乗った人は、ストーブで焼いたスルメを食べることができます。",
+      "zh": "乘客可以吃到在暖炉上烤的鱿鱼干。",
+      "en": "Passengers can eat dried squid grilled on the stove.",
+      "ruby": "<ruby>乗っ<rt>のっ</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は、ストーブで<ruby>焼い<rt>やい</rt></ruby>たスルメを<ruby>食べ<rt>たべ</rt></ruby>ることができます。"
+    },
+    {
+      "speaker": "news",
+      "text": "でも、去年の12月の終わりに、車両と車両をつなぐところで、トラブルがありました。",
+      "zh": "但是，去年12月底，车厢与车厢之间的连接处出了故障。",
+      "en": "But at the end of last December, there was a problem where the cars are connected to each other.",
+      "ruby": "でも、<ruby>去年<rt>きょねん</rt></ruby>の12<ruby>月<rt>がつ</rt></ruby>の<ruby>終わり<rt>おわり</rt></ruby>に、<ruby>車両<rt>しゃりょう</rt></ruby>と<ruby>車両<rt>しゃりょう</rt></ruby>をつなぐところで、トラブルがありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "そのため、ストーブ列車は3か月以上、走ることができませんでした。",
+      "zh": "因此，暖炉列车三个多月都无法运行。",
+      "en": "Because of that, the stove train could not run for more than 3 months.",
+      "ruby": "そのため、ストーブ<ruby>列車<rt>れっしゃ</rt></ruby>は3か<ruby>月<rt>げつ</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>、<ruby>走る<rt>はしる</rt></ruby>ことができませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "駅の近くのある店では、売り上げが、いつもより3割ぐらい減りました。",
+      "zh": "车站附近的一家店，销售额比平时减少了大约三成。",
+      "en": "At one shop near a station, sales fell by about 30% compared with usual.",
+      "ruby": "<ruby>駅<rt>えき</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>のある<ruby>店<rt>みせ</rt></ruby>では、<ruby>売り上げ<rt>うりあげ</rt></ruby>が、いつもより3<ruby>割<rt>わり</rt></ruby>ぐらい<ruby>減り<rt>へり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "鉄道会社は、トラブルの原因を調べて、安全を確認しました。",
+      "zh": "铁路公司调查了故障原因，并确认了安全。",
+      "en": "The railway company looked into the cause of the problem and checked that the train was safe.",
+      "ruby": "<ruby>鉄道会社<rt>てつどうがいしゃ</rt></ruby>は、トラブルの<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause; reason\"><ruby>原因<rt>げんいん</rt></ruby></span>を<ruby>調べ<rt>しらべ</rt></ruby>て、<ruby>安全<rt>あんぜん</rt></ruby>を<ruby>確認し<rt>かくにんし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年のストーブ列車は、来年の3月31日まで、毎日3往復走ります。",
+      "zh": "今年的暖炉列车将运行到明年3月31日，每天往返3趟。",
+      "en": "This season's stove train will run 3 round trips every day until March 31 next year.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>のストーブ<ruby>列車<rt>れっしゃ</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>まで、<ruby>毎日<rt>まいにち</rt></ruby>3<span class=\"vw\" data-ja=\"往復\" data-reading=\"おうふく\" data-en=\"round trip; there and back\"><ruby>往復<rt>おうふく</rt></ruby></span><ruby>走り<rt>はしり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "乗るときは、ふつうの運賃のほかに、1000円が必要です。",
+      "zh": "乘坐时，除了普通车费以外，还需要1000日元。",
+      "en": "To ride it, you need 1,000 yen on top of the regular fare.",
+      "ruby": "<ruby>乗る<rt>のる</rt></ruby>ときは、ふつうの<ruby>運賃<rt>うんちん</rt></ruby>のほかに、1000<ruby>円<rt>えん</rt></ruby>が<span class=\"vw\" data-ja=\"必要\" data-reading=\"ひつよう\" data-en=\"necessary; needed\"><ruby>必要<rt>ひつよう</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "1日は、列車が出発する駅で、津軽三味線の演奏などがあります。",
+      "zh": "1日，在列车出发的车站，将有津轻三味线演奏等活动。",
+      "en": "On the 1st, there will be Tsugaru shamisen music and more at the station where the train departs.",
+      "tts": "ついたちは、列車が出発する駅で、つがるじゃみせんの演奏などがあります。",
+      "ruby": "<ruby>1日<rt>ついたち</rt></ruby>は、<ruby>列車<rt>れっしゃ</rt></ruby>が<ruby>出発<rt>しゅっぱつ</rt></ruby>する<ruby>駅<rt>えき</rt></ruby>で、<ruby>津軽三味線<rt>つがるじゃみせん</rt></ruby>の<ruby>演奏<rt>えんそう</rt></ruby>などがあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "ストーブ列車は、いつからまた走りますか。",
+      "ruby": "ストーブ<ruby>列車<rt>れっしゃ</rt></ruby>は、いつからまた<ruby>走り<rt>はしり</rt></ruby>ますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "From December first."
+    },
+    {
+      "speaker": "slow",
+      "text": "乗った人は、ストーブで焼いた何を食べることができますか。",
+      "tts": "乗った人は、ストーブで焼いたなにを食べることができますか。",
+      "ruby": "<ruby>乗っ<rt>のっ</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は、ストーブで<ruby>焼い<rt>やい</rt></ruby>た<ruby>何を<rt>なにを</rt></ruby><ruby>食べ<rt>たべ</rt></ruby>ることができますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Dried squid."
+    },
+    {
+      "speaker": "slow",
+      "text": "去年、ストーブ列車は、どのぐらい走ることができませんでしたか。",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>、ストーブ<ruby>列車<rt>れっしゃ</rt></ruby>は、どのぐらい<ruby>走る<rt>はしる</rt></ruby>ことができませんでしたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "For more than three months."
+    },
+    {
+      "speaker": "slow",
+      "text": "ストーブ列車に乗るときは、運賃のほかに、いくら必要ですか。",
+      "ruby": "ストーブ<ruby>列車<rt>れっしゃ</rt></ruby>に<ruby>乗る<rt>のる</rt></ruby>ときは、<ruby>運賃<rt>うんちん</rt></ruby>のほかに、いくら<span class=\"vw\" data-ja=\"必要\" data-reading=\"ひつよう\" data-en=\"necessary; needed\"><ruby>必要<rt>ひつよう</rt></ruby></span>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "One thousand yen."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
