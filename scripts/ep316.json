@@ -1,0 +1,642 @@
+{
+  "episode": 316,
+  "title": "食品の値上げ、来年4月までに4000品目超え",
+  "titleZh": "日本食品涨价潮：明年4月前超4000种",
+  "titleEn": "Over 4,000 food items to rise in price before next April",
+  "date": "2026-11-30",
+  "source": "NHK、帝国データバンク、時事通信",
+  "level": "N4-N3",
+  "contentVersion": "2026113001",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "値上げ",
+      "reading": "ねあげ",
+      "en": "price increase; raising prices",
+      "zh": "涨价"
+    },
+    {
+      "ja": "平均",
+      "reading": "へいきん",
+      "en": "average",
+      "zh": "平均"
+    },
+    {
+      "ja": "下回る",
+      "reading": "したまわる",
+      "en": "to fall below; to be lower than",
+      "zh": "低于；少于"
+    },
+    {
+      "ja": "超える",
+      "reading": "こえる",
+      "en": "to exceed; to go over",
+      "zh": "超过"
+    },
+    {
+      "ja": "加工食品",
+      "reading": "かこうしょくひん",
+      "en": "processed food",
+      "zh": "加工食品"
+    },
+    {
+      "ja": "原材料",
+      "reading": "げんざいりょう",
+      "en": "raw materials; ingredients",
+      "zh": "原材料"
+    },
+    {
+      "ja": "費用",
+      "reading": "ひよう",
+      "en": "cost; expense",
+      "zh": "费用"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜そうです",
+      "meaning": "looks like ~; seems likely to ~",
+      "meaningZh": "看样子……；好像要……",
+      "formation": "Verb ます-stem + そうです",
+      "example": "食べ物や飲み物の値段が、来年の春までに、また次々に上がりそうです。",
+      "translation": "Food and drink prices look set to keep rising one after another again by next spring.",
+      "note": "Says something is likely to happen, judging from what you can see now.",
+      "noteZh": "根据现在的情况，判断某事很可能发生。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ぶり",
+      "meaning": "for the first time in ~ (a length of time)",
+      "meaningZh": "时隔……",
+      "formation": "Time length + ぶり",
+      "example": "前の年の同じ月より少なくなるのは、6か月ぶりです。",
+      "translation": "It is the first time in 6 months that the number is lower than in the same month a year earlier.",
+      "note": "Shows something happens again after a period of time.",
+      "noteZh": "表示隔了一段时间后再次发生。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜予定です",
+      "meaning": "plan to ~; be scheduled to ~",
+      "meaningZh": "计划……；预定……",
+      "formation": "Verb dictionary form + 予定です",
+      "example": "政府は、来年4月から、食料品の消費税を下げる予定です。",
+      "translation": "The government plans to lower the consumption tax on food from April next year.",
+      "note": "Talks about a plan that has already been decided.",
+      "noteZh": "表示已经定好的计划。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ておく",
+      "meaning": "do ~ in advance; do ~ beforehand",
+      "meaningZh": "预先……；事先做好……",
+      "formation": "Verb て-form + おく",
+      "example": "調査会社は、税金が下がる前に、値段を上げておく会社が多いと見ています。",
+      "translation": "The research company believes many companies are raising prices before the tax goes down.",
+      "note": "Shows an action done ahead of time to prepare for something.",
+      "noteZh": "表示为某事提前做好准备。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "食べ物や飲み物の値段が、来年の春までに、また次々に上がりそうです。\n食品和饮料的价格到明年春天前似乎又将接连上涨。",
+    "民間の調査会社「帝国データバンク」が、主な食品会社195社を調べました。\n民间调查公司“帝国数据银行”调查了195家主要食品公司。",
+    "12月に値上げされる食べ物や飲み物は、167品目です。\n12月将涨价的食品和饮料有167种。\n値上げ = price increase; raising prices",
+    "グミやプロテインの飲み物、マヨネーズなどが値上がりします。\n软糖、蛋白饮料和蛋黄酱等将涨价。",
+    "値上げの幅は、平均で11%です。\n涨价幅度平均为11%。\n平均 = average",
+    "12月の数は、去年の12月を下回りました。\n12月的数量低于去年12月。\n下回る = to fall below; to be lower than",
+    "前の年の同じ月より少なくなるのは、6か月ぶりです。\n比上一年同月少，这是6个月来的第一次。",
+    "今年1年間の値上げは、全部で2万368品目になりました。\n今年全年的涨价品种共计20368种。",
+    "2万品目を超えるのは、2年続けてです。\n这是连续第二年超过2万种。\n超える = to exceed; to go over",
+    "しかし、来年は1月から4月までに、もう4144品目の値上げが予定されています。\n但是，明年1月到4月已经计划有4144种商品涨价。",
+    "これは、去年の同じ時期にわかっていた数の、およそ4倍です。\n这大约是去年同一时期已知数量的4倍。",
+    "特に多いのは、加工食品とパンで、パンは1010品目です。\n特别多的是加工食品和面包，面包有1010种。\n加工食品 = processed food",
+    "値上げの一番の理由は、原材料の値段が高くなっていることです。\n涨价的最大原因是原材料价格上涨。\n原材料 = raw materials; ingredients",
+    "電気やガスなどのエネルギーの費用や、物を運ぶ費用も上がっています。\n电、燃气等能源费用和运输费用也在上涨。\n費用 = cost; expense",
+    "政府は、来年4月から、食料品の消費税を下げる予定です。\n政府计划从明年4月起下调食品的消费税。",
+    "調査会社は、税金が下がる前に、値段を上げておく会社が多いと見ています。\n调查公司认为，很多公司会在减税之前先把价格涨上去。"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, November thirtieth: food prices in Japan are set for a big wave of increases before next spring's tax cut. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "食べ物や飲み物の値段が、来年の春までに、また次々に上がりそうです。",
+      "zh": "食品和饮料的价格到明年春天前似乎又将接连上涨。",
+      "en": "Food and drink prices look set to keep rising one after another again by next spring.",
+      "ruby": "<ruby>食べ物<rt>たべもの</rt></ruby>や<ruby>飲み物<rt>のみもの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が、<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>までに、また<ruby>次々<rt>つぎつぎ</rt></ruby>に<ruby>上が<rt>あが</rt></ruby>りそうです。"
+    },
+    {
+      "speaker": "news",
+      "text": "民間の調査会社「帝国データバンク」が、主な食品会社195社を調べました。",
+      "zh": "民间调查公司“帝国数据银行”调查了195家主要食品公司。",
+      "en": "The private research company Teikoku Databank surveyed 195 major food companies.",
+      "ruby": "<ruby>民間<rt>みんかん</rt></ruby>の<ruby>調査会<rt>ちょうさかい</rt></ruby><ruby>社<rt>しゃ</rt></ruby>「<ruby>帝国<rt>ていこく</rt></ruby>データバンク」が、<ruby>主な<rt>おもな</rt></ruby><ruby>食品<rt>しょくひん</rt></ruby><ruby>会社<rt>かいしゃ</rt></ruby>195<ruby>社<rt>しゃ</rt></ruby>を<ruby>調べ<rt>しらべ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月に値上げされる食べ物や飲み物は、167品目です。",
+      "zh": "12月将涨价的食品和饮料有167种。",
+      "en": "167 food and drink items will go up in price in December.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>に<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>される<ruby>食べ物<rt>たべもの</rt></ruby>や<ruby>飲み物<rt>のみもの</rt></ruby>は、167<ruby>品目<rt>ひんもく</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "グミやプロテインの飲み物、マヨネーズなどが値上がりします。",
+      "zh": "软糖、蛋白饮料和蛋黄酱等将涨价。",
+      "en": "Gummy candies, protein drinks, mayonnaise and other items will become more expensive.",
+      "ruby": "グミやプロテインの<ruby>飲み物<rt>のみもの</rt></ruby>、マヨネーズなどが<ruby>値上がり<rt>ねあがり</rt></ruby>します。"
+    },
+    {
+      "speaker": "news",
+      "text": "値上げの幅は、平均で11%です。",
+      "zh": "涨价幅度平均为11%。",
+      "en": "The price increases average 11%.",
+      "ruby": "<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>の<ruby>幅<rt>はば</rt></ruby>は、<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>で11%です。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月の数は、去年の12月を下回りました。",
+      "zh": "12月的数量低于去年12月。",
+      "en": "December's number was lower than last December's.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>の<ruby>数<rt>かず</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の12<ruby>月<rt>がつ</rt></ruby>を<ruby>下回り<rt>したまわり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "前の年の同じ月より少なくなるのは、6か月ぶりです。",
+      "zh": "比上一年同月少，这是6个月来的第一次。",
+      "en": "It is the first time in 6 months that the number has been lower than in the same month a year earlier.",
+      "ruby": "<ruby>前<rt>まえ</rt></ruby>の<ruby>年<rt>ねん</rt></ruby>の<ruby>同じ<rt>おなじ</rt></ruby><ruby>月<rt>がつ</rt></ruby>より<ruby>少なく<rt>すくなく</rt></ruby>なるのは、6か<ruby>月<rt>げつ</rt></ruby>ぶりです。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年1年間の値上げは、全部で2万368品目になりました。",
+      "zh": "今年全年的涨价品种共计20368种。",
+      "en": "This year, a total of 20,368 items went up in price.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>1<ruby>年間<rt>ねんかん</rt></ruby>の<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>は、<ruby>全部<rt>ぜんぶ</rt></ruby>で2<ruby>万<rt>まん</rt></ruby>368<ruby>品目<rt>ひんもく</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "2万品目を超えるのは、2年続けてです。",
+      "zh": "这是连续第二年超过2万种。",
+      "en": "It is the second year in a row that the number has exceeded 20,000 items.",
+      "ruby": "2<ruby>万<rt>まん</rt></ruby><ruby>品目<rt>ひんもく</rt></ruby>を<span class=\"vw\" data-ja=\"超える\" data-reading=\"こえる\" data-en=\"to exceed; to go over\"><ruby>超え<rt>こえ</rt></ruby>るのは</span>、2<ruby>年<rt>ねん</rt></ruby><ruby>続け<rt>つづけ</rt></ruby>てです。"
+    },
+    {
+      "speaker": "news",
+      "text": "しかし、来年は1月から4月までに、もう4144品目の値上げが予定されています。",
+      "zh": "但是，明年1月到4月已经计划有4144种商品涨价。",
+      "en": "But for next year, price increases for 4,144 items are already planned between January and April.",
+      "ruby": "しかし、<ruby>来年<rt>らいねん</rt></ruby>は1<ruby>月<rt>がつ</rt></ruby>から4<ruby>月<rt>がつ</rt></ruby>までに、もう4144<ruby>品目<rt>ひんもく</rt></ruby>の<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>が<ruby>予定<rt>よてい</rt></ruby>されています。"
+    },
+    {
+      "speaker": "news",
+      "text": "これは、去年の同じ時期にわかっていた数の、およそ4倍です。",
+      "zh": "这大约是去年同一时期已知数量的4倍。",
+      "en": "That is about 4 times the number that was known at the same time last year.",
+      "ruby": "これは、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同じ<rt>おなじ</rt></ruby><ruby>時期<rt>じき</rt></ruby>にわかっていた<ruby>数<rt>かず</rt></ruby>の、およそ4<ruby>倍<rt>ばい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "特に多いのは、加工食品とパンで、パンは1010品目です。",
+      "zh": "特别多的是加工食品和面包，面包有1010种。",
+      "en": "Processed foods and bread make up the largest groups, with 1,010 bread items.",
+      "ruby": "<ruby>特に<rt>とくに</rt></ruby><ruby>多い<rt>おおい</rt></ruby>のは、<span class=\"vw\" data-ja=\"加工食品\" data-reading=\"かこうしょくひん\" data-en=\"processed food\"><ruby>加工<rt>かこう</rt></ruby><ruby>食品<rt>しょくひん</rt></ruby></span>とパンで、パンは1010<ruby>品目<rt>ひんもく</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "値上げの一番の理由は、原材料の値段が高くなっていることです。",
+      "zh": "涨价的最大原因是原材料价格上涨。",
+      "en": "The biggest reason for the price increases is that raw material prices are rising.",
+      "ruby": "<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>の<ruby>一番<rt>いちばん</rt></ruby>の<ruby>理由<rt>りゆう</rt></ruby>は、<span class=\"vw\" data-ja=\"原材料\" data-reading=\"げんざいりょう\" data-en=\"raw materials; ingredients\"><ruby>原材料<rt>げんざいりょう</rt></ruby></span>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高く<rt>たかく</rt></ruby>なっていることです。"
+    },
+    {
+      "speaker": "news",
+      "text": "電気やガスなどのエネルギーの費用や、物を運ぶ費用も上がっています。",
+      "zh": "电、燃气等能源费用和运输费用也在上涨。",
+      "en": "Energy costs such as electricity and gas, and the cost of transporting goods, are also rising.",
+      "ruby": "<ruby>電気<rt>でんき</rt></ruby>やガスなどのエネルギーの<span class=\"vw\" data-ja=\"費用\" data-reading=\"ひよう\" data-en=\"cost; expense\"><ruby>費用<rt>ひよう</rt></ruby></span>や、<ruby>物<rt>もの</rt></ruby>を<ruby>運ぶ<rt>はこぶ</rt></ruby><span class=\"vw\" data-ja=\"費用\" data-reading=\"ひよう\" data-en=\"cost; expense\"><ruby>費用<rt>ひよう</rt></ruby></span>も<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "政府は、来年4月から、食料品の消費税を下げる予定です。",
+      "zh": "政府计划从明年4月起下调食品的消费税。",
+      "en": "The government plans to lower the consumption tax on food from April next year.",
+      "ruby": "<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>から、<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>消費税<rt>しょうひぜい</rt></ruby>を<ruby>下げ<rt>さげ</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "調査会社は、税金が下がる前に、値段を上げておく会社が多いと見ています。",
+      "zh": "调查公司认为，很多公司会在减税之前先把价格涨上去。",
+      "en": "The research company believes many companies are raising prices before the tax goes down.",
+      "ruby": "<ruby>調査会<rt>ちょうさかい</rt></ruby><ruby>社<rt>しゃ</rt></ruby>は、<ruby>税金<rt>ぜいきん</rt></ruby>が<ruby>下が<rt>さが</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>値段<rt>ねだん</rt></ruby>を<ruby>上げ<rt>あげ</rt></ruby>ておく<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>多い<rt>おおい</rt></ruby>と<ruby>見て<rt>みて</rt></ruby>います。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "食べ物や飲み物の値段が、来年の春までに、また次々に上がりそうです。",
+      "ruby": "<ruby>食べ物<rt>たべもの</rt></ruby>や<ruby>飲み物<rt>のみもの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が、<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>までに、また<ruby>次々<rt>つぎつぎ</rt></ruby>に<ruby>上が<rt>あが</rt></ruby>りそうです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Food and drink prices look set to rise again, one after another, before next spring."
+    },
+    {
+      "speaker": "slow",
+      "text": "民間の調査会社「帝国データバンク」が、主な食品会社195社を調べました。",
+      "ruby": "<ruby>民間<rt>みんかん</rt></ruby>の<ruby>調査会<rt>ちょうさかい</rt></ruby><ruby>社<rt>しゃ</rt></ruby>「<ruby>帝国<rt>ていこく</rt></ruby>データバンク」が、<ruby>主な<rt>おもな</rt></ruby><ruby>食品<rt>しょくひん</rt></ruby><ruby>会社<rt>かいしゃ</rt></ruby>195<ruby>社<rt>しゃ</rt></ruby>を<ruby>調べ<rt>しらべ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A private research company surveyed one hundred ninety-five major food makers."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月に値上げされる食べ物や飲み物は、167品目です。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>に<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>される<ruby>食べ物<rt>たべもの</rt></ruby>や<ruby>飲み物<rt>のみもの</rt></ruby>は、167<ruby>品目<rt>ひんもく</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "One hundred sixty-seven food and drink items will go up in price in December."
+    },
+    {
+      "speaker": "vocab",
+      "text": "値上げ",
+      "ruby": "<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a price increase."
+    },
+    {
+      "speaker": "slow",
+      "text": "グミやプロテインの飲み物、マヨネーズなどが値上がりします。",
+      "ruby": "グミやプロテインの<ruby>飲み物<rt>のみもの</rt></ruby>、マヨネーズなどが<ruby>値上がり<rt>ねあがり</rt></ruby>します。"
+    },
+    {
+      "speaker": "host",
+      "text": "Gummy candies, protein drinks, mayonnaise and more will cost more."
+    },
+    {
+      "speaker": "slow",
+      "text": "値上げの幅は、平均で11%です。",
+      "ruby": "<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>の<ruby>幅<rt>はば</rt></ruby>は、<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>で11%です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The increases average eleven percent."
+    },
+    {
+      "speaker": "vocab",
+      "text": "平均",
+      "ruby": "<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means average."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月の数は、去年の12月を下回りました。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>の<ruby>数<rt>かず</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の12<ruby>月<rt>がつ</rt></ruby>を<ruby>下回り<rt>したまわり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "December's number is lower than last December's."
+    },
+    {
+      "speaker": "vocab",
+      "text": "下回る",
+      "ruby": "<span class=\"vw\" data-ja=\"下回る\" data-reading=\"したまわる\" data-en=\"to fall below; to be lower than\"><ruby>下回る<rt>したまわる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to fall below a number."
+    },
+    {
+      "speaker": "slow",
+      "text": "前の年の同じ月より少なくなるのは、6か月ぶりです。",
+      "ruby": "<ruby>前<rt>まえ</rt></ruby>の<ruby>年<rt>ねん</rt></ruby>の<ruby>同じ<rt>おなじ</rt></ruby><ruby>月<rt>がつ</rt></ruby>より<ruby>少なく<rt>すくなく</rt></ruby>なるのは、6か<ruby>月<rt>げつ</rt></ruby>ぶりです。"
+    },
+    {
+      "speaker": "host",
+      "text": "That's the first time in six months that a month has had fewer increases than a year before."
+    },
+    {
+      "speaker": "slow",
+      "text": "今年1年間の値上げは、全部で2万368品目になりました。",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>1<ruby>年間<rt>ねんかん</rt></ruby>の<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>は、<ruby>全部<rt>ぜんぶ</rt></ruby>で2<ruby>万<rt>まん</rt></ruby>368<ruby>品目<rt>ひんもく</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "This year, twenty thousand three hundred sixty-eight items went up in price in total."
+    },
+    {
+      "speaker": "slow",
+      "text": "2万品目を超えるのは、2年続けてです。",
+      "ruby": "2<ruby>万<rt>まん</rt></ruby><ruby>品目<rt>ひんもく</rt></ruby>を<span class=\"vw\" data-ja=\"超える\" data-reading=\"こえる\" data-en=\"to exceed; to go over\"><ruby>超え<rt>こえ</rt></ruby>るのは</span>、2<ruby>年<rt>ねん</rt></ruby><ruby>続け<rt>つづけ</rt></ruby>てです。"
+    },
+    {
+      "speaker": "host",
+      "text": "It's the second year in a row above twenty thousand."
+    },
+    {
+      "speaker": "vocab",
+      "text": "超える",
+      "ruby": "<span class=\"vw\" data-ja=\"超える\" data-reading=\"こえる\" data-en=\"to exceed; to go over\"><ruby>超え<rt>こえ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to go over or exceed."
+    },
+    {
+      "speaker": "slow",
+      "text": "しかし、来年は1月から4月までに、もう4144品目の値上げが予定されています。",
+      "ruby": "しかし、<ruby>来年<rt>らいねん</rt></ruby>は1<ruby>月<rt>がつ</rt></ruby>から4<ruby>月<rt>がつ</rt></ruby>までに、もう4144<ruby>品目<rt>ひんもく</rt></ruby>の<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>が<ruby>予定<rt>よてい</rt></ruby>されています。"
+    },
+    {
+      "speaker": "host",
+      "text": "But next year, four thousand one hundred forty-four items are already set to rise between January and April."
+    },
+    {
+      "speaker": "slow",
+      "text": "これは、去年の同じ時期にわかっていた数の、およそ4倍です。",
+      "ruby": "これは、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同じ<rt>おなじ</rt></ruby><ruby>時期<rt>じき</rt></ruby>にわかっていた<ruby>数<rt>かず</rt></ruby>の、およそ4<ruby>倍<rt>ばい</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "That's about four times the number known at this time last year."
+    },
+    {
+      "speaker": "slow",
+      "text": "特に多いのは、加工食品とパンで、パンは1010品目です。",
+      "ruby": "<ruby>特に<rt>とくに</rt></ruby><ruby>多い<rt>おおい</rt></ruby>のは、<span class=\"vw\" data-ja=\"加工食品\" data-reading=\"かこうしょくひん\" data-en=\"processed food\"><ruby>加工<rt>かこう</rt></ruby><ruby>食品<rt>しょくひん</rt></ruby></span>とパンで、パンは1010<ruby>品目<rt>ひんもく</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Processed foods and bread are the biggest groups; bread alone has one thousand ten items."
+    },
+    {
+      "speaker": "vocab",
+      "text": "加工食品",
+      "ruby": "<span class=\"vw\" data-ja=\"加工食品\" data-reading=\"かこうしょくひん\" data-en=\"processed food\"><ruby>加工<rt>かこう</rt></ruby><ruby>食品<rt>しょくひん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means processed food, like frozen or packaged food."
+    },
+    {
+      "speaker": "slow",
+      "text": "値上げの一番の理由は、原材料の値段が高くなっていることです。",
+      "ruby": "<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>の<ruby>一番<rt>いちばん</rt></ruby>の<ruby>理由<rt>りゆう</rt></ruby>は、<span class=\"vw\" data-ja=\"原材料\" data-reading=\"げんざいりょう\" data-en=\"raw materials; ingredients\"><ruby>原材料<rt>げんざいりょう</rt></ruby></span>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高く<rt>たかく</rt></ruby>なっていることです。"
+    },
+    {
+      "speaker": "host",
+      "text": "The biggest reason is that raw materials are getting more expensive."
+    },
+    {
+      "speaker": "vocab",
+      "text": "原材料",
+      "ruby": "<span class=\"vw\" data-ja=\"原材料\" data-reading=\"げんざいりょう\" data-en=\"raw materials; ingredients\"><ruby>原材料<rt>げんざいりょう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means raw materials, what a product is made from."
+    },
+    {
+      "speaker": "slow",
+      "text": "電気やガスなどのエネルギーの費用や、物を運ぶ費用も上がっています。",
+      "ruby": "<ruby>電気<rt>でんき</rt></ruby>やガスなどのエネルギーの<span class=\"vw\" data-ja=\"費用\" data-reading=\"ひよう\" data-en=\"cost; expense\"><ruby>費用<rt>ひよう</rt></ruby></span>や、<ruby>物<rt>もの</rt></ruby>を<ruby>運ぶ<rt>はこぶ</rt></ruby><span class=\"vw\" data-ja=\"費用\" data-reading=\"ひよう\" data-en=\"cost; expense\"><ruby>費用<rt>ひよう</rt></ruby></span>も<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Energy costs like electricity and gas, and shipping costs, are rising too."
+    },
+    {
+      "speaker": "vocab",
+      "text": "費用",
+      "ruby": "<span class=\"vw\" data-ja=\"費用\" data-reading=\"ひよう\" data-en=\"cost; expense\"><ruby>費用<rt>ひよう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means cost or expense."
+    },
+    {
+      "speaker": "slow",
+      "text": "政府は、来年4月から、食料品の消費税を下げる予定です。",
+      "ruby": "<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>から、<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>消費税<rt>しょうひぜい</rt></ruby>を<ruby>下げ<rt>さげ</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The government plans to cut the consumption tax on food from next April."
+    },
+    {
+      "speaker": "slow",
+      "text": "調査会社は、税金が下がる前に、値段を上げておく会社が多いと見ています。",
+      "ruby": "<ruby>調査会<rt>ちょうさかい</rt></ruby><ruby>社<rt>しゃ</rt></ruby>は、<ruby>税金<rt>ぜいきん</rt></ruby>が<ruby>下が<rt>さが</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>値段<rt>ねだん</rt></ruby>を<ruby>上げ<rt>あげ</rt></ruby>ておく<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>多い<rt>おおい</rt></ruby>と<ruby>見て<rt>みて</rt></ruby>います。"
+    },
+    {
+      "speaker": "host",
+      "text": "The research firm thinks many companies are raising prices now, before the tax cut."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "食べ物や飲み物の値段が、来年の春までに、また次々に上がりそうです。",
+      "zh": "食品和饮料的价格到明年春天前似乎又将接连上涨。",
+      "en": "Food and drink prices look set to keep rising one after another again by next spring.",
+      "ruby": "<ruby>食べ物<rt>たべもの</rt></ruby>や<ruby>飲み物<rt>のみもの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が、<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>までに、また<ruby>次々<rt>つぎつぎ</rt></ruby>に<ruby>上が<rt>あが</rt></ruby>りそうです。"
+    },
+    {
+      "speaker": "news",
+      "text": "民間の調査会社「帝国データバンク」が、主な食品会社195社を調べました。",
+      "zh": "民间调查公司“帝国数据银行”调查了195家主要食品公司。",
+      "en": "The private research company Teikoku Databank surveyed 195 major food companies.",
+      "ruby": "<ruby>民間<rt>みんかん</rt></ruby>の<ruby>調査会<rt>ちょうさかい</rt></ruby><ruby>社<rt>しゃ</rt></ruby>「<ruby>帝国<rt>ていこく</rt></ruby>データバンク」が、<ruby>主な<rt>おもな</rt></ruby><ruby>食品<rt>しょくひん</rt></ruby><ruby>会社<rt>かいしゃ</rt></ruby>195<ruby>社<rt>しゃ</rt></ruby>を<ruby>調べ<rt>しらべ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月に値上げされる食べ物や飲み物は、167品目です。",
+      "zh": "12月将涨价的食品和饮料有167种。",
+      "en": "167 food and drink items will go up in price in December.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>に<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>される<ruby>食べ物<rt>たべもの</rt></ruby>や<ruby>飲み物<rt>のみもの</rt></ruby>は、167<ruby>品目<rt>ひんもく</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "グミやプロテインの飲み物、マヨネーズなどが値上がりします。",
+      "zh": "软糖、蛋白饮料和蛋黄酱等将涨价。",
+      "en": "Gummy candies, protein drinks, mayonnaise and other items will become more expensive.",
+      "ruby": "グミやプロテインの<ruby>飲み物<rt>のみもの</rt></ruby>、マヨネーズなどが<ruby>値上がり<rt>ねあがり</rt></ruby>します。"
+    },
+    {
+      "speaker": "news",
+      "text": "値上げの幅は、平均で11%です。",
+      "zh": "涨价幅度平均为11%。",
+      "en": "The price increases average 11%.",
+      "ruby": "<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>の<ruby>幅<rt>はば</rt></ruby>は、<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>で11%です。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月の数は、去年の12月を下回りました。",
+      "zh": "12月的数量低于去年12月。",
+      "en": "December's number was lower than last December's.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>の<ruby>数<rt>かず</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の12<ruby>月<rt>がつ</rt></ruby>を<ruby>下回り<rt>したまわり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "前の年の同じ月より少なくなるのは、6か月ぶりです。",
+      "zh": "比上一年同月少，这是6个月来的第一次。",
+      "en": "It is the first time in 6 months that the number has been lower than in the same month a year earlier.",
+      "ruby": "<ruby>前<rt>まえ</rt></ruby>の<ruby>年<rt>ねん</rt></ruby>の<ruby>同じ<rt>おなじ</rt></ruby><ruby>月<rt>がつ</rt></ruby>より<ruby>少なく<rt>すくなく</rt></ruby>なるのは、6か<ruby>月<rt>げつ</rt></ruby>ぶりです。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年1年間の値上げは、全部で2万368品目になりました。",
+      "zh": "今年全年的涨价品种共计20368种。",
+      "en": "This year, a total of 20,368 items went up in price.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>1<ruby>年間<rt>ねんかん</rt></ruby>の<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>は、<ruby>全部<rt>ぜんぶ</rt></ruby>で2<ruby>万<rt>まん</rt></ruby>368<ruby>品目<rt>ひんもく</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "2万品目を超えるのは、2年続けてです。",
+      "zh": "这是连续第二年超过2万种。",
+      "en": "It is the second year in a row that the number has exceeded 20,000 items.",
+      "ruby": "2<ruby>万<rt>まん</rt></ruby><ruby>品目<rt>ひんもく</rt></ruby>を<span class=\"vw\" data-ja=\"超える\" data-reading=\"こえる\" data-en=\"to exceed; to go over\"><ruby>超え<rt>こえ</rt></ruby>るのは</span>、2<ruby>年<rt>ねん</rt></ruby><ruby>続け<rt>つづけ</rt></ruby>てです。"
+    },
+    {
+      "speaker": "news",
+      "text": "しかし、来年は1月から4月までに、もう4144品目の値上げが予定されています。",
+      "zh": "但是，明年1月到4月已经计划有4144种商品涨价。",
+      "en": "But for next year, price increases for 4,144 items are already planned between January and April.",
+      "ruby": "しかし、<ruby>来年<rt>らいねん</rt></ruby>は1<ruby>月<rt>がつ</rt></ruby>から4<ruby>月<rt>がつ</rt></ruby>までに、もう4144<ruby>品目<rt>ひんもく</rt></ruby>の<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>が<ruby>予定<rt>よてい</rt></ruby>されています。"
+    },
+    {
+      "speaker": "news",
+      "text": "これは、去年の同じ時期にわかっていた数の、およそ4倍です。",
+      "zh": "这大约是去年同一时期已知数量的4倍。",
+      "en": "That is about 4 times the number that was known at the same time last year.",
+      "ruby": "これは、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同じ<rt>おなじ</rt></ruby><ruby>時期<rt>じき</rt></ruby>にわかっていた<ruby>数<rt>かず</rt></ruby>の、およそ4<ruby>倍<rt>ばい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "特に多いのは、加工食品とパンで、パンは1010品目です。",
+      "zh": "特别多的是加工食品和面包，面包有1010种。",
+      "en": "Processed foods and bread make up the largest groups, with 1,010 bread items.",
+      "ruby": "<ruby>特に<rt>とくに</rt></ruby><ruby>多い<rt>おおい</rt></ruby>のは、<span class=\"vw\" data-ja=\"加工食品\" data-reading=\"かこうしょくひん\" data-en=\"processed food\"><ruby>加工<rt>かこう</rt></ruby><ruby>食品<rt>しょくひん</rt></ruby></span>とパンで、パンは1010<ruby>品目<rt>ひんもく</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "値上げの一番の理由は、原材料の値段が高くなっていることです。",
+      "zh": "涨价的最大原因是原材料价格上涨。",
+      "en": "The biggest reason for the price increases is that raw material prices are rising.",
+      "ruby": "<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>の<ruby>一番<rt>いちばん</rt></ruby>の<ruby>理由<rt>りゆう</rt></ruby>は、<span class=\"vw\" data-ja=\"原材料\" data-reading=\"げんざいりょう\" data-en=\"raw materials; ingredients\"><ruby>原材料<rt>げんざいりょう</rt></ruby></span>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高く<rt>たかく</rt></ruby>なっていることです。"
+    },
+    {
+      "speaker": "news",
+      "text": "電気やガスなどのエネルギーの費用や、物を運ぶ費用も上がっています。",
+      "zh": "电、燃气等能源费用和运输费用也在上涨。",
+      "en": "Energy costs such as electricity and gas, and the cost of transporting goods, are also rising.",
+      "ruby": "<ruby>電気<rt>でんき</rt></ruby>やガスなどのエネルギーの<span class=\"vw\" data-ja=\"費用\" data-reading=\"ひよう\" data-en=\"cost; expense\"><ruby>費用<rt>ひよう</rt></ruby></span>や、<ruby>物<rt>もの</rt></ruby>を<ruby>運ぶ<rt>はこぶ</rt></ruby><span class=\"vw\" data-ja=\"費用\" data-reading=\"ひよう\" data-en=\"cost; expense\"><ruby>費用<rt>ひよう</rt></ruby></span>も<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "政府は、来年4月から、食料品の消費税を下げる予定です。",
+      "zh": "政府计划从明年4月起下调食品的消费税。",
+      "en": "The government plans to lower the consumption tax on food from April next year.",
+      "ruby": "<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>から、<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>消費税<rt>しょうひぜい</rt></ruby>を<ruby>下げ<rt>さげ</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "調査会社は、税金が下がる前に、値段を上げておく会社が多いと見ています。",
+      "zh": "调查公司认为，很多公司会在减税之前先把价格涨上去。",
+      "en": "The research company believes many companies are raising prices before the tax goes down.",
+      "ruby": "<ruby>調査会<rt>ちょうさかい</rt></ruby><ruby>社<rt>しゃ</rt></ruby>は、<ruby>税金<rt>ぜいきん</rt></ruby>が<ruby>下が<rt>さが</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>値段<rt>ねだん</rt></ruby>を<ruby>上げ<rt>あげ</rt></ruby>ておく<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>多い<rt>おおい</rt></ruby>と<ruby>見て<rt>みて</rt></ruby>います。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月に値上げされるのは、何品目ですか。",
+      "tts": "12月に値上げされるのは、なんひんもくですか。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>に<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>されるのは、<ruby>何品目<rt>なんひんもく</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "One hundred sixty-seven items."
+    },
+    {
+      "speaker": "slow",
+      "text": "来年1月から4月までの値上げは、去年の同じ時期の何倍ですか。",
+      "tts": "来年1月から4月までの値上げは、去年の同じ時期のなんばいですか。",
+      "ruby": "<ruby>来年<rt>らいねん</rt></ruby>1<ruby>月<rt>がつ</rt></ruby>から4<ruby>月<rt>がつ</rt></ruby>までの<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>は、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同じ<rt>おなじ</rt></ruby><ruby>時期<rt>じき</rt></ruby>の<ruby>何倍<rt>なんばい</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About four times."
+    },
+    {
+      "speaker": "slow",
+      "text": "値上げの一番の理由は、何ですか。",
+      "tts": "値上げの一番の理由は、なんですか。",
+      "ruby": "<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; raising prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>の<ruby>一番<rt>いちばん</rt></ruby>の<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>何で<rt>なんで</rt></ruby>すか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Raw materials are getting more expensive."
+    },
+    {
+      "speaker": "slow",
+      "text": "政府は、来年4月から、何を下げる予定ですか。",
+      "tts": "政府は、来年4月から、なにを下げる予定ですか。",
+      "ruby": "<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>から、<ruby>何を<rt>なにを</rt></ruby><ruby>下げ<rt>さげ</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "The consumption tax on food."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
