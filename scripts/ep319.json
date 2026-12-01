@@ -1,0 +1,475 @@
+{
+  "episode": 319,
+  "title": "12月なのに季節外れの暖かさ、九州で25度",
+  "titleZh": "12月首日日本多地反常温暖，九州达25度",
+  "titleEn": "Unseasonable warmth on December 1, 25 degrees in Kyushu",
+  "date": "2026-12-02",
+  "source": "ウェザーニュース、KSB瀬戸内海放送、NHK広島、テレビ朝日",
+  "level": "N5-N4",
+  "contentVersion": "2026120201",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "季節外れ",
+      "reading": "きせつはずれ",
+      "en": "out of season; unseasonable",
+      "zh": "不合时令；反常"
+    },
+    {
+      "ja": "気温",
+      "reading": "きおん",
+      "en": "air temperature",
+      "zh": "气温"
+    },
+    {
+      "ja": "夏日",
+      "reading": "なつび",
+      "en": "summer day (25°C or higher)",
+      "zh": "夏日（气温25度以上的日子）"
+    },
+    {
+      "ja": "下がる",
+      "reading": "さがる",
+      "en": "to go down; to drop",
+      "zh": "下降"
+    },
+    {
+      "ja": "続く",
+      "reading": "つづく",
+      "en": "to continue; to go on",
+      "zh": "持续；继续"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ためです",
+      "meaning": "it is because ~",
+      "meaningZh": "是因为……",
+      "formation": "Verb plain form + ためです",
+      "example": "南から、暖かい空気が入ったためです。",
+      "translation": "This is because warm air came in from the south.",
+      "note": "Gives the reason for what was just said. Common in news.",
+      "noteZh": "说明前面所说事情的原因。新闻中很常用。",
+      "level": "N4"
+    },
+    {
+      "pattern": "AをBといいます",
+      "meaning": "A is called B",
+      "meaningZh": "把A叫做B",
+      "formation": "Noun A + を + Noun B + といいます",
+      "example": "気温が25度以上の日を、「夏日」といいます。",
+      "translation": "A day when the temperature is 25 degrees or higher is called a \"summer day.\"",
+      "note": "Used to give the name of something.",
+      "noteZh": "用来说明某事物的名称。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜てから",
+      "meaning": "since ~; after ~",
+      "meaningZh": "……以来；……之后",
+      "formation": "Verb て-form + から",
+      "example": "西都市で12月に夏日になったのは、記録が始まってから初めてです。",
+      "translation": "It is the first time since records began that Saito City has had a summer day in December.",
+      "note": "Marks the point in time after which something happens.",
+      "noteZh": "表示某个时间点之后。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜すぎる",
+      "meaning": "too ~",
+      "meaningZh": "太……；过于……",
+      "formation": "い-adjective stem / Verb ます-stem + すぎる",
+      "example": "高松の町では、「暑すぎるくらい」と話す人もいました。",
+      "translation": "On the streets of Takamatsu, some people said it was \"almost too hot.\"",
+      "note": "Says something goes beyond the right amount. 暑い → 暑すぎる.",
+      "noteZh": "表示超过适当的程度。暑い → 暑すぎる。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "12月1日、東北から九州までの広い範囲で、季節外れの暖かさになりました。\n12月1日，从东北到九州的大范围地区出现了反常的温暖天气。\n季節外れ = out of season; unseasonable",
+    "南から、暖かい空気が入ったためです。\n这是因为暖空气从南方进入了。",
+    "宮崎県の西都市では、気温が25.1度まで上がりました。\n宫崎县西都市的气温升到了25.1度。\n気温 = air temperature",
+    "気温が25度以上の日を、「夏日」といいます。\n气温在25度以上的日子叫做“夏日”。\n夏日 = summer day (25°C or higher)",
+    "西都市で12月に夏日になったのは、記録が始まってから初めてです。\n西都市在12月出现“夏日”，这是有记录以来的第一次。",
+    "香川県の高松市は21.9度で、12月としては今までで一番高い気温でした。\n香川县高松市为21.9度，是12月有史以来的最高气温。",
+    "広島県でも、13か所で、12月としては今までで一番高い気温になりました。\n广岛县也有13个地点出现了12月有史以来的最高气温。",
+    "高松の町では、「暑すぎるくらい」と話す人もいました。\n在高松街头，也有人说“简直太热了”。",
+    "2日は、東日本や北日本で気温が下がって、東京の都心は16度の予想です。\n2日，东日本和北日本气温将下降，预计东京市中心为16度。\n下がる = to go down; to drop",
+    "西日本では、2日も20度ぐらいの暖かい日が続く予想です。\n预计西日本2日也将持续20度左右的温暖天气。\n続く = to continue; to go on"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December second: the first day of December felt more like spring, or even summer, in much of Japan, with record warmth in many places. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "12月1日、東北から九州までの広い範囲で、季節外れの暖かさになりました。",
+      "zh": "12月1日，从东北到九州的大范围地区出现了反常的温暖天气。",
+      "en": "On December 1, a wide area from Tohoku to Kyushu had unseasonably warm weather.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>、<ruby>東北<rt>とうほく</rt></ruby>から<ruby>九州<rt>きゅうしゅう</rt></ruby>までの<ruby>広い<rt>ひろい</rt></ruby><ruby>範囲<rt>はんい</rt></ruby>で、<span class=\"vw\" data-ja=\"季節外れ\" data-reading=\"きせつはずれ\" data-en=\"out of season; unseasonable\"><ruby>季節<rt>きせつ</rt></ruby><ruby>外れ<rt>はずれ</rt></ruby></span>の<ruby>暖かさ<rt>あたたかさ</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "南から、暖かい空気が入ったためです。",
+      "zh": "这是因为暖空气从南方进入了。",
+      "en": "This is because warm air came in from the south.",
+      "ruby": "<ruby>南<rt>みなみ</rt></ruby>から、<ruby>暖かい<rt>あたたかい</rt></ruby><ruby>空気<rt>くうき</rt></ruby>が<ruby>入っ<rt>はいっ</rt></ruby>たためです。"
+    },
+    {
+      "speaker": "news",
+      "text": "宮崎県の西都市では、気温が25.1度まで上がりました。",
+      "zh": "宫崎县西都市的气温升到了25.1度。",
+      "en": "In Saito City, Miyazaki Prefecture, the temperature rose to 25.1 degrees.",
+      "tts": "宮崎県のさいと市では、気温が25.1度まで上がりました。",
+      "ruby": "<ruby>宮崎県<rt>みやざきけん</rt></ruby>の<ruby>西都<rt>さいと</rt></ruby><ruby>市<rt>し</rt></ruby>では、<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>が25.1<ruby>度<rt>ど</rt></ruby>まで<ruby>上が<rt>あが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "気温が25度以上の日を、「夏日」といいます。",
+      "zh": "气温在25度以上的日子叫做“夏日”。",
+      "en": "A day when the temperature is 25 degrees or higher is called a \"summer day.\"",
+      "ruby": "<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>が25<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>を、「<span class=\"vw\" data-ja=\"夏日\" data-reading=\"なつび\" data-en=\"summer day (25°C or higher)\"><ruby>夏日<rt>なつび</rt></ruby></span>」といいます。",
+      "tts": "気温が25度以上の日を、「なつび」といいます。"
+    },
+    {
+      "speaker": "news",
+      "text": "西都市で12月に夏日になったのは、記録が始まってから初めてです。",
+      "zh": "西都市在12月出现“夏日”，这是有记录以来的第一次。",
+      "en": "It is the first time since records began that Saito City has had a summer day in December.",
+      "tts": "さいと市で12月になつびになったのは、記録が始まってから初めてです。",
+      "ruby": "<ruby>西都<rt>さいと</rt></ruby><ruby>市<rt>し</rt></ruby>で12<ruby>月<rt>がつ</rt></ruby>に<span class=\"vw\" data-ja=\"夏日\" data-reading=\"なつび\" data-en=\"summer day (25°C or higher)\"><ruby>夏日<rt>なつび</rt></ruby></span>になったのは、<ruby>記録<rt>きろく</rt></ruby>が<ruby>始ま<rt>はじま</rt></ruby>ってから<ruby>初めて<rt>はじめて</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "香川県の高松市は21.9度で、12月としては今までで一番高い気温でした。",
+      "zh": "香川县高松市为21.9度，是12月有史以来的最高气温。",
+      "en": "Takamatsu City in Kagawa Prefecture reached 21.9 degrees, its highest temperature ever for December.",
+      "ruby": "<ruby>香川県<rt>かがわけん</rt></ruby>の<ruby>高松市<rt>たかまつし</rt></ruby>は21.9<ruby>度<rt>ど</rt></ruby>で、12<ruby>月<rt>がつ</rt></ruby>としては<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>高い<rt>たかい</rt></ruby><span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "広島県でも、13か所で、12月としては今までで一番高い気温になりました。",
+      "zh": "广岛县也有13个地点出现了12月有史以来的最高气温。",
+      "en": "In Hiroshima Prefecture too, 13 places had their highest temperatures ever for December.",
+      "ruby": "<ruby>広島<rt>ひろしま</rt></ruby><ruby>県<rt>けん</rt></ruby>でも、13か<ruby>所<rt>しょ</rt></ruby>で、12<ruby>月<rt>がつ</rt></ruby>としては<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>高い<rt>たかい</rt></ruby><span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "高松の町では、「暑すぎるくらい」と話す人もいました。",
+      "zh": "在高松街头，也有人说“简直太热了”。",
+      "en": "On the streets of Takamatsu, some people said it was \"almost too hot.\"",
+      "ruby": "<ruby>高松<rt>たかまつ</rt></ruby>の<ruby>町<rt>まち</rt></ruby>では、「<ruby>暑<rt>あつ</rt></ruby>すぎるくらい」と<ruby>話す<rt>はなす</rt></ruby><ruby>人<rt>ひと</rt></ruby>もいました。"
+    },
+    {
+      "speaker": "news",
+      "text": "2日は、東日本や北日本で気温が下がって、東京の都心は16度の予想です。",
+      "zh": "2日，东日本和北日本气温将下降，预计东京市中心为16度。",
+      "en": "On the 2nd, temperatures will drop in eastern and northern Japan, and central Tokyo is expected to reach 16 degrees.",
+      "ruby": "<ruby>2日<rt>ふつか</rt></ruby>は、<ruby>東日本<rt>ひがしにほん</rt></ruby>や<ruby>北日本<rt>きたにほん</rt></ruby>で<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>が<ruby>下が<rt>さが</rt></ruby>って、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>は16<ruby>度<rt>ど</rt></ruby>の<ruby>予想<rt>よそう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "西日本では、2日も20度ぐらいの暖かい日が続く予想です。",
+      "zh": "预计西日本2日也将持续20度左右的温暖天气。",
+      "en": "In western Japan, warm days of around 20 degrees are expected to continue on the 2nd as well.",
+      "ruby": "<ruby>西日本<rt>にしにほん</rt></ruby>では、<ruby>2日<rt>ふつか</rt></ruby>も20<ruby>度<rt>ど</rt></ruby>ぐらいの<ruby>暖かい<rt>あたたかい</rt></ruby><ruby>日<rt>ひ</rt></ruby>が<span class=\"vw\" data-ja=\"続く\" data-reading=\"つづく\" data-en=\"to continue; to go on\"><ruby>続く<rt>つづく</rt></ruby></span><ruby>予想<rt>よそう</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月1日、東北から九州までの広い範囲で、季節外れの暖かさになりました。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>、<ruby>東北<rt>とうほく</rt></ruby>から<ruby>九州<rt>きゅうしゅう</rt></ruby>までの<ruby>広い<rt>ひろい</rt></ruby><ruby>範囲<rt>はんい</rt></ruby>で、<span class=\"vw\" data-ja=\"季節外れ\" data-reading=\"きせつはずれ\" data-en=\"out of season; unseasonable\"><ruby>季節<rt>きせつ</rt></ruby><ruby>外れ<rt>はずれ</rt></ruby></span>の<ruby>暖かさ<rt>あたたかさ</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On December first, a wide area from the north to the far south of Japan had weather that was much too warm for the season."
+    },
+    {
+      "speaker": "vocab",
+      "text": "季節外れ",
+      "ruby": "<span class=\"vw\" data-ja=\"季節外れ\" data-reading=\"きせつはずれ\" data-en=\"out of season; unseasonable\"><ruby>季節<rt>きせつ</rt></ruby><ruby>外れ<rt>はずれ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means out of season, something that does not fit the time of year."
+    },
+    {
+      "speaker": "slow",
+      "text": "南から、暖かい空気が入ったためです。",
+      "ruby": "<ruby>南<rt>みなみ</rt></ruby>から、<ruby>暖かい<rt>あたたかい</rt></ruby><ruby>空気<rt>くうき</rt></ruby>が<ruby>入っ<rt>はいっ</rt></ruby>たためです。"
+    },
+    {
+      "speaker": "host",
+      "text": "This is because warm air came in from the south."
+    },
+    {
+      "speaker": "slow",
+      "text": "宮崎県の西都市では、気温が25.1度まで上がりました。",
+      "tts": "宮崎県のさいと市では、気温が25.1度まで上がりました。",
+      "ruby": "<ruby>宮崎県<rt>みやざきけん</rt></ruby>の<ruby>西都<rt>さいと</rt></ruby><ruby>市<rt>し</rt></ruby>では、<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>が25.1<ruby>度<rt>ど</rt></ruby>まで<ruby>上が<rt>あが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "host",
+      "text": "In Saito City in Miyazaki, the temperature rose to twenty-five point one degrees."
+    },
+    {
+      "speaker": "vocab",
+      "text": "気温",
+      "ruby": "<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means air temperature."
+    },
+    {
+      "speaker": "slow",
+      "text": "気温が25度以上の日を、「夏日」といいます。",
+      "ruby": "<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>が25<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>を、「<span class=\"vw\" data-ja=\"夏日\" data-reading=\"なつび\" data-en=\"summer day (25°C or higher)\"><ruby>夏日<rt>なつび</rt></ruby></span>」といいます。",
+      "tts": "気温が25度以上の日を、「なつび」といいます。"
+    },
+    {
+      "speaker": "host",
+      "text": "A day of twenty-five degrees or more is called a summer day."
+    },
+    {
+      "speaker": "vocab",
+      "text": "夏日",
+      "ruby": "<span class=\"vw\" data-ja=\"夏日\" data-reading=\"なつび\" data-en=\"summer day (25°C or higher)\"><ruby>夏日<rt>なつび</rt></ruby></span>",
+      "tts": "なつび"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a summer day, a day when it reaches twenty-five degrees or more."
+    },
+    {
+      "speaker": "slow",
+      "text": "西都市で12月に夏日になったのは、記録が始まってから初めてです。",
+      "tts": "さいと市で12月になつびになったのは、記録が始まってから初めてです。",
+      "ruby": "<ruby>西都<rt>さいと</rt></ruby><ruby>市<rt>し</rt></ruby>で12<ruby>月<rt>がつ</rt></ruby>に<span class=\"vw\" data-ja=\"夏日\" data-reading=\"なつび\" data-en=\"summer day (25°C or higher)\"><ruby>夏日<rt>なつび</rt></ruby></span>になったのは、<ruby>記録<rt>きろく</rt></ruby>が<ruby>始ま<rt>はじま</rt></ruby>ってから<ruby>初めて<rt>はじめて</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "It is the first time since records began that Saito has had a summer day in December."
+    },
+    {
+      "speaker": "slow",
+      "text": "香川県の高松市は21.9度で、12月としては今までで一番高い気温でした。",
+      "ruby": "<ruby>香川県<rt>かがわけん</rt></ruby>の<ruby>高松市<rt>たかまつし</rt></ruby>は21.9<ruby>度<rt>ど</rt></ruby>で、12<ruby>月<rt>がつ</rt></ruby>としては<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>高い<rt>たかい</rt></ruby><span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>でした。"
+    },
+    {
+      "speaker": "host",
+      "text": "Takamatsu in Kagawa reached twenty-one point nine degrees, its highest December temperature ever."
+    },
+    {
+      "speaker": "slow",
+      "text": "広島県でも、13か所で、12月としては今までで一番高い気温になりました。",
+      "ruby": "<ruby>広島<rt>ひろしま</rt></ruby><ruby>県<rt>けん</rt></ruby>でも、13か<ruby>所<rt>しょ</rt></ruby>で、12<ruby>月<rt>がつ</rt></ruby>としては<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>高い<rt>たかい</rt></ruby><span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>になりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "In Hiroshima too, thirteen places had their highest December temperatures ever."
+    },
+    {
+      "speaker": "slow",
+      "text": "高松の町では、「暑すぎるくらい」と話す人もいました。",
+      "ruby": "<ruby>高松<rt>たかまつ</rt></ruby>の<ruby>町<rt>まち</rt></ruby>では、「<ruby>暑<rt>あつ</rt></ruby>すぎるくらい」と<ruby>話す<rt>はなす</rt></ruby><ruby>人<rt>ひと</rt></ruby>もいました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the streets of Takamatsu, some people said it was almost too hot."
+    },
+    {
+      "speaker": "slow",
+      "text": "2日は、東日本や北日本で気温が下がって、東京の都心は16度の予想です。",
+      "ruby": "<ruby>2日<rt>ふつか</rt></ruby>は、<ruby>東日本<rt>ひがしにほん</rt></ruby>や<ruby>北日本<rt>きたにほん</rt></ruby>で<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>が<ruby>下が<rt>さが</rt></ruby>って、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>は16<ruby>度<rt>ど</rt></ruby>の<ruby>予想<rt>よそう</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the second, temperatures will drop in eastern and northern Japan, and central Tokyo is expected to reach sixteen degrees."
+    },
+    {
+      "speaker": "vocab",
+      "text": "下がる",
+      "ruby": "<span class=\"vw\" data-ja=\"下がる\" data-reading=\"さがる\" data-en=\"to go down; to drop\"><ruby>下が<rt>さが</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to go down or drop."
+    },
+    {
+      "speaker": "slow",
+      "text": "西日本では、2日も20度ぐらいの暖かい日が続く予想です。",
+      "ruby": "<ruby>西日本<rt>にしにほん</rt></ruby>では、<ruby>2日<rt>ふつか</rt></ruby>も20<ruby>度<rt>ど</rt></ruby>ぐらいの<ruby>暖かい<rt>あたたかい</rt></ruby><ruby>日<rt>ひ</rt></ruby>が<span class=\"vw\" data-ja=\"続く\" data-reading=\"つづく\" data-en=\"to continue; to go on\"><ruby>続く<rt>つづく</rt></ruby></span><ruby>予想<rt>よそう</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "In western Japan, warm days of around twenty degrees are expected to continue on the second too."
+    },
+    {
+      "speaker": "vocab",
+      "text": "続く",
+      "ruby": "<span class=\"vw\" data-ja=\"続く\" data-reading=\"つづく\" data-en=\"to continue; to go on\"><ruby>続く<rt>つづく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to continue or go on."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "12月1日、東北から九州までの広い範囲で、季節外れの暖かさになりました。",
+      "zh": "12月1日，从东北到九州的大范围地区出现了反常的温暖天气。",
+      "en": "On December 1, a wide area from Tohoku to Kyushu had unseasonably warm weather.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>、<ruby>東北<rt>とうほく</rt></ruby>から<ruby>九州<rt>きゅうしゅう</rt></ruby>までの<ruby>広い<rt>ひろい</rt></ruby><ruby>範囲<rt>はんい</rt></ruby>で、<span class=\"vw\" data-ja=\"季節外れ\" data-reading=\"きせつはずれ\" data-en=\"out of season; unseasonable\"><ruby>季節<rt>きせつ</rt></ruby><ruby>外れ<rt>はずれ</rt></ruby></span>の<ruby>暖かさ<rt>あたたかさ</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "南から、暖かい空気が入ったためです。",
+      "zh": "这是因为暖空气从南方进入了。",
+      "en": "This is because warm air came in from the south.",
+      "ruby": "<ruby>南<rt>みなみ</rt></ruby>から、<ruby>暖かい<rt>あたたかい</rt></ruby><ruby>空気<rt>くうき</rt></ruby>が<ruby>入っ<rt>はいっ</rt></ruby>たためです。"
+    },
+    {
+      "speaker": "news",
+      "text": "宮崎県の西都市では、気温が25.1度まで上がりました。",
+      "zh": "宫崎县西都市的气温升到了25.1度。",
+      "en": "In Saito City, Miyazaki Prefecture, the temperature rose to 25.1 degrees.",
+      "tts": "宮崎県のさいと市では、気温が25.1度まで上がりました。",
+      "ruby": "<ruby>宮崎県<rt>みやざきけん</rt></ruby>の<ruby>西都<rt>さいと</rt></ruby><ruby>市<rt>し</rt></ruby>では、<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>が25.1<ruby>度<rt>ど</rt></ruby>まで<ruby>上が<rt>あが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "気温が25度以上の日を、「夏日」といいます。",
+      "zh": "气温在25度以上的日子叫做“夏日”。",
+      "en": "A day when the temperature is 25 degrees or higher is called a \"summer day.\"",
+      "ruby": "<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>が25<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>を、「<span class=\"vw\" data-ja=\"夏日\" data-reading=\"なつび\" data-en=\"summer day (25°C or higher)\"><ruby>夏日<rt>なつび</rt></ruby></span>」といいます。",
+      "tts": "気温が25度以上の日を、「なつび」といいます。"
+    },
+    {
+      "speaker": "news",
+      "text": "西都市で12月に夏日になったのは、記録が始まってから初めてです。",
+      "zh": "西都市在12月出现“夏日”，这是有记录以来的第一次。",
+      "en": "It is the first time since records began that Saito City has had a summer day in December.",
+      "tts": "さいと市で12月になつびになったのは、記録が始まってから初めてです。",
+      "ruby": "<ruby>西都<rt>さいと</rt></ruby><ruby>市<rt>し</rt></ruby>で12<ruby>月<rt>がつ</rt></ruby>に<span class=\"vw\" data-ja=\"夏日\" data-reading=\"なつび\" data-en=\"summer day (25°C or higher)\"><ruby>夏日<rt>なつび</rt></ruby></span>になったのは、<ruby>記録<rt>きろく</rt></ruby>が<ruby>始ま<rt>はじま</rt></ruby>ってから<ruby>初めて<rt>はじめて</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "香川県の高松市は21.9度で、12月としては今までで一番高い気温でした。",
+      "zh": "香川县高松市为21.9度，是12月有史以来的最高气温。",
+      "en": "Takamatsu City in Kagawa Prefecture reached 21.9 degrees, its highest temperature ever for December.",
+      "ruby": "<ruby>香川県<rt>かがわけん</rt></ruby>の<ruby>高松市<rt>たかまつし</rt></ruby>は21.9<ruby>度<rt>ど</rt></ruby>で、12<ruby>月<rt>がつ</rt></ruby>としては<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>高い<rt>たかい</rt></ruby><span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "広島県でも、13か所で、12月としては今までで一番高い気温になりました。",
+      "zh": "广岛县也有13个地点出现了12月有史以来的最高气温。",
+      "en": "In Hiroshima Prefecture too, 13 places had their highest temperatures ever for December.",
+      "ruby": "<ruby>広島<rt>ひろしま</rt></ruby><ruby>県<rt>けん</rt></ruby>でも、13か<ruby>所<rt>しょ</rt></ruby>で、12<ruby>月<rt>がつ</rt></ruby>としては<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>高い<rt>たかい</rt></ruby><span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "高松の町では、「暑すぎるくらい」と話す人もいました。",
+      "zh": "在高松街头，也有人说“简直太热了”。",
+      "en": "On the streets of Takamatsu, some people said it was \"almost too hot.\"",
+      "ruby": "<ruby>高松<rt>たかまつ</rt></ruby>の<ruby>町<rt>まち</rt></ruby>では、「<ruby>暑<rt>あつ</rt></ruby>すぎるくらい」と<ruby>話す<rt>はなす</rt></ruby><ruby>人<rt>ひと</rt></ruby>もいました。"
+    },
+    {
+      "speaker": "news",
+      "text": "2日は、東日本や北日本で気温が下がって、東京の都心は16度の予想です。",
+      "zh": "2日，东日本和北日本气温将下降，预计东京市中心为16度。",
+      "en": "On the 2nd, temperatures will drop in eastern and northern Japan, and central Tokyo is expected to reach 16 degrees.",
+      "ruby": "<ruby>2日<rt>ふつか</rt></ruby>は、<ruby>東日本<rt>ひがしにほん</rt></ruby>や<ruby>北日本<rt>きたにほん</rt></ruby>で<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>が<ruby>下が<rt>さが</rt></ruby>って、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>は16<ruby>度<rt>ど</rt></ruby>の<ruby>予想<rt>よそう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "西日本では、2日も20度ぐらいの暖かい日が続く予想です。",
+      "zh": "预计西日本2日也将持续20度左右的温暖天气。",
+      "en": "In western Japan, warm days of around 20 degrees are expected to continue on the 2nd as well.",
+      "ruby": "<ruby>西日本<rt>にしにほん</rt></ruby>では、<ruby>2日<rt>ふつか</rt></ruby>も20<ruby>度<rt>ど</rt></ruby>ぐらいの<ruby>暖かい<rt>あたたかい</rt></ruby><ruby>日<rt>ひ</rt></ruby>が<span class=\"vw\" data-ja=\"続く\" data-reading=\"つづく\" data-en=\"to continue; to go on\"><ruby>続く<rt>つづく</rt></ruby></span><ruby>予想<rt>よそう</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月1日、どうして暖かくなりましたか。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>、どうして<ruby>暖かく<rt>あたたかく</rt></ruby>なりましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Because warm air came in from the south."
+    },
+    {
+      "speaker": "slow",
+      "text": "西都市では、気温は何度まで上がりましたか。",
+      "tts": "さいと市では、気温は何度まで上がりましたか。",
+      "ruby": "<ruby>西都<rt>さいと</rt></ruby><ruby>市<rt>し</rt></ruby>では、<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>は<ruby>何度<rt>なんど</rt></ruby>まで<ruby>上が<rt>あが</rt></ruby>りましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Twenty-five point one degrees."
+    },
+    {
+      "speaker": "slow",
+      "text": "広島県では、何か所で、12月としては今までで一番高い気温になりましたか。",
+      "ruby": "<ruby>広島<rt>ひろしま</rt></ruby><ruby>県<rt>けん</rt></ruby>では、<ruby>何か所<rt>なんかしょ</rt></ruby>で、12<ruby>月<rt>がつ</rt></ruby>としては<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>高い<rt>たかい</rt></ruby><span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>になりましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Thirteen places."
+    },
+    {
+      "speaker": "slow",
+      "text": "2日の東京の都心は、何度の予想ですか。",
+      "ruby": "<ruby>2日<rt>ふつか</rt></ruby>の<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>は、<ruby>何度<rt>なんど</rt></ruby>の<ruby>予想<rt>よそう</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Sixteen degrees."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
