@@ -1,0 +1,504 @@
+{
+  "episode": 321,
+  "title": "北海道・標津町、全部の家にホタテとバターを無料で",
+  "titleZh": "北海道标津町向全町家庭免费发放扇贝和黄油",
+  "titleEn": "Hokkaido town gives free scallops and butter to every home",
+  "date": "2026-12-03",
+  "source": "NHK、HBC北海道放送、UHB北海道文化放送",
+  "level": "N5-N4",
+  "contentVersion": "2026120301",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "無料",
+      "reading": "むりょう",
+      "en": "free of charge",
+      "zh": "免费"
+    },
+    {
+      "ja": "盛ん",
+      "reading": "さかん",
+      "en": "thriving; flourishing",
+      "zh": "兴盛；繁荣"
+    },
+    {
+      "ja": "伝える",
+      "reading": "つたえる",
+      "en": "to tell; to convey",
+      "zh": "传达；转告"
+    },
+    {
+      "ja": "配る",
+      "reading": "くばる",
+      "en": "to hand out; to distribute",
+      "zh": "分发；发放"
+    },
+    {
+      "ja": "交換",
+      "reading": "こうかん",
+      "en": "exchange",
+      "zh": "交换；兑换"
+    },
+    {
+      "ja": "世帯",
+      "reading": "せたい",
+      "en": "household",
+      "zh": "户；家庭"
+    },
+    {
+      "ja": "ありがたい",
+      "reading": "ありがたい",
+      "en": "welcome; something to be thankful for",
+      "zh": "值得感激的；难得的"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ために",
+      "meaning": "in order to ~",
+      "meaningZh": "为了……",
+      "formation": "Verb dictionary form + ために",
+      "example": "町の人たちに「ありがとう」の気持ちを伝えるために、毎年配っています。",
+      "translation": "They hand them out every year in order to say \"thank you\" to the people of the town.",
+      "note": "Shows the purpose of an action.",
+      "noteZh": "表示动作的目的。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ので",
+      "meaning": "because ~; so ~",
+      "meaningZh": "因为……所以……",
+      "formation": "Plain form + ので (な-adj / noun + なので)",
+      "example": "物の値段が高いので、本当にありがたいです。",
+      "translation": "Prices are high, so this is really welcome.",
+      "note": "Gives a reason in a soft, polite way.",
+      "noteZh": "以比较柔和、礼貌的方式说明原因。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜ずつ",
+      "meaning": "~ each",
+      "meaningZh": "每……各……",
+      "formation": "Number + counter + ずつ",
+      "example": "秋には鮭が1匹ずつ配られます。",
+      "translation": "In autumn, each home gets one salmon.",
+      "note": "Shows that the same amount goes to each person or thing.",
+      "noteZh": "表示每个人或每份分到相同的数量。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜によると、〜ということです",
+      "meaning": "according to ~, (they say that) ~",
+      "meaningZh": "据……说，……",
+      "formation": "Noun + によると、 Plain form + ということです",
+      "example": "漁協によると、来年も配りたいということです。",
+      "translation": "According to the fishing cooperative, they want to hand them out again next year.",
+      "note": "Used in news to report what a source said.",
+      "noteZh": "新闻中用来转述消息来源的说法。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "北海道の東にある標津町で、2日、町のすべての家に、ホタテとバターが無料で配られました。\n2日，在北海道东部的标津町，全町所有家庭都免费领到了扇贝和黄油。\n無料 = free of charge",
+    "標津町は、魚をとる仕事と、牛を育てる仕事が盛んな町です。\n标津町是一个渔业和养牛业（酪农）都很兴盛的小镇。\n盛ん = thriving; flourishing",
+    "町の漁協と農協が、町の人たちに「ありがとう」の気持ちを伝えるために、毎年配っています。\n为了向町民传达“谢谢”的心意，当地的渔协和农协每年都会发放。\n伝える = to tell; to convey\n配る = to hand out; to distribute",
+    "配られたのは、1つの家に、ホタテ2キロと、200グラムのバター2箱です。\n每户发放的是2公斤扇贝和2盒200克装的黄油。",
+    "ことしは特別に、400円分の牛乳と交換できる券もつきました。\n今年还特别附上了可以兑换400日元牛奶的券。\n交換 = exchange",
+    "もらったのは、町のおよそ2300世帯です。\n领到的是町内大约2300户家庭。\n世帯 = household",
+    "町の人は「物の値段が高いので、本当にありがたいです」と話していました。\n町民说：“东西很贵，所以真的很感激。”\nありがたい = welcome; something to be thankful for",
+    "ホタテを配ることは、2000年から毎年続いています。\n发放扇贝的活动从2000年开始每年都在持续。",
+    "夏にもホタテが、秋には鮭が1匹ずつ配られます。\n夏天也会发扇贝，秋天则每户发一条鲑鱼。",
+    "漁協によると、ことしはホタテがたくさんとれたので、来年も配りたいということです。\n据渔协说，今年扇贝捕捞量很多，所以明年也想继续发放。"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December third: a small fishing and dairy town in Hokkaido gave free scallops and butter to every home in town. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "北海道の東にある標津町で、2日、町のすべての家に、ホタテとバターが無料で配られました。",
+      "zh": "2日，在北海道东部的标津町，全町所有家庭都免费领到了扇贝和黄油。",
+      "en": "On the 2nd, in Shibetsu, a town in eastern Hokkaido, every home in the town was given scallops and butter for free.",
+      "tts": "北海道の東にあるしべつちょうで、2日、町のすべての家に、ホタテとバターが無料で配られました。",
+      "ruby": "<ruby>北海道<rt>ほっかいどう</rt></ruby>の<ruby>東<rt>ひがし</rt></ruby>にある<ruby>標津町<rt>しべつちょう</rt></ruby>で、<ruby>2日<rt>ふつか</rt></ruby>、<ruby>町<rt>まち</rt></ruby>のすべての<ruby>家<rt>いえ</rt></ruby>に、ホタテとバターが<span class=\"vw\" data-ja=\"無料\" data-reading=\"むりょう\" data-en=\"free of charge\"><ruby>無料<rt>むりょう</rt></ruby></span>で<ruby>配ら<rt>くばら</rt></ruby>れました。"
+    },
+    {
+      "speaker": "news",
+      "text": "標津町は、魚をとる仕事と、牛を育てる仕事が盛んな町です。",
+      "zh": "标津町是一个渔业和养牛业（酪农）都很兴盛的小镇。",
+      "en": "Shibetsu is a town where fishing and raising cows are thriving industries.",
+      "tts": "しべつちょうは、魚をとる仕事と、牛を育てる仕事が盛んな町です。",
+      "ruby": "<ruby>標津町<rt>しべつちょう</rt></ruby>は、<ruby>魚<rt>さかな</rt></ruby>をとる<ruby>仕事<rt>しごと</rt></ruby>と、<ruby>牛<rt>うし</rt></ruby>を<ruby>育て<rt>そだて</rt></ruby>る<ruby>仕事<rt>しごと</rt></ruby>が<span class=\"vw\" data-ja=\"盛ん\" data-reading=\"さかん\" data-en=\"thriving; flourishing\"><ruby>盛ん<rt>さかん</rt></ruby></span>な<ruby>町<rt>まち</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "町の漁協と農協が、町の人たちに「ありがとう」の気持ちを伝えるために、毎年配っています。",
+      "zh": "为了向町民传达“谢谢”的心意，当地的渔协和农协每年都会发放。",
+      "en": "The town's fishing and farming cooperatives hand them out every year to say \"thank you\" to the people of the town.",
+      "ruby": "<ruby>町<rt>まち</rt></ruby>の<ruby>漁協<rt>ぎょきょう</rt></ruby>と<ruby>農協<rt>のうきょう</rt></ruby>が、<ruby>町<rt>まち</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちに「ありがとう」の<ruby>気持ち<rt>きもち</rt></ruby>を<span class=\"vw\" data-ja=\"伝える\" data-reading=\"つたえる\" data-en=\"to tell; to convey\"><ruby>伝え<rt>つたえ</rt></ruby>るために</span>、<ruby>毎年<rt>まいとし</rt></ruby><ruby>配っ<rt>くばっ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "配られたのは、1つの家に、ホタテ2キロと、200グラムのバター2箱です。",
+      "zh": "每户发放的是2公斤扇贝和2盒200克装的黄油。",
+      "en": "Each home got 2 kilograms of scallops and 2 boxes of 200-gram butter.",
+      "tts": "配られたのは、1つの家に、ホタテ2キロと、200グラムのバターふたはこです。",
+      "ruby": "<ruby>配ら<rt>くばら</rt></ruby>れたのは、1つの<ruby>家<rt>いえ</rt></ruby>に、ホタテ2キロと、200グラムのバター<ruby>2箱<rt>ふたはこ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "ことしは特別に、400円分の牛乳と交換できる券もつきました。",
+      "zh": "今年还特别附上了可以兑换400日元牛奶的券。",
+      "en": "This year, as a special extra, there was also a ticket that can be exchanged for 400 yen worth of milk.",
+      "ruby": "ことしは<ruby>特別<rt>とくべつ</rt></ruby>に、400<ruby>円<rt>えん</rt></ruby><ruby>分<rt>ぶん</rt></ruby>の<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>と<span class=\"vw\" data-ja=\"交換\" data-reading=\"こうかん\" data-en=\"exchange\"><ruby>交換<rt>こうかん</rt></ruby></span>できる<ruby>券<rt>けん</rt></ruby>もつきました。"
+    },
+    {
+      "speaker": "news",
+      "text": "もらったのは、町のおよそ2300世帯です。",
+      "zh": "领到的是町内大约2300户家庭。",
+      "en": "About 2,300 households in the town received them.",
+      "ruby": "もらったのは、<ruby>町<rt>まち</rt></ruby>のおよそ2300<span class=\"vw\" data-ja=\"世帯\" data-reading=\"せたい\" data-en=\"household\"><ruby>世帯<rt>せたい</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "町の人は「物の値段が高いので、本当にありがたいです」と話していました。",
+      "zh": "町民说：“东西很贵，所以真的很感激。”",
+      "en": "A local resident said, \"Prices are high, so this is really welcome.\"",
+      "ruby": "<ruby>町<rt>まち</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は「<ruby>物<rt>もの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高い<rt>たかい</rt></ruby>ので、<ruby>本当<rt>ほんとう</rt></ruby>にありがたいです」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ホタテを配ることは、2000年から毎年続いています。",
+      "zh": "发放扇贝的活动从2000年开始每年都在持续。",
+      "en": "Handing out scallops has continued every year since 2000.",
+      "ruby": "ホタテを<span class=\"vw\" data-ja=\"配る\" data-reading=\"くばる\" data-en=\"to hand out; to distribute\"><ruby>配る<rt>くばる</rt></ruby></span>ことは、2000<ruby>年<rt>ねん</rt></ruby>から<ruby>毎年<rt>まいとし</rt></ruby><ruby>続い<rt>つづい</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "夏にもホタテが、秋には鮭が1匹ずつ配られます。",
+      "zh": "夏天也会发扇贝，秋天则每户发一条鲑鱼。",
+      "en": "Scallops are also given out in summer, and in autumn each home gets one salmon.",
+      "ruby": "<ruby>夏<rt>なつ</rt></ruby>にもホタテが、<ruby>秋<rt>あき</rt></ruby>には<ruby>鮭<rt>さけ</rt></ruby>が<ruby>1匹<rt>いっぴき</rt></ruby>ずつ<ruby>配ら<rt>くばら</rt></ruby>れます。"
+    },
+    {
+      "speaker": "news",
+      "text": "漁協によると、ことしはホタテがたくさんとれたので、来年も配りたいということです。",
+      "zh": "据渔协说，今年扇贝捕捞量很多，所以明年也想继续发放。",
+      "en": "According to the fishing cooperative, they caught a lot of scallops this year, so they want to hand them out again next year.",
+      "ruby": "<ruby>漁協<rt>ぎょきょう</rt></ruby>によると、ことしはホタテがたくさんとれたので、<ruby>来年<rt>らいねん</rt></ruby>も<ruby>配り<rt>くばり</rt></ruby>たいということです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "北海道の東にある標津町で、2日、町のすべての家に、ホタテとバターが無料で配られました。",
+      "tts": "北海道の東にあるしべつちょうで、2日、町のすべての家に、ホタテとバターが無料で配られました。",
+      "ruby": "<ruby>北海道<rt>ほっかいどう</rt></ruby>の<ruby>東<rt>ひがし</rt></ruby>にある<ruby>標津町<rt>しべつちょう</rt></ruby>で、<ruby>2日<rt>ふつか</rt></ruby>、<ruby>町<rt>まち</rt></ruby>のすべての<ruby>家<rt>いえ</rt></ruby>に、ホタテとバターが<span class=\"vw\" data-ja=\"無料\" data-reading=\"むりょう\" data-en=\"free of charge\"><ruby>無料<rt>むりょう</rt></ruby></span>で<ruby>配ら<rt>くばら</rt></ruby>れました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the second, in Shibetsu, a town in eastern Hokkaido, every home was given scallops and butter for free."
+    },
+    {
+      "speaker": "vocab",
+      "text": "無料",
+      "ruby": "<span class=\"vw\" data-ja=\"無料\" data-reading=\"むりょう\" data-en=\"free of charge\"><ruby>無料<rt>むりょう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means free of charge."
+    },
+    {
+      "speaker": "slow",
+      "text": "標津町は、魚をとる仕事と、牛を育てる仕事が盛んな町です。",
+      "tts": "しべつちょうは、魚をとる仕事と、牛を育てる仕事が盛んな町です。",
+      "ruby": "<ruby>標津町<rt>しべつちょう</rt></ruby>は、<ruby>魚<rt>さかな</rt></ruby>をとる<ruby>仕事<rt>しごと</rt></ruby>と、<ruby>牛<rt>うし</rt></ruby>を<ruby>育て<rt>そだて</rt></ruby>る<ruby>仕事<rt>しごと</rt></ruby>が<span class=\"vw\" data-ja=\"盛ん\" data-reading=\"さかん\" data-en=\"thriving; flourishing\"><ruby>盛ん<rt>さかん</rt></ruby></span>な<ruby>町<rt>まち</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Shibetsu is a town where fishing and raising cows are big industries."
+    },
+    {
+      "speaker": "vocab",
+      "text": "盛ん",
+      "ruby": "<span class=\"vw\" data-ja=\"盛ん\" data-reading=\"さかん\" data-en=\"thriving; flourishing\"><ruby>盛ん<rt>さかん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means thriving or popular, when something is done a lot in a place."
+    },
+    {
+      "speaker": "slow",
+      "text": "町の漁協と農協が、町の人たちに「ありがとう」の気持ちを伝えるために、毎年配っています。",
+      "ruby": "<ruby>町<rt>まち</rt></ruby>の<ruby>漁協<rt>ぎょきょう</rt></ruby>と<ruby>農協<rt>のうきょう</rt></ruby>が、<ruby>町<rt>まち</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちに「ありがとう」の<ruby>気持ち<rt>きもち</rt></ruby>を<span class=\"vw\" data-ja=\"伝える\" data-reading=\"つたえる\" data-en=\"to tell; to convey\"><ruby>伝え<rt>つたえ</rt></ruby>るために</span>、<ruby>毎年<rt>まいとし</rt></ruby><ruby>配っ<rt>くばっ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The local fishing and farming groups hand them out every year, to say thank you to the people of the town."
+    },
+    {
+      "speaker": "vocab",
+      "text": "伝える",
+      "ruby": "<span class=\"vw\" data-ja=\"伝える\" data-reading=\"つたえる\" data-en=\"to tell; to convey\"><ruby>伝え<rt>つたえ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to tell or to pass on, like a message or a feeling."
+    },
+    {
+      "speaker": "vocab",
+      "text": "配る",
+      "ruby": "<span class=\"vw\" data-ja=\"配る\" data-reading=\"くばる\" data-en=\"to hand out; to distribute\"><ruby>配る<rt>くばる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to hand out or give out to many people."
+    },
+    {
+      "speaker": "slow",
+      "text": "配られたのは、1つの家に、ホタテ2キロと、200グラムのバター2箱です。",
+      "tts": "配られたのは、1つの家に、ホタテ2キロと、200グラムのバターふたはこです。",
+      "ruby": "<ruby>配ら<rt>くばら</rt></ruby>れたのは、1つの<ruby>家<rt>いえ</rt></ruby>に、ホタテ2キロと、200グラムのバター<ruby>2箱<rt>ふたはこ</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Each home got two kilograms of scallops and two boxes of butter, two hundred grams each."
+    },
+    {
+      "speaker": "slow",
+      "text": "ことしは特別に、400円分の牛乳と交換できる券もつきました。",
+      "ruby": "ことしは<ruby>特別<rt>とくべつ</rt></ruby>に、400<ruby>円<rt>えん</rt></ruby><ruby>分<rt>ぶん</rt></ruby>の<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>と<span class=\"vw\" data-ja=\"交換\" data-reading=\"こうかん\" data-en=\"exchange\"><ruby>交換<rt>こうかん</rt></ruby></span>できる<ruby>券<rt>けん</rt></ruby>もつきました。"
+    },
+    {
+      "speaker": "host",
+      "text": "This year, as a special extra, there was also a ticket you can exchange for four hundred yen worth of milk."
+    },
+    {
+      "speaker": "vocab",
+      "text": "交換",
+      "ruby": "<span class=\"vw\" data-ja=\"交換\" data-reading=\"こうかん\" data-en=\"exchange\"><ruby>交換<rt>こうかん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means exchange."
+    },
+    {
+      "speaker": "slow",
+      "text": "もらったのは、町のおよそ2300世帯です。",
+      "ruby": "もらったのは、<ruby>町<rt>まち</rt></ruby>のおよそ2300<span class=\"vw\" data-ja=\"世帯\" data-reading=\"せたい\" data-en=\"household\"><ruby>世帯<rt>せたい</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "About two thousand three hundred households received them."
+    },
+    {
+      "speaker": "vocab",
+      "text": "世帯",
+      "ruby": "<span class=\"vw\" data-ja=\"世帯\" data-reading=\"せたい\" data-en=\"household\"><ruby>世帯<rt>せたい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means household, a family living together. You hear it often in the news."
+    },
+    {
+      "speaker": "slow",
+      "text": "町の人は「物の値段が高いので、本当にありがたいです」と話していました。",
+      "ruby": "<ruby>町<rt>まち</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は「<ruby>物<rt>もの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高い<rt>たかい</rt></ruby>ので、<ruby>本当<rt>ほんとう</rt></ruby>にありがたいです」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A local resident said, prices are high, so this is really welcome."
+    },
+    {
+      "speaker": "vocab",
+      "text": "ありがたい",
+      "ruby": "<span class=\"vw\" data-ja=\"ありがたい\" data-reading=\"ありがたい\" data-en=\"welcome; something to be thankful for\">ありがたい</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means something you are thankful for."
+    },
+    {
+      "speaker": "slow",
+      "text": "ホタテを配ることは、2000年から毎年続いています。",
+      "ruby": "ホタテを<span class=\"vw\" data-ja=\"配る\" data-reading=\"くばる\" data-en=\"to hand out; to distribute\"><ruby>配る<rt>くばる</rt></ruby></span>ことは、2000<ruby>年<rt>ねん</rt></ruby>から<ruby>毎年<rt>まいとし</rt></ruby><ruby>続い<rt>つづい</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Handing out scallops has continued every year since two thousand."
+    },
+    {
+      "speaker": "slow",
+      "text": "夏にもホタテが、秋には鮭が1匹ずつ配られます。",
+      "ruby": "<ruby>夏<rt>なつ</rt></ruby>にもホタテが、<ruby>秋<rt>あき</rt></ruby>には<ruby>鮭<rt>さけ</rt></ruby>が<ruby>1匹<rt>いっぴき</rt></ruby>ずつ<ruby>配ら<rt>くばら</rt></ruby>れます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Scallops are also given out in summer, and in autumn each home gets one salmon."
+    },
+    {
+      "speaker": "slow",
+      "text": "漁協によると、ことしはホタテがたくさんとれたので、来年も配りたいということです。",
+      "ruby": "<ruby>漁協<rt>ぎょきょう</rt></ruby>によると、ことしはホタテがたくさんとれたので、<ruby>来年<rt>らいねん</rt></ruby>も<ruby>配り<rt>くばり</rt></ruby>たいということです。"
+    },
+    {
+      "speaker": "host",
+      "text": "The fishing group says they caught a lot of scallops this year, so they want to give them out again next year."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "北海道の東にある標津町で、2日、町のすべての家に、ホタテとバターが無料で配られました。",
+      "zh": "2日，在北海道东部的标津町，全町所有家庭都免费领到了扇贝和黄油。",
+      "en": "On the 2nd, in Shibetsu, a town in eastern Hokkaido, every home in the town was given scallops and butter for free.",
+      "tts": "北海道の東にあるしべつちょうで、2日、町のすべての家に、ホタテとバターが無料で配られました。",
+      "ruby": "<ruby>北海道<rt>ほっかいどう</rt></ruby>の<ruby>東<rt>ひがし</rt></ruby>にある<ruby>標津町<rt>しべつちょう</rt></ruby>で、<ruby>2日<rt>ふつか</rt></ruby>、<ruby>町<rt>まち</rt></ruby>のすべての<ruby>家<rt>いえ</rt></ruby>に、ホタテとバターが<span class=\"vw\" data-ja=\"無料\" data-reading=\"むりょう\" data-en=\"free of charge\"><ruby>無料<rt>むりょう</rt></ruby></span>で<ruby>配ら<rt>くばら</rt></ruby>れました。"
+    },
+    {
+      "speaker": "news",
+      "text": "標津町は、魚をとる仕事と、牛を育てる仕事が盛んな町です。",
+      "zh": "标津町是一个渔业和养牛业（酪农）都很兴盛的小镇。",
+      "en": "Shibetsu is a town where fishing and raising cows are thriving industries.",
+      "tts": "しべつちょうは、魚をとる仕事と、牛を育てる仕事が盛んな町です。",
+      "ruby": "<ruby>標津町<rt>しべつちょう</rt></ruby>は、<ruby>魚<rt>さかな</rt></ruby>をとる<ruby>仕事<rt>しごと</rt></ruby>と、<ruby>牛<rt>うし</rt></ruby>を<ruby>育て<rt>そだて</rt></ruby>る<ruby>仕事<rt>しごと</rt></ruby>が<span class=\"vw\" data-ja=\"盛ん\" data-reading=\"さかん\" data-en=\"thriving; flourishing\"><ruby>盛ん<rt>さかん</rt></ruby></span>な<ruby>町<rt>まち</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "町の漁協と農協が、町の人たちに「ありがとう」の気持ちを伝えるために、毎年配っています。",
+      "zh": "为了向町民传达“谢谢”的心意，当地的渔协和农协每年都会发放。",
+      "en": "The town's fishing and farming cooperatives hand them out every year to say \"thank you\" to the people of the town.",
+      "ruby": "<ruby>町<rt>まち</rt></ruby>の<ruby>漁協<rt>ぎょきょう</rt></ruby>と<ruby>農協<rt>のうきょう</rt></ruby>が、<ruby>町<rt>まち</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちに「ありがとう」の<ruby>気持ち<rt>きもち</rt></ruby>を<span class=\"vw\" data-ja=\"伝える\" data-reading=\"つたえる\" data-en=\"to tell; to convey\"><ruby>伝え<rt>つたえ</rt></ruby>るために</span>、<ruby>毎年<rt>まいとし</rt></ruby><ruby>配っ<rt>くばっ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "配られたのは、1つの家に、ホタテ2キロと、200グラムのバター2箱です。",
+      "zh": "每户发放的是2公斤扇贝和2盒200克装的黄油。",
+      "en": "Each home got 2 kilograms of scallops and 2 boxes of 200-gram butter.",
+      "tts": "配られたのは、1つの家に、ホタテ2キロと、200グラムのバターふたはこです。",
+      "ruby": "<ruby>配ら<rt>くばら</rt></ruby>れたのは、1つの<ruby>家<rt>いえ</rt></ruby>に、ホタテ2キロと、200グラムのバター<ruby>2箱<rt>ふたはこ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "ことしは特別に、400円分の牛乳と交換できる券もつきました。",
+      "zh": "今年还特别附上了可以兑换400日元牛奶的券。",
+      "en": "This year, as a special extra, there was also a ticket that can be exchanged for 400 yen worth of milk.",
+      "ruby": "ことしは<ruby>特別<rt>とくべつ</rt></ruby>に、400<ruby>円<rt>えん</rt></ruby><ruby>分<rt>ぶん</rt></ruby>の<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>と<span class=\"vw\" data-ja=\"交換\" data-reading=\"こうかん\" data-en=\"exchange\"><ruby>交換<rt>こうかん</rt></ruby></span>できる<ruby>券<rt>けん</rt></ruby>もつきました。"
+    },
+    {
+      "speaker": "news",
+      "text": "もらったのは、町のおよそ2300世帯です。",
+      "zh": "领到的是町内大约2300户家庭。",
+      "en": "About 2,300 households in the town received them.",
+      "ruby": "もらったのは、<ruby>町<rt>まち</rt></ruby>のおよそ2300<span class=\"vw\" data-ja=\"世帯\" data-reading=\"せたい\" data-en=\"household\"><ruby>世帯<rt>せたい</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "町の人は「物の値段が高いので、本当にありがたいです」と話していました。",
+      "zh": "町民说：“东西很贵，所以真的很感激。”",
+      "en": "A local resident said, \"Prices are high, so this is really welcome.\"",
+      "ruby": "<ruby>町<rt>まち</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は「<ruby>物<rt>もの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高い<rt>たかい</rt></ruby>ので、<ruby>本当<rt>ほんとう</rt></ruby>にありがたいです」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ホタテを配ることは、2000年から毎年続いています。",
+      "zh": "发放扇贝的活动从2000年开始每年都在持续。",
+      "en": "Handing out scallops has continued every year since 2000.",
+      "ruby": "ホタテを<span class=\"vw\" data-ja=\"配る\" data-reading=\"くばる\" data-en=\"to hand out; to distribute\"><ruby>配る<rt>くばる</rt></ruby></span>ことは、2000<ruby>年<rt>ねん</rt></ruby>から<ruby>毎年<rt>まいとし</rt></ruby><ruby>続い<rt>つづい</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "夏にもホタテが、秋には鮭が1匹ずつ配られます。",
+      "zh": "夏天也会发扇贝，秋天则每户发一条鲑鱼。",
+      "en": "Scallops are also given out in summer, and in autumn each home gets one salmon.",
+      "ruby": "<ruby>夏<rt>なつ</rt></ruby>にもホタテが、<ruby>秋<rt>あき</rt></ruby>には<ruby>鮭<rt>さけ</rt></ruby>が<ruby>1匹<rt>いっぴき</rt></ruby>ずつ<ruby>配ら<rt>くばら</rt></ruby>れます。"
+    },
+    {
+      "speaker": "news",
+      "text": "漁協によると、ことしはホタテがたくさんとれたので、来年も配りたいということです。",
+      "zh": "据渔协说，今年扇贝捕捞量很多，所以明年也想继续发放。",
+      "en": "According to the fishing cooperative, they caught a lot of scallops this year, so they want to hand them out again next year.",
+      "ruby": "<ruby>漁協<rt>ぎょきょう</rt></ruby>によると、ことしはホタテがたくさんとれたので、<ruby>来年<rt>らいねん</rt></ruby>も<ruby>配り<rt>くばり</rt></ruby>たいということです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "標津町では、町のすべての家に、何が配られましたか。",
+      "tts": "しべつちょうでは、町のすべての家に、何が配られましたか。",
+      "ruby": "<ruby>標津町<rt>しべつちょう</rt></ruby>では、<ruby>町<rt>まち</rt></ruby>のすべての<ruby>家<rt>いえ</rt></ruby>に、<ruby>何<rt>なに</rt></ruby>が<ruby>配ら<rt>くばら</rt></ruby>れましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Scallops and butter."
+    },
+    {
+      "speaker": "slow",
+      "text": "ホタテは、1つの家に何キロですか。",
+      "ruby": "ホタテは、1つの<ruby>家<rt>いえ</rt></ruby>に<ruby>何<rt>なん</rt></ruby>キロですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Two kilograms."
+    },
+    {
+      "speaker": "slow",
+      "text": "ホタテを配ることは、何年から続いていますか。",
+      "ruby": "ホタテを<span class=\"vw\" data-ja=\"配る\" data-reading=\"くばる\" data-en=\"to hand out; to distribute\"><ruby>配る<rt>くばる</rt></ruby></span>ことは、<ruby>何年<rt>なんねん</rt></ruby>から<ruby>続い<rt>つづい</rt></ruby>ていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Since two thousand."
+    },
+    {
+      "speaker": "slow",
+      "text": "秋には、何が配られますか。",
+      "ruby": "<ruby>秋<rt>あき</rt></ruby>には、<ruby>何<rt>なに</rt></ruby>が<ruby>配ら<rt>くばら</rt></ruby>れますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "One salmon for each home."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
