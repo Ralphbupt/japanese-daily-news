@@ -1,0 +1,505 @@
+{
+  "episode": 325,
+  "title": "ダイソーに不正アクセス、お客さんの情報26万件が外に",
+  "titleZh": "大创遭非法访问，约26万条顾客信息外泄",
+  "titleEn": "Daiso hacked, about 266,000 customer records leaked",
+  "date": "2026-12-05",
+  "source": "NHK、RCC中国放送",
+  "level": "N5-N4",
+  "contentVersion": "2026120501",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "取り寄せる",
+      "reading": "とりよせる",
+      "en": "to order in; to have something sent",
+      "zh": "调货；让人寄来"
+    },
+    {
+      "ja": "一部",
+      "reading": "いちぶ",
+      "en": "a part; some",
+      "zh": "一部分"
+    },
+    {
+      "ja": "もともと",
+      "reading": "もともと",
+      "en": "originally; from the start",
+      "zh": "原本；本来"
+    },
+    {
+      "ja": "調子",
+      "reading": "ちょうし",
+      "en": "condition; how something is working",
+      "zh": "状态；情况"
+    },
+    {
+      "ja": "受け付け",
+      "reading": "うけつけ",
+      "en": "accepting (requests); reception",
+      "zh": "受理；接待处"
+    },
+    {
+      "ja": "いつもどおり",
+      "reading": "いつもどおり",
+      "en": "as usual",
+      "zh": "照常；和平时一样"
+    },
+    {
+      "ja": "あやしい",
+      "reading": "あやしい",
+      "en": "suspicious; fishy",
+      "zh": "可疑的"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜てしまう",
+      "meaning": "to end up ~ (something unwanted happened)",
+      "meaningZh": "（不希望地）……了",
+      "formation": "Verb て-form + しまう",
+      "example": "お客さんの情報が外に出てしまいました。",
+      "translation": "Customer information ended up getting out.",
+      "note": "Shows that something happened that the speaker regrets or did not want.",
+      "noteZh": "表示发生了令人遗憾或不希望发生的事。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ための",
+      "meaning": "for (the purpose of) ~",
+      "meaningZh": "为了……的；用于……的",
+      "formation": "Verb dictionary form + ための + Noun",
+      "example": "商品を取り寄せるためのシステムです。",
+      "translation": "It is a system for ordering in products.",
+      "note": "Describes what a thing is used for.",
+      "noteZh": "说明某物的用途。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ので",
+      "meaning": "because ~; so ~",
+      "meaningZh": "因为……所以……",
+      "formation": "Plain form + ので",
+      "example": "もともと記録していなかったので、出ていません。",
+      "translation": "It was never recorded, so it did not get out.",
+      "note": "Gives a reason in a soft, objective way.",
+      "noteZh": "以较委婉、客观的语气说明原因。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ことができる",
+      "meaning": "can ~; to be able to ~",
+      "meaningZh": "能够……；可以……",
+      "formation": "Verb dictionary form + ことができる",
+      "example": "ネットストアは、いつもどおり使うことができます。",
+      "translation": "The online store can be used as usual.",
+      "note": "A slightly formal way to say something is possible.",
+      "noteZh": "表示可能，语气稍正式。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜に気をつける",
+      "meaning": "to be careful of ~",
+      "meaningZh": "小心……；注意……",
+      "formation": "Noun + に気をつける",
+      "example": "あやしいメールに気をつけてください。",
+      "translation": "Please be careful of suspicious emails.",
+      "note": "に marks the thing to watch out for.",
+      "noteZh": "“に”表示需要注意的对象。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "百円ショップ「ダイソー」の会社が4日、お客さんの情報が外に出てしまったと発表しました。\n百元店“大创（DAISO）”的运营公司4日宣布，顾客信息发生了外泄。",
+    "店にない商品を、店で注文して取り寄せるためのシステムに、不正アクセスがありました。\n用于在店里下单、调货购买店内没有的商品的系统，遭到了非法访问。\n取り寄せる = to order in; to have something sent",
+    "外に出た情報は、およそ26万6000件です。\n外泄的信息约有26万6000条。",
+    "お客さんの名前や電話番号、一部のメールアドレス、そして注文した商品の情報です。\n包括顾客的姓名、电话号码、部分电子邮箱地址，以及所订购商品的信息。\n一部 = a part; some",
+    "2021年2月から先月30日までに、店で取り寄せを頼んだ人の情報です。\n这些是2021年2月到上月30日期间，在店里申请调货的人的信息。",
+    "クレジットカードの番号や住所は、もともと記録していなかったので、出ていません。\n信用卡号码和住址原本就没有记录，所以没有外泄。\nもともと = originally; from the start",
+    "先月30日にシステムの調子がおかしくなって、会社が調べていました。\n上月30日系统出现异常，公司一直在进行调查。\n調子 = condition; how something is working",
+    "今、すべての店で、新しい取り寄せの受け付けを止めています。\n目前，所有门店都已暂停受理新的调货申请。\n受け付け = accepting (requests); reception",
+    "ふつうの買い物や、ネットストアは、いつもどおり使うことができます。\n平常购物和网店可以照常使用。\nいつもどおり = as usual",
+    "会社は「注文の情報を使った、あやしいメールやメッセージに気をつけてください」と話しています。\n公司表示：“请小心利用订单信息的可疑邮件和短信。”\nあやしい = suspicious; fishy"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December fifth: the hundred-yen shop chain Daiso says it was hacked, and information from about two hundred sixty-six thousand customer orders has leaked. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "百円ショップ「ダイソー」の会社が4日、お客さんの情報が外に出てしまったと発表しました。",
+      "zh": "百元店“大创（DAISO）”的运营公司4日宣布，顾客信息发生了外泄。",
+      "en": "On the 4th, the company behind the 100-yen shop Daiso announced that customer information had gotten out.",
+      "ruby": "<ruby>百円<rt>ひゃくえん</rt></ruby>ショップ「ダイソー」の<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>4日<rt>よっか</rt></ruby>、お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>外<rt>そと</rt></ruby>に<ruby>出て<rt>でて</rt></ruby>しまったと<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "店にない商品を、店で注文して取り寄せるためのシステムに、不正アクセスがありました。",
+      "zh": "用于在店里下单、调货购买店内没有的商品的系统，遭到了非法访问。",
+      "en": "There was unauthorized access to the system used to order in products that are not in the store, by ordering them at the store.",
+      "ruby": "<ruby>店<rt>みせ</rt></ruby>にない<ruby>商品<rt>しょうひん</rt></ruby>を、<ruby>店<rt>みせ</rt></ruby>で<ruby>注文<rt>ちゅうもん</rt></ruby>して<span class=\"vw\" data-ja=\"取り寄せる\" data-reading=\"とりよせる\" data-en=\"to order in; to have something sent\"><ruby>取り寄せ<rt>とりよせ</rt></ruby>るための</span>システムに、<ruby>不正<rt>ふせい</rt></ruby>アクセスがありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "外に出た情報は、およそ26万6000件です。",
+      "zh": "外泄的信息约有26万6000条。",
+      "en": "About 266,000 records got out.",
+      "ruby": "<ruby>外<rt>そと</rt></ruby>に<ruby>出た<rt>でた</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>は、およそ26<ruby>万<rt>まん</rt></ruby>6000<ruby>件<rt>けん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "お客さんの名前や電話番号、一部のメールアドレス、そして注文した商品の情報です。",
+      "zh": "包括顾客的姓名、电话号码、部分电子邮箱地址，以及所订购商品的信息。",
+      "en": "They are customers' names, phone numbers, some email addresses, and information on the products they ordered.",
+      "ruby": "お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>名前<rt>なまえ</rt></ruby>や<ruby>電話番号<rt>でんわばんごう</rt></ruby>、<span class=\"vw\" data-ja=\"一部\" data-reading=\"いちぶ\" data-en=\"a part; some\"><ruby>一部<rt>いちぶ</rt></ruby></span>のメールアドレス、そして<ruby>注文<rt>ちゅうもん</rt></ruby>した<ruby>商品<rt>しょうひん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "2021年2月から先月30日までに、店で取り寄せを頼んだ人の情報です。",
+      "zh": "这些是2021年2月到上月30日期间，在店里申请调货的人的信息。",
+      "en": "It is the information of people who asked for an order-in at a store from February 2021 to the 30th of last month.",
+      "ruby": "2021<ruby>年<rt>ねん</rt></ruby>2<ruby>月<rt>がつ</rt></ruby>から<ruby>先月<rt>せんげつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>までに、<ruby>店<rt>みせ</rt></ruby>で<ruby>取り寄せ<rt>とりよせ</rt></ruby>を<ruby>頼ん<rt>たのん</rt></ruby>だ<ruby>人<rt>ひと</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "クレジットカードの番号や住所は、もともと記録していなかったので、出ていません。",
+      "zh": "信用卡号码和住址原本就没有记录，所以没有外泄。",
+      "en": "Credit card numbers and addresses were never recorded in the first place, so they did not get out.",
+      "ruby": "クレジットカードの<ruby>番号<rt>ばんごう</rt></ruby>や<ruby>住所<rt>じゅうしょ</rt></ruby>は、<span class=\"vw\" data-ja=\"もともと\" data-reading=\"もともと\" data-en=\"originally; from the start\">もともと</span><ruby>記録<rt>きろく</rt></ruby>していなかったので、<ruby>出て<rt>でて</rt></ruby>いません。"
+    },
+    {
+      "speaker": "news",
+      "text": "先月30日にシステムの調子がおかしくなって、会社が調べていました。",
+      "zh": "上月30日系统出现异常，公司一直在进行调查。",
+      "en": "On the 30th of last month the system started acting strangely, and the company was looking into it.",
+      "ruby": "<ruby>先月<rt>せんげつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>にシステムの<span class=\"vw\" data-ja=\"調子\" data-reading=\"ちょうし\" data-en=\"condition; how something is working\"><ruby>調子<rt>ちょうし</rt></ruby></span>がおかしくなって、<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>調べ<rt>しらべ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "今、すべての店で、新しい取り寄せの受け付けを止めています。",
+      "zh": "目前，所有门店都已暂停受理新的调货申请。",
+      "en": "Now, all stores have stopped taking new order-in requests.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、すべての<ruby>店<rt>みせ</rt></ruby>で、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>取り寄せ<rt>とりよせ</rt></ruby>の<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"accepting (requests); reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>を<ruby>止め<rt>とめ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "ふつうの買い物や、ネットストアは、いつもどおり使うことができます。",
+      "zh": "平常购物和网店可以照常使用。",
+      "en": "Regular shopping and the online store can be used as usual.",
+      "ruby": "ふつうの<ruby>買い物<rt>かいもの</rt></ruby>や、ネットストアは、<span class=\"vw\" data-ja=\"いつもどおり\" data-reading=\"いつもどおり\" data-en=\"as usual\">いつもどおり</span><ruby>使う<rt>つかう</rt></ruby>ことができます。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は「注文の情報を使った、あやしいメールやメッセージに気をつけてください」と話しています。",
+      "zh": "公司表示：“请小心利用订单信息的可疑邮件和短信。”",
+      "en": "The company says, \"Please be careful of suspicious emails and messages that use order information.\"",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は「<ruby>注文<rt>ちゅうもん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>使った<rt>つかった</rt></ruby>、<span class=\"vw\" data-ja=\"あやしい\" data-reading=\"あやしい\" data-en=\"suspicious; fishy\">あやしい</span>メールやメッセージに<ruby>気を<rt>きを</rt></ruby>つけてください」と<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "百円ショップ「ダイソー」の会社が4日、お客さんの情報が外に出てしまったと発表しました。",
+      "ruby": "<ruby>百円<rt>ひゃくえん</rt></ruby>ショップ「ダイソー」の<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>4日<rt>よっか</rt></ruby>、お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>外<rt>そと</rt></ruby>に<ruby>出て<rt>でて</rt></ruby>しまったと<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The company behind the hundred-yen shop Daiso announced on the fourth that customer information had leaked out."
+    },
+    {
+      "speaker": "slow",
+      "text": "店にない商品を、店で注文して取り寄せるためのシステムに、不正アクセスがありました。",
+      "ruby": "<ruby>店<rt>みせ</rt></ruby>にない<ruby>商品<rt>しょうひん</rt></ruby>を、<ruby>店<rt>みせ</rt></ruby>で<ruby>注文<rt>ちゅうもん</rt></ruby>して<span class=\"vw\" data-ja=\"取り寄せる\" data-reading=\"とりよせる\" data-en=\"to order in; to have something sent\"><ruby>取り寄せ<rt>とりよせ</rt></ruby>るための</span>システムに、<ruby>不正<rt>ふせい</rt></ruby>アクセスがありました。"
+    },
+    {
+      "speaker": "host",
+      "text": "There was unauthorized access to the system used when you order in a product that the store doesn't have."
+    },
+    {
+      "speaker": "vocab",
+      "text": "取り寄せる",
+      "ruby": "<span class=\"vw\" data-ja=\"取り寄せる\" data-reading=\"とりよせる\" data-en=\"to order in; to have something sent\"><ruby>取り寄せ<rt>とりよせ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to order something in, to have it sent to the shop for you."
+    },
+    {
+      "speaker": "slow",
+      "text": "外に出た情報は、およそ26万6000件です。",
+      "ruby": "<ruby>外<rt>そと</rt></ruby>に<ruby>出た<rt>でた</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>は、およそ26<ruby>万<rt>まん</rt></ruby>6000<ruby>件<rt>けん</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "About two hundred sixty-six thousand records leaked."
+    },
+    {
+      "speaker": "slow",
+      "text": "お客さんの名前や電話番号、一部のメールアドレス、そして注文した商品の情報です。",
+      "ruby": "お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>名前<rt>なまえ</rt></ruby>や<ruby>電話番号<rt>でんわばんごう</rt></ruby>、<span class=\"vw\" data-ja=\"一部\" data-reading=\"いちぶ\" data-en=\"a part; some\"><ruby>一部<rt>いちぶ</rt></ruby></span>のメールアドレス、そして<ruby>注文<rt>ちゅうもん</rt></ruby>した<ruby>商品<rt>しょうひん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "They are names, phone numbers, some email addresses, and details of the products people ordered."
+    },
+    {
+      "speaker": "vocab",
+      "text": "一部",
+      "ruby": "<span class=\"vw\" data-ja=\"一部\" data-reading=\"いちぶ\" data-en=\"a part; some\"><ruby>一部<rt>いちぶ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a part, or some of something."
+    },
+    {
+      "speaker": "slow",
+      "text": "2021年2月から先月30日までに、店で取り寄せを頼んだ人の情報です。",
+      "ruby": "2021<ruby>年<rt>ねん</rt></ruby>2<ruby>月<rt>がつ</rt></ruby>から<ruby>先月<rt>せんげつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>までに、<ruby>店<rt>みせ</rt></ruby>で<ruby>取り寄せ<rt>とりよせ</rt></ruby>を<ruby>頼ん<rt>たのん</rt></ruby>だ<ruby>人<rt>ひと</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "It's information on people who asked for an order at a store, from February twenty twenty-one to the thirtieth of last month."
+    },
+    {
+      "speaker": "slow",
+      "text": "クレジットカードの番号や住所は、もともと記録していなかったので、出ていません。",
+      "ruby": "クレジットカードの<ruby>番号<rt>ばんごう</rt></ruby>や<ruby>住所<rt>じゅうしょ</rt></ruby>は、<span class=\"vw\" data-ja=\"もともと\" data-reading=\"もともと\" data-en=\"originally; from the start\">もともと</span><ruby>記録<rt>きろく</rt></ruby>していなかったので、<ruby>出て<rt>でて</rt></ruby>いません。"
+    },
+    {
+      "speaker": "host",
+      "text": "Credit card numbers and addresses were never recorded in the first place, so they did not leak."
+    },
+    {
+      "speaker": "vocab",
+      "text": "もともと",
+      "ruby": "<span class=\"vw\" data-ja=\"もともと\" data-reading=\"もともと\" data-en=\"originally; from the start\">もともと</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means originally, or from the start."
+    },
+    {
+      "speaker": "slow",
+      "text": "先月30日にシステムの調子がおかしくなって、会社が調べていました。",
+      "ruby": "<ruby>先月<rt>せんげつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>にシステムの<span class=\"vw\" data-ja=\"調子\" data-reading=\"ちょうし\" data-en=\"condition; how something is working\"><ruby>調子<rt>ちょうし</rt></ruby></span>がおかしくなって、<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>調べ<rt>しらべ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the thirtieth of last month, the system started acting strangely, and the company was looking into it."
+    },
+    {
+      "speaker": "vocab",
+      "text": "調子",
+      "ruby": "<span class=\"vw\" data-ja=\"調子\" data-reading=\"ちょうし\" data-en=\"condition; how something is working\"><ruby>調子<rt>ちょうし</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means condition, how well something is working."
+    },
+    {
+      "speaker": "slow",
+      "text": "今、すべての店で、新しい取り寄せの受け付けを止めています。",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、すべての<ruby>店<rt>みせ</rt></ruby>で、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>取り寄せ<rt>とりよせ</rt></ruby>の<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"accepting (requests); reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>を<ruby>止め<rt>とめ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Right now, every store has stopped taking new order requests."
+    },
+    {
+      "speaker": "vocab",
+      "text": "受け付け",
+      "ruby": "<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"accepting (requests); reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means accepting, or taking requests. It is also the word for a reception desk."
+    },
+    {
+      "speaker": "slow",
+      "text": "ふつうの買い物や、ネットストアは、いつもどおり使うことができます。",
+      "ruby": "ふつうの<ruby>買い物<rt>かいもの</rt></ruby>や、ネットストアは、<span class=\"vw\" data-ja=\"いつもどおり\" data-reading=\"いつもどおり\" data-en=\"as usual\">いつもどおり</span><ruby>使う<rt>つかう</rt></ruby>ことができます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Regular shopping and the online store work as usual."
+    },
+    {
+      "speaker": "vocab",
+      "text": "いつもどおり",
+      "ruby": "<span class=\"vw\" data-ja=\"いつもどおり\" data-reading=\"いつもどおり\" data-en=\"as usual\">いつもどおり</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means as usual, the same as always."
+    },
+    {
+      "speaker": "slow",
+      "text": "会社は「注文の情報を使った、あやしいメールやメッセージに気をつけてください」と話しています。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は「<ruby>注文<rt>ちゅうもん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>使った<rt>つかった</rt></ruby>、<span class=\"vw\" data-ja=\"あやしい\" data-reading=\"あやしい\" data-en=\"suspicious; fishy\">あやしい</span>メールやメッセージに<ruby>気を<rt>きを</rt></ruby>つけてください」と<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The company says: please be careful of suspicious emails and messages that use order information."
+    },
+    {
+      "speaker": "vocab",
+      "text": "あやしい",
+      "ruby": "<span class=\"vw\" data-ja=\"あやしい\" data-reading=\"あやしい\" data-en=\"suspicious; fishy\">あやしい</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means suspicious, or strange in a way you shouldn't trust."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "百円ショップ「ダイソー」の会社が4日、お客さんの情報が外に出てしまったと発表しました。",
+      "zh": "百元店“大创（DAISO）”的运营公司4日宣布，顾客信息发生了外泄。",
+      "en": "On the 4th, the company behind the 100-yen shop Daiso announced that customer information had gotten out.",
+      "ruby": "<ruby>百円<rt>ひゃくえん</rt></ruby>ショップ「ダイソー」の<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>4日<rt>よっか</rt></ruby>、お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>外<rt>そと</rt></ruby>に<ruby>出て<rt>でて</rt></ruby>しまったと<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "店にない商品を、店で注文して取り寄せるためのシステムに、不正アクセスがありました。",
+      "zh": "用于在店里下单、调货购买店内没有的商品的系统，遭到了非法访问。",
+      "en": "There was unauthorized access to the system used to order in products that are not in the store, by ordering them at the store.",
+      "ruby": "<ruby>店<rt>みせ</rt></ruby>にない<ruby>商品<rt>しょうひん</rt></ruby>を、<ruby>店<rt>みせ</rt></ruby>で<ruby>注文<rt>ちゅうもん</rt></ruby>して<span class=\"vw\" data-ja=\"取り寄せる\" data-reading=\"とりよせる\" data-en=\"to order in; to have something sent\"><ruby>取り寄せ<rt>とりよせ</rt></ruby>るための</span>システムに、<ruby>不正<rt>ふせい</rt></ruby>アクセスがありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "外に出た情報は、およそ26万6000件です。",
+      "zh": "外泄的信息约有26万6000条。",
+      "en": "About 266,000 records got out.",
+      "ruby": "<ruby>外<rt>そと</rt></ruby>に<ruby>出た<rt>でた</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>は、およそ26<ruby>万<rt>まん</rt></ruby>6000<ruby>件<rt>けん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "お客さんの名前や電話番号、一部のメールアドレス、そして注文した商品の情報です。",
+      "zh": "包括顾客的姓名、电话号码、部分电子邮箱地址，以及所订购商品的信息。",
+      "en": "They are customers' names, phone numbers, some email addresses, and information on the products they ordered.",
+      "ruby": "お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>名前<rt>なまえ</rt></ruby>や<ruby>電話番号<rt>でんわばんごう</rt></ruby>、<span class=\"vw\" data-ja=\"一部\" data-reading=\"いちぶ\" data-en=\"a part; some\"><ruby>一部<rt>いちぶ</rt></ruby></span>のメールアドレス、そして<ruby>注文<rt>ちゅうもん</rt></ruby>した<ruby>商品<rt>しょうひん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "2021年2月から先月30日までに、店で取り寄せを頼んだ人の情報です。",
+      "zh": "这些是2021年2月到上月30日期间，在店里申请调货的人的信息。",
+      "en": "It is the information of people who asked for an order-in at a store from February 2021 to the 30th of last month.",
+      "ruby": "2021<ruby>年<rt>ねん</rt></ruby>2<ruby>月<rt>がつ</rt></ruby>から<ruby>先月<rt>せんげつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>までに、<ruby>店<rt>みせ</rt></ruby>で<ruby>取り寄せ<rt>とりよせ</rt></ruby>を<ruby>頼ん<rt>たのん</rt></ruby>だ<ruby>人<rt>ひと</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "クレジットカードの番号や住所は、もともと記録していなかったので、出ていません。",
+      "zh": "信用卡号码和住址原本就没有记录，所以没有外泄。",
+      "en": "Credit card numbers and addresses were never recorded in the first place, so they did not get out.",
+      "ruby": "クレジットカードの<ruby>番号<rt>ばんごう</rt></ruby>や<ruby>住所<rt>じゅうしょ</rt></ruby>は、<span class=\"vw\" data-ja=\"もともと\" data-reading=\"もともと\" data-en=\"originally; from the start\">もともと</span><ruby>記録<rt>きろく</rt></ruby>していなかったので、<ruby>出て<rt>でて</rt></ruby>いません。"
+    },
+    {
+      "speaker": "news",
+      "text": "先月30日にシステムの調子がおかしくなって、会社が調べていました。",
+      "zh": "上月30日系统出现异常，公司一直在进行调查。",
+      "en": "On the 30th of last month the system started acting strangely, and the company was looking into it.",
+      "ruby": "<ruby>先月<rt>せんげつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>にシステムの<span class=\"vw\" data-ja=\"調子\" data-reading=\"ちょうし\" data-en=\"condition; how something is working\"><ruby>調子<rt>ちょうし</rt></ruby></span>がおかしくなって、<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>調べ<rt>しらべ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "今、すべての店で、新しい取り寄せの受け付けを止めています。",
+      "zh": "目前，所有门店都已暂停受理新的调货申请。",
+      "en": "Now, all stores have stopped taking new order-in requests.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、すべての<ruby>店<rt>みせ</rt></ruby>で、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>取り寄せ<rt>とりよせ</rt></ruby>の<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"accepting (requests); reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>を<ruby>止め<rt>とめ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "ふつうの買い物や、ネットストアは、いつもどおり使うことができます。",
+      "zh": "平常购物和网店可以照常使用。",
+      "en": "Regular shopping and the online store can be used as usual.",
+      "ruby": "ふつうの<ruby>買い物<rt>かいもの</rt></ruby>や、ネットストアは、<span class=\"vw\" data-ja=\"いつもどおり\" data-reading=\"いつもどおり\" data-en=\"as usual\">いつもどおり</span><ruby>使う<rt>つかう</rt></ruby>ことができます。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は「注文の情報を使った、あやしいメールやメッセージに気をつけてください」と話しています。",
+      "zh": "公司表示：“请小心利用订单信息的可疑邮件和短信。”",
+      "en": "The company says, \"Please be careful of suspicious emails and messages that use order information.\"",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は「<ruby>注文<rt>ちゅうもん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>使った<rt>つかった</rt></ruby>、<span class=\"vw\" data-ja=\"あやしい\" data-reading=\"あやしい\" data-en=\"suspicious; fishy\">あやしい</span>メールやメッセージに<ruby>気を<rt>きを</rt></ruby>つけてください」と<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "外に出た情報は、何件ぐらいですか。",
+      "ruby": "<ruby>外<rt>そと</rt></ruby>に<ruby>出た<rt>でた</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>は、<ruby>何件<rt>なんけん</rt></ruby>ぐらいですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About two hundred sixty-six thousand records."
+    },
+    {
+      "speaker": "slow",
+      "text": "クレジットカードの番号は、外に出ましたか。",
+      "ruby": "クレジットカードの<ruby>番号<rt>ばんごう</rt></ruby>は、<ruby>外<rt>そと</rt></ruby>に<ruby>出ま<rt>でま</rt></ruby>したか。"
+    },
+    {
+      "speaker": "host",
+      "text": "No. They were never recorded."
+    },
+    {
+      "speaker": "slow",
+      "text": "今、すべての店で、何を止めていますか。",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、すべての<ruby>店<rt>みせ</rt></ruby>で、<ruby>何を<rt>なにを</rt></ruby><ruby>止め<rt>とめ</rt></ruby>ていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Taking new order requests."
+    },
+    {
+      "speaker": "slow",
+      "text": "ふつうの買い物は、できますか。",
+      "ruby": "ふつうの<ruby>買い物<rt>かいもの</rt></ruby>は、できますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Yes, as usual."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
