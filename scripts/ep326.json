@@ -1,0 +1,619 @@
+{
+  "episode": 326,
+  "title": "12月なのに梅雨のような大雨、九州などで記録的な雨のおそれ",
+  "titleZh": "12月却下梅雨般大雨，九州等地或现创纪录降雨",
+  "titleEn": "Rainy-season-like downpours in December, record rain possible in Kyushu",
+  "date": "2026-12-05",
+  "source": "NHK、日本気象協会 tenki.jp、ウェザーマップ",
+  "level": "N4-N3",
+  "contentVersion": "2026120501",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "前線",
+      "reading": "ぜんせん",
+      "en": "(weather) front",
+      "zh": "锋面"
+    },
+    {
+      "ja": "流れ込む",
+      "reading": "ながれこむ",
+      "en": "to flow in",
+      "zh": "流入"
+    },
+    {
+      "ja": "おそれ",
+      "reading": "おそれ",
+      "en": "risk; danger (that something bad may happen)",
+      "zh": "可能会（发生坏事）；危险"
+    },
+    {
+      "ja": "激しい",
+      "reading": "はげしい",
+      "en": "intense; violent; heavy",
+      "zh": "激烈的；猛烈的"
+    },
+    {
+      "ja": "記録的",
+      "reading": "きろくてき",
+      "en": "record-breaking",
+      "zh": "创纪录的"
+    },
+    {
+      "ja": "すっきりしない",
+      "reading": "すっきりしない",
+      "en": "not clear; gloomy; unsettled",
+      "zh": "不清爽；阴沉不爽"
+    },
+    {
+      "ja": "土砂災害",
+      "reading": "どしゃさいがい",
+      "en": "landslide disaster",
+      "zh": "泥石流灾害；山体滑坡灾害"
+    },
+    {
+      "ja": "くぐる",
+      "reading": "くぐる",
+      "en": "to pass under; to go through",
+      "zh": "穿过；钻过"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜そうです",
+      "meaning": "looks like ~; seems likely to ~",
+      "meaningZh": "看样子……；好像要……",
+      "formation": "Verb ます-stem / い-adj stem + そうです",
+      "example": "梅雨の時期のような天気になりそうです。",
+      "translation": "The weather looks set to be like the rainy season.",
+      "note": "Used for a guess based on what you see or know now, common in weather forecasts.",
+      "noteZh": "根据眼前的情况或已知信息进行推测，天气预报中常用。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜おそれがある",
+      "meaning": "there is a risk that ~",
+      "meaningZh": "有……的危险；恐怕会……",
+      "formation": "Verb dictionary form / Noun + の + おそれがある",
+      "example": "警報が出るほどの大雨になるおそれがあります。",
+      "translation": "There is a risk of rain heavy enough for warnings.",
+      "note": "Used only for bad things that might happen; very common in news and warnings.",
+      "noteZh": "只用于可能发生的坏事，新闻和警报中很常见。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜から〜にかけて",
+      "meaning": "from ~ to ~ (over a span of time or area)",
+      "meaningZh": "从……到……（一段时间或范围）",
+      "formation": "Noun + から + Noun + にかけて",
+      "example": "6日から8日にかけて、大雨になるおそれがあります。",
+      "translation": "From the 6th to the 8th, there may be heavy rain.",
+      "note": "Softer than から〜まで; the start and end are rough, not exact.",
+      "noteZh": "比「から〜まで」更模糊，起止点不那么精确。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜としては",
+      "meaning": "for ~; considering it is ~",
+      "meaningZh": "作为……来说；就……而言",
+      "formation": "Noun + としては",
+      "example": "12月としては、記録的な大雨になるかもしれません。",
+      "translation": "For December, it may be record-breaking rain.",
+      "note": "Compares something with what is normal for that category.",
+      "noteZh": "把事物与该类别的一般情况相比较。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜やすい",
+      "meaning": "easy to ~; tends to ~",
+      "meaningZh": "容易……",
+      "formation": "Verb ます-stem + やすい",
+      "example": "低い道は、水がたまりやすいです。",
+      "translation": "Low roads fill with water easily.",
+      "note": "Can describe something that tends to happen, including bad things.",
+      "noteZh": "也可表示容易发生某事（包括不好的事）。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "12月になりましたが、6日の日曜日から、梅雨の時期のような天気になりそうです。\n虽然已经到了12月，但从6日（周日）起，天气可能会变得像梅雨季节一样。",
+    "本州の近くに前線が止まって、その上を低気圧が何度も通る見込みです。\n预计锋面将停滞在本州附近，低气压会多次从锋面上经过。\n前線 = (weather) front",
+    "前線に向かって、暖かくて湿った空気が流れ込みます。\n温暖潮湿的空气会流向锋面。\n流れ込む = to flow in",
+    "雨は5日の夕方から、九州の北部で降り始めます。\n雨将从5日傍晚起在九州北部开始下。",
+    "6日から8日にかけて、九州や中国地方、北陸では、警報が出るほどの大雨になるおそれがあります。\n6日至8日，九州、中国地区和北陆地区可能会出现达到发布警报级别的大雨。\nおそれ = risk; danger (that something bad may happen)",
+    "1時間に50ミリ以上の、非常に激しい雨が降るところもありそうです。\n有些地方可能会下每小时50毫米以上的极强降雨。\n激しい = intense; violent; heavy",
+    "6日の夕方までの24時間に降る雨は、多いところで、九州の北部で120ミリ、中国地方で100ミリの予想です。\n预计到6日傍晚为止的24小时降雨量，多的地方九州北部为120毫米，中国地区为100毫米。",
+    "九州北部の一部では、2日間の雨が、いつもの12月ひと月分の2倍から3倍になるおそれがあります。\n九州北部部分地区，两天的降雨量可能达到往年12月整月降雨量的2到3倍。",
+    "12月としては、記録的な大雨になるかもしれません。\n就12月而言，可能会是创纪录的大雨。\n記録的 = record-breaking",
+    "気温も高く、8日ごろまで、名古屋や大阪、福岡では、最高気温が20度ぐらいになりそうです。\n气温也偏高，到8日前后，名古屋、大阪、福冈的最高气温可能在20度左右。",
+    "9日と10日も、太平洋側を中心に雨が降り、すっきりしない天気が続く見込みです。\n9日和10日，以太平洋一侧为中心也会下雨，预计阴雨不爽的天气将持续。\nすっきりしない = not clear; gloomy; unsettled",
+    "山やがけが崩れる土砂災害や、低い土地が水につかることに、注意が必要です。\n需要注意山体和悬崖崩塌的泥石流灾害，以及低洼地区被水淹没。\n土砂災害 = landslide disaster",
+    "川の水が増えることや、雷や竜巻などの強い風にも、気をつけてください。\n也请注意河水上涨，以及雷电、龙卷风等强风。",
+    "道路の下をくぐる低い道は、水がたまりやすいので、車で通るときは注意してください。\n从道路下方穿过的低洼道路容易积水，开车经过时请注意。\nくぐる = to pass under; to go through"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December fifth: it's December, but forecasters say Japan is in for rain like the rainy season, with record rain possible in some places. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "12月になりましたが、6日の日曜日から、梅雨の時期のような天気になりそうです。",
+      "zh": "虽然已经到了12月，但从6日（周日）起，天气可能会变得像梅雨季节一样。",
+      "en": "It is December, but from Sunday the 6th, the weather looks set to turn like the rainy season.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>になりましたが、<ruby>6日<rt>むいか</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>から、<ruby>梅雨<rt>つゆ</rt></ruby>の<ruby>時期<rt>じき</rt></ruby>のような<ruby>天気<rt>てんき</rt></ruby>になりそうです。"
+    },
+    {
+      "speaker": "news",
+      "text": "本州の近くに前線が止まって、その上を低気圧が何度も通る見込みです。",
+      "zh": "预计锋面将停滞在本州附近，低气压会多次从锋面上经过。",
+      "en": "A front is expected to stall near Honshu, with areas of low pressure passing along it again and again.",
+      "ruby": "<ruby>本州<rt>ほんしゅう</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>に<span class=\"vw\" data-ja=\"前線\" data-reading=\"ぜんせん\" data-en=\"(weather) front\"><ruby>前線<rt>ぜんせん</rt></ruby></span>が<ruby>止ま<rt>とま</rt></ruby>って、その<ruby>上<rt>うえ</rt></ruby>を<ruby>低気圧<rt>ていきあつ</rt></ruby>が<ruby>何度<rt>なんど</rt></ruby>も<ruby>通る<rt>とおる</rt></ruby><ruby>見込み<rt>みこみ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "前線に向かって、暖かくて湿った空気が流れ込みます。",
+      "zh": "温暖潮湿的空气会流向锋面。",
+      "en": "Warm, humid air will flow in toward the front.",
+      "ruby": "<span class=\"vw\" data-ja=\"前線\" data-reading=\"ぜんせん\" data-en=\"(weather) front\"><ruby>前線<rt>ぜんせん</rt></ruby></span>に<ruby>向か<rt>むか</rt></ruby>って、<ruby>暖かく<rt>あたたかく</rt></ruby>て<ruby>湿っ<rt>しめっ</rt></ruby>た<ruby>空気<rt>くうき</rt></ruby>が<ruby>流れ<rt>ながれ</rt></ruby><ruby>込み<rt>こみ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "雨は5日の夕方から、九州の北部で降り始めます。",
+      "zh": "雨将从5日傍晚起在九州北部开始下。",
+      "en": "The rain will start in northern Kyushu from the evening of the 5th.",
+      "ruby": "<ruby>雨<rt>あめ</rt></ruby>は<ruby>5日<rt>いつか</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>から、<ruby>九州<rt>きゅうしゅう</rt></ruby>の<ruby>北部<rt>ほくぶ</rt></ruby>で<ruby>降り<rt>ふり</rt></ruby><ruby>始め<rt>はじめ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "6日から8日にかけて、九州や中国地方、北陸では、警報が出るほどの大雨になるおそれがあります。",
+      "zh": "6日至8日，九州、中国地区和北陆地区可能会出现达到发布警报级别的大雨。",
+      "en": "From the 6th to the 8th, Kyushu, the Chugoku region and Hokuriku could see rain heavy enough for warnings to be issued.",
+      "ruby": "<ruby>6日<rt>むいか</rt></ruby>から<ruby>8日<rt>ようか</rt></ruby>にかけて、<ruby>九州<rt>きゅうしゅう</rt></ruby>や<ruby>中国地方<rt>ちゅうごくちほう</rt></ruby>、<ruby>北陸<rt>ほくりく</rt></ruby>では、<ruby>警報<rt>けいほう</rt></ruby>が<ruby>出る<rt>でる</rt></ruby>ほどの<ruby>大雨<rt>おおあめ</rt></ruby>になるおそれがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "1時間に50ミリ以上の、非常に激しい雨が降るところもありそうです。",
+      "zh": "有些地方可能会下每小时50毫米以上的极强降雨。",
+      "en": "Some places may get very heavy rain of 50 millimeters or more an hour.",
+      "ruby": "1<ruby>時間<rt>じかん</rt></ruby>に50ミリ<ruby>以上<rt>いじょう</rt></ruby>の、<ruby>非常に<rt>ひじょうに</rt></ruby><span class=\"vw\" data-ja=\"激しい\" data-reading=\"はげしい\" data-en=\"intense; violent; heavy\"><ruby>激しい<rt>はげしい</rt></ruby></span><ruby>雨<rt>あめ</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby>ところもありそうです。"
+    },
+    {
+      "speaker": "news",
+      "text": "6日の夕方までの24時間に降る雨は、多いところで、九州の北部で120ミリ、中国地方で100ミリの予想です。",
+      "zh": "预计到6日傍晚为止的24小时降雨量，多的地方九州北部为120毫米，中国地区为100毫米。",
+      "en": "Rainfall in the 24 hours to the evening of the 6th is forecast to reach 120 millimeters in northern Kyushu and 100 millimeters in the Chugoku region in the wettest places.",
+      "ruby": "<ruby>6日<rt>むいか</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>までの24<ruby>時間<rt>じかん</rt></ruby>に<ruby>降る<rt>ふる</rt></ruby><ruby>雨<rt>あめ</rt></ruby>は、<ruby>多い<rt>おおい</rt></ruby>ところで、<ruby>九州<rt>きゅうしゅう</rt></ruby>の<ruby>北部<rt>ほくぶ</rt></ruby>で120ミリ、<ruby>中国地方<rt>ちゅうごくちほう</rt></ruby>で100ミリの<ruby>予想<rt>よそう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "九州北部の一部では、2日間の雨が、いつもの12月ひと月分の2倍から3倍になるおそれがあります。",
+      "zh": "九州北部部分地区，两天的降雨量可能达到往年12月整月降雨量的2到3倍。",
+      "en": "In parts of northern Kyushu, two days of rain could be two to three times what normally falls in the whole month of December.",
+      "ruby": "<ruby>九州北部<rt>きゅうしゅうほくぶ</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>では、<ruby>2日間<rt>ふつかかん</rt></ruby>の<ruby>雨<rt>あめ</rt></ruby>が、いつもの12<ruby>月<rt>がつ</rt></ruby>ひと<ruby>月分<rt>つきぶん</rt></ruby>の2<ruby>倍<rt>ばい</rt></ruby>から3<ruby>倍<rt>ばい</rt></ruby>になるおそれがあります。",
+      "tts": "九州北部の一部では、2日間の雨が、いつもの12月ひとつきぶんの2倍から3倍になるおそれがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月としては、記録的な大雨になるかもしれません。",
+      "zh": "就12月而言，可能会是创纪录的大雨。",
+      "en": "It may turn into record-breaking rain for December.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>としては、<span class=\"vw\" data-ja=\"記録的\" data-reading=\"きろくてき\" data-en=\"record-breaking\"><ruby>記録的<rt>きろくてき</rt></ruby></span>な<ruby>大雨<rt>おおあめ</rt></ruby>になるかもしれません。"
+    },
+    {
+      "speaker": "news",
+      "text": "気温も高く、8日ごろまで、名古屋や大阪、福岡では、最高気温が20度ぐらいになりそうです。",
+      "zh": "气温也偏高，到8日前后，名古屋、大阪、福冈的最高气温可能在20度左右。",
+      "en": "Temperatures will be high too: until around the 8th, highs in Nagoya, Osaka and Fukuoka look set to be around 20 degrees.",
+      "ruby": "<ruby>気温<rt>きおん</rt></ruby>も<ruby>高く<rt>たかく</rt></ruby>、<ruby>8日<rt>ようか</rt></ruby>ごろまで、<ruby>名古屋<rt>なごや</rt></ruby>や<ruby>大阪<rt>おおさか</rt></ruby>、<ruby>福岡<rt>ふくおか</rt></ruby>では、<ruby>最高気温<rt>さいこうきおん</rt></ruby>が20<ruby>度<rt>ど</rt></ruby>ぐらいになりそうです。"
+    },
+    {
+      "speaker": "news",
+      "text": "9日と10日も、太平洋側を中心に雨が降り、すっきりしない天気が続く見込みです。",
+      "zh": "9日和10日，以太平洋一侧为中心也会下雨，预计阴雨不爽的天气将持续。",
+      "en": "On the 9th and 10th, too, rain is expected mainly on the Pacific side, with gloomy weather continuing.",
+      "ruby": "<ruby>9日<rt>ここのか</rt></ruby>と<ruby>10日<rt>とおか</rt></ruby>も、<ruby>太平洋側<rt>たいへいようがわ</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>雨<rt>あめ</rt></ruby>が<ruby>降り<rt>ふり</rt></ruby>、<span class=\"vw\" data-ja=\"すっきりしない\" data-reading=\"すっきりしない\" data-en=\"not clear; gloomy; unsettled\">すっきりしない</span><ruby>天気<rt>てんき</rt></ruby>が<ruby>続く<rt>つづく</rt></ruby><ruby>見込み<rt>みこみ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "山やがけが崩れる土砂災害や、低い土地が水につかることに、注意が必要です。",
+      "zh": "需要注意山体和悬崖崩塌的泥石流灾害，以及低洼地区被水淹没。",
+      "en": "Care is needed for landslides, where hills and cliffs collapse, and for low-lying land being flooded.",
+      "ruby": "<ruby>山<rt>やま</rt></ruby>やがけが<ruby>崩れ<rt>くずれ</rt></ruby>る<span class=\"vw\" data-ja=\"土砂災害\" data-reading=\"どしゃさいがい\" data-en=\"landslide disaster\"><ruby>土砂<rt>どしゃ</rt></ruby><ruby>災害<rt>さいがい</rt></ruby></span>や、<ruby>低い<rt>ひくい</rt></ruby><ruby>土地<rt>とち</rt></ruby>が<ruby>水<rt>みず</rt></ruby>につかることに、<ruby>注意<rt>ちゅうい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "川の水が増えることや、雷や竜巻などの強い風にも、気をつけてください。",
+      "zh": "也请注意河水上涨，以及雷电、龙卷风等强风。",
+      "en": "Please also watch out for rising rivers, lightning, and strong winds such as tornadoes.",
+      "ruby": "<ruby>川<rt>かわ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>が<ruby>増え<rt>ふえ</rt></ruby>ることや、<ruby>雷<rt>かみなり</rt></ruby>や<ruby>竜巻<rt>たつまき</rt></ruby>などの<ruby>強い<rt>つよい</rt></ruby><ruby>風<rt>かぜ</rt></ruby>にも、<ruby>気を<rt>きを</rt></ruby>つけてください。"
+    },
+    {
+      "speaker": "news",
+      "text": "道路の下をくぐる低い道は、水がたまりやすいので、車で通るときは注意してください。",
+      "zh": "从道路下方穿过的低洼道路容易积水，开车经过时请注意。",
+      "en": "Low roads that pass under other roads fill with water easily, so please be careful when driving through them.",
+      "ruby": "<ruby>道路<rt>どうろ</rt></ruby>の<ruby>下<rt>した</rt></ruby>をくぐる<ruby>低い<rt>ひくい</rt></ruby><ruby>道<rt>みち</rt></ruby>は、<ruby>水<rt>みず</rt></ruby>がたまりやすいので、<ruby>車<rt>くるま</rt></ruby>で<ruby>通る<rt>とおる</rt></ruby>ときは<ruby>注意<rt>ちゅうい</rt></ruby>してください。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月になりましたが、6日の日曜日から、梅雨の時期のような天気になりそうです。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>になりましたが、<ruby>6日<rt>むいか</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>から、<ruby>梅雨<rt>つゆ</rt></ruby>の<ruby>時期<rt>じき</rt></ruby>のような<ruby>天気<rt>てんき</rt></ruby>になりそうです。"
+    },
+    {
+      "speaker": "host",
+      "text": "It's December, but from Sunday the sixth, the weather will be like the rainy season."
+    },
+    {
+      "speaker": "slow",
+      "text": "本州の近くに前線が止まって、その上を低気圧が何度も通る見込みです。",
+      "ruby": "<ruby>本州<rt>ほんしゅう</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>に<span class=\"vw\" data-ja=\"前線\" data-reading=\"ぜんせん\" data-en=\"(weather) front\"><ruby>前線<rt>ぜんせん</rt></ruby></span>が<ruby>止ま<rt>とま</rt></ruby>って、その<ruby>上<rt>うえ</rt></ruby>を<ruby>低気圧<rt>ていきあつ</rt></ruby>が<ruby>何度<rt>なんど</rt></ruby>も<ruby>通る<rt>とおる</rt></ruby><ruby>見込み<rt>みこみ</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "A weather front will stay near the main island, and low pressure systems will pass over it again and again."
+    },
+    {
+      "speaker": "vocab",
+      "text": "前線",
+      "ruby": "<span class=\"vw\" data-ja=\"前線\" data-reading=\"ぜんせん\" data-en=\"(weather) front\"><ruby>前線<rt>ぜんせん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a weather front."
+    },
+    {
+      "speaker": "slow",
+      "text": "前線に向かって、暖かくて湿った空気が流れ込みます。",
+      "ruby": "<span class=\"vw\" data-ja=\"前線\" data-reading=\"ぜんせん\" data-en=\"(weather) front\"><ruby>前線<rt>ぜんせん</rt></ruby></span>に<ruby>向か<rt>むか</rt></ruby>って、<ruby>暖かく<rt>あたたかく</rt></ruby>て<ruby>湿っ<rt>しめっ</rt></ruby>た<ruby>空気<rt>くうき</rt></ruby>が<ruby>流れ<rt>ながれ</rt></ruby><ruby>込み<rt>こみ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Warm, humid air will flow in toward the front."
+    },
+    {
+      "speaker": "vocab",
+      "text": "流れ込む",
+      "ruby": "<span class=\"vw\" data-ja=\"流れ込む\" data-reading=\"ながれこむ\" data-en=\"to flow in\"><ruby>流れ<rt>ながれ</rt></ruby><ruby>込む<rt>こむ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to flow in."
+    },
+    {
+      "speaker": "slow",
+      "text": "雨は5日の夕方から、九州の北部で降り始めます。",
+      "ruby": "<ruby>雨<rt>あめ</rt></ruby>は<ruby>5日<rt>いつか</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>から、<ruby>九州<rt>きゅうしゅう</rt></ruby>の<ruby>北部<rt>ほくぶ</rt></ruby>で<ruby>降り<rt>ふり</rt></ruby><ruby>始め<rt>はじめ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "The rain starts in northern Kyushu on the evening of the fifth."
+    },
+    {
+      "speaker": "slow",
+      "text": "6日から8日にかけて、九州や中国地方、北陸では、警報が出るほどの大雨になるおそれがあります。",
+      "ruby": "<ruby>6日<rt>むいか</rt></ruby>から<ruby>8日<rt>ようか</rt></ruby>にかけて、<ruby>九州<rt>きゅうしゅう</rt></ruby>や<ruby>中国地方<rt>ちゅうごくちほう</rt></ruby>、<ruby>北陸<rt>ほくりく</rt></ruby>では、<ruby>警報<rt>けいほう</rt></ruby>が<ruby>出る<rt>でる</rt></ruby>ほどの<ruby>大雨<rt>おおあめ</rt></ruby>になるおそれがあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "From the sixth to the eighth, parts of western and central Japan could get rain heavy enough for warnings."
+    },
+    {
+      "speaker": "vocab",
+      "text": "おそれ",
+      "ruby": "<span class=\"vw\" data-ja=\"おそれ\" data-reading=\"おそれ\" data-en=\"risk; danger (that something bad may happen)\">おそれ</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a risk or danger that something bad may happen."
+    },
+    {
+      "speaker": "slow",
+      "text": "1時間に50ミリ以上の、非常に激しい雨が降るところもありそうです。",
+      "ruby": "1<ruby>時間<rt>じかん</rt></ruby>に50ミリ<ruby>以上<rt>いじょう</rt></ruby>の、<ruby>非常に<rt>ひじょうに</rt></ruby><span class=\"vw\" data-ja=\"激しい\" data-reading=\"はげしい\" data-en=\"intense; violent; heavy\"><ruby>激しい<rt>はげしい</rt></ruby></span><ruby>雨<rt>あめ</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby>ところもありそうです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Some places may get very heavy rain, over fifty millimeters an hour."
+    },
+    {
+      "speaker": "vocab",
+      "text": "激しい",
+      "ruby": "<span class=\"vw\" data-ja=\"激しい\" data-reading=\"はげしい\" data-en=\"intense; violent; heavy\"><ruby>激しい<rt>はげしい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means intense or violent."
+    },
+    {
+      "speaker": "slow",
+      "text": "6日の夕方までの24時間に降る雨は、多いところで、九州の北部で120ミリ、中国地方で100ミリの予想です。",
+      "ruby": "<ruby>6日<rt>むいか</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>までの24<ruby>時間<rt>じかん</rt></ruby>に<ruby>降る<rt>ふる</rt></ruby><ruby>雨<rt>あめ</rt></ruby>は、<ruby>多い<rt>おおい</rt></ruby>ところで、<ruby>九州<rt>きゅうしゅう</rt></ruby>の<ruby>北部<rt>ほくぶ</rt></ruby>で120ミリ、<ruby>中国地方<rt>ちゅうごくちほう</rt></ruby>で100ミリの<ruby>予想<rt>よそう</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "In the twenty-four hours to Sunday evening, up to one hundred twenty millimeters is expected in northern Kyushu, and one hundred in the Chugoku region."
+    },
+    {
+      "speaker": "slow",
+      "text": "九州北部の一部では、2日間の雨が、いつもの12月ひと月分の2倍から3倍になるおそれがあります。",
+      "ruby": "<ruby>九州北部<rt>きゅうしゅうほくぶ</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>では、<ruby>2日間<rt>ふつかかん</rt></ruby>の<ruby>雨<rt>あめ</rt></ruby>が、いつもの12<ruby>月<rt>がつ</rt></ruby>ひと<ruby>月分<rt>つきぶん</rt></ruby>の2<ruby>倍<rt>ばい</rt></ruby>から3<ruby>倍<rt>ばい</rt></ruby>になるおそれがあります。",
+      "tts": "九州北部の一部では、2日間の雨が、いつもの12月ひとつきぶんの2倍から3倍になるおそれがあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "In parts of northern Kyushu, two days of rain could be two to three times a normal December's total."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月としては、記録的な大雨になるかもしれません。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>としては、<span class=\"vw\" data-ja=\"記録的\" data-reading=\"きろくてき\" data-en=\"record-breaking\"><ruby>記録的<rt>きろくてき</rt></ruby></span>な<ruby>大雨<rt>おおあめ</rt></ruby>になるかもしれません。"
+    },
+    {
+      "speaker": "host",
+      "text": "For December, it could be record-breaking rain."
+    },
+    {
+      "speaker": "vocab",
+      "text": "記録的",
+      "ruby": "<span class=\"vw\" data-ja=\"記録的\" data-reading=\"きろくてき\" data-en=\"record-breaking\"><ruby>記録的<rt>きろくてき</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means record-breaking."
+    },
+    {
+      "speaker": "slow",
+      "text": "気温も高く、8日ごろまで、名古屋や大阪、福岡では、最高気温が20度ぐらいになりそうです。",
+      "ruby": "<ruby>気温<rt>きおん</rt></ruby>も<ruby>高く<rt>たかく</rt></ruby>、<ruby>8日<rt>ようか</rt></ruby>ごろまで、<ruby>名古屋<rt>なごや</rt></ruby>や<ruby>大阪<rt>おおさか</rt></ruby>、<ruby>福岡<rt>ふくおか</rt></ruby>では、<ruby>最高気温<rt>さいこうきおん</rt></ruby>が20<ruby>度<rt>ど</rt></ruby>ぐらいになりそうです。"
+    },
+    {
+      "speaker": "host",
+      "text": "It will be warm too. Until around the eighth, Nagoya, Osaka and Fukuoka will see highs of about twenty degrees."
+    },
+    {
+      "speaker": "slow",
+      "text": "9日と10日も、太平洋側を中心に雨が降り、すっきりしない天気が続く見込みです。",
+      "ruby": "<ruby>9日<rt>ここのか</rt></ruby>と<ruby>10日<rt>とおか</rt></ruby>も、<ruby>太平洋側<rt>たいへいようがわ</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>雨<rt>あめ</rt></ruby>が<ruby>降り<rt>ふり</rt></ruby>、<span class=\"vw\" data-ja=\"すっきりしない\" data-reading=\"すっきりしない\" data-en=\"not clear; gloomy; unsettled\">すっきりしない</span><ruby>天気<rt>てんき</rt></ruby>が<ruby>続く<rt>つづく</rt></ruby><ruby>見込み<rt>みこみ</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the ninth and tenth, it will keep raining, mainly on the Pacific side, with dull weather continuing."
+    },
+    {
+      "speaker": "vocab",
+      "text": "すっきりしない",
+      "ruby": "<span class=\"vw\" data-ja=\"すっきりしない\" data-reading=\"すっきりしない\" data-en=\"not clear; gloomy; unsettled\">すっきりしない</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means not clear, gloomy, unsettled."
+    },
+    {
+      "speaker": "slow",
+      "text": "山やがけが崩れる土砂災害や、低い土地が水につかることに、注意が必要です。",
+      "ruby": "<ruby>山<rt>やま</rt></ruby>やがけが<ruby>崩れ<rt>くずれ</rt></ruby>る<span class=\"vw\" data-ja=\"土砂災害\" data-reading=\"どしゃさいがい\" data-en=\"landslide disaster\"><ruby>土砂<rt>どしゃ</rt></ruby><ruby>災害<rt>さいがい</rt></ruby></span>や、<ruby>低い<rt>ひくい</rt></ruby><ruby>土地<rt>とち</rt></ruby>が<ruby>水<rt>みず</rt></ruby>につかることに、<ruby>注意<rt>ちゅうい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Watch out for landslides, where hills and cliffs collapse, and for flooding in low areas."
+    },
+    {
+      "speaker": "vocab",
+      "text": "土砂災害",
+      "ruby": "<span class=\"vw\" data-ja=\"土砂災害\" data-reading=\"どしゃさいがい\" data-en=\"landslide disaster\"><ruby>土砂<rt>どしゃ</rt></ruby><ruby>災害<rt>さいがい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a landslide disaster, from earth and sand."
+    },
+    {
+      "speaker": "slow",
+      "text": "川の水が増えることや、雷や竜巻などの強い風にも、気をつけてください。",
+      "ruby": "<ruby>川<rt>かわ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>が<ruby>増え<rt>ふえ</rt></ruby>ることや、<ruby>雷<rt>かみなり</rt></ruby>や<ruby>竜巻<rt>たつまき</rt></ruby>などの<ruby>強い<rt>つよい</rt></ruby><ruby>風<rt>かぜ</rt></ruby>にも、<ruby>気を<rt>きを</rt></ruby>つけてください。"
+    },
+    {
+      "speaker": "host",
+      "text": "Also be careful of rising rivers, lightning and strong winds like tornadoes."
+    },
+    {
+      "speaker": "slow",
+      "text": "道路の下をくぐる低い道は、水がたまりやすいので、車で通るときは注意してください。",
+      "ruby": "<ruby>道路<rt>どうろ</rt></ruby>の<ruby>下<rt>した</rt></ruby>をくぐる<ruby>低い<rt>ひくい</rt></ruby><ruby>道<rt>みち</rt></ruby>は、<ruby>水<rt>みず</rt></ruby>がたまりやすいので、<ruby>車<rt>くるま</rt></ruby>で<ruby>通る<rt>とおる</rt></ruby>ときは<ruby>注意<rt>ちゅうい</rt></ruby>してください。"
+    },
+    {
+      "speaker": "host",
+      "text": "Low roads that go under other roads flood easily, so take care when you drive through them."
+    },
+    {
+      "speaker": "vocab",
+      "text": "くぐる",
+      "ruby": "<span class=\"vw\" data-ja=\"くぐる\" data-reading=\"くぐる\" data-en=\"to pass under; to go through\">くぐる</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to pass under something."
+    },
+    {
+      "speaker": "host",
+      "text": "Now the full news again."
+    },
+    {
+      "speaker": "news",
+      "text": "12月になりましたが、6日の日曜日から、梅雨の時期のような天気になりそうです。",
+      "zh": "虽然已经到了12月，但从6日（周日）起，天气可能会变得像梅雨季节一样。",
+      "en": "It is December, but from Sunday the 6th, the weather looks set to turn like the rainy season.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>になりましたが、<ruby>6日<rt>むいか</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>から、<ruby>梅雨<rt>つゆ</rt></ruby>の<ruby>時期<rt>じき</rt></ruby>のような<ruby>天気<rt>てんき</rt></ruby>になりそうです。"
+    },
+    {
+      "speaker": "news",
+      "text": "本州の近くに前線が止まって、その上を低気圧が何度も通る見込みです。",
+      "zh": "预计锋面将停滞在本州附近，低气压会多次从锋面上经过。",
+      "en": "A front is expected to stall near Honshu, with areas of low pressure passing along it again and again.",
+      "ruby": "<ruby>本州<rt>ほんしゅう</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>に<span class=\"vw\" data-ja=\"前線\" data-reading=\"ぜんせん\" data-en=\"(weather) front\"><ruby>前線<rt>ぜんせん</rt></ruby></span>が<ruby>止ま<rt>とま</rt></ruby>って、その<ruby>上<rt>うえ</rt></ruby>を<ruby>低気圧<rt>ていきあつ</rt></ruby>が<ruby>何度<rt>なんど</rt></ruby>も<ruby>通る<rt>とおる</rt></ruby><ruby>見込み<rt>みこみ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "前線に向かって、暖かくて湿った空気が流れ込みます。",
+      "zh": "温暖潮湿的空气会流向锋面。",
+      "en": "Warm, humid air will flow in toward the front.",
+      "ruby": "<span class=\"vw\" data-ja=\"前線\" data-reading=\"ぜんせん\" data-en=\"(weather) front\"><ruby>前線<rt>ぜんせん</rt></ruby></span>に<ruby>向か<rt>むか</rt></ruby>って、<ruby>暖かく<rt>あたたかく</rt></ruby>て<ruby>湿っ<rt>しめっ</rt></ruby>た<ruby>空気<rt>くうき</rt></ruby>が<ruby>流れ<rt>ながれ</rt></ruby><ruby>込み<rt>こみ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "雨は5日の夕方から、九州の北部で降り始めます。",
+      "zh": "雨将从5日傍晚起在九州北部开始下。",
+      "en": "The rain will start in northern Kyushu from the evening of the 5th.",
+      "ruby": "<ruby>雨<rt>あめ</rt></ruby>は<ruby>5日<rt>いつか</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>から、<ruby>九州<rt>きゅうしゅう</rt></ruby>の<ruby>北部<rt>ほくぶ</rt></ruby>で<ruby>降り<rt>ふり</rt></ruby><ruby>始め<rt>はじめ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "6日から8日にかけて、九州や中国地方、北陸では、警報が出るほどの大雨になるおそれがあります。",
+      "zh": "6日至8日，九州、中国地区和北陆地区可能会出现达到发布警报级别的大雨。",
+      "en": "From the 6th to the 8th, Kyushu, the Chugoku region and Hokuriku could see rain heavy enough for warnings to be issued.",
+      "ruby": "<ruby>6日<rt>むいか</rt></ruby>から<ruby>8日<rt>ようか</rt></ruby>にかけて、<ruby>九州<rt>きゅうしゅう</rt></ruby>や<ruby>中国地方<rt>ちゅうごくちほう</rt></ruby>、<ruby>北陸<rt>ほくりく</rt></ruby>では、<ruby>警報<rt>けいほう</rt></ruby>が<ruby>出る<rt>でる</rt></ruby>ほどの<ruby>大雨<rt>おおあめ</rt></ruby>になるおそれがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "1時間に50ミリ以上の、非常に激しい雨が降るところもありそうです。",
+      "zh": "有些地方可能会下每小时50毫米以上的极强降雨。",
+      "en": "Some places may get very heavy rain of 50 millimeters or more an hour.",
+      "ruby": "1<ruby>時間<rt>じかん</rt></ruby>に50ミリ<ruby>以上<rt>いじょう</rt></ruby>の、<ruby>非常に<rt>ひじょうに</rt></ruby><span class=\"vw\" data-ja=\"激しい\" data-reading=\"はげしい\" data-en=\"intense; violent; heavy\"><ruby>激しい<rt>はげしい</rt></ruby></span><ruby>雨<rt>あめ</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby>ところもありそうです。"
+    },
+    {
+      "speaker": "news",
+      "text": "6日の夕方までの24時間に降る雨は、多いところで、九州の北部で120ミリ、中国地方で100ミリの予想です。",
+      "zh": "预计到6日傍晚为止的24小时降雨量，多的地方九州北部为120毫米，中国地区为100毫米。",
+      "en": "Rainfall in the 24 hours to the evening of the 6th is forecast to reach 120 millimeters in northern Kyushu and 100 millimeters in the Chugoku region in the wettest places.",
+      "ruby": "<ruby>6日<rt>むいか</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>までの24<ruby>時間<rt>じかん</rt></ruby>に<ruby>降る<rt>ふる</rt></ruby><ruby>雨<rt>あめ</rt></ruby>は、<ruby>多い<rt>おおい</rt></ruby>ところで、<ruby>九州<rt>きゅうしゅう</rt></ruby>の<ruby>北部<rt>ほくぶ</rt></ruby>で120ミリ、<ruby>中国地方<rt>ちゅうごくちほう</rt></ruby>で100ミリの<ruby>予想<rt>よそう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "九州北部の一部では、2日間の雨が、いつもの12月ひと月分の2倍から3倍になるおそれがあります。",
+      "zh": "九州北部部分地区，两天的降雨量可能达到往年12月整月降雨量的2到3倍。",
+      "en": "In parts of northern Kyushu, two days of rain could be two to three times what normally falls in the whole month of December.",
+      "ruby": "<ruby>九州北部<rt>きゅうしゅうほくぶ</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>では、<ruby>2日間<rt>ふつかかん</rt></ruby>の<ruby>雨<rt>あめ</rt></ruby>が、いつもの12<ruby>月<rt>がつ</rt></ruby>ひと<ruby>月分<rt>つきぶん</rt></ruby>の2<ruby>倍<rt>ばい</rt></ruby>から3<ruby>倍<rt>ばい</rt></ruby>になるおそれがあります。",
+      "tts": "九州北部の一部では、2日間の雨が、いつもの12月ひとつきぶんの2倍から3倍になるおそれがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月としては、記録的な大雨になるかもしれません。",
+      "zh": "就12月而言，可能会是创纪录的大雨。",
+      "en": "It may turn into record-breaking rain for December.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>としては、<span class=\"vw\" data-ja=\"記録的\" data-reading=\"きろくてき\" data-en=\"record-breaking\"><ruby>記録的<rt>きろくてき</rt></ruby></span>な<ruby>大雨<rt>おおあめ</rt></ruby>になるかもしれません。"
+    },
+    {
+      "speaker": "news",
+      "text": "気温も高く、8日ごろまで、名古屋や大阪、福岡では、最高気温が20度ぐらいになりそうです。",
+      "zh": "气温也偏高，到8日前后，名古屋、大阪、福冈的最高气温可能在20度左右。",
+      "en": "Temperatures will be high too: until around the 8th, highs in Nagoya, Osaka and Fukuoka look set to be around 20 degrees.",
+      "ruby": "<ruby>気温<rt>きおん</rt></ruby>も<ruby>高く<rt>たかく</rt></ruby>、<ruby>8日<rt>ようか</rt></ruby>ごろまで、<ruby>名古屋<rt>なごや</rt></ruby>や<ruby>大阪<rt>おおさか</rt></ruby>、<ruby>福岡<rt>ふくおか</rt></ruby>では、<ruby>最高気温<rt>さいこうきおん</rt></ruby>が20<ruby>度<rt>ど</rt></ruby>ぐらいになりそうです。"
+    },
+    {
+      "speaker": "news",
+      "text": "9日と10日も、太平洋側を中心に雨が降り、すっきりしない天気が続く見込みです。",
+      "zh": "9日和10日，以太平洋一侧为中心也会下雨，预计阴雨不爽的天气将持续。",
+      "en": "On the 9th and 10th, too, rain is expected mainly on the Pacific side, with gloomy weather continuing.",
+      "ruby": "<ruby>9日<rt>ここのか</rt></ruby>と<ruby>10日<rt>とおか</rt></ruby>も、<ruby>太平洋側<rt>たいへいようがわ</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>雨<rt>あめ</rt></ruby>が<ruby>降り<rt>ふり</rt></ruby>、<span class=\"vw\" data-ja=\"すっきりしない\" data-reading=\"すっきりしない\" data-en=\"not clear; gloomy; unsettled\">すっきりしない</span><ruby>天気<rt>てんき</rt></ruby>が<ruby>続く<rt>つづく</rt></ruby><ruby>見込み<rt>みこみ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "山やがけが崩れる土砂災害や、低い土地が水につかることに、注意が必要です。",
+      "zh": "需要注意山体和悬崖崩塌的泥石流灾害，以及低洼地区被水淹没。",
+      "en": "Care is needed for landslides, where hills and cliffs collapse, and for low-lying land being flooded.",
+      "ruby": "<ruby>山<rt>やま</rt></ruby>やがけが<ruby>崩れ<rt>くずれ</rt></ruby>る<span class=\"vw\" data-ja=\"土砂災害\" data-reading=\"どしゃさいがい\" data-en=\"landslide disaster\"><ruby>土砂<rt>どしゃ</rt></ruby><ruby>災害<rt>さいがい</rt></ruby></span>や、<ruby>低い<rt>ひくい</rt></ruby><ruby>土地<rt>とち</rt></ruby>が<ruby>水<rt>みず</rt></ruby>につかることに、<ruby>注意<rt>ちゅうい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "川の水が増えることや、雷や竜巻などの強い風にも、気をつけてください。",
+      "zh": "也请注意河水上涨，以及雷电、龙卷风等强风。",
+      "en": "Please also watch out for rising rivers, lightning, and strong winds such as tornadoes.",
+      "ruby": "<ruby>川<rt>かわ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>が<ruby>増え<rt>ふえ</rt></ruby>ることや、<ruby>雷<rt>かみなり</rt></ruby>や<ruby>竜巻<rt>たつまき</rt></ruby>などの<ruby>強い<rt>つよい</rt></ruby><ruby>風<rt>かぜ</rt></ruby>にも、<ruby>気を<rt>きを</rt></ruby>つけてください。"
+    },
+    {
+      "speaker": "news",
+      "text": "道路の下をくぐる低い道は、水がたまりやすいので、車で通るときは注意してください。",
+      "zh": "从道路下方穿过的低洼道路容易积水，开车经过时请注意。",
+      "en": "Low roads that pass under other roads fill with water easily, so please be careful when driving through them.",
+      "ruby": "<ruby>道路<rt>どうろ</rt></ruby>の<ruby>下<rt>した</rt></ruby>をくぐる<ruby>低い<rt>ひくい</rt></ruby><ruby>道<rt>みち</rt></ruby>は、<ruby>水<rt>みず</rt></ruby>がたまりやすいので、<ruby>車<rt>くるま</rt></ruby>で<ruby>通る<rt>とおる</rt></ruby>ときは<ruby>注意<rt>ちゅうい</rt></ruby>してください。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "6日から、どんな天気になりそうですか。",
+      "ruby": "<ruby>6日<rt>むいか</rt></ruby>から、どんな<ruby>天気<rt>てんき</rt></ruby>になりそうですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Weather like the rainy season."
+    },
+    {
+      "speaker": "slow",
+      "text": "九州北部の一部では、2日間の雨が、いつもの12月の何倍になるおそれがありますか。",
+      "ruby": "<ruby>九州北部<rt>きゅうしゅうほくぶ</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>では、<ruby>2日間<rt>ふつかかん</rt></ruby>の<ruby>雨<rt>あめ</rt></ruby>が、いつもの12<ruby>月<rt>がつ</rt></ruby>の<ruby>何倍<rt>なんばい</rt></ruby>になるおそれがありますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Two to three times a normal December's total."
+    },
+    {
+      "speaker": "slow",
+      "text": "8日ごろまで、名古屋や大阪の最高気温は何度ぐらいですか。",
+      "ruby": "<ruby>8日<rt>ようか</rt></ruby>ごろまで、<ruby>名古屋<rt>なごや</rt></ruby>や<ruby>大阪<rt>おおさか</rt></ruby>の<ruby>最高気温<rt>さいこうきおん</rt></ruby>は<ruby>何度<rt>なんど</rt></ruby>ぐらいですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About twenty degrees."
+    },
+    {
+      "speaker": "slow",
+      "text": "道路の下をくぐる低い道は、どうして注意が必要ですか。",
+      "ruby": "<ruby>道路<rt>どうろ</rt></ruby>の<ruby>下<rt>した</rt></ruby>をくぐる<ruby>低い<rt>ひくい</rt></ruby><ruby>道<rt>みち</rt></ruby>は、どうして<ruby>注意<rt>ちゅうい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Because water collects there easily."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
