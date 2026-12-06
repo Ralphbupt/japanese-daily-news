@@ -1,0 +1,461 @@
+{
+  "episode": 329,
+  "title": "黒部峡谷の「トロッコ電車」、今年の営業終わる、乗客18%増",
+  "titleZh": "黑部峡谷小火车结束今年运营，乘客增加18%",
+  "titleEn": "Kurobe Gorge trolley train ends its season, riders up 18%",
+  "date": "2026-12-07",
+  "source": "NHK、北日本新聞、北國新聞、黒部峡谷鉄道",
+  "level": "N5-N4",
+  "contentVersion": "2026120701",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "営業",
+      "reading": "えいぎょう",
+      "en": "business; operation (for customers)",
+      "zh": "营业"
+    },
+    {
+      "ja": "景色",
+      "reading": "けしき",
+      "en": "scenery; view",
+      "zh": "景色；风景"
+    },
+    {
+      "ja": "見送る",
+      "reading": "みおくる",
+      "en": "to see (someone) off",
+      "zh": "送行；目送"
+    },
+    {
+      "ja": "壊れる",
+      "reading": "こわれる",
+      "en": "to break; to be damaged",
+      "zh": "坏；损坏"
+    },
+    {
+      "ja": "直る",
+      "reading": "なおる",
+      "en": "to be fixed; to be repaired",
+      "zh": "修好；恢复"
+    },
+    {
+      "ja": "増える",
+      "reading": "ふえる",
+      "en": "to increase",
+      "zh": "增加"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ため",
+      "meaning": "because of ~ (reason)",
+      "meaningZh": "因为……；由于……",
+      "formation": "Verb plain past + ため",
+      "example": "能登半島地震で橋が壊れたため、終点の駅まで走ることができませんでした。",
+      "translation": "Because the bridge broke in the Noto earthquake, it could not run to the last station.",
+      "note": "A formal way to give a reason, common in news. After a plain verb it can also mean 'in order to'.",
+      "noteZh": "表示原因的书面说法，新闻中常用。接在动词原形后也可表示目的“为了……”。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ことができませんでした",
+      "meaning": "could not ~",
+      "meaningZh": "没能……；无法……",
+      "formation": "Verb dictionary form + ことができませんでした",
+      "example": "終点の駅まで走ることができませんでした。",
+      "translation": "It could not run to the last station.",
+      "note": "The past negative of 〜ことができる (can do ~).",
+      "noteZh": "“〜ことができる（能够……）”的过去否定形式。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ようになりました",
+      "meaning": "came to be able to ~; now can ~",
+      "meaningZh": "变得能够……了",
+      "formation": "Verb potential form + ようになりました",
+      "example": "3年ぶりに終点の駅まで走れるようになりました。",
+      "translation": "For the first time in 3 years, it became able to run to the last station.",
+      "note": "Shows a change: something that was not possible before is possible now.",
+      "noteZh": "表示变化：以前做不到的事情现在可以做到了。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜より",
+      "meaning": "than ~",
+      "meaningZh": "比……",
+      "formation": "Noun + より",
+      "example": "去年より18%増えました。",
+      "translation": "It increased 18% compared with last year.",
+      "note": "Marks the thing being compared against.",
+      "noteZh": "表示比较的对象。",
+      "level": "N5"
+    }
+  ],
+  "practiceZh": [
+    "富山県の黒部峡谷鉄道の「トロッコ電車」が、6日で今年の営業を終わりました。\n富山县黑部峡谷铁道的“小火车”于6日结束了今年的营业。\n営業 = business; operation (for customers)",
+    "トロッコ電車は、山の深い谷の中を走る小さな電車で、窓から見る景色が人気です。\n小火车是在山间深谷中行驶的小型列车，从车窗看到的风景很受欢迎。\n景色 = scenery; view",
+    "冬は雪がたくさん降るので、毎年、春まで電車を休みます。\n冬天会下很多雪，所以每年都会停运到春天。",
+    "いつもの年は11月30日までですが、今年は冬の初めの景色を楽しんでもらうため、6日まで走りました。\n往年运营到11月30日，但今年为了让游客欣赏初冬的景色，一直运行到了6日。",
+    "最後の日、宇奈月駅では、会社の人や温泉旅館のおかみさんたちが、手を振って最後の電車を見送りました。\n最后一天，在宇奈月站，公司员工和温泉旅馆的老板娘们挥手目送了最后一班列车。\n見送る = to see (someone) off",
+    "2024年の能登半島地震で橋が壊れたため、トロッコ電車は終点の駅まで走ることができませんでした。\n由于2024年能登半岛地震导致桥梁损坏，小火车一直无法开到终点站。\n壊れる = to break; to be damaged",
+    "橋が直って、10月1日から、3年ぶりに終点の駅まで走れるようになりました。\n桥梁修好后，从10月1日起，小火车时隔3年再次能够开到终点站。\n直る = to be fixed; to be repaired",
+    "今年トロッコ電車に乗った人は約67万8000人で、去年より18%増えました。\n今年乘坐小火车的人约有67万8000人，比去年增加了18%。\n増える = to increase",
+    "外国から来た人は約11万8000人で、4年続けて今までで一番多くなりました。\n来自国外的游客约有11万8000人，连续4年创下历史新高。"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December seventh: a little mountain train in Toyama, famous for its views, has stopped for the winter after a very busy year. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "富山県の黒部峡谷鉄道の「トロッコ電車」が、6日で今年の営業を終わりました。",
+      "zh": "富山县黑部峡谷铁道的“小火车”于6日结束了今年的营业。",
+      "en": "The \"trolley train\" of the Kurobe Gorge Railway in Toyama Prefecture finished this year's service on the 6th.",
+      "tts": "富山県のくろべきょうこくてつどうの「トロッコ電車」が、6日で今年の営業を終わりました。",
+      "ruby": "<ruby>富山県<rt>とやまけん</rt></ruby>の<ruby>黒部峡谷鉄道<rt>くろべきょうこくてつどう</rt></ruby>の「トロッコ<ruby>電車<rt>でんしゃ</rt></ruby>」が、<ruby>6日<rt>むいか</rt></ruby>で<ruby>今年<rt>ことし</rt></ruby>の<span class=\"vw\" data-ja=\"営業\" data-reading=\"えいぎょう\" data-en=\"business; operation (for customers)\"><ruby>営業<rt>えいぎょう</rt></ruby></span>を<ruby>終わり<rt>おわり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "トロッコ電車は、山の深い谷の中を走る小さな電車で、窓から見る景色が人気です。",
+      "zh": "小火车是在山间深谷中行驶的小型列车，从车窗看到的风景很受欢迎。",
+      "en": "The trolley train is a small train that runs through a deep mountain valley, and the scenery from its windows is popular.",
+      "ruby": "トロッコ<ruby>電車<rt>でんしゃ</rt></ruby>は、<ruby>山<rt>やま</rt></ruby>の<ruby>深い<rt>ふかい</rt></ruby><ruby>谷<rt>たに</rt></ruby>の<ruby>中<rt>なか</rt></ruby>を<ruby>走る<rt>はしる</rt></ruby><ruby>小さ<rt>ちいさ</rt></ruby>な<ruby>電車<rt>でんしゃ</rt></ruby>で、<ruby>窓<rt>まど</rt></ruby>から<ruby>見る<rt>みる</rt></ruby><span class=\"vw\" data-ja=\"景色\" data-reading=\"けしき\" data-en=\"scenery; view\"><ruby>景色<rt>けしき</rt></ruby></span>が<ruby>人気<rt>にんき</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "冬は雪がたくさん降るので、毎年、春まで電車を休みます。",
+      "zh": "冬天会下很多雪，所以每年都会停运到春天。",
+      "en": "Because a lot of snow falls in winter, the train stops running every year until spring.",
+      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>雪<rt>ゆき</rt></ruby>がたくさん<ruby>降る<rt>ふる</rt></ruby>ので、<ruby>毎年<rt>まいとし</rt></ruby>、<ruby>春<rt>はる</rt></ruby>まで<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>休み<rt>やすみ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "いつもの年は11月30日までですが、今年は冬の初めの景色を楽しんでもらうため、6日まで走りました。",
+      "zh": "往年运营到11月30日，但今年为了让游客欣赏初冬的景色，一直运行到了6日。",
+      "en": "In a usual year it runs until November 30, but this year it ran until the 6th so that people could enjoy the early-winter scenery.",
+      "ruby": "いつもの<ruby>年<rt>ねん</rt></ruby>は11<ruby>月<rt>がつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>までですが、<ruby>今年<rt>ことし</rt></ruby>は<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>初め<rt>はじめ</rt></ruby>の<span class=\"vw\" data-ja=\"景色\" data-reading=\"けしき\" data-en=\"scenery; view\"><ruby>景色<rt>けしき</rt></ruby></span>を<ruby>楽し<rt>たのし</rt></ruby>んでもらうため、<ruby>6日<rt>むいか</rt></ruby>まで<ruby>走り<rt>はしり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "最後の日、宇奈月駅では、会社の人や温泉旅館のおかみさんたちが、手を振って最後の電車を見送りました。",
+      "zh": "最后一天，在宇奈月站，公司员工和温泉旅馆的老板娘们挥手目送了最后一班列车。",
+      "en": "On the last day, at Unazuki Station, company staff and the landladies of hot-spring inns waved their hands and saw off the last train.",
+      "tts": "最後の日、うなづき駅では、会社の人や温泉旅館のおかみさんたちが、手を振って最後の電車を見送りました。",
+      "ruby": "<ruby>最後<rt>さいご</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>、<ruby>宇奈月<rt>うなづき</rt></ruby><ruby>駅<rt>えき</rt></ruby>では、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>や<ruby>温泉旅館<rt>おんせんりょかん</rt></ruby>のおかみさんたちが、<ruby>手<rt>て</rt></ruby>を<ruby>振っ<rt>ふっ</rt></ruby>て<ruby>最後<rt>さいご</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>見送り<rt>みおくり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "2024年の能登半島地震で橋が壊れたため、トロッコ電車は終点の駅まで走ることができませんでした。",
+      "zh": "由于2024年能登半岛地震导致桥梁损坏，小火车一直无法开到终点站。",
+      "en": "Because a bridge was damaged in the 2024 Noto Peninsula earthquake, the trolley train could not run to its last station.",
+      "ruby": "2024<ruby>年<rt>ねん</rt></ruby>の<ruby>能登<rt>のと</rt></ruby><ruby>半<rt>はん</rt></ruby><ruby>島<rt>しま</rt></ruby><ruby>地震<rt>じしん</rt></ruby>で<ruby>橋<rt>はし</rt></ruby>が<ruby>壊れ<rt>こわれ</rt></ruby>たため、トロッコ<ruby>電車<rt>でんしゃ</rt></ruby>は<ruby>終点<rt>しゅうてん</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>まで<ruby>走る<rt>はしる</rt></ruby>ことができませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "橋が直って、10月1日から、3年ぶりに終点の駅まで走れるようになりました。",
+      "zh": "桥梁修好后，从10月1日起，小火车时隔3年再次能够开到终点站。",
+      "en": "After the bridge was repaired, from October 1 the train was able to run to the last station for the first time in 3 years.",
+      "ruby": "<ruby>橋<rt>はし</rt></ruby>が<ruby>直っ<rt>なおっ</rt></ruby>て、10<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から、3<ruby>年<rt>ねん</rt></ruby>ぶりに<ruby>終点<rt>しゅうてん</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>まで<ruby>走れ<rt>はしれ</rt></ruby>るようになりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年トロッコ電車に乗った人は約67万8000人で、去年より18%増えました。",
+      "zh": "今年乘坐小火车的人约有67万8000人，比去年增加了18%。",
+      "en": "About 678,000 people rode the trolley train this year, 18% more than last year.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>トロッコ<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>乗っ<rt>のっ</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は<ruby>約<rt>やく</rt></ruby>67<ruby>万<rt>まん</rt></ruby>8000<ruby>人<rt>にん</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より18%<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "外国から来た人は約11万8000人で、4年続けて今までで一番多くなりました。",
+      "zh": "来自国外的游客约有11万8000人，连续4年创下历史新高。",
+      "en": "Visitors from abroad numbered about 118,000, the highest ever for the fourth year in a row.",
+      "ruby": "<ruby>外国<rt>がいこく</rt></ruby>から<ruby>来た<rt>きた</rt></ruby><ruby>人<rt>ひと</rt></ruby>は<ruby>約<rt>やく</rt></ruby>11<ruby>万<rt>まん</rt></ruby>8000<ruby>人<rt>にん</rt></ruby>で、4<ruby>年<rt>ねん</rt></ruby><ruby>続け<rt>つづけ</rt></ruby>て<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>多く<rt>おおく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "富山県の黒部峡谷鉄道の「トロッコ電車」が、6日で今年の営業を終わりました。",
+      "tts": "富山県のくろべきょうこくてつどうの「トロッコ電車」が、6日で今年の営業を終わりました。",
+      "ruby": "<ruby>富山県<rt>とやまけん</rt></ruby>の<ruby>黒部峡谷鉄道<rt>くろべきょうこくてつどう</rt></ruby>の「トロッコ<ruby>電車<rt>でんしゃ</rt></ruby>」が、<ruby>6日<rt>むいか</rt></ruby>で<ruby>今年<rt>ことし</rt></ruby>の<span class=\"vw\" data-ja=\"営業\" data-reading=\"えいぎょう\" data-en=\"business; operation (for customers)\"><ruby>営業<rt>えいぎょう</rt></ruby></span>を<ruby>終わり<rt>おわり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The trolley train of the Kurobe Gorge Railway in Toyama finished this year's service on the sixth."
+    },
+    {
+      "speaker": "vocab",
+      "text": "営業",
+      "ruby": "<span class=\"vw\" data-ja=\"営業\" data-reading=\"えいぎょう\" data-en=\"business; operation (for customers)\"><ruby>営業<rt>えいぎょう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means business, or service. Here, the train running for customers."
+    },
+    {
+      "speaker": "slow",
+      "text": "トロッコ電車は、山の深い谷の中を走る小さな電車で、窓から見る景色が人気です。",
+      "ruby": "トロッコ<ruby>電車<rt>でんしゃ</rt></ruby>は、<ruby>山<rt>やま</rt></ruby>の<ruby>深い<rt>ふかい</rt></ruby><ruby>谷<rt>たに</rt></ruby>の<ruby>中<rt>なか</rt></ruby>を<ruby>走る<rt>はしる</rt></ruby><ruby>小さ<rt>ちいさ</rt></ruby>な<ruby>電車<rt>でんしゃ</rt></ruby>で、<ruby>窓<rt>まど</rt></ruby>から<ruby>見る<rt>みる</rt></ruby><span class=\"vw\" data-ja=\"景色\" data-reading=\"けしき\" data-en=\"scenery; view\"><ruby>景色<rt>けしき</rt></ruby></span>が<ruby>人気<rt>にんき</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The trolley train is a small train running through a deep mountain valley. The view from its windows is popular."
+    },
+    {
+      "speaker": "vocab",
+      "text": "景色",
+      "ruby": "<span class=\"vw\" data-ja=\"景色\" data-reading=\"けしき\" data-en=\"scenery; view\"><ruby>景色<rt>けしき</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means scenery, a view."
+    },
+    {
+      "speaker": "slow",
+      "text": "冬は雪がたくさん降るので、毎年、春まで電車を休みます。",
+      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>雪<rt>ゆき</rt></ruby>がたくさん<ruby>降る<rt>ふる</rt></ruby>ので、<ruby>毎年<rt>まいとし</rt></ruby>、<ruby>春<rt>はる</rt></ruby>まで<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>休み<rt>やすみ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Snow falls heavily in winter, so every year the train rests until spring."
+    },
+    {
+      "speaker": "slow",
+      "text": "いつもの年は11月30日までですが、今年は冬の初めの景色を楽しんでもらうため、6日まで走りました。",
+      "ruby": "いつもの<ruby>年<rt>ねん</rt></ruby>は11<ruby>月<rt>がつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>までですが、<ruby>今年<rt>ことし</rt></ruby>は<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>初め<rt>はじめ</rt></ruby>の<span class=\"vw\" data-ja=\"景色\" data-reading=\"けしき\" data-en=\"scenery; view\"><ruby>景色<rt>けしき</rt></ruby></span>を<ruby>楽し<rt>たのし</rt></ruby>んでもらうため、<ruby>6日<rt>むいか</rt></ruby>まで<ruby>走り<rt>はしり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "In a usual year it runs until November thirtieth, but this year it ran until the sixth, so people could enjoy the early winter scenery."
+    },
+    {
+      "speaker": "slow",
+      "text": "最後の日、宇奈月駅では、会社の人や温泉旅館のおかみさんたちが、手を振って最後の電車を見送りました。",
+      "tts": "最後の日、うなづき駅では、会社の人や温泉旅館のおかみさんたちが、手を振って最後の電車を見送りました。",
+      "ruby": "<ruby>最後<rt>さいご</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>、<ruby>宇奈月<rt>うなづき</rt></ruby><ruby>駅<rt>えき</rt></ruby>では、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>や<ruby>温泉旅館<rt>おんせんりょかん</rt></ruby>のおかみさんたちが、<ruby>手<rt>て</rt></ruby>を<ruby>振っ<rt>ふっ</rt></ruby>て<ruby>最後<rt>さいご</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>見送り<rt>みおくり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the last day, at the station, company staff and the women who run the hot-spring inns waved and saw the last train off."
+    },
+    {
+      "speaker": "vocab",
+      "text": "見送る",
+      "ruby": "<span class=\"vw\" data-ja=\"見送る\" data-reading=\"みおくる\" data-en=\"to see (someone) off\"><ruby>見送る<rt>みおくる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to see someone off, to watch them leave."
+    },
+    {
+      "speaker": "slow",
+      "text": "2024年の能登半島地震で橋が壊れたため、トロッコ電車は終点の駅まで走ることができませんでした。",
+      "ruby": "2024<ruby>年<rt>ねん</rt></ruby>の<ruby>能登<rt>のと</rt></ruby><ruby>半<rt>はん</rt></ruby><ruby>島<rt>しま</rt></ruby><ruby>地震<rt>じしん</rt></ruby>で<ruby>橋<rt>はし</rt></ruby>が<ruby>壊れ<rt>こわれ</rt></ruby>たため、トロッコ<ruby>電車<rt>でんしゃ</rt></ruby>は<ruby>終点<rt>しゅうてん</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>まで<ruby>走る<rt>はしる</rt></ruby>ことができませんでした。"
+    },
+    {
+      "speaker": "host",
+      "text": "A bridge broke in the big earthquake of twenty twenty-four, so the train could not go all the way to the last station."
+    },
+    {
+      "speaker": "vocab",
+      "text": "壊れる",
+      "ruby": "<span class=\"vw\" data-ja=\"壊れる\" data-reading=\"こわれる\" data-en=\"to break; to be damaged\"><ruby>壊れ<rt>こわれ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to break, to be damaged."
+    },
+    {
+      "speaker": "slow",
+      "text": "橋が直って、10月1日から、3年ぶりに終点の駅まで走れるようになりました。",
+      "ruby": "<ruby>橋<rt>はし</rt></ruby>が<ruby>直っ<rt>なおっ</rt></ruby>て、10<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から、3<ruby>年<rt>ねん</rt></ruby>ぶりに<ruby>終点<rt>しゅうてん</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>まで<ruby>走れ<rt>はしれ</rt></ruby>るようになりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The bridge was repaired, and from October first, the train could reach the last station again for the first time in three years."
+    },
+    {
+      "speaker": "vocab",
+      "text": "直る",
+      "ruby": "<span class=\"vw\" data-ja=\"直る\" data-reading=\"なおる\" data-en=\"to be fixed; to be repaired\"><ruby>直る<rt>なおる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to be fixed or repaired."
+    },
+    {
+      "speaker": "slow",
+      "text": "今年トロッコ電車に乗った人は約67万8000人で、去年より18%増えました。",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>トロッコ<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>乗っ<rt>のっ</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は<ruby>約<rt>やく</rt></ruby>67<ruby>万<rt>まん</rt></ruby>8000<ruby>人<rt>にん</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より18%<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "About six hundred seventy-eight thousand people rode the train this year, eighteen percent more than last year."
+    },
+    {
+      "speaker": "vocab",
+      "text": "増える",
+      "ruby": "<span class=\"vw\" data-ja=\"増える\" data-reading=\"ふえる\" data-en=\"to increase\"><ruby>増え<rt>ふえ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to increase, to go up."
+    },
+    {
+      "speaker": "slow",
+      "text": "外国から来た人は約11万8000人で、4年続けて今までで一番多くなりました。",
+      "ruby": "<ruby>外国<rt>がいこく</rt></ruby>から<ruby>来た<rt>きた</rt></ruby><ruby>人<rt>ひと</rt></ruby>は<ruby>約<rt>やく</rt></ruby>11<ruby>万<rt>まん</rt></ruby>8000<ruby>人<rt>にん</rt></ruby>で、4<ruby>年<rt>ねん</rt></ruby><ruby>続け<rt>つづけ</rt></ruby>て<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>多く<rt>おおく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "About one hundred eighteen thousand visitors came from abroad. It was the most ever, for four years in a row."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "富山県の黒部峡谷鉄道の「トロッコ電車」が、6日で今年の営業を終わりました。",
+      "zh": "富山县黑部峡谷铁道的“小火车”于6日结束了今年的营业。",
+      "en": "The \"trolley train\" of the Kurobe Gorge Railway in Toyama Prefecture finished this year's service on the 6th.",
+      "tts": "富山県のくろべきょうこくてつどうの「トロッコ電車」が、6日で今年の営業を終わりました。",
+      "ruby": "<ruby>富山県<rt>とやまけん</rt></ruby>の<ruby>黒部峡谷鉄道<rt>くろべきょうこくてつどう</rt></ruby>の「トロッコ<ruby>電車<rt>でんしゃ</rt></ruby>」が、<ruby>6日<rt>むいか</rt></ruby>で<ruby>今年<rt>ことし</rt></ruby>の<span class=\"vw\" data-ja=\"営業\" data-reading=\"えいぎょう\" data-en=\"business; operation (for customers)\"><ruby>営業<rt>えいぎょう</rt></ruby></span>を<ruby>終わり<rt>おわり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "トロッコ電車は、山の深い谷の中を走る小さな電車で、窓から見る景色が人気です。",
+      "zh": "小火车是在山间深谷中行驶的小型列车，从车窗看到的风景很受欢迎。",
+      "en": "The trolley train is a small train that runs through a deep mountain valley, and the scenery from its windows is popular.",
+      "ruby": "トロッコ<ruby>電車<rt>でんしゃ</rt></ruby>は、<ruby>山<rt>やま</rt></ruby>の<ruby>深い<rt>ふかい</rt></ruby><ruby>谷<rt>たに</rt></ruby>の<ruby>中<rt>なか</rt></ruby>を<ruby>走る<rt>はしる</rt></ruby><ruby>小さ<rt>ちいさ</rt></ruby>な<ruby>電車<rt>でんしゃ</rt></ruby>で、<ruby>窓<rt>まど</rt></ruby>から<ruby>見る<rt>みる</rt></ruby><span class=\"vw\" data-ja=\"景色\" data-reading=\"けしき\" data-en=\"scenery; view\"><ruby>景色<rt>けしき</rt></ruby></span>が<ruby>人気<rt>にんき</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "冬は雪がたくさん降るので、毎年、春まで電車を休みます。",
+      "zh": "冬天会下很多雪，所以每年都会停运到春天。",
+      "en": "Because a lot of snow falls in winter, the train stops running every year until spring.",
+      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>雪<rt>ゆき</rt></ruby>がたくさん<ruby>降る<rt>ふる</rt></ruby>ので、<ruby>毎年<rt>まいとし</rt></ruby>、<ruby>春<rt>はる</rt></ruby>まで<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>休み<rt>やすみ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "いつもの年は11月30日までですが、今年は冬の初めの景色を楽しんでもらうため、6日まで走りました。",
+      "zh": "往年运营到11月30日，但今年为了让游客欣赏初冬的景色，一直运行到了6日。",
+      "en": "In a usual year it runs until November 30, but this year it ran until the 6th so that people could enjoy the early-winter scenery.",
+      "ruby": "いつもの<ruby>年<rt>ねん</rt></ruby>は11<ruby>月<rt>がつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>までですが、<ruby>今年<rt>ことし</rt></ruby>は<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>初め<rt>はじめ</rt></ruby>の<span class=\"vw\" data-ja=\"景色\" data-reading=\"けしき\" data-en=\"scenery; view\"><ruby>景色<rt>けしき</rt></ruby></span>を<ruby>楽し<rt>たのし</rt></ruby>んでもらうため、<ruby>6日<rt>むいか</rt></ruby>まで<ruby>走り<rt>はしり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "最後の日、宇奈月駅では、会社の人や温泉旅館のおかみさんたちが、手を振って最後の電車を見送りました。",
+      "zh": "最后一天，在宇奈月站，公司员工和温泉旅馆的老板娘们挥手目送了最后一班列车。",
+      "en": "On the last day, at Unazuki Station, company staff and the landladies of hot-spring inns waved their hands and saw off the last train.",
+      "tts": "最後の日、うなづき駅では、会社の人や温泉旅館のおかみさんたちが、手を振って最後の電車を見送りました。",
+      "ruby": "<ruby>最後<rt>さいご</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>、<ruby>宇奈月<rt>うなづき</rt></ruby><ruby>駅<rt>えき</rt></ruby>では、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>や<ruby>温泉旅館<rt>おんせんりょかん</rt></ruby>のおかみさんたちが、<ruby>手<rt>て</rt></ruby>を<ruby>振っ<rt>ふっ</rt></ruby>て<ruby>最後<rt>さいご</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>見送り<rt>みおくり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "2024年の能登半島地震で橋が壊れたため、トロッコ電車は終点の駅まで走ることができませんでした。",
+      "zh": "由于2024年能登半岛地震导致桥梁损坏，小火车一直无法开到终点站。",
+      "en": "Because a bridge was damaged in the 2024 Noto Peninsula earthquake, the trolley train could not run to its last station.",
+      "ruby": "2024<ruby>年<rt>ねん</rt></ruby>の<ruby>能登<rt>のと</rt></ruby><ruby>半<rt>はん</rt></ruby><ruby>島<rt>しま</rt></ruby><ruby>地震<rt>じしん</rt></ruby>で<ruby>橋<rt>はし</rt></ruby>が<ruby>壊れ<rt>こわれ</rt></ruby>たため、トロッコ<ruby>電車<rt>でんしゃ</rt></ruby>は<ruby>終点<rt>しゅうてん</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>まで<ruby>走る<rt>はしる</rt></ruby>ことができませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "橋が直って、10月1日から、3年ぶりに終点の駅まで走れるようになりました。",
+      "zh": "桥梁修好后，从10月1日起，小火车时隔3年再次能够开到终点站。",
+      "en": "After the bridge was repaired, from October 1 the train was able to run to the last station for the first time in 3 years.",
+      "ruby": "<ruby>橋<rt>はし</rt></ruby>が<ruby>直っ<rt>なおっ</rt></ruby>て、10<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から、3<ruby>年<rt>ねん</rt></ruby>ぶりに<ruby>終点<rt>しゅうてん</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>まで<ruby>走れ<rt>はしれ</rt></ruby>るようになりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年トロッコ電車に乗った人は約67万8000人で、去年より18%増えました。",
+      "zh": "今年乘坐小火车的人约有67万8000人，比去年增加了18%。",
+      "en": "About 678,000 people rode the trolley train this year, 18% more than last year.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>トロッコ<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>乗っ<rt>のっ</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は<ruby>約<rt>やく</rt></ruby>67<ruby>万<rt>まん</rt></ruby>8000<ruby>人<rt>にん</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より18%<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "外国から来た人は約11万8000人で、4年続けて今までで一番多くなりました。",
+      "zh": "来自国外的游客约有11万8000人，连续4年创下历史新高。",
+      "en": "Visitors from abroad numbered about 118,000, the highest ever for the fourth year in a row.",
+      "ruby": "<ruby>外国<rt>がいこく</rt></ruby>から<ruby>来た<rt>きた</rt></ruby><ruby>人<rt>ひと</rt></ruby>は<ruby>約<rt>やく</rt></ruby>11<ruby>万<rt>まん</rt></ruby>8000<ruby>人<rt>にん</rt></ruby>で、4<ruby>年<rt>ねん</rt></ruby><ruby>続け<rt>つづけ</rt></ruby>て<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>多く<rt>おおく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "トロッコ電車は、何日で今年の営業を終わりましたか。",
+      "ruby": "トロッコ<ruby>電車<rt>でんしゃ</rt></ruby>は、<ruby>何日<rt>なんにち</rt></ruby>で<ruby>今年<rt>ことし</rt></ruby>の<span class=\"vw\" data-ja=\"営業\" data-reading=\"えいぎょう\" data-en=\"business; operation (for customers)\"><ruby>営業<rt>えいぎょう</rt></ruby></span>を<ruby>終わり<rt>おわり</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the sixth."
+    },
+    {
+      "speaker": "slow",
+      "text": "冬は、どうして電車を休みますか。",
+      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>は、どうして<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>休み<rt>やすみ</rt></ruby>ますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Because a lot of snow falls."
+    },
+    {
+      "speaker": "slow",
+      "text": "今年トロッコ電車に乗った人は、約何人でしたか。",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>トロッコ<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>乗っ<rt>のっ</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は、<ruby>約<rt>やく</rt></ruby><ruby>何人<rt>なんにん</rt></ruby>でしたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About six hundred seventy-eight thousand."
+    },
+    {
+      "speaker": "slow",
+      "text": "10月1日から、トロッコ電車はどこまで走れるようになりましたか。",
+      "ruby": "10<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から、トロッコ<ruby>電車<rt>でんしゃ</rt></ruby>はどこまで<ruby>走れ<rt>はしれ</rt></ruby>るようになりましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "To the last station, for the first time in three years."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
