@@ -1,0 +1,524 @@
+{
+  "episode": 31,
+  "title": "朝の住宅街にイノシシ、4人けが　自転車の女性も転ぶ　広島",
+  "titleZh": "广岛清晨住宅区出现野猪，4人受伤",
+  "titleEn": "Wild boar in a Hiroshima neighborhood injures four people",
+  "date": "2026-12-06",
+  "source": "テレビ朝日系(ANN) / 日テレNEWS NNN / 広島テレビ / HOME広島ホームテレビ / KSB瀬戸内海放送",
+  "level": "N3-N2",
+  "contentVersion": "2026120601",
+  "grammar": [
+    {
+      "pattern": "〜によりますと",
+      "meaning": "according to ~",
+      "meaningZh": "据……说",
+      "formation": "Noun + によりますと",
+      "example": "警察によりますと、90代の男性がイノシシにかまれて、けがをしました。",
+      "translation": "According to police, a man in his 90s was bitten by the boar and injured.",
+      "note": "A polite form of 〜によると, common in news.",
+      "noteZh": "〜によると的礼貌说法，新闻中常用。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜られる（迷惑の受け身）",
+      "meaning": "to have ~ done to you (suffering passive)",
+      "meaningZh": "被……（受害被动）",
+      "formation": "Verb passive form",
+      "example": "自転車に乗っていた80代の女性も、イノシシにぶつかられて、転びました。",
+      "translation": "A woman in her 80s riding a bicycle was also hit by the boar and fell over.",
+      "note": "The passive shows the subject was affected by something unwelcome.",
+      "noteZh": "被动形式表示主语受到了不好的影响。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜かどうか",
+      "meaning": "whether or not ~",
+      "meaningZh": "是否……",
+      "formation": "Plain form / Noun + かどうか",
+      "example": "警察は、マツダの本社工場に現れたイノシシと同じかどうか、調べています。",
+      "translation": "Police are looking into whether it is the same boar that appeared at Mazda's head office plant.",
+      "note": "Embeds a yes/no question in a sentence.",
+      "noteZh": "把是非疑问句嵌入句子中。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜たら大変だ",
+      "meaning": "it would be terrible if ~",
+      "meaningZh": "要是……就糟了",
+      "formation": "Verb た-form + ら + 大変だ",
+      "example": "突進されたら大変だろうなと思った。",
+      "translation": "I thought it would be terrible to get charged by it.",
+      "note": "Imagines a bad result that could happen.",
+      "noteZh": "设想可能发生的坏结果。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜というと",
+      "meaning": "speaking of ~, when it comes to ~",
+      "meaningZh": "说到……",
+      "formation": "Noun + というと",
+      "example": "午前8時前というと、仕事や学校に出かける人が多い時間です。",
+      "translation": "Just before 8 a.m. is when lots of people are heading out to work or school.",
+      "note": "Takes up a topic and says what it brings to mind.",
+      "noteZh": "提起一个话题，并说出它让人联想到的内容。",
+      "level": "N3"
+    }
+  ],
+  "practiceZh": [
+    "5日の朝、広島市の住宅街にイノシシが現れ、4人がけがをしました。\n5日早上，一头野猪出现在广岛市的住宅区，造成4人受伤。\n「住宅街」：住宅区；「現れる」：出现",
+    "その後、周りの地域からも、およそ10件の通報が相次ぎました。\n之后，周边地区也接连打来约10通报警电话。\n「通報」：报警，通报；「相次ぐ」：接连发生",
+    "警察によりますと、90代の男性がイノシシにかまれて、けがをしました。\n据警方介绍，一名90多岁的男性被野猪咬伤。\n「〜によりますと」：据……说；「かまれる」：被咬",
+    "自転車に乗っていた80代の女性も、イノシシにぶつかられて、転びました。\n一名骑自行车的80多岁女性也被野猪撞倒在地。\n「ぶつかられる」：被撞（受害被动）",
+    "警察は、先月、同じ南区にあるマツダの本社工場に現れたイノシシと同じかどうか、調べています。\n警方正在调查，它是否就是上个月出现在同属南区的马自达总部工厂的那头野猪。\n「〜かどうか」：是否……",
+    "イノシシを目撃した人は「思ったより大きかったので、突進されたら大変だろうなと思った」と話していました。\n目击野猪的人说：“比想象的大，心想要是被它冲撞可就糟了。”\n「目撃」：目击；「突進」：猛冲；「〜たら大変だ」：要是……就糟了"
+  ],
+  "characters": {
+    "guide": {
+      "voice": "Charon",
+      "role": "日本語の案内役",
+      "lang": "ja",
+      "rate": "+0%"
+    },
+    "news": {
+      "voice": "Leda",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "+0%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "住宅街",
+      "reading": "じゅうたくがい",
+      "en": "residential area",
+      "zh": "住宅区"
+    },
+    {
+      "ja": "現れる",
+      "reading": "あらわれる",
+      "en": "to appear, to show up",
+      "zh": "出现"
+    },
+    {
+      "ja": "通報",
+      "reading": "つうほう",
+      "en": "report (to police), emergency call",
+      "zh": "报警，通报"
+    },
+    {
+      "ja": "相次ぐ",
+      "reading": "あいつぐ",
+      "en": "to happen one after another",
+      "zh": "接连发生"
+    },
+    {
+      "ja": "襲う",
+      "reading": "おそう",
+      "en": "to attack",
+      "zh": "袭击"
+    },
+    {
+      "ja": "目撃",
+      "reading": "もくげき",
+      "en": "witnessing, seeing with one's own eyes",
+      "zh": "目击"
+    },
+    {
+      "ja": "突進",
+      "reading": "とっしん",
+      "en": "charge, rushing at",
+      "zh": "猛冲，冲撞"
+    },
+    {
+      "ja": "まさか",
+      "reading": "まさか",
+      "en": "surely not; I never thought",
+      "zh": "没想到，难道"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "イノシシが現れて、けがをした人は何人でしたか。",
+      "a": "4人です。けがはみんな軽いです。"
+    },
+    {
+      "q": "自転車に乗っていた80代の女性は、どうなりましたか。",
+      "a": "イノシシにぶつかられて、転びました。"
+    },
+    {
+      "q": "警察は、何を調べていますか。",
+      "a": "先月マツダの本社工場に現れたイノシシと同じかどうかを調べています。"
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "guide",
+      "text": "こんにちは。日本語で聞くニュースです。今日は12月6日、日曜日です。",
+      "zh": "你好，这里是《用日语听新闻》。今天是12月6日，星期日。",
+      "en": "Hello, this is Japanese News to Listen To. Today is Sunday, December 6.",
+      "tts": "こんにちは。日本語で聞くニュースです。きょうは、じゅうにがつ、むいか、にちようびです。",
+      "ruby": "こんにちは。<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>聞く<rt>きく</rt></ruby>ニュースです。<ruby>今日は<rt>こんにちは</rt></ruby>12<ruby>月<rt>がつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>、<ruby>日曜日<rt>にちようび</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "朝8時前の住宅街に、体の長さ130センチのイノシシ。広島で、4人がけがをしました。",
+      "zh": "早上8点前的住宅区里，出现一头体长130厘米的野猪。在广岛，有4人受伤。",
+      "en": "A 130-centimeter wild boar in a residential area just before 8 a.m. In Hiroshima, four people were hurt.",
+      "tts": "朝はちじまえの住宅街に、体の長さひゃくさんじゅっセンチのイノシシ。広島で、よにんがけがをしました。",
+      "ruby": "<ruby>朝<rt>あさ</rt></ruby>8<ruby>時前<rt>じまえ</rt></ruby>の<span class=\"vw\" data-ja=\"住宅街\" data-reading=\"じゅうたくがい\" data-en=\"residential area\"><ruby>住宅街<rt>じゅうたくがい</rt></ruby></span>に、<ruby>体<rt>からだ</rt></ruby>の<ruby>長さ<rt>ながさ</rt></ruby>130センチのイノシシ。<ruby>広島<rt>ひろしま</rt></ruby>で、<ruby>4人<rt>よにん</rt></ruby>がけがをしました。"
+    },
+    {
+      "speaker": "news",
+      "text": "5日の朝、広島市の住宅街にイノシシが現れ、4人がけがをしました。",
+      "zh": "5日早上，一头野猪出现在广岛市的住宅区，造成4人受伤。",
+      "en": "On the morning of the 5th, a wild boar appeared in a residential area of Hiroshima City, and four people were hurt.",
+      "tts": "いつかの朝、広島市の住宅街にイノシシが現れ、よにんがけがをしました。",
+      "ruby": "<ruby>5日<rt>いつか</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>広島<rt>ひろしま</rt></ruby><ruby>市<rt>し</rt></ruby>の<span class=\"vw\" data-ja=\"住宅街\" data-reading=\"じゅうたくがい\" data-en=\"residential area\"><ruby>住宅街<rt>じゅうたくがい</rt></ruby></span>にイノシシが<ruby>現れ<rt>あらわれ</rt></ruby>、<ruby>4人<rt>よにん</rt></ruby>がけがをしました。"
+    },
+    {
+      "speaker": "news",
+      "text": "午前7時50分ごろ、広島市南区で「イノシシがいる」と警察に通報がありました。",
+      "zh": "上午7点50分左右，广岛市南区有人报警说“有野猪”。",
+      "en": "At around 7:50 a.m., police received a call saying there was a wild boar in Minami Ward, Hiroshima City.",
+      "tts": "ごぜん、しちじごじゅっぷんごろ、広島市みなみくで「イノシシがいる」と警察に通報がありました。",
+      "ruby": "<ruby>午前<rt>ごぜん</rt></ruby><ruby>7時<rt>しちじ</rt></ruby>50<ruby>分<rt>ぷん</rt></ruby>ごろ、<ruby>広島<rt>ひろしま</rt></ruby><ruby>市<rt>し</rt></ruby><ruby>南区<rt>みなみく</rt></ruby>で「イノシシがいる」と<ruby>警察<rt>けいさつ</rt></ruby>に<span class=\"vw\" data-ja=\"通報\" data-reading=\"つうほう\" data-en=\"report (to police), emergency call\"><ruby>通報<rt>つうほう</rt></ruby></span>がありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "その後、周りの地域からも、およそ10件の通報が相次ぎました。",
+      "zh": "之后，周边地区也接连打来约10通报警电话。",
+      "en": "After that, about 10 more calls came in one after another from the surrounding area.",
+      "tts": "その後、周りの地域からも、およそじゅっけんの通報が相次ぎました。",
+      "ruby": "その<ruby>後<rt>ご</rt></ruby>、<ruby>周り<rt>まわり</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>からも、およそ10<ruby>件<rt>けん</rt></ruby>の<span class=\"vw\" data-ja=\"通報\" data-reading=\"つうほう\" data-en=\"report (to police), emergency call\"><ruby>通報<rt>つうほう</rt></ruby></span>が<ruby>相次ぎ<rt>あいつぎ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "警察には、「イノシシが人にぶつかって逃げている」という通報もありました。",
+      "zh": "警方还接到报警称“野猪撞了人后跑掉了”。",
+      "en": "Police also got a call saying a boar had run into people and was running away.",
+      "ruby": "<ruby>警察<rt>けいさつ</rt></ruby>には、「イノシシが<ruby>人<rt>ひと</rt></ruby>にぶつかって<ruby>逃げ<rt>にげ</rt></ruby>ている」という<span class=\"vw\" data-ja=\"通報\" data-reading=\"つうほう\" data-en=\"report (to police), emergency call\"><ruby>通報<rt>つうほう</rt></ruby></span>もありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "警察によりますと、90代の男性がイノシシにかまれて、けがをしました。",
+      "zh": "据警方介绍，一名90多岁的男性被野猪咬伤。",
+      "en": "According to police, a man in his 90s was bitten by the boar and injured.",
+      "tts": "警察によりますと、きゅうじゅうだいの男性がイノシシにかまれて、けがをしました。",
+      "ruby": "<ruby>警察<rt>けいさつ</rt></ruby>によりますと、90<ruby>代<rt>だい</rt></ruby>の<ruby>男性<rt>だんせい</rt></ruby>がイノシシにかまれて、けがをしました。"
+    },
+    {
+      "speaker": "news",
+      "text": "自転車に乗っていた80代の女性も、イノシシにぶつかられて、転びました。",
+      "zh": "一名骑自行车的80多岁女性也被野猪撞倒在地。",
+      "en": "A woman in her 80s riding a bicycle was also hit by the boar and fell over.",
+      "tts": "自転車に乗っていたはちじゅうだいの女性も、イノシシにぶつかられて、転びました。",
+      "ruby": "<ruby>自転車<rt>じてんしゃ</rt></ruby>に<ruby>乗って<rt>のって</rt></ruby>いた80<ruby>代<rt>だい</rt></ruby>の<ruby>女性<rt>じょせい</rt></ruby>も、イノシシにぶつかられて、<ruby>転び<rt>ころび</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "10代の女性2人も襲われ、けがをした人は合わせて4人になりました。",
+      "zh": "两名十几岁的女性也遭到袭击，受伤者共计4人。",
+      "en": "Two women in their teens were also attacked, bringing the number of injured to four.",
+      "tts": "じゅうだいの女性ふたりも襲われ、けがをした人は合わせてよにんになりました。",
+      "ruby": "10<ruby>代<rt>だい</rt></ruby>の<ruby>女性<rt>じょせい</rt></ruby><ruby>2人<rt>ふたり</rt></ruby>も<ruby>襲わ<rt>おそわ</rt></ruby>れ、けがをした<ruby>人<rt>ひと</rt></ruby>は<ruby>合わ<rt>あわ</rt></ruby>せて<ruby>4人<rt>よにん</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "4人とも、けがは軽いということです。",
+      "zh": "据悉，4人都只是轻伤。",
+      "en": "All four are said to have only minor injuries.",
+      "tts": "よにんとも、けがは軽いということです。",
+      "ruby": "<ruby>4人<rt>よにん</rt></ruby>とも、けがは<ruby>軽い<rt>かるい</rt></ruby>ということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "イノシシの体の長さは、およそ130センチでした。",
+      "zh": "这头野猪的体长约130厘米。",
+      "en": "The boar was about 130 centimeters long.",
+      "tts": "イノシシの体の長さは、およそひゃくさんじゅっセンチでした。",
+      "ruby": "イノシシの<ruby>体<rt>からだ</rt></ruby>の<ruby>長さ<rt>ながさ</rt></ruby>は、およそ130センチでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "イノシシは、最初の通報があった場所から1キロほど離れた所で、警察官に捕まえられました。",
+      "zh": "野猪在距离最初报警地点约1公里的地方被警察抓获。",
+      "en": "The boar was caught by police officers about 1 kilometer from where it was first reported.",
+      "tts": "イノシシは、最初の通報があった場所からいちキロほど離れた所で、警察官に捕まえられました。",
+      "ruby": "イノシシは、<ruby>最初<rt>さいしょ</rt></ruby>の<span class=\"vw\" data-ja=\"通報\" data-reading=\"つうほう\" data-en=\"report (to police), emergency call\"><ruby>通報<rt>つうほう</rt></ruby></span>があった<ruby>場所<rt>ばしょ</rt></ruby>から1キロほど<ruby>離れ<rt>はなれ</rt></ruby>た<ruby>所<rt>ところ</rt></ruby>で、<ruby>警察官<rt>けいさつかん</rt></ruby>に<ruby>捕ま<rt>つかま</rt></ruby>えられました。"
+    },
+    {
+      "speaker": "news",
+      "text": "イノシシが捕まえられたのは、午前9時より前でした。",
+      "zh": "野猪在上午9点之前就被抓获了。",
+      "en": "The boar was caught before 9 a.m.",
+      "tts": "イノシシが捕まえられたのは、ごぜんくじより前でした。",
+      "ruby": "イノシシが<ruby>捕ま<rt>つかま</rt></ruby>えられたのは、<ruby>午前<rt>ごぜん</rt></ruby><ruby>9時<rt>くじ</rt></ruby>より<ruby>前<rt>まえ</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "この辺りでは、先月の終わりごろから、イノシシを見たという話が出ていました。",
+      "zh": "这一带从上个月底起，就有人说看到过野猪。",
+      "en": "In this area, people had been saying since late last month that they had seen a wild boar.",
+      "ruby": "この<ruby>辺り<rt>あたり</rt></ruby>では、<ruby>先月<rt>せんげつ</rt></ruby>の<ruby>終わり<rt>おわり</rt></ruby>ごろから、イノシシを<ruby>見た<rt>みた</rt></ruby>という<ruby>話<rt>はなし</rt></ruby>が<ruby>出て<rt>でて</rt></ruby>いました。"
+    },
+    {
+      "speaker": "news",
+      "text": "警察は、先月、同じ南区にあるマツダの本社工場に現れたイノシシと同じかどうか、調べています。",
+      "zh": "警方正在调查，它是否就是上个月出现在同属南区的马自达总部工厂的那头野猪。",
+      "en": "Police are looking into whether it is the same boar that appeared last month at Mazda's head office plant, also in Minami Ward.",
+      "tts": "警察は、先月、同じみなみくにあるマツダの本社工場に現れたイノシシと同じかどうか、調べています。",
+      "ruby": "<ruby>警察<rt>けいさつ</rt></ruby>は、<ruby>先月<rt>せんげつ</rt></ruby>、<ruby>同じ<rt>おなじ</rt></ruby><ruby>南区<rt>みなみく</rt></ruby>にあるマツダの<ruby>本社工場<rt>ほんしゃこうじょう</rt></ruby>に<ruby>現れ<rt>あらわれ</rt></ruby>たイノシシと<ruby>同じ<rt>おなじ</rt></ruby>かどうか、<ruby>調べ<rt>しらべ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "近くに住む人は「1週間ぐらい前に出たと聞いていた。まさかと思う」と話していました。",
+      "zh": "附近居民说：“大约一周前就听说出现过野猪。真没想到会这样。”",
+      "en": "A local resident said, \"I'd heard one had shown up about a week ago. I can hardly believe it.\"",
+      "tts": "近くに住む人は「いっしゅうかんぐらい前に出たと聞いていた。まさかと思う」と話していました。",
+      "ruby": "<ruby>近く<rt>ちかく</rt></ruby>に<ruby>住む<rt>すむ</rt></ruby><ruby>人<rt>ひと</rt></ruby>は「1<ruby>週間<rt>しゅうかん</rt></ruby>ぐらい<ruby>前<rt>まえ</rt></ruby>に<ruby>出た<rt>でた</rt></ruby>と<ruby>聞い<rt>きい</rt></ruby>ていた。<span class=\"vw\" data-ja=\"まさか\" data-reading=\"まさか\" data-en=\"surely not; I never thought\">まさかと</span><ruby>思う<rt>おもう</rt></ruby>」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "イノシシを目撃した人は「思ったより大きかったので、突進されたら大変だろうなと思った」と話していました。",
+      "zh": "目击野猪的人说：“比想象的大，心想要是被它冲撞可就糟了。”",
+      "en": "Someone who saw the boar said, \"It was bigger than I expected, so I thought it would be terrible to get charged by it.\"",
+      "ruby": "イノシシを<span class=\"vw\" data-ja=\"目撃\" data-reading=\"もくげき\" data-en=\"witnessing, seeing with one's own eyes\"><ruby>目撃<rt>もくげき</rt></ruby></span>した<ruby>人<rt>ひと</rt></ruby>は「<ruby>思った<rt>おもった</rt></ruby>より<ruby>大きか<rt>おおきか</rt></ruby>ったので、<span class=\"vw\" data-ja=\"突進\" data-reading=\"とっしん\" data-en=\"charge, rushing at\"><ruby>突進さ<rt>とっしんさ</rt></ruby></span>れたら<ruby>大変<rt>たいへん</rt></ruby>だろうなと<ruby>思った<rt>おもった</rt></ruby>」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "guide",
+      "text": "朝の住宅街に、体の長さ130センチのイノシシ。想像すると、かなり怖いですね。",
+      "zh": "早上的住宅区里，出现一头体长130厘米的野猪。光是想象一下就挺可怕的。",
+      "en": "A 130-centimeter wild boar in a residential street in the morning. Just imagining it is pretty scary.",
+      "tts": "朝の住宅街に、体の長さひゃくさんじゅっセンチのイノシシ。想像すると、かなり怖いですね。",
+      "ruby": "<ruby>朝<rt>あさ</rt></ruby>の<span class=\"vw\" data-ja=\"住宅街\" data-reading=\"じゅうたくがい\" data-en=\"residential area\"><ruby>住宅街<rt>じゅうたくがい</rt></ruby></span>に、<ruby>体<rt>からだ</rt></ruby>の<ruby>長さ<rt>ながさ</rt></ruby>130センチのイノシシ。<ruby>想像<rt>そうぞう</rt></ruby>すると、かなり<ruby>怖い<rt>こわい</rt></ruby>ですね。"
+    },
+    {
+      "speaker": "guide",
+      "text": "午前8時前というと、仕事や学校に出かける人が多い時間です。",
+      "zh": "上午8点前，正是很多人出门上班上学的时间。",
+      "en": "Just before 8 a.m. is when lots of people are heading out to work or school.",
+      "tts": "ごぜんはちじまえというと、仕事や学校に出かける人が多い時間です。",
+      "ruby": "<ruby>午前<rt>ごぜん</rt></ruby>8<ruby>時前<rt>じまえ</rt></ruby>というと、<ruby>仕事<rt>しごと</rt></ruby>や<ruby>学校<rt>がっこう</rt></ruby>に<ruby>出か<rt>でか</rt></ruby>ける<ruby>人<rt>ひと</rt></ruby>が<ruby>多い<rt>おおい</rt></ruby><ruby>時間<rt>じかん</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "いつもと同じ朝に、急にイノシシが走ってきたら、よけるのは難しいでしょう。",
+      "zh": "在和平常一样的早晨，要是野猪突然冲过来，恐怕很难躲开吧。",
+      "en": "On an ordinary morning, if a boar suddenly came running at you, it would be hard to get out of the way.",
+      "ruby": "いつもと<ruby>同じ<rt>おなじ</rt></ruby><ruby>朝<rt>あさ</rt></ruby>に、<ruby>急に<rt>きゅうに</rt></ruby>イノシシが<ruby>走っ<rt>はしっ</rt></ruby>てきたら、よけるのは<ruby>難しい<rt>むずかしい</rt></ruby>でしょう。"
+    },
+    {
+      "speaker": "guide",
+      "text": "けがをしたのは、90代の男性から10代の女性まで、年もいろいろでした。",
+      "zh": "受伤的人从90多岁的男性到十几岁的女性，年龄各不相同。",
+      "en": "Those hurt ranged in age from a man in his 90s to young women in their teens.",
+      "tts": "けがをしたのは、きゅうじゅうだいの男性からじゅうだいの女性まで、年もいろいろでした。",
+      "ruby": "けがをしたのは、90<ruby>代<rt>だい</rt></ruby>の<ruby>男性<rt>だんせい</rt></ruby>から10<ruby>代<rt>だい</rt></ruby>の<ruby>女性<rt>じょせい</rt></ruby>まで、<ruby>年<rt>とし</rt></ruby>もいろいろでした。"
+    },
+    {
+      "speaker": "guide",
+      "text": "自転車の女性は、ぶつかられて転んでしまいました。4人とも、けがが軽くて本当によかったです。",
+      "zh": "骑自行车的女性被撞倒了。4个人都只是轻伤，真是万幸。",
+      "en": "The woman on the bicycle was knocked over. It's a real relief that all four were only slightly hurt.",
+      "tts": "自転車の女性は、ぶつかられて転んでしまいました。よにんとも、けがが軽くて本当によかったです。",
+      "ruby": "<ruby>自転車<rt>じてんしゃ</rt></ruby>の<ruby>女性<rt>じょせい</rt></ruby>は、ぶつかられて<ruby>転ん<rt>ころん</rt></ruby>でしまいました。<ruby>4人<rt>よにん</rt></ruby>とも、けがが<ruby>軽く<rt>かるく</rt></ruby>て<ruby>本当<rt>ほんとう</rt></ruby>によかったです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "最初の通報から、捕まるまでは、2時間もありませんでした。その短い間に、4人がけがをしたのです。",
+      "zh": "从第一次报警到被抓住，还不到2个小时。就在这短短的时间里，有4个人受了伤。",
+      "en": "Less than two hours passed between the first call and the capture. In that short time, four people were hurt.",
+      "tts": "最初の通報から、捕まるまでは、にじかんもありませんでした。その短いあいだに、よにんがけがをしたのです。",
+      "ruby": "<ruby>最初<rt>さいしょ</rt></ruby>の<span class=\"vw\" data-ja=\"通報\" data-reading=\"つうほう\" data-en=\"report (to police), emergency call\"><ruby>通報<rt>つうほう</rt></ruby></span>から、<ruby>捕ま<rt>つかま</rt></ruby>るまでは、2<ruby>時間<rt>じかん</rt></ruby>もありませんでした。その<ruby>短い<rt>みじかい</rt></ruby><ruby>間<rt>あいだ</rt></ruby>に、<ruby>4人<rt>よにん</rt></ruby>がけがをしたのです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "イノシシは山の動物というイメージですが、今回は、広島市の中の、人がたくさん住んでいる町に出てきました。",
+      "zh": "说到野猪，人们印象中它是山里的动物，但这次它跑进了广岛市里很多人居住的街区。",
+      "en": "We tend to think of wild boars as mountain animals, but this time one came into a neighborhood in Hiroshima City where lots of people live.",
+      "ruby": "イノシシは<ruby>山<rt>やま</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>というイメージですが、<ruby>今回<rt>こんかい</rt></ruby>は、<ruby>広島<rt>ひろしま</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>中の<rt>なかの</rt></ruby>、<ruby>人<rt>ひと</rt></ruby>がたくさん<ruby>住ん<rt>すん</rt></ruby>でいる<ruby>町<rt>まち</rt></ruby>に<ruby>出て<rt>でて</rt></ruby>きました。"
+    },
+    {
+      "speaker": "guide",
+      "text": "しかも、先月の終わりごろから、この辺りで何度も見られていました。",
+      "zh": "而且，从上个月底起，这一带就多次有人看到它。",
+      "en": "What's more, it had been seen around here several times since late last month.",
+      "ruby": "しかも、<ruby>先月<rt>せんげつ</rt></ruby>の<ruby>終わり<rt>おわり</rt></ruby>ごろから、この<ruby>辺り<rt>あたり</rt></ruby>で<ruby>何度<rt>なんど</rt></ruby>も<ruby>見ら<rt>みら</rt></ruby>れていました。"
+    },
+    {
+      "speaker": "guide",
+      "text": "近くの人の「まさかと思う」という言葉に、驚きがよく表れています。",
+      "zh": "附近居民那句“真没想到”，很好地表现出了大家的惊讶。",
+      "en": "A neighbor's words, \"I can hardly believe it,\" really show the surprise people felt.",
+      "ruby": "<ruby>近く<rt>ちかく</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>の「<span class=\"vw\" data-ja=\"まさか\" data-reading=\"まさか\" data-en=\"surely not; I never thought\">まさかと</span><ruby>思う<rt>おもう</rt></ruby>」という<ruby>言葉<rt>ことば</rt></ruby>に、<ruby>驚き<rt>おどろき</rt></ruby>がよく<ruby>表れ<rt>あらわれ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "この番組でも、町に出てきたクマやシカのニュースを、何度か伝えてきました。",
+      "zh": "这个节目也曾多次报道过熊和鹿跑进城镇的新闻。",
+      "en": "On this show, too, we've reported a few times on bears and deer turning up in towns.",
+      "ruby": "この<ruby>番組<rt>ばんぐみ</rt></ruby>でも、<ruby>町<rt>まち</rt></ruby>に<ruby>出て<rt>でて</rt></ruby>きたクマやシカのニュースを、<ruby>何度<rt>なんど</rt></ruby>か<ruby>伝え<rt>つたえ</rt></ruby>てきました。"
+    },
+    {
+      "speaker": "guide",
+      "text": "動物にとっても、人にとっても、町の中で出会うのは危ないことです。",
+      "zh": "无论对动物还是对人来说，在城里相遇都是危险的事。",
+      "en": "For both the animals and people, running into each other in town is dangerous.",
+      "ruby": "<ruby>動物<rt>どうぶつ</rt></ruby>にとっても、<ruby>人<rt>ひと</rt></ruby>にとっても、<ruby>町<rt>まち</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>出会う<rt>であう</rt></ruby>のは<ruby>危ない<rt>あぶない</rt></ruby>ことです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "今回も、見た人たちが次々に警察に知らせて、イノシシは捕まりました。",
+      "zh": "这次也是看到的人接连报警，野猪才被抓住。",
+      "en": "This time too, people who saw it called the police one after another, and the boar was caught.",
+      "ruby": "<ruby>今回<rt>こんかい</rt></ruby>も、<ruby>見た<rt>みた</rt></ruby><ruby>人<rt>ひと</rt></ruby>たちが<ruby>次々<rt>つぎつぎ</rt></ruby>に<ruby>警察<rt>けいさつ</rt></ruby>に<ruby>知らせ<rt>しらせ</rt></ruby>て、イノシシは<ruby>捕ま<rt>つかま</rt></ruby>りました。"
+    },
+    {
+      "speaker": "guide",
+      "text": "もし見かけたら、近づかないで、すぐに知らせることが大切ですね。",
+      "zh": "如果看到了，不要靠近，马上报告，这一点很重要。",
+      "en": "If you ever see one, it's important not to go near it and to report it right away.",
+      "ruby": "もし<ruby>見かけ<rt>みかけ</rt></ruby>たら、<ruby>近づ<rt>ちかづ</rt></ruby>かないで、すぐに<ruby>知らせ<rt>しらせ</rt></ruby>ることが<ruby>大切<rt>たいせつ</rt></ruby>ですね。"
+    },
+    {
+      "speaker": "guide",
+      "text": "「思ったより大きかった」という言葉からも、その怖さが伝わってきます。",
+      "zh": "从“比想象的大”这句话里，也能感受到那种恐惧。",
+      "en": "The words \"bigger than I expected\" also tell you how frightening it was.",
+      "ruby": "「<ruby>思った<rt>おもった</rt></ruby>より<ruby>大きか<rt>おおきか</rt></ruby>った」という<ruby>言葉<rt>ことば</rt></ruby>からも、その<ruby>怖さ<rt>こわさ</rt></ruby>が<ruby>伝わ<rt>つたわ</rt></ruby>ってきます。"
+    },
+    {
+      "speaker": "guide",
+      "text": "それでは、もう一度、ニュースを聞いてみましょう。今度は、さっきより分かるはずです。",
+      "zh": "那么，我们再听一遍新闻吧。这次应该比刚才更容易听懂。",
+      "en": "Now, let's listen to the news once more. This time it should be easier to follow.",
+      "break": true,
+      "ruby": "それでは、もう<ruby>一度<rt>いちど</rt></ruby>、ニュースを<ruby>聞い<rt>きい</rt></ruby>てみましょう。<ruby>今度<rt>こんど</rt></ruby>は、さっきより<ruby>分か<rt>わか</rt></ruby>るはずです。"
+    },
+    {
+      "speaker": "news",
+      "text": "5日の朝、広島市の住宅街にイノシシが現れ、4人がけがをしました。",
+      "zh": "5日早上，一头野猪出现在广岛市的住宅区，造成4人受伤。",
+      "en": "On the morning of the 5th, a wild boar appeared in a residential area of Hiroshima City, and four people were hurt.",
+      "tts": "いつかの朝、広島市の住宅街にイノシシが現れ、よにんがけがをしました。",
+      "ruby": "<ruby>5日<rt>いつか</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>広島<rt>ひろしま</rt></ruby><ruby>市<rt>し</rt></ruby>の<span class=\"vw\" data-ja=\"住宅街\" data-reading=\"じゅうたくがい\" data-en=\"residential area\"><ruby>住宅街<rt>じゅうたくがい</rt></ruby></span>にイノシシが<ruby>現れ<rt>あらわれ</rt></ruby>、<ruby>4人<rt>よにん</rt></ruby>がけがをしました。"
+    },
+    {
+      "speaker": "news",
+      "text": "午前7時50分ごろ、広島市南区で「イノシシがいる」と警察に通報がありました。",
+      "zh": "上午7点50分左右，广岛市南区有人报警说“有野猪”。",
+      "en": "At around 7:50 a.m., police received a call saying there was a wild boar in Minami Ward, Hiroshima City.",
+      "tts": "ごぜん、しちじごじゅっぷんごろ、広島市みなみくで「イノシシがいる」と警察に通報がありました。",
+      "ruby": "<ruby>午前<rt>ごぜん</rt></ruby><ruby>7時<rt>しちじ</rt></ruby>50<ruby>分<rt>ぷん</rt></ruby>ごろ、<ruby>広島<rt>ひろしま</rt></ruby><ruby>市<rt>し</rt></ruby><ruby>南区<rt>みなみく</rt></ruby>で「イノシシがいる」と<ruby>警察<rt>けいさつ</rt></ruby>に<span class=\"vw\" data-ja=\"通報\" data-reading=\"つうほう\" data-en=\"report (to police), emergency call\"><ruby>通報<rt>つうほう</rt></ruby></span>がありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "その後、周りの地域からも、およそ10件の通報が相次ぎました。",
+      "zh": "之后，周边地区也接连打来约10通报警电话。",
+      "en": "After that, about 10 more calls came in one after another from the surrounding area.",
+      "tts": "その後、周りの地域からも、およそじゅっけんの通報が相次ぎました。",
+      "ruby": "その<ruby>後<rt>ご</rt></ruby>、<ruby>周り<rt>まわり</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>からも、およそ10<ruby>件<rt>けん</rt></ruby>の<span class=\"vw\" data-ja=\"通報\" data-reading=\"つうほう\" data-en=\"report (to police), emergency call\"><ruby>通報<rt>つうほう</rt></ruby></span>が<ruby>相次ぎ<rt>あいつぎ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "警察には、「イノシシが人にぶつかって逃げている」という通報もありました。",
+      "zh": "警方还接到报警称“野猪撞了人后跑掉了”。",
+      "en": "Police also got a call saying a boar had run into people and was running away.",
+      "ruby": "<ruby>警察<rt>けいさつ</rt></ruby>には、「イノシシが<ruby>人<rt>ひと</rt></ruby>にぶつかって<ruby>逃げ<rt>にげ</rt></ruby>ている」という<span class=\"vw\" data-ja=\"通報\" data-reading=\"つうほう\" data-en=\"report (to police), emergency call\"><ruby>通報<rt>つうほう</rt></ruby></span>もありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "警察によりますと、90代の男性がイノシシにかまれて、けがをしました。",
+      "zh": "据警方介绍，一名90多岁的男性被野猪咬伤。",
+      "en": "According to police, a man in his 90s was bitten by the boar and injured.",
+      "tts": "警察によりますと、きゅうじゅうだいの男性がイノシシにかまれて、けがをしました。",
+      "ruby": "<ruby>警察<rt>けいさつ</rt></ruby>によりますと、90<ruby>代<rt>だい</rt></ruby>の<ruby>男性<rt>だんせい</rt></ruby>がイノシシにかまれて、けがをしました。"
+    },
+    {
+      "speaker": "news",
+      "text": "自転車に乗っていた80代の女性も、イノシシにぶつかられて、転びました。",
+      "zh": "一名骑自行车的80多岁女性也被野猪撞倒在地。",
+      "en": "A woman in her 80s riding a bicycle was also hit by the boar and fell over.",
+      "tts": "自転車に乗っていたはちじゅうだいの女性も、イノシシにぶつかられて、転びました。",
+      "ruby": "<ruby>自転車<rt>じてんしゃ</rt></ruby>に<ruby>乗って<rt>のって</rt></ruby>いた80<ruby>代<rt>だい</rt></ruby>の<ruby>女性<rt>じょせい</rt></ruby>も、イノシシにぶつかられて、<ruby>転び<rt>ころび</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "10代の女性2人も襲われ、けがをした人は合わせて4人になりました。",
+      "zh": "两名十几岁的女性也遭到袭击，受伤者共计4人。",
+      "en": "Two women in their teens were also attacked, bringing the number of injured to four.",
+      "tts": "じゅうだいの女性ふたりも襲われ、けがをした人は合わせてよにんになりました。",
+      "ruby": "10<ruby>代<rt>だい</rt></ruby>の<ruby>女性<rt>じょせい</rt></ruby><ruby>2人<rt>ふたり</rt></ruby>も<ruby>襲わ<rt>おそわ</rt></ruby>れ、けがをした<ruby>人<rt>ひと</rt></ruby>は<ruby>合わ<rt>あわ</rt></ruby>せて<ruby>4人<rt>よにん</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "4人とも、けがは軽いということです。",
+      "zh": "据悉，4人都只是轻伤。",
+      "en": "All four are said to have only minor injuries.",
+      "tts": "よにんとも、けがは軽いということです。",
+      "ruby": "<ruby>4人<rt>よにん</rt></ruby>とも、けがは<ruby>軽い<rt>かるい</rt></ruby>ということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "イノシシの体の長さは、およそ130センチでした。",
+      "zh": "这头野猪的体长约130厘米。",
+      "en": "The boar was about 130 centimeters long.",
+      "tts": "イノシシの体の長さは、およそひゃくさんじゅっセンチでした。",
+      "ruby": "イノシシの<ruby>体<rt>からだ</rt></ruby>の<ruby>長さ<rt>ながさ</rt></ruby>は、およそ130センチでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "イノシシは、最初の通報があった場所から1キロほど離れた所で、警察官に捕まえられました。",
+      "zh": "野猪在距离最初报警地点约1公里的地方被警察抓获。",
+      "en": "The boar was caught by police officers about 1 kilometer from where it was first reported.",
+      "tts": "イノシシは、最初の通報があった場所からいちキロほど離れた所で、警察官に捕まえられました。",
+      "ruby": "イノシシは、<ruby>最初<rt>さいしょ</rt></ruby>の<span class=\"vw\" data-ja=\"通報\" data-reading=\"つうほう\" data-en=\"report (to police), emergency call\"><ruby>通報<rt>つうほう</rt></ruby></span>があった<ruby>場所<rt>ばしょ</rt></ruby>から1キロほど<ruby>離れ<rt>はなれ</rt></ruby>た<ruby>所<rt>ところ</rt></ruby>で、<ruby>警察官<rt>けいさつかん</rt></ruby>に<ruby>捕ま<rt>つかま</rt></ruby>えられました。"
+    },
+    {
+      "speaker": "news",
+      "text": "イノシシが捕まえられたのは、午前9時より前でした。",
+      "zh": "野猪在上午9点之前就被抓获了。",
+      "en": "The boar was caught before 9 a.m.",
+      "tts": "イノシシが捕まえられたのは、ごぜんくじより前でした。",
+      "ruby": "イノシシが<ruby>捕ま<rt>つかま</rt></ruby>えられたのは、<ruby>午前<rt>ごぜん</rt></ruby><ruby>9時<rt>くじ</rt></ruby>より<ruby>前<rt>まえ</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "この辺りでは、先月の終わりごろから、イノシシを見たという話が出ていました。",
+      "zh": "这一带从上个月底起，就有人说看到过野猪。",
+      "en": "In this area, people had been saying since late last month that they had seen a wild boar.",
+      "ruby": "この<ruby>辺り<rt>あたり</rt></ruby>では、<ruby>先月<rt>せんげつ</rt></ruby>の<ruby>終わり<rt>おわり</rt></ruby>ごろから、イノシシを<ruby>見た<rt>みた</rt></ruby>という<ruby>話<rt>はなし</rt></ruby>が<ruby>出て<rt>でて</rt></ruby>いました。"
+    },
+    {
+      "speaker": "news",
+      "text": "警察は、先月、同じ南区にあるマツダの本社工場に現れたイノシシと同じかどうか、調べています。",
+      "zh": "警方正在调查，它是否就是上个月出现在同属南区的马自达总部工厂的那头野猪。",
+      "en": "Police are looking into whether it is the same boar that appeared last month at Mazda's head office plant, also in Minami Ward.",
+      "tts": "警察は、先月、同じみなみくにあるマツダの本社工場に現れたイノシシと同じかどうか、調べています。",
+      "ruby": "<ruby>警察<rt>けいさつ</rt></ruby>は、<ruby>先月<rt>せんげつ</rt></ruby>、<ruby>同じ<rt>おなじ</rt></ruby><ruby>南区<rt>みなみく</rt></ruby>にあるマツダの<ruby>本社工場<rt>ほんしゃこうじょう</rt></ruby>に<ruby>現れ<rt>あらわれ</rt></ruby>たイノシシと<ruby>同じ<rt>おなじ</rt></ruby>かどうか、<ruby>調べ<rt>しらべ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "近くに住む人は「1週間ぐらい前に出たと聞いていた。まさかと思う」と話していました。",
+      "zh": "附近居民说：“大约一周前就听说出现过野猪。真没想到会这样。”",
+      "en": "A local resident said, \"I'd heard one had shown up about a week ago. I can hardly believe it.\"",
+      "tts": "近くに住む人は「いっしゅうかんぐらい前に出たと聞いていた。まさかと思う」と話していました。",
+      "ruby": "<ruby>近く<rt>ちかく</rt></ruby>に<ruby>住む<rt>すむ</rt></ruby><ruby>人<rt>ひと</rt></ruby>は「1<ruby>週間<rt>しゅうかん</rt></ruby>ぐらい<ruby>前<rt>まえ</rt></ruby>に<ruby>出た<rt>でた</rt></ruby>と<ruby>聞い<rt>きい</rt></ruby>ていた。<span class=\"vw\" data-ja=\"まさか\" data-reading=\"まさか\" data-en=\"surely not; I never thought\">まさかと</span><ruby>思う<rt>おもう</rt></ruby>」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "イノシシを目撃した人は「思ったより大きかったので、突進されたら大変だろうなと思った」と話していました。",
+      "zh": "目击野猪的人说：“比想象的大，心想要是被它冲撞可就糟了。”",
+      "en": "Someone who saw the boar said, \"It was bigger than I expected, so I thought it would be terrible to get charged by it.\"",
+      "ruby": "イノシシを<span class=\"vw\" data-ja=\"目撃\" data-reading=\"もくげき\" data-en=\"witnessing, seeing with one's own eyes\"><ruby>目撃<rt>もくげき</rt></ruby></span>した<ruby>人<rt>ひと</rt></ruby>は「<ruby>思った<rt>おもった</rt></ruby>より<ruby>大きか<rt>おおきか</rt></ruby>ったので、<span class=\"vw\" data-ja=\"突進\" data-reading=\"とっしん\" data-en=\"charge, rushing at\"><ruby>突進さ<rt>とっしんさ</rt></ruby></span>れたら<ruby>大変<rt>たいへん</rt></ruby>だろうなと<ruby>思った<rt>おもった</rt></ruby>」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "guide",
+      "text": "あなたの住んでいる町で、野生の動物を見たことはありますか。もし道で出会ったら、どうしますか。今日も聞いてくださって、ありがとうございました。また明日。",
+      "zh": "你在自己住的地方见过野生动物吗？如果在路上遇到了，你会怎么做？感谢你今天的收听，明天见。",
+      "en": "Have you ever seen a wild animal in the town where you live? What would you do if you met one on the street? Thank you for listening today. See you tomorrow.",
+      "tts": "あなたの住んでいる町で、野生の動物を見たことはありますか。もし道で出会ったら、どうしますか。きょうも聞いてくださって、ありがとうございました。また明日。",
+      "ruby": "あなたの<ruby>住ん<rt>すん</rt></ruby>でいる<ruby>町<rt>まち</rt></ruby>で、<ruby>野生<rt>やせい</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>を<ruby>見た<rt>みた</rt></ruby>ことはありますか。もし<ruby>道<rt>みち</rt></ruby>で<ruby>出会っ<rt>であっ</rt></ruby>たら、どうしますか。<ruby>今日<rt>きょう</rt></ruby>も<ruby>聞い<rt>きい</rt></ruby>てくださって、ありがとうございました。また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
