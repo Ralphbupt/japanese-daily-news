@@ -1,0 +1,631 @@
+{
+  "episode": 328,
+  "title": "109シネマズに不正アクセス、全国の映画館を休館",
+  "titleZh": "109影院遭非法访问，全国影院停业",
+  "titleEn": "109 Cinemas closes all its theaters after a cyberattack",
+  "date": "2026-12-06",
+  "source": "東急レクリエーション発表、テレビ朝日（ANN）、ビジネス+IT",
+  "level": "N4-N3",
+  "contentVersion": "2026120601",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "休館",
+      "reading": "きゅうかん",
+      "en": "closing (of a theater, museum, etc.) for the day",
+      "zh": "（影院、博物馆等）闭馆；停业"
+    },
+    {
+      "ja": "気づく",
+      "reading": "きづく",
+      "en": "to notice; to realize",
+      "zh": "注意到；发现"
+    },
+    {
+      "ja": "減らす",
+      "reading": "へらす",
+      "en": "to reduce; to cut back",
+      "zh": "减少；缩减"
+    },
+    {
+      "ja": "可能性",
+      "reading": "かのうせい",
+      "en": "possibility",
+      "zh": "可能性"
+    },
+    {
+      "ja": "含まれる",
+      "reading": "ふくまれる",
+      "en": "to be included",
+      "zh": "被包含；包括在内"
+    },
+    {
+      "ja": "応募する",
+      "reading": "おうぼする",
+      "en": "to apply; to enter (a contest, campaign)",
+      "zh": "报名；应征；参加（活动）"
+    },
+    {
+      "ja": "確かめる",
+      "reading": "たしかめる",
+      "en": "to check; to make sure",
+      "zh": "确认；查明"
+    },
+    {
+      "ja": "呼びかける",
+      "reading": "よびかける",
+      "en": "to call on; to urge",
+      "zh": "呼吁；号召"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ためです",
+      "meaning": "it is because ~",
+      "meaningZh": "是因为……",
+      "formation": "Plain form + ためです（Noun + の + ためです）",
+      "example": "会社のウェブサイトが、外から不正アクセスを受けたためです。",
+      "translation": "It is because the company's website suffered unauthorized access from outside.",
+      "note": "Gives the reason for something just mentioned; common in news.",
+      "noteZh": "说明前面所说事情的原因，新闻中常用。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜可能性が高い",
+      "meaning": "there is a high possibility that ~; most likely ~",
+      "meaningZh": "……的可能性很大；很可能……",
+      "formation": "Plain form + 可能性が高い",
+      "example": "会員の情報が、外に漏れた可能性が高いです。",
+      "translation": "Members' information has most likely leaked out.",
+      "note": "States that something is likely, without saying it is certain.",
+      "noteZh": "表示某事很可能发生，但并不确定。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜おそれがある",
+      "meaning": "there is a risk that ~; ~ may (something bad)",
+      "meaningZh": "有……的危险；恐怕会……",
+      "formation": "Verb plain form + おそれがある",
+      "example": "情報が漏れたおそれがあります。",
+      "translation": "The information may have leaked.",
+      "note": "Used only for bad possibilities; formal and common in news.",
+      "noteZh": "只用于不好的可能性，语气正式，新闻常用。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜かどうか",
+      "meaning": "whether or not ~",
+      "meaningZh": "是否……",
+      "formation": "Plain form + かどうか（な-adj / Noun without だ）",
+      "example": "10日から映画館を開けるかどうかは、まだ決まっていません。",
+      "translation": "Whether the theaters will open from the 10th has not been decided yet.",
+      "note": "Embeds a yes-no question inside a sentence.",
+      "noteZh": "把是非疑问嵌入句子中。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜予定だった",
+      "meaning": "was scheduled to ~; was supposed to ~",
+      "meaningZh": "原定……；本来计划……",
+      "formation": "Verb dictionary form + 予定だった",
+      "example": "8日に売り始める予定だったチケットです。",
+      "translation": "These are tickets that were scheduled to go on sale on the 8th.",
+      "note": "The past form often hints that the plan has changed.",
+      "noteZh": "用过去形时，常暗示计划有了变化。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "映画館のチェーン「109シネマズ」が、全国にある19の映画館を、8日と9日の2日間、すべて休館すると発表しました。\n电影院连锁“109 CINEMAS”宣布，全国19家影院将在8日和9日两天全部停业。\n休館 = closing (of a theater, museum, etc.) for the day",
+    "会社のウェブサイトが、外から不正アクセスを受けたためです。\n这是因为公司的网站遭到了来自外部的非法访问。",
+    "会社は今月1日の夜中に不正アクセスに気づいて、チケットを売るページなど、すべてのウェブのサービスを止めました。\n公司在本月1日凌晨发现了非法访问，并停止了售票页面等所有网络服务。\n気づく = to notice; to realize",
+    "その後、映画館の営業を少しずつ減らしていました。\n此后，公司逐步缩减了影院的营业。\n減らす = to reduce; to cut back",
+    "7日は、15の映画館が一日中休みで、4つの映画館だけが一部の映画を上映します。\n7日，15家影院全天停业，只有4家影院放映部分电影。",
+    "会社は5日、ポイントカードの会員の情報、およそ170万件が、外に漏れた可能性が高いと発表しました。\n公司5日宣布，积分卡会员的信息约170万条很可能已经外泄。\n可能性 = possibility",
+    "名前や生年月日、住所、電話番号、メールアドレス、そしてパスワードも含まれています。\n其中包括姓名、出生日期、住址、电话号码、电子邮箱地址，还有密码。\n含まれる = to be included",
+    "クレジットカードなど、お金を払うための情報は、含まれていないということです。\n据称，信用卡等用于付款的信息不在其中。",
+    "会社は2日にも、キャンペーンに応募した人の情報、最大およそ9万1000件が漏れたおそれがあると発表していました。\n公司在2日也曾宣布，参加活动报名的人的信息最多约9万1000条可能已经外泄。\n応募する = to apply; to enter (a contest, campaign)",
+    "合わせると、最大でおよそ179万件になります。\n两者合计，最多约179万条。",
+    "全部の映画館を休むのは、システムが安全かどうか確かめて、元に戻すのに、もっと時間がかかるためです。\n全部影院停业，是因为确认系统是否安全并进行恢复还需要更多时间。\n確かめる = to check; to make sure",
+    "8日と9日に売り始める予定だった、10日からの上映のチケットも、売るのをやめています。\n原定8日和9日开售的10日以后场次的电影票，也已暂停销售。",
+    "10日から映画館を開けるかどうかは、まだ決まっていません。\n10日起影院是否开门营业，目前还没有决定。",
+    "会社は「109シネマズのふりをした、あやしいメールが来たら、リンクを押さないで、すぐに消してください」と呼びかけています。\n公司呼吁：“如果收到冒充109 CINEMAS的可疑邮件，请不要点击链接，立即删除。”\n呼びかける = to call on; to urge"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December sixth: the movie theater chain one-oh-nine Cinemas is closing every theater for two days after a cyberattack. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "映画館のチェーン「109シネマズ」が、全国にある19の映画館を、8日と9日の2日間、すべて休館すると発表しました。",
+      "zh": "电影院连锁“109 CINEMAS”宣布，全国19家影院将在8日和9日两天全部停业。",
+      "en": "The movie theater chain 109 Cinemas announced that all 19 of its theaters across the country will close for two days, on the 8th and 9th.",
+      "tts": "映画館のチェーン「いちまるきゅうシネマズ」が、全国にある19の映画館を、8日と9日の2日間、すべて休館すると発表しました。",
+      "ruby": "<ruby>映画館<rt>えいがかん</rt></ruby>のチェーン「109シネマズ」が、<ruby>全国<rt>ぜんこく</rt></ruby>にある19の<ruby>映画館<rt>えいがかん</rt></ruby>を、<ruby>8日<rt>ようか</rt></ruby>と<ruby>9日<rt>ここのか</rt></ruby>の<ruby>2日間<rt>ふつかかん</rt></ruby>、すべて<span class=\"vw\" data-ja=\"休館\" data-reading=\"きゅうかん\" data-en=\"closing (of a theater, museum, etc.) for the day\"><ruby>休館<rt>きゅうかん</rt></ruby></span>すると<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社のウェブサイトが、外から不正アクセスを受けたためです。",
+      "zh": "这是因为公司的网站遭到了来自外部的非法访问。",
+      "en": "This is because the company's website suffered unauthorized access from outside.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>のウェブサイトが、<ruby>外<rt>そと</rt></ruby>から<ruby>不正<rt>ふせい</rt></ruby>アクセスを<ruby>受け<rt>うけ</rt></ruby>たためです。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は今月1日の夜中に不正アクセスに気づいて、チケットを売るページなど、すべてのウェブのサービスを止めました。",
+      "zh": "公司在本月1日凌晨发现了非法访问，并停止了售票页面等所有网络服务。",
+      "en": "The company noticed the unauthorized access in the early hours of the 1st of this month and stopped all of its web services, including the ticket sales page.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>今月<rt>こんげつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>の<ruby>夜中<rt>よなか</rt></ruby>に<ruby>不正<rt>ふせい</rt></ruby>アクセスに<ruby>気づ<rt>きづ</rt></ruby>いて、チケットを<ruby>売る<rt>うる</rt></ruby>ページなど、すべてのウェブのサービスを<ruby>止め<rt>とめ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "その後、映画館の営業を少しずつ減らしていました。",
+      "zh": "此后，公司逐步缩减了影院的营业。",
+      "en": "After that, it had been cutting back its theaters' business little by little.",
+      "ruby": "その<ruby>後<rt>ご</rt></ruby>、<ruby>映画館<rt>えいがかん</rt></ruby>の<ruby>営業<rt>えいぎょう</rt></ruby>を<ruby>少し<rt>すこし</rt></ruby>ずつ<ruby>減ら<rt>へら</rt></ruby>していました。"
+    },
+    {
+      "speaker": "news",
+      "text": "7日は、15の映画館が一日中休みで、4つの映画館だけが一部の映画を上映します。",
+      "zh": "7日，15家影院全天停业，只有4家影院放映部分电影。",
+      "en": "On the 7th, 15 theaters will be closed all day, and only 4 theaters will show some films.",
+      "ruby": "<ruby>7日<rt>なのか</rt></ruby>は、15の<ruby>映画館<rt>えいがかん</rt></ruby>が<ruby>一日中<rt>いちにちじゅう</rt></ruby><ruby>休み<rt>やすみ</rt></ruby>で、4つの<ruby>映画館<rt>えいがかん</rt></ruby>だけが<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>映画<rt>えいが</rt></ruby>を<ruby>上映<rt>じょうえい</rt></ruby>します。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は5日、ポイントカードの会員の情報、およそ170万件が、外に漏れた可能性が高いと発表しました。",
+      "zh": "公司5日宣布，积分卡会员的信息约170万条很可能已经外泄。",
+      "en": "On the 5th, the company announced that information on about 1.7 million point card members has most likely leaked out.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>5日<rt>いつか</rt></ruby>、ポイントカードの<ruby>会員<rt>かいいん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>、およそ170<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>が、<ruby>外<rt>そと</rt></ruby>に<ruby>漏れ<rt>もれ</rt></ruby>た<span class=\"vw\" data-ja=\"可能性\" data-reading=\"かのうせい\" data-en=\"possibility\"><ruby>可能性<rt>かのうせい</rt></ruby></span>が<ruby>高い<rt>たかい</rt></ruby>と<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "名前や生年月日、住所、電話番号、メールアドレス、そしてパスワードも含まれています。",
+      "zh": "其中包括姓名、出生日期、住址、电话号码、电子邮箱地址，还有密码。",
+      "en": "It includes names, dates of birth, addresses, phone numbers, email addresses, and passwords too.",
+      "ruby": "<ruby>名前<rt>なまえ</rt></ruby>や<ruby>生年月日<rt>せいねんがっぴ</rt></ruby>、<ruby>住所<rt>じゅうしょ</rt></ruby>、<ruby>電話番号<rt>でんわばんごう</rt></ruby>、メールアドレス、そしてパスワードも<ruby>含ま<rt>ふくま</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "クレジットカードなど、お金を払うための情報は、含まれていないということです。",
+      "zh": "据称，信用卡等用于付款的信息不在其中。",
+      "en": "Information used for paying, such as credit cards, is reportedly not included.",
+      "ruby": "クレジットカードなど、お<ruby>金<rt>かね</rt></ruby>を<ruby>払う<rt>はらう</rt></ruby>ための<ruby>情報<rt>じょうほう</rt></ruby>は、<ruby>含ま<rt>ふくま</rt></ruby>れていないということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は2日にも、キャンペーンに応募した人の情報、最大およそ9万1000件が漏れたおそれがあると発表していました。",
+      "zh": "公司在2日也曾宣布，参加活动报名的人的信息最多约9万1000条可能已经外泄。",
+      "en": "On the 2nd, the company had also announced that information on up to about 91,000 people who applied for promotional campaigns may have leaked.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>2日<rt>ふつか</rt></ruby>にも、キャンペーンに<ruby>応募<rt>おうぼ</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>、<ruby>最大<rt>さいだい</rt></ruby>およそ9<ruby>万<rt>まん</rt></ruby>1000<ruby>件<rt>けん</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たおそれがあると<ruby>発表<rt>はっぴょう</rt></ruby>していました。"
+    },
+    {
+      "speaker": "news",
+      "text": "合わせると、最大でおよそ179万件になります。",
+      "zh": "两者合计，最多约179万条。",
+      "en": "Together, that comes to up to about 1.79 million records.",
+      "ruby": "<ruby>合わ<rt>あわ</rt></ruby>せると、<ruby>最大<rt>さいだい</rt></ruby>でおよそ179<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "全部の映画館を休むのは、システムが安全かどうか確かめて、元に戻すのに、もっと時間がかかるためです。",
+      "zh": "全部影院停业，是因为确认系统是否安全并进行恢复还需要更多时间。",
+      "en": "All theaters are closing because checking whether the system is safe and restoring it will take more time.",
+      "ruby": "<ruby>全部<rt>ぜんぶ</rt></ruby>の<ruby>映画館<rt>えいがかん</rt></ruby>を<ruby>休む<rt>やすむ</rt></ruby>のは、システムが<ruby>安全<rt>あんぜん</rt></ruby>かどうか<ruby>確か<rt>たしか</rt></ruby>めて、<ruby>元に<rt>もとに</rt></ruby><ruby>戻す<rt>もどす</rt></ruby>のに、もっと<ruby>時間<rt>じかん</rt></ruby>がかかるためです。"
+    },
+    {
+      "speaker": "news",
+      "text": "8日と9日に売り始める予定だった、10日からの上映のチケットも、売るのをやめています。",
+      "zh": "原定8日和9日开售的10日以后场次的电影票，也已暂停销售。",
+      "en": "Tickets for screenings from the 10th, which were scheduled to go on sale on the 8th and 9th, have also been taken off sale.",
+      "ruby": "<ruby>8日<rt>ようか</rt></ruby>と<ruby>9日<rt>ここのか</rt></ruby>に<ruby>売り<rt>うり</rt></ruby><ruby>始め<rt>はじめ</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>だった、<ruby>10日<rt>とおか</rt></ruby>からの<ruby>上映<rt>じょうえい</rt></ruby>のチケットも、<ruby>売る<rt>うる</rt></ruby>のをやめています。"
+    },
+    {
+      "speaker": "news",
+      "text": "10日から映画館を開けるかどうかは、まだ決まっていません。",
+      "zh": "10日起影院是否开门营业，目前还没有决定。",
+      "en": "Whether the theaters will open from the 10th has not been decided yet.",
+      "ruby": "<ruby>10日<rt>とおか</rt></ruby>から<ruby>映画館<rt>えいがかん</rt></ruby>を<ruby>開け<rt>あけ</rt></ruby>るかどうかは、まだ<ruby>決ま<rt>きま</rt></ruby>っていません。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は「109シネマズのふりをした、あやしいメールが来たら、リンクを押さないで、すぐに消してください」と呼びかけています。",
+      "zh": "公司呼吁：“如果收到冒充109 CINEMAS的可疑邮件，请不要点击链接，立即删除。”",
+      "en": "The company is urging people: \"If you get a suspicious email pretending to be 109 Cinemas, don't click the link; delete it right away.\"",
+      "tts": "会社は「いちまるきゅうシネマズのふりをした、あやしいメールが来たら、リンクを押さないで、すぐに消してください」と呼びかけています。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は「109シネマズのふりをした、あやしいメールが<ruby>来た<rt>きた</rt></ruby>ら、リンクを<ruby>押さ<rt>おさ</rt></ruby>ないで、すぐに<ruby>消し<rt>けし</rt></ruby>てください」と<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "映画館のチェーン「109シネマズ」が、全国にある19の映画館を、8日と9日の2日間、すべて休館すると発表しました。",
+      "tts": "映画館のチェーン「いちまるきゅうシネマズ」が、全国にある19の映画館を、8日と9日の2日間、すべて休館すると発表しました。",
+      "ruby": "<ruby>映画館<rt>えいがかん</rt></ruby>のチェーン「109シネマズ」が、<ruby>全国<rt>ぜんこく</rt></ruby>にある19の<ruby>映画館<rt>えいがかん</rt></ruby>を、<ruby>8日<rt>ようか</rt></ruby>と<ruby>9日<rt>ここのか</rt></ruby>の<ruby>2日間<rt>ふつかかん</rt></ruby>、すべて<span class=\"vw\" data-ja=\"休館\" data-reading=\"きゅうかん\" data-en=\"closing (of a theater, museum, etc.) for the day\"><ruby>休館<rt>きゅうかん</rt></ruby></span>すると<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The movie theater chain one-oh-nine Cinemas announced that all nineteen of its theaters will close on the eighth and ninth."
+    },
+    {
+      "speaker": "vocab",
+      "text": "休館",
+      "ruby": "<span class=\"vw\" data-ja=\"休館\" data-reading=\"きゅうかん\" data-en=\"closing (of a theater, museum, etc.) for the day\"><ruby>休館<rt>きゅうかん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a facility closing for the day, like a theater or museum."
+    },
+    {
+      "speaker": "slow",
+      "text": "会社のウェブサイトが、外から不正アクセスを受けたためです。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>のウェブサイトが、<ruby>外<rt>そと</rt></ruby>から<ruby>不正<rt>ふせい</rt></ruby>アクセスを<ruby>受け<rt>うけ</rt></ruby>たためです。"
+    },
+    {
+      "speaker": "host",
+      "text": "It's because the company's website was hacked from outside."
+    },
+    {
+      "speaker": "slow",
+      "text": "会社は今月1日の夜中に不正アクセスに気づいて、チケットを売るページなど、すべてのウェブのサービスを止めました。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>今月<rt>こんげつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>の<ruby>夜中<rt>よなか</rt></ruby>に<ruby>不正<rt>ふせい</rt></ruby>アクセスに<ruby>気づ<rt>きづ</rt></ruby>いて、チケットを<ruby>売る<rt>うる</rt></ruby>ページなど、すべてのウェブのサービスを<ruby>止め<rt>とめ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The company noticed the attack late at night on the first, and stopped all its web services, including ticket sales."
+    },
+    {
+      "speaker": "vocab",
+      "text": "気づく",
+      "ruby": "<span class=\"vw\" data-ja=\"気づく\" data-reading=\"きづく\" data-en=\"to notice; to realize\"><ruby>気づ<rt>きづ</rt></ruby>く</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to notice or realize."
+    },
+    {
+      "speaker": "slow",
+      "text": "その後、映画館の営業を少しずつ減らしていました。",
+      "ruby": "その<ruby>後<rt>ご</rt></ruby>、<ruby>映画館<rt>えいがかん</rt></ruby>の<ruby>営業<rt>えいぎょう</rt></ruby>を<ruby>少し<rt>すこし</rt></ruby>ずつ<ruby>減ら<rt>へら</rt></ruby>していました。"
+    },
+    {
+      "speaker": "host",
+      "text": "After that, it cut back its theater business little by little."
+    },
+    {
+      "speaker": "vocab",
+      "text": "減らす",
+      "ruby": "<span class=\"vw\" data-ja=\"減らす\" data-reading=\"へらす\" data-en=\"to reduce; to cut back\"><ruby>減ら<rt>へら</rt></ruby>す</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to reduce or cut back."
+    },
+    {
+      "speaker": "slow",
+      "text": "7日は、15の映画館が一日中休みで、4つの映画館だけが一部の映画を上映します。",
+      "ruby": "<ruby>7日<rt>なのか</rt></ruby>は、15の<ruby>映画館<rt>えいがかん</rt></ruby>が<ruby>一日中<rt>いちにちじゅう</rt></ruby><ruby>休み<rt>やすみ</rt></ruby>で、4つの<ruby>映画館<rt>えいがかん</rt></ruby>だけが<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>映画<rt>えいが</rt></ruby>を<ruby>上映<rt>じょうえい</rt></ruby>します。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the seventh, fifteen theaters are closed all day, and only four show some films."
+    },
+    {
+      "speaker": "slow",
+      "text": "会社は5日、ポイントカードの会員の情報、およそ170万件が、外に漏れた可能性が高いと発表しました。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>5日<rt>いつか</rt></ruby>、ポイントカードの<ruby>会員<rt>かいいん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>、およそ170<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>が、<ruby>外<rt>そと</rt></ruby>に<ruby>漏れ<rt>もれ</rt></ruby>た<span class=\"vw\" data-ja=\"可能性\" data-reading=\"かのうせい\" data-en=\"possibility\"><ruby>可能性<rt>かのうせい</rt></ruby></span>が<ruby>高い<rt>たかい</rt></ruby>と<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the fifth, the company said information on about one point seven million point card members has likely leaked."
+    },
+    {
+      "speaker": "vocab",
+      "text": "可能性",
+      "ruby": "<span class=\"vw\" data-ja=\"可能性\" data-reading=\"かのうせい\" data-en=\"possibility\"><ruby>可能性<rt>かのうせい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means possibility. With high, it means likely."
+    },
+    {
+      "speaker": "slow",
+      "text": "名前や生年月日、住所、電話番号、メールアドレス、そしてパスワードも含まれています。",
+      "ruby": "<ruby>名前<rt>なまえ</rt></ruby>や<ruby>生年月日<rt>せいねんがっぴ</rt></ruby>、<ruby>住所<rt>じゅうしょ</rt></ruby>、<ruby>電話番号<rt>でんわばんごう</rt></ruby>、メールアドレス、そしてパスワードも<ruby>含ま<rt>ふくま</rt></ruby>れています。"
+    },
+    {
+      "speaker": "host",
+      "text": "It includes names, birthdays, addresses, phone numbers, email addresses, and even passwords."
+    },
+    {
+      "speaker": "vocab",
+      "text": "含まれる",
+      "ruby": "<span class=\"vw\" data-ja=\"含まれる\" data-reading=\"ふくまれる\" data-en=\"to be included\"><ruby>含ま<rt>ふくま</rt></ruby>れる</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to be included."
+    },
+    {
+      "speaker": "slow",
+      "text": "クレジットカードなど、お金を払うための情報は、含まれていないということです。",
+      "ruby": "クレジットカードなど、お<ruby>金<rt>かね</rt></ruby>を<ruby>払う<rt>はらう</rt></ruby>ための<ruby>情報<rt>じょうほう</rt></ruby>は、<ruby>含ま<rt>ふくま</rt></ruby>れていないということです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Payment information, such as credit cards, is not included."
+    },
+    {
+      "speaker": "slow",
+      "text": "会社は2日にも、キャンペーンに応募した人の情報、最大およそ9万1000件が漏れたおそれがあると発表していました。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>2日<rt>ふつか</rt></ruby>にも、キャンペーンに<ruby>応募<rt>おうぼ</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>、<ruby>最大<rt>さいだい</rt></ruby>およそ9<ruby>万<rt>まん</rt></ruby>1000<ruby>件<rt>けん</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たおそれがあると<ruby>発表<rt>はっぴょう</rt></ruby>していました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the second, it had also said data on up to about ninety-one thousand campaign applicants may have leaked."
+    },
+    {
+      "speaker": "vocab",
+      "text": "応募する",
+      "ruby": "<span class=\"vw\" data-ja=\"応募する\" data-reading=\"おうぼする\" data-en=\"to apply; to enter (a contest, campaign)\"><ruby>応募<rt>おうぼ</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to apply or enter, for a contest or campaign."
+    },
+    {
+      "speaker": "slow",
+      "text": "合わせると、最大でおよそ179万件になります。",
+      "ruby": "<ruby>合わ<rt>あわ</rt></ruby>せると、<ruby>最大<rt>さいだい</rt></ruby>でおよそ179<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Together, that's up to about one point seven nine million records."
+    },
+    {
+      "speaker": "slow",
+      "text": "全部の映画館を休むのは、システムが安全かどうか確かめて、元に戻すのに、もっと時間がかかるためです。",
+      "ruby": "<ruby>全部<rt>ぜんぶ</rt></ruby>の<ruby>映画館<rt>えいがかん</rt></ruby>を<ruby>休む<rt>やすむ</rt></ruby>のは、システムが<ruby>安全<rt>あんぜん</rt></ruby>かどうか<ruby>確か<rt>たしか</rt></ruby>めて、<ruby>元に<rt>もとに</rt></ruby><ruby>戻す<rt>もどす</rt></ruby>のに、もっと<ruby>時間<rt>じかん</rt></ruby>がかかるためです。"
+    },
+    {
+      "speaker": "host",
+      "text": "All theaters are closing because checking that the system is safe and restoring it takes more time."
+    },
+    {
+      "speaker": "vocab",
+      "text": "確かめる",
+      "ruby": "<span class=\"vw\" data-ja=\"確かめる\" data-reading=\"たしかめる\" data-en=\"to check; to make sure\"><ruby>確か<rt>たしか</rt></ruby>める</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to check or make sure."
+    },
+    {
+      "speaker": "slow",
+      "text": "8日と9日に売り始める予定だった、10日からの上映のチケットも、売るのをやめています。",
+      "ruby": "<ruby>8日<rt>ようか</rt></ruby>と<ruby>9日<rt>ここのか</rt></ruby>に<ruby>売り<rt>うり</rt></ruby><ruby>始め<rt>はじめ</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>だった、<ruby>10日<rt>とおか</rt></ruby>からの<ruby>上映<rt>じょうえい</rt></ruby>のチケットも、<ruby>売る<rt>うる</rt></ruby>のをやめています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Tickets for shows from the tenth, which were going to go on sale on the eighth and ninth, are not being sold either."
+    },
+    {
+      "speaker": "slow",
+      "text": "10日から映画館を開けるかどうかは、まだ決まっていません。",
+      "ruby": "<ruby>10日<rt>とおか</rt></ruby>から<ruby>映画館<rt>えいがかん</rt></ruby>を<ruby>開け<rt>あけ</rt></ruby>るかどうかは、まだ<ruby>決ま<rt>きま</rt></ruby>っていません。"
+    },
+    {
+      "speaker": "host",
+      "text": "Whether the theaters open from the tenth is not decided yet."
+    },
+    {
+      "speaker": "slow",
+      "text": "会社は「109シネマズのふりをした、あやしいメールが来たら、リンクを押さないで、すぐに消してください」と呼びかけています。",
+      "tts": "会社は「いちまるきゅうシネマズのふりをした、あやしいメールが来たら、リンクを押さないで、すぐに消してください」と呼びかけています。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は「109シネマズのふりをした、あやしいメールが<ruby>来た<rt>きた</rt></ruby>ら、リンクを<ruby>押さ<rt>おさ</rt></ruby>ないで、すぐに<ruby>消し<rt>けし</rt></ruby>てください」と<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The company says: if a suspicious email pretends to be from them, don't click the link, just delete it."
+    },
+    {
+      "speaker": "vocab",
+      "text": "呼びかける",
+      "ruby": "<span class=\"vw\" data-ja=\"呼びかける\" data-reading=\"よびかける\" data-en=\"to call on; to urge\"><ruby>呼び<rt>よび</rt></ruby>かける</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to call on people, to urge them to do something."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "映画館のチェーン「109シネマズ」が、全国にある19の映画館を、8日と9日の2日間、すべて休館すると発表しました。",
+      "zh": "电影院连锁“109 CINEMAS”宣布，全国19家影院将在8日和9日两天全部停业。",
+      "en": "The movie theater chain 109 Cinemas announced that all 19 of its theaters across the country will close for two days, on the 8th and 9th.",
+      "tts": "映画館のチェーン「いちまるきゅうシネマズ」が、全国にある19の映画館を、8日と9日の2日間、すべて休館すると発表しました。",
+      "ruby": "<ruby>映画館<rt>えいがかん</rt></ruby>のチェーン「109シネマズ」が、<ruby>全国<rt>ぜんこく</rt></ruby>にある19の<ruby>映画館<rt>えいがかん</rt></ruby>を、<ruby>8日<rt>ようか</rt></ruby>と<ruby>9日<rt>ここのか</rt></ruby>の<ruby>2日間<rt>ふつかかん</rt></ruby>、すべて<span class=\"vw\" data-ja=\"休館\" data-reading=\"きゅうかん\" data-en=\"closing (of a theater, museum, etc.) for the day\"><ruby>休館<rt>きゅうかん</rt></ruby></span>すると<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社のウェブサイトが、外から不正アクセスを受けたためです。",
+      "zh": "这是因为公司的网站遭到了来自外部的非法访问。",
+      "en": "This is because the company's website suffered unauthorized access from outside.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>のウェブサイトが、<ruby>外<rt>そと</rt></ruby>から<ruby>不正<rt>ふせい</rt></ruby>アクセスを<ruby>受け<rt>うけ</rt></ruby>たためです。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は今月1日の夜中に不正アクセスに気づいて、チケットを売るページなど、すべてのウェブのサービスを止めました。",
+      "zh": "公司在本月1日凌晨发现了非法访问，并停止了售票页面等所有网络服务。",
+      "en": "The company noticed the unauthorized access in the early hours of the 1st of this month and stopped all of its web services, including the ticket sales page.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>今月<rt>こんげつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>の<ruby>夜中<rt>よなか</rt></ruby>に<ruby>不正<rt>ふせい</rt></ruby>アクセスに<ruby>気づ<rt>きづ</rt></ruby>いて、チケットを<ruby>売る<rt>うる</rt></ruby>ページなど、すべてのウェブのサービスを<ruby>止め<rt>とめ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "その後、映画館の営業を少しずつ減らしていました。",
+      "zh": "此后，公司逐步缩减了影院的营业。",
+      "en": "After that, it had been cutting back its theaters' business little by little.",
+      "ruby": "その<ruby>後<rt>ご</rt></ruby>、<ruby>映画館<rt>えいがかん</rt></ruby>の<ruby>営業<rt>えいぎょう</rt></ruby>を<ruby>少し<rt>すこし</rt></ruby>ずつ<ruby>減ら<rt>へら</rt></ruby>していました。"
+    },
+    {
+      "speaker": "news",
+      "text": "7日は、15の映画館が一日中休みで、4つの映画館だけが一部の映画を上映します。",
+      "zh": "7日，15家影院全天停业，只有4家影院放映部分电影。",
+      "en": "On the 7th, 15 theaters will be closed all day, and only 4 theaters will show some films.",
+      "ruby": "<ruby>7日<rt>なのか</rt></ruby>は、15の<ruby>映画館<rt>えいがかん</rt></ruby>が<ruby>一日中<rt>いちにちじゅう</rt></ruby><ruby>休み<rt>やすみ</rt></ruby>で、4つの<ruby>映画館<rt>えいがかん</rt></ruby>だけが<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>映画<rt>えいが</rt></ruby>を<ruby>上映<rt>じょうえい</rt></ruby>します。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は5日、ポイントカードの会員の情報、およそ170万件が、外に漏れた可能性が高いと発表しました。",
+      "zh": "公司5日宣布，积分卡会员的信息约170万条很可能已经外泄。",
+      "en": "On the 5th, the company announced that information on about 1.7 million point card members has most likely leaked out.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>5日<rt>いつか</rt></ruby>、ポイントカードの<ruby>会員<rt>かいいん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>、およそ170<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>が、<ruby>外<rt>そと</rt></ruby>に<ruby>漏れ<rt>もれ</rt></ruby>た<span class=\"vw\" data-ja=\"可能性\" data-reading=\"かのうせい\" data-en=\"possibility\"><ruby>可能性<rt>かのうせい</rt></ruby></span>が<ruby>高い<rt>たかい</rt></ruby>と<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "名前や生年月日、住所、電話番号、メールアドレス、そしてパスワードも含まれています。",
+      "zh": "其中包括姓名、出生日期、住址、电话号码、电子邮箱地址，还有密码。",
+      "en": "It includes names, dates of birth, addresses, phone numbers, email addresses, and passwords too.",
+      "ruby": "<ruby>名前<rt>なまえ</rt></ruby>や<ruby>生年月日<rt>せいねんがっぴ</rt></ruby>、<ruby>住所<rt>じゅうしょ</rt></ruby>、<ruby>電話番号<rt>でんわばんごう</rt></ruby>、メールアドレス、そしてパスワードも<ruby>含ま<rt>ふくま</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "クレジットカードなど、お金を払うための情報は、含まれていないということです。",
+      "zh": "据称，信用卡等用于付款的信息不在其中。",
+      "en": "Information used for paying, such as credit cards, is reportedly not included.",
+      "ruby": "クレジットカードなど、お<ruby>金<rt>かね</rt></ruby>を<ruby>払う<rt>はらう</rt></ruby>ための<ruby>情報<rt>じょうほう</rt></ruby>は、<ruby>含ま<rt>ふくま</rt></ruby>れていないということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は2日にも、キャンペーンに応募した人の情報、最大およそ9万1000件が漏れたおそれがあると発表していました。",
+      "zh": "公司在2日也曾宣布，参加活动报名的人的信息最多约9万1000条可能已经外泄。",
+      "en": "On the 2nd, the company had also announced that information on up to about 91,000 people who applied for promotional campaigns may have leaked.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>2日<rt>ふつか</rt></ruby>にも、キャンペーンに<ruby>応募<rt>おうぼ</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>、<ruby>最大<rt>さいだい</rt></ruby>およそ9<ruby>万<rt>まん</rt></ruby>1000<ruby>件<rt>けん</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たおそれがあると<ruby>発表<rt>はっぴょう</rt></ruby>していました。"
+    },
+    {
+      "speaker": "news",
+      "text": "合わせると、最大でおよそ179万件になります。",
+      "zh": "两者合计，最多约179万条。",
+      "en": "Together, that comes to up to about 1.79 million records.",
+      "ruby": "<ruby>合わ<rt>あわ</rt></ruby>せると、<ruby>最大<rt>さいだい</rt></ruby>でおよそ179<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "全部の映画館を休むのは、システムが安全かどうか確かめて、元に戻すのに、もっと時間がかかるためです。",
+      "zh": "全部影院停业，是因为确认系统是否安全并进行恢复还需要更多时间。",
+      "en": "All theaters are closing because checking whether the system is safe and restoring it will take more time.",
+      "ruby": "<ruby>全部<rt>ぜんぶ</rt></ruby>の<ruby>映画館<rt>えいがかん</rt></ruby>を<ruby>休む<rt>やすむ</rt></ruby>のは、システムが<ruby>安全<rt>あんぜん</rt></ruby>かどうか<ruby>確か<rt>たしか</rt></ruby>めて、<ruby>元に<rt>もとに</rt></ruby><ruby>戻す<rt>もどす</rt></ruby>のに、もっと<ruby>時間<rt>じかん</rt></ruby>がかかるためです。"
+    },
+    {
+      "speaker": "news",
+      "text": "8日と9日に売り始める予定だった、10日からの上映のチケットも、売るのをやめています。",
+      "zh": "原定8日和9日开售的10日以后场次的电影票，也已暂停销售。",
+      "en": "Tickets for screenings from the 10th, which were scheduled to go on sale on the 8th and 9th, have also been taken off sale.",
+      "ruby": "<ruby>8日<rt>ようか</rt></ruby>と<ruby>9日<rt>ここのか</rt></ruby>に<ruby>売り<rt>うり</rt></ruby><ruby>始め<rt>はじめ</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>だった、<ruby>10日<rt>とおか</rt></ruby>からの<ruby>上映<rt>じょうえい</rt></ruby>のチケットも、<ruby>売る<rt>うる</rt></ruby>のをやめています。"
+    },
+    {
+      "speaker": "news",
+      "text": "10日から映画館を開けるかどうかは、まだ決まっていません。",
+      "zh": "10日起影院是否开门营业，目前还没有决定。",
+      "en": "Whether the theaters will open from the 10th has not been decided yet.",
+      "ruby": "<ruby>10日<rt>とおか</rt></ruby>から<ruby>映画館<rt>えいがかん</rt></ruby>を<ruby>開け<rt>あけ</rt></ruby>るかどうかは、まだ<ruby>決ま<rt>きま</rt></ruby>っていません。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は「109シネマズのふりをした、あやしいメールが来たら、リンクを押さないで、すぐに消してください」と呼びかけています。",
+      "zh": "公司呼吁：“如果收到冒充109 CINEMAS的可疑邮件，请不要点击链接，立即删除。”",
+      "en": "The company is urging people: \"If you get a suspicious email pretending to be 109 Cinemas, don't click the link; delete it right away.\"",
+      "tts": "会社は「いちまるきゅうシネマズのふりをした、あやしいメールが来たら、リンクを押さないで、すぐに消してください」と呼びかけています。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は「109シネマズのふりをした、あやしいメールが<ruby>来た<rt>きた</rt></ruby>ら、リンクを<ruby>押さ<rt>おさ</rt></ruby>ないで、すぐに<ruby>消し<rt>けし</rt></ruby>てください」と<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "8日と9日は、いくつの映画館が休みますか。",
+      "ruby": "<ruby>8日<rt>ようか</rt></ruby>と<ruby>9日<rt>ここのか</rt></ruby>は、いくつの<ruby>映画館<rt>えいがかん</rt></ruby>が<ruby>休み<rt>やすみ</rt></ruby>ますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "All nineteen theaters."
+    },
+    {
+      "speaker": "slow",
+      "text": "外に漏れた可能性が高い会員の情報は、およそ何件ですか。",
+      "ruby": "<ruby>外<rt>そと</rt></ruby>に<ruby>漏れ<rt>もれ</rt></ruby>た<span class=\"vw\" data-ja=\"可能性\" data-reading=\"かのうせい\" data-en=\"possibility\"><ruby>可能性<rt>かのうせい</rt></ruby></span>が<ruby>高い<rt>たかい</rt></ruby><ruby>会員<rt>かいいん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>は、およそ<ruby>何件<rt>なんけん</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About one point seven million."
+    },
+    {
+      "speaker": "slow",
+      "text": "クレジットカードの情報は、含まれていますか。",
+      "ruby": "クレジットカードの<ruby>情報<rt>じょうほう</rt></ruby>は、<ruby>含ま<rt>ふくま</rt></ruby>れていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "No, it is not included."
+    },
+    {
+      "speaker": "slow",
+      "text": "10日から映画館を開けるかどうか、もう決まっていますか。",
+      "ruby": "<ruby>10日<rt>とおか</rt></ruby>から<ruby>映画館<rt>えいがかん</rt></ruby>を<ruby>開け<rt>あけ</rt></ruby>るかどうか、もう<ruby>決ま<rt>きま</rt></ruby>っていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "No. It has not been decided yet."
+    },
+    {
+      "speaker": "slow",
+      "text": "あやしいメールが来たら、どうしますか。",
+      "ruby": "あやしいメールが<ruby>来た<rt>きた</rt></ruby>ら、どうしますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Don't click the link, and delete it right away."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
