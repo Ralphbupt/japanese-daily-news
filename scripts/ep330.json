@@ -1,0 +1,656 @@
+{
+  "episode": 330,
+  "title": "大阪・海遊館でラッコ4頭の公開始まる、9年ぶり",
+  "titleZh": "大阪海游馆时隔9年再展海獭，4只来自阿拉斯加",
+  "titleEn": "Osaka's Kaiyukan shows sea otters again after nine years",
+  "date": "2026-12-07",
+  "source": "ANN、ラジオ関西、時事通信",
+  "level": "N4-N3",
+  "contentVersion": "2026120701",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "公開",
+      "reading": "こうかい",
+      "en": "public display; showing to the public",
+      "zh": "公开；展出"
+    },
+    {
+      "ja": "保護する",
+      "reading": "ほごする",
+      "en": "to protect; to rescue and take care of",
+      "zh": "保护；救护"
+    },
+    {
+      "ja": "はぐれる",
+      "reading": "はぐれる",
+      "en": "to get separated (from someone)",
+      "zh": "走散；失散"
+    },
+    {
+      "ja": "制限する",
+      "reading": "せいげんする",
+      "en": "to restrict; to limit",
+      "zh": "限制"
+    },
+    {
+      "ja": "受け入れる",
+      "reading": "うけいれる",
+      "en": "to accept; to take in",
+      "zh": "接收；接纳"
+    },
+    {
+      "ja": "飼育員",
+      "reading": "しいくいん",
+      "en": "(zoo / aquarium) keeper",
+      "zh": "饲养员"
+    },
+    {
+      "ja": "姿",
+      "reading": "すがた",
+      "en": "figure; appearance; the way someone looks",
+      "zh": "样子；身姿"
+    },
+    {
+      "ja": "珍しい",
+      "reading": "めずらしい",
+      "en": "rare; unusual",
+      "zh": "难得；罕见"
+    },
+    {
+      "ja": "たくましい",
+      "reading": "たくましい",
+      "en": "strong; tough; resilient",
+      "zh": "顽强；坚强"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ぶり",
+      "meaning": "for the first time in (a period of time)",
+      "meaningZh": "时隔……",
+      "formation": "Time period + ぶり",
+      "example": "海遊館でラッコが見られるのは、およそ9年ぶりです。",
+      "translation": "It is the first time in about 9 years that sea otters can be seen at Kaiyukan.",
+      "note": "Says how long it has been since something last happened.",
+      "noteZh": "表示某事时隔多久再次发生。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ところを",
+      "meaning": "(right) when ~; in the state of ~",
+      "meaningZh": "正在……的时候（被……）",
+      "formation": "Verb ている / ていた + ところを",
+      "example": "弱っていたところを助けられました。",
+      "translation": "They were saved while they were weak.",
+      "note": "Shows the situation someone was in when something was done to them. Often used with passive verbs.",
+      "noteZh": "表示某人处于某种状态时被施加了某个动作，常与被动形式一起使用。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜たばかり",
+      "meaning": "just did ~; only just",
+      "meaningZh": "刚刚……",
+      "formation": "Verb た-form + ばかり",
+      "example": "1歳を少し過ぎたばかりの、若いラッコです。",
+      "translation": "They are young sea otters, just a little over 1 year old.",
+      "note": "Shows that only a short time has passed since something happened.",
+      "noteZh": "表示某事发生后没过多久。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜だけでなく",
+      "meaning": "not only ~ (but also)",
+      "meaningZh": "不仅……（而且）",
+      "formation": "Noun / Verb plain form + だけでなく",
+      "example": "ラッコのかわいさだけでなく、たくましく生きる姿を伝えたい。",
+      "translation": "I want to show not only how cute sea otters are, but also how strongly they live.",
+      "note": "Adds something more to what was said first.",
+      "noteZh": "在前项基础上追加后项。",
+      "level": "N3"
+    }
+  ],
+  "practiceZh": [
+    "大阪市の水族館「海遊館」で、7日から、ラッコの一般公開が始まりました。\n大阪市的水族馆“海游馆”从7日起开始向公众展出海獭。\n公開 = public display; showing to the public",
+    "海遊館でラッコが見られるのは、およそ9年ぶりです。\n在海游馆能看到海獭，时隔大约9年。",
+    "日本でラッコがいる水族館は、海遊館のほかには、三重県の鳥羽水族館だけです。\n在日本，除了海游馆以外，有海獭的水族馆只有三重县的鸟羽水族馆。",
+    "公開されたのは、アメリカのアラスカ州で保護された4頭のラッコです。\n展出的是在美国阿拉斯加州获救的4只海獭。\n保護する = to protect; to rescue and take care of",
+    "4頭は去年、アラスカの海岸で、お母さんとはぐれて、弱っていたところを助けられました。\n这4只海獭去年在阿拉斯加的海岸与妈妈走散，在身体虚弱时被救了下来。\nはぐれる = to get separated (from someone)",
+    "どのラッコも、1歳を少し過ぎたばかりの、若いラッコです。\n每只海獭都是刚满1岁多一点的年轻海獭。",
+    "名前は、アラスカに昔から住んでいる人たちの言葉から付けられました。\n它们的名字取自阿拉斯加原住民的语言。",
+    "オスは「ニピ」と「イマック」、メスは「ウーナ」と「チャリィ」です。\n雄性的是“尼皮”和“伊马克”，雌性的是“乌娜”和“查莉”。",
+    "ラッコは、外国から輸入することが、厳しく制限されています。\n海獭从国外进口受到严格限制。\n制限する = to restrict; to limit",
+    "海遊館は2022年から、アラスカの施設と話し合いを続けて、今年4月に4頭を受け入れました。\n海游馆从2022年起持续与阿拉斯加的机构商谈，今年4月接收了这4只海獭。\n受け入れる = to accept; to take in",
+    "担当の飼育員は、準備のために、3回アラスカへ行きました。\n负责的饲养员为了做准备，去了3次阿拉斯加。\n飼育員 = (zoo / aquarium) keeper",
+    "7日はたくさんの人が集まって、幅およそ5メートルの大きなガラスの前で、ラッコを見ていました。\n7日有很多人聚集在一起，在宽约5米的大玻璃前观看海獭。",
+    "ラッコたちは、えさや氷を食べる元気な姿を見せていました。\n海獭们展现出吃饲料和冰块的活泼样子。\n姿 = figure; appearance; the way someone looks",
+    "見に来た人は「4頭をまとめて見られることは珍しいので、とてもうれしいです」と話していました。\n来参观的人说：“能一次看到4只海獭很难得，所以非常开心。”\n珍しい = rare; unusual",
+    "飼育員は「ラッコのかわいさだけでなく、たくましく生きる姿を、世界の人たちに伝えたい」と話しています。\n饲养员说：“不仅是海獭的可爱，还想把它们顽强生活的样子传达给世界上的人们。”\nたくましい = strong; tough; resilient"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December seventh: an aquarium in Osaka is showing sea otters again, for the first time in about nine years. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "大阪市の水族館「海遊館」で、7日から、ラッコの一般公開が始まりました。",
+      "zh": "大阪市的水族馆“海游馆”从7日起开始向公众展出海獭。",
+      "en": "At Kaiyukan, an aquarium in Osaka City, sea otters went on public display from the 7th.",
+      "ruby": "<ruby>大阪市<rt>おおさかし</rt></ruby>の<ruby>水族館<rt>すいぞくかん</rt></ruby>「<ruby>海遊館<rt>かいゆうかん</rt></ruby>」で、<ruby>7日<rt>なのか</rt></ruby>から、ラッコの<ruby>一般公開<rt>いっぱんこうかい</rt></ruby>が<ruby>始まり<rt>はじまり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "海遊館でラッコが見られるのは、およそ9年ぶりです。",
+      "zh": "在海游馆能看到海獭，时隔大约9年。",
+      "en": "It is the first time in about 9 years that sea otters can be seen at Kaiyukan.",
+      "ruby": "<ruby>海遊館<rt>かいゆうかん</rt></ruby>でラッコが<ruby>見ら<rt>みら</rt></ruby>れるのは、およそ9<ruby>年<rt>ねん</rt></ruby>ぶりです。"
+    },
+    {
+      "speaker": "news",
+      "text": "日本でラッコがいる水族館は、海遊館のほかには、三重県の鳥羽水族館だけです。",
+      "zh": "在日本，除了海游馆以外，有海獭的水族馆只有三重县的鸟羽水族馆。",
+      "en": "In Japan, the only other aquarium with sea otters besides Kaiyukan is Toba Aquarium in Mie Prefecture.",
+      "tts": "日本でラッコがいる水族館は、海遊館のほかには、三重県のとば水族館だけです。",
+      "ruby": "<ruby>日本<rt>にほん</rt></ruby>でラッコがいる<ruby>水族館<rt>すいぞくかん</rt></ruby>は、<ruby>海遊館<rt>かいゆうかん</rt></ruby>のほかには、<ruby>三重県<rt>みえけん</rt></ruby>の<ruby>鳥羽<rt>とば</rt></ruby><ruby>水族館<rt>すいぞくかん</rt></ruby>だけです。"
+    },
+    {
+      "speaker": "news",
+      "text": "公開されたのは、アメリカのアラスカ州で保護された4頭のラッコです。",
+      "zh": "展出的是在美国阿拉斯加州获救的4只海獭。",
+      "en": "The animals on display are 4 sea otters that were rescued in the US state of Alaska.",
+      "ruby": "<span class=\"vw\" data-ja=\"公開\" data-reading=\"こうかい\" data-en=\"public display; showing to the public\"><ruby>公開<rt>こうかい</rt></ruby></span>されたのは、アメリカのアラスカ<ruby>州<rt>しゅう</rt></ruby>で<ruby>保護<rt>ほご</rt></ruby>された4<ruby>頭<rt>とう</rt></ruby>のラッコです。"
+    },
+    {
+      "speaker": "news",
+      "text": "4頭は去年、アラスカの海岸で、お母さんとはぐれて、弱っていたところを助けられました。",
+      "zh": "这4只海獭去年在阿拉斯加的海岸与妈妈走散，在身体虚弱时被救了下来。",
+      "en": "Last year, the 4 were found on the coast of Alaska, separated from their mothers and weak, and were saved.",
+      "ruby": "4<ruby>頭<rt>とう</rt></ruby>は<ruby>去年<rt>きょねん</rt></ruby>、アラスカの<ruby>海岸<rt>かいがん</rt></ruby>で、お<ruby>母さん<rt>かあさん</rt></ruby>とはぐれて、<ruby>弱っ<rt>よわっ</rt></ruby>ていたところを<ruby>助け<rt>たすけ</rt></ruby>られました。"
+    },
+    {
+      "speaker": "news",
+      "text": "どのラッコも、1歳を少し過ぎたばかりの、若いラッコです。",
+      "zh": "每只海獭都是刚满1岁多一点的年轻海獭。",
+      "en": "All of them are young sea otters, just a little over 1 year old.",
+      "ruby": "どのラッコも、1<ruby>歳<rt>さい</rt></ruby>を<ruby>少し<rt>すこし</rt></ruby><ruby>過ぎ<rt>すぎ</rt></ruby>たばかりの、<ruby>若い<rt>わかい</rt></ruby>ラッコです。"
+    },
+    {
+      "speaker": "news",
+      "text": "名前は、アラスカに昔から住んでいる人たちの言葉から付けられました。",
+      "zh": "它们的名字取自阿拉斯加原住民的语言。",
+      "en": "Their names come from the languages of the people who have long lived in Alaska.",
+      "ruby": "<ruby>名前<rt>なまえ</rt></ruby>は、アラスカに<ruby>昔<rt>むかし</rt></ruby>から<ruby>住ん<rt>すん</rt></ruby>でいる<ruby>人<rt>ひと</rt></ruby>たちの<ruby>言葉<rt>ことば</rt></ruby>から<ruby>付け<rt>つけ</rt></ruby>られました。"
+    },
+    {
+      "speaker": "news",
+      "text": "オスは「ニピ」と「イマック」、メスは「ウーナ」と「チャリィ」です。",
+      "zh": "雄性的是“尼皮”和“伊马克”，雌性的是“乌娜”和“查莉”。",
+      "en": "The males are Nipi and Imakk, and the females are Uuna and Charii.",
+      "ruby": "オスは「ニピ」と「イマック」、メスは「ウーナ」と「チャリィ」です。"
+    },
+    {
+      "speaker": "news",
+      "text": "ラッコは、外国から輸入することが、厳しく制限されています。",
+      "zh": "海獭从国外进口受到严格限制。",
+      "en": "Importing sea otters from other countries is strictly restricted.",
+      "ruby": "ラッコは、<ruby>外国<rt>がいこく</rt></ruby>から<ruby>輸入<rt>ゆにゅう</rt></ruby>することが、<ruby>厳しく<rt>きびしく</rt></ruby><ruby>制限<rt>せいげん</rt></ruby>されています。"
+    },
+    {
+      "speaker": "news",
+      "text": "海遊館は2022年から、アラスカの施設と話し合いを続けて、今年4月に4頭を受け入れました。",
+      "zh": "海游馆从2022年起持续与阿拉斯加的机构商谈，今年4月接收了这4只海獭。",
+      "en": "Kaiyukan had continued talks with a facility in Alaska since 2022, and took in the 4 otters in April this year.",
+      "ruby": "<ruby>海遊館<rt>かいゆうかん</rt></ruby>は2022<ruby>年<rt>ねん</rt></ruby>から、アラスカの<ruby>施設<rt>しせつ</rt></ruby>と<ruby>話し合い<rt>はなしあい</rt></ruby>を<ruby>続け<rt>つづけ</rt></ruby>て、<ruby>今年<rt>ことし</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>に4<ruby>頭<rt>とう</rt></ruby>を<ruby>受け入れ<rt>うけいれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "担当の飼育員は、準備のために、3回アラスカへ行きました。",
+      "zh": "负责的饲养员为了做准备，去了3次阿拉斯加。",
+      "en": "The keeper in charge went to Alaska 3 times to prepare.",
+      "ruby": "<ruby>担当<rt>たんとう</rt></ruby>の<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"(zoo / aquarium) keeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>は、<ruby>準備<rt>じゅんび</rt></ruby>のために、3<ruby>回<rt>かい</rt></ruby>アラスカへ<ruby>行き<rt>いき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "7日はたくさんの人が集まって、幅およそ5メートルの大きなガラスの前で、ラッコを見ていました。",
+      "zh": "7日有很多人聚集在一起，在宽约5米的大玻璃前观看海獭。",
+      "en": "On the 7th, many people gathered and watched the sea otters in front of a large glass window about 5 meters wide.",
+      "ruby": "<ruby>7日<rt>なのか</rt></ruby>はたくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>集ま<rt>あつま</rt></ruby>って、<ruby>幅<rt>はば</rt></ruby>およそ5メートルの<ruby>大き<rt>おおき</rt></ruby>なガラスの<ruby>前<rt>まえ</rt></ruby>で、ラッコを<ruby>見て<rt>みて</rt></ruby>いました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ラッコたちは、えさや氷を食べる元気な姿を見せていました。",
+      "zh": "海獭们展现出吃饲料和冰块的活泼样子。",
+      "en": "The sea otters looked lively as they ate their food and ice.",
+      "ruby": "ラッコたちは、えさや<ruby>氷<rt>こおり</rt></ruby>を<ruby>食べ<rt>たべ</rt></ruby>る<ruby>元気<rt>げんき</rt></ruby>な<span class=\"vw\" data-ja=\"姿\" data-reading=\"すがた\" data-en=\"figure; appearance; the way someone looks\"><ruby>姿<rt>すがた</rt></ruby></span>を<ruby>見せ<rt>みせ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "見に来た人は「4頭をまとめて見られることは珍しいので、とてもうれしいです」と話していました。",
+      "zh": "来参观的人说：“能一次看到4只海獭很难得，所以非常开心。”",
+      "en": "A visitor said, \"It's rare to be able to see 4 of them together, so I'm very happy.\"",
+      "ruby": "<ruby>見に<rt>みに</rt></ruby><ruby>来た<rt>きた</rt></ruby><ruby>人<rt>ひと</rt></ruby>は「4<ruby>頭<rt>とう</rt></ruby>をまとめて<ruby>見ら<rt>みら</rt></ruby>れることは<span class=\"vw\" data-ja=\"珍しい\" data-reading=\"めずらしい\" data-en=\"rare; unusual\"><ruby>珍しい<rt>めずらしい</rt></ruby></span>ので、とてもうれしいです」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "飼育員は「ラッコのかわいさだけでなく、たくましく生きる姿を、世界の人たちに伝えたい」と話しています。",
+      "zh": "饲养员说：“不仅是海獭的可爱，还想把它们顽强生活的样子传达给世界上的人们。”",
+      "en": "The keeper says, \"I want to show people around the world not only how cute sea otters are, but also how strongly they live.\"",
+      "ruby": "<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"(zoo / aquarium) keeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>は「ラッコのかわいさだけでなく、たくましく<ruby>生き<rt>いき</rt></ruby>る<span class=\"vw\" data-ja=\"姿\" data-reading=\"すがた\" data-en=\"figure; appearance; the way someone looks\"><ruby>姿<rt>すがた</rt></ruby></span>を、<ruby>世界<rt>せかい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちに<ruby>伝え<rt>つたえ</rt></ruby>たい」と<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "大阪市の水族館「海遊館」で、7日から、ラッコの一般公開が始まりました。",
+      "ruby": "<ruby>大阪市<rt>おおさかし</rt></ruby>の<ruby>水族館<rt>すいぞくかん</rt></ruby>「<ruby>海遊館<rt>かいゆうかん</rt></ruby>」で、<ruby>7日<rt>なのか</rt></ruby>から、ラッコの<ruby>一般公開<rt>いっぱんこうかい</rt></ruby>が<ruby>始まり<rt>はじまり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Kaiyukan, an aquarium in Osaka, started showing sea otters to the public on the seventh."
+    },
+    {
+      "speaker": "vocab",
+      "text": "公開",
+      "ruby": "<span class=\"vw\" data-ja=\"公開\" data-reading=\"こうかい\" data-en=\"public display; showing to the public\"><ruby>公開<rt>こうかい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means showing something to the public. Here, putting animals on display."
+    },
+    {
+      "speaker": "slow",
+      "text": "海遊館でラッコが見られるのは、およそ9年ぶりです。",
+      "ruby": "<ruby>海遊館<rt>かいゆうかん</rt></ruby>でラッコが<ruby>見ら<rt>みら</rt></ruby>れるのは、およそ9<ruby>年<rt>ねん</rt></ruby>ぶりです。"
+    },
+    {
+      "speaker": "host",
+      "text": "It's the first time in about nine years that visitors can see sea otters there."
+    },
+    {
+      "speaker": "slow",
+      "text": "日本でラッコがいる水族館は、海遊館のほかには、三重県の鳥羽水族館だけです。",
+      "tts": "日本でラッコがいる水族館は、海遊館のほかには、三重県のとば水族館だけです。",
+      "ruby": "<ruby>日本<rt>にほん</rt></ruby>でラッコがいる<ruby>水族館<rt>すいぞくかん</rt></ruby>は、<ruby>海遊館<rt>かいゆうかん</rt></ruby>のほかには、<ruby>三重県<rt>みえけん</rt></ruby>の<ruby>鳥羽<rt>とば</rt></ruby><ruby>水族館<rt>すいぞくかん</rt></ruby>だけです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Besides this one, the only aquarium in Japan with sea otters is Toba Aquarium in Mie."
+    },
+    {
+      "speaker": "slow",
+      "text": "公開されたのは、アメリカのアラスカ州で保護された4頭のラッコです。",
+      "ruby": "<span class=\"vw\" data-ja=\"公開\" data-reading=\"こうかい\" data-en=\"public display; showing to the public\"><ruby>公開<rt>こうかい</rt></ruby></span>されたのは、アメリカのアラスカ<ruby>州<rt>しゅう</rt></ruby>で<ruby>保護<rt>ほご</rt></ruby>された4<ruby>頭<rt>とう</rt></ruby>のラッコです。"
+    },
+    {
+      "speaker": "host",
+      "text": "The otters on display are four that were rescued in Alaska, in the United States."
+    },
+    {
+      "speaker": "vocab",
+      "text": "保護する",
+      "ruby": "<span class=\"vw\" data-ja=\"保護する\" data-reading=\"ほごする\" data-en=\"to protect; to rescue and take care of\"><ruby>保護<rt>ほご</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to protect, or to take in and care for an animal."
+    },
+    {
+      "speaker": "slow",
+      "text": "4頭は去年、アラスカの海岸で、お母さんとはぐれて、弱っていたところを助けられました。",
+      "ruby": "4<ruby>頭<rt>とう</rt></ruby>は<ruby>去年<rt>きょねん</rt></ruby>、アラスカの<ruby>海岸<rt>かいがん</rt></ruby>で、お<ruby>母さん<rt>かあさん</rt></ruby>とはぐれて、<ruby>弱っ<rt>よわっ</rt></ruby>ていたところを<ruby>助け<rt>たすけ</rt></ruby>られました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Last year, on the Alaska coast, they got separated from their mothers and were saved while they were weak."
+    },
+    {
+      "speaker": "vocab",
+      "text": "はぐれる",
+      "ruby": "<span class=\"vw\" data-ja=\"はぐれる\" data-reading=\"はぐれる\" data-en=\"to get separated (from someone)\">はぐれる</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to get separated from someone and lose them."
+    },
+    {
+      "speaker": "slow",
+      "text": "どのラッコも、1歳を少し過ぎたばかりの、若いラッコです。",
+      "ruby": "どのラッコも、1<ruby>歳<rt>さい</rt></ruby>を<ruby>少し<rt>すこし</rt></ruby><ruby>過ぎ<rt>すぎ</rt></ruby>たばかりの、<ruby>若い<rt>わかい</rt></ruby>ラッコです。"
+    },
+    {
+      "speaker": "host",
+      "text": "All of them are young, just a little over one year old."
+    },
+    {
+      "speaker": "slow",
+      "text": "名前は、アラスカに昔から住んでいる人たちの言葉から付けられました。",
+      "ruby": "<ruby>名前<rt>なまえ</rt></ruby>は、アラスカに<ruby>昔<rt>むかし</rt></ruby>から<ruby>住ん<rt>すん</rt></ruby>でいる<ruby>人<rt>ひと</rt></ruby>たちの<ruby>言葉<rt>ことば</rt></ruby>から<ruby>付け<rt>つけ</rt></ruby>られました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Their names come from the languages of the native people of Alaska."
+    },
+    {
+      "speaker": "slow",
+      "text": "オスは「ニピ」と「イマック」、メスは「ウーナ」と「チャリィ」です。",
+      "ruby": "オスは「ニピ」と「イマック」、メスは「ウーナ」と「チャリィ」です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The males are Nipi and Imakk, and the females are Uuna and Charii."
+    },
+    {
+      "speaker": "slow",
+      "text": "ラッコは、外国から輸入することが、厳しく制限されています。",
+      "ruby": "ラッコは、<ruby>外国<rt>がいこく</rt></ruby>から<ruby>輸入<rt>ゆにゅう</rt></ruby>することが、<ruby>厳しく<rt>きびしく</rt></ruby><ruby>制限<rt>せいげん</rt></ruby>されています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Bringing sea otters in from abroad is strictly restricted."
+    },
+    {
+      "speaker": "vocab",
+      "text": "制限する",
+      "ruby": "<span class=\"vw\" data-ja=\"制限する\" data-reading=\"せいげんする\" data-en=\"to restrict; to limit\"><ruby>制限<rt>せいげん</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to restrict or limit."
+    },
+    {
+      "speaker": "slow",
+      "text": "海遊館は2022年から、アラスカの施設と話し合いを続けて、今年4月に4頭を受け入れました。",
+      "ruby": "<ruby>海遊館<rt>かいゆうかん</rt></ruby>は2022<ruby>年<rt>ねん</rt></ruby>から、アラスカの<ruby>施設<rt>しせつ</rt></ruby>と<ruby>話し合い<rt>はなしあい</rt></ruby>を<ruby>続け<rt>つづけ</rt></ruby>て、<ruby>今年<rt>ことし</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>に4<ruby>頭<rt>とう</rt></ruby>を<ruby>受け入れ<rt>うけいれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Kaiyukan kept talking with a center in Alaska from twenty twenty-two, and took in the four otters this April."
+    },
+    {
+      "speaker": "vocab",
+      "text": "受け入れる",
+      "ruby": "<span class=\"vw\" data-ja=\"受け入れる\" data-reading=\"うけいれる\" data-en=\"to accept; to take in\"><ruby>受け入れ<rt>うけいれ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to accept or take in."
+    },
+    {
+      "speaker": "slow",
+      "text": "担当の飼育員は、準備のために、3回アラスカへ行きました。",
+      "ruby": "<ruby>担当<rt>たんとう</rt></ruby>の<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"(zoo / aquarium) keeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>は、<ruby>準備<rt>じゅんび</rt></ruby>のために、3<ruby>回<rt>かい</rt></ruby>アラスカへ<ruby>行き<rt>いき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The keeper in charge went to Alaska three times to get ready."
+    },
+    {
+      "speaker": "vocab",
+      "text": "飼育員",
+      "ruby": "<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"(zoo / aquarium) keeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a zookeeper, the person who looks after the animals."
+    },
+    {
+      "speaker": "slow",
+      "text": "7日はたくさんの人が集まって、幅およそ5メートルの大きなガラスの前で、ラッコを見ていました。",
+      "ruby": "<ruby>7日<rt>なのか</rt></ruby>はたくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>集ま<rt>あつま</rt></ruby>って、<ruby>幅<rt>はば</rt></ruby>およそ5メートルの<ruby>大き<rt>おおき</rt></ruby>なガラスの<ruby>前<rt>まえ</rt></ruby>で、ラッコを<ruby>見て<rt>みて</rt></ruby>いました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the seventh, many people gathered in front of a big glass window, about five meters wide, to watch them."
+    },
+    {
+      "speaker": "slow",
+      "text": "ラッコたちは、えさや氷を食べる元気な姿を見せていました。",
+      "ruby": "ラッコたちは、えさや<ruby>氷<rt>こおり</rt></ruby>を<ruby>食べ<rt>たべ</rt></ruby>る<ruby>元気<rt>げんき</rt></ruby>な<span class=\"vw\" data-ja=\"姿\" data-reading=\"すがた\" data-en=\"figure; appearance; the way someone looks\"><ruby>姿<rt>すがた</rt></ruby></span>を<ruby>見せ<rt>みせ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The otters looked lively, eating their food and ice."
+    },
+    {
+      "speaker": "vocab",
+      "text": "姿",
+      "ruby": "<span class=\"vw\" data-ja=\"姿\" data-reading=\"すがた\" data-en=\"figure; appearance; the way someone looks\"><ruby>姿<rt>すがた</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means the way someone looks, or a figure."
+    },
+    {
+      "speaker": "slow",
+      "text": "見に来た人は「4頭をまとめて見られることは珍しいので、とてもうれしいです」と話していました。",
+      "ruby": "<ruby>見に<rt>みに</rt></ruby><ruby>来た<rt>きた</rt></ruby><ruby>人<rt>ひと</rt></ruby>は「4<ruby>頭<rt>とう</rt></ruby>をまとめて<ruby>見ら<rt>みら</rt></ruby>れることは<span class=\"vw\" data-ja=\"珍しい\" data-reading=\"めずらしい\" data-en=\"rare; unusual\"><ruby>珍しい<rt>めずらしい</rt></ruby></span>ので、とてもうれしいです」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A visitor said: it's rare to see four together, so I'm really happy."
+    },
+    {
+      "speaker": "vocab",
+      "text": "珍しい",
+      "ruby": "<span class=\"vw\" data-ja=\"珍しい\" data-reading=\"めずらしい\" data-en=\"rare; unusual\"><ruby>珍しい<rt>めずらしい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means rare or unusual."
+    },
+    {
+      "speaker": "slow",
+      "text": "飼育員は「ラッコのかわいさだけでなく、たくましく生きる姿を、世界の人たちに伝えたい」と話しています。",
+      "ruby": "<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"(zoo / aquarium) keeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>は「ラッコのかわいさだけでなく、たくましく<ruby>生き<rt>いき</rt></ruby>る<span class=\"vw\" data-ja=\"姿\" data-reading=\"すがた\" data-en=\"figure; appearance; the way someone looks\"><ruby>姿<rt>すがた</rt></ruby></span>を、<ruby>世界<rt>せかい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちに<ruby>伝え<rt>つたえ</rt></ruby>たい」と<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The keeper says: I want to show the world not just how cute sea otters are, but how strongly they live."
+    },
+    {
+      "speaker": "vocab",
+      "text": "たくましい",
+      "ruby": "<span class=\"vw\" data-ja=\"たくましい\" data-reading=\"たくましい\" data-en=\"strong; tough; resilient\">たくましい</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means strong and tough, able to survive hard times."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "大阪市の水族館「海遊館」で、7日から、ラッコの一般公開が始まりました。",
+      "zh": "大阪市的水族馆“海游馆”从7日起开始向公众展出海獭。",
+      "en": "At Kaiyukan, an aquarium in Osaka City, sea otters went on public display from the 7th.",
+      "ruby": "<ruby>大阪市<rt>おおさかし</rt></ruby>の<ruby>水族館<rt>すいぞくかん</rt></ruby>「<ruby>海遊館<rt>かいゆうかん</rt></ruby>」で、<ruby>7日<rt>なのか</rt></ruby>から、ラッコの<ruby>一般公開<rt>いっぱんこうかい</rt></ruby>が<ruby>始まり<rt>はじまり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "海遊館でラッコが見られるのは、およそ9年ぶりです。",
+      "zh": "在海游馆能看到海獭，时隔大约9年。",
+      "en": "It is the first time in about 9 years that sea otters can be seen at Kaiyukan.",
+      "ruby": "<ruby>海遊館<rt>かいゆうかん</rt></ruby>でラッコが<ruby>見ら<rt>みら</rt></ruby>れるのは、およそ9<ruby>年<rt>ねん</rt></ruby>ぶりです。"
+    },
+    {
+      "speaker": "news",
+      "text": "日本でラッコがいる水族館は、海遊館のほかには、三重県の鳥羽水族館だけです。",
+      "zh": "在日本，除了海游馆以外，有海獭的水族馆只有三重县的鸟羽水族馆。",
+      "en": "In Japan, the only other aquarium with sea otters besides Kaiyukan is Toba Aquarium in Mie Prefecture.",
+      "tts": "日本でラッコがいる水族館は、海遊館のほかには、三重県のとば水族館だけです。",
+      "ruby": "<ruby>日本<rt>にほん</rt></ruby>でラッコがいる<ruby>水族館<rt>すいぞくかん</rt></ruby>は、<ruby>海遊館<rt>かいゆうかん</rt></ruby>のほかには、<ruby>三重県<rt>みえけん</rt></ruby>の<ruby>鳥羽<rt>とば</rt></ruby><ruby>水族館<rt>すいぞくかん</rt></ruby>だけです。"
+    },
+    {
+      "speaker": "news",
+      "text": "公開されたのは、アメリカのアラスカ州で保護された4頭のラッコです。",
+      "zh": "展出的是在美国阿拉斯加州获救的4只海獭。",
+      "en": "The animals on display are 4 sea otters that were rescued in the US state of Alaska.",
+      "ruby": "<span class=\"vw\" data-ja=\"公開\" data-reading=\"こうかい\" data-en=\"public display; showing to the public\"><ruby>公開<rt>こうかい</rt></ruby></span>されたのは、アメリカのアラスカ<ruby>州<rt>しゅう</rt></ruby>で<ruby>保護<rt>ほご</rt></ruby>された4<ruby>頭<rt>とう</rt></ruby>のラッコです。"
+    },
+    {
+      "speaker": "news",
+      "text": "4頭は去年、アラスカの海岸で、お母さんとはぐれて、弱っていたところを助けられました。",
+      "zh": "这4只海獭去年在阿拉斯加的海岸与妈妈走散，在身体虚弱时被救了下来。",
+      "en": "Last year, the 4 were found on the coast of Alaska, separated from their mothers and weak, and were saved.",
+      "ruby": "4<ruby>頭<rt>とう</rt></ruby>は<ruby>去年<rt>きょねん</rt></ruby>、アラスカの<ruby>海岸<rt>かいがん</rt></ruby>で、お<ruby>母さん<rt>かあさん</rt></ruby>とはぐれて、<ruby>弱っ<rt>よわっ</rt></ruby>ていたところを<ruby>助け<rt>たすけ</rt></ruby>られました。"
+    },
+    {
+      "speaker": "news",
+      "text": "どのラッコも、1歳を少し過ぎたばかりの、若いラッコです。",
+      "zh": "每只海獭都是刚满1岁多一点的年轻海獭。",
+      "en": "All of them are young sea otters, just a little over 1 year old.",
+      "ruby": "どのラッコも、1<ruby>歳<rt>さい</rt></ruby>を<ruby>少し<rt>すこし</rt></ruby><ruby>過ぎ<rt>すぎ</rt></ruby>たばかりの、<ruby>若い<rt>わかい</rt></ruby>ラッコです。"
+    },
+    {
+      "speaker": "news",
+      "text": "名前は、アラスカに昔から住んでいる人たちの言葉から付けられました。",
+      "zh": "它们的名字取自阿拉斯加原住民的语言。",
+      "en": "Their names come from the languages of the people who have long lived in Alaska.",
+      "ruby": "<ruby>名前<rt>なまえ</rt></ruby>は、アラスカに<ruby>昔<rt>むかし</rt></ruby>から<ruby>住ん<rt>すん</rt></ruby>でいる<ruby>人<rt>ひと</rt></ruby>たちの<ruby>言葉<rt>ことば</rt></ruby>から<ruby>付け<rt>つけ</rt></ruby>られました。"
+    },
+    {
+      "speaker": "news",
+      "text": "オスは「ニピ」と「イマック」、メスは「ウーナ」と「チャリィ」です。",
+      "zh": "雄性的是“尼皮”和“伊马克”，雌性的是“乌娜”和“查莉”。",
+      "en": "The males are Nipi and Imakk, and the females are Uuna and Charii.",
+      "ruby": "オスは「ニピ」と「イマック」、メスは「ウーナ」と「チャリィ」です。"
+    },
+    {
+      "speaker": "news",
+      "text": "ラッコは、外国から輸入することが、厳しく制限されています。",
+      "zh": "海獭从国外进口受到严格限制。",
+      "en": "Importing sea otters from other countries is strictly restricted.",
+      "ruby": "ラッコは、<ruby>外国<rt>がいこく</rt></ruby>から<ruby>輸入<rt>ゆにゅう</rt></ruby>することが、<ruby>厳しく<rt>きびしく</rt></ruby><ruby>制限<rt>せいげん</rt></ruby>されています。"
+    },
+    {
+      "speaker": "news",
+      "text": "海遊館は2022年から、アラスカの施設と話し合いを続けて、今年4月に4頭を受け入れました。",
+      "zh": "海游馆从2022年起持续与阿拉斯加的机构商谈，今年4月接收了这4只海獭。",
+      "en": "Kaiyukan had continued talks with a facility in Alaska since 2022, and took in the 4 otters in April this year.",
+      "ruby": "<ruby>海遊館<rt>かいゆうかん</rt></ruby>は2022<ruby>年<rt>ねん</rt></ruby>から、アラスカの<ruby>施設<rt>しせつ</rt></ruby>と<ruby>話し合い<rt>はなしあい</rt></ruby>を<ruby>続け<rt>つづけ</rt></ruby>て、<ruby>今年<rt>ことし</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>に4<ruby>頭<rt>とう</rt></ruby>を<ruby>受け入れ<rt>うけいれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "担当の飼育員は、準備のために、3回アラスカへ行きました。",
+      "zh": "负责的饲养员为了做准备，去了3次阿拉斯加。",
+      "en": "The keeper in charge went to Alaska 3 times to prepare.",
+      "ruby": "<ruby>担当<rt>たんとう</rt></ruby>の<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"(zoo / aquarium) keeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>は、<ruby>準備<rt>じゅんび</rt></ruby>のために、3<ruby>回<rt>かい</rt></ruby>アラスカへ<ruby>行き<rt>いき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "7日はたくさんの人が集まって、幅およそ5メートルの大きなガラスの前で、ラッコを見ていました。",
+      "zh": "7日有很多人聚集在一起，在宽约5米的大玻璃前观看海獭。",
+      "en": "On the 7th, many people gathered and watched the sea otters in front of a large glass window about 5 meters wide.",
+      "ruby": "<ruby>7日<rt>なのか</rt></ruby>はたくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>集ま<rt>あつま</rt></ruby>って、<ruby>幅<rt>はば</rt></ruby>およそ5メートルの<ruby>大き<rt>おおき</rt></ruby>なガラスの<ruby>前<rt>まえ</rt></ruby>で、ラッコを<ruby>見て<rt>みて</rt></ruby>いました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ラッコたちは、えさや氷を食べる元気な姿を見せていました。",
+      "zh": "海獭们展现出吃饲料和冰块的活泼样子。",
+      "en": "The sea otters looked lively as they ate their food and ice.",
+      "ruby": "ラッコたちは、えさや<ruby>氷<rt>こおり</rt></ruby>を<ruby>食べ<rt>たべ</rt></ruby>る<ruby>元気<rt>げんき</rt></ruby>な<span class=\"vw\" data-ja=\"姿\" data-reading=\"すがた\" data-en=\"figure; appearance; the way someone looks\"><ruby>姿<rt>すがた</rt></ruby></span>を<ruby>見せ<rt>みせ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "見に来た人は「4頭をまとめて見られることは珍しいので、とてもうれしいです」と話していました。",
+      "zh": "来参观的人说：“能一次看到4只海獭很难得，所以非常开心。”",
+      "en": "A visitor said, \"It's rare to be able to see 4 of them together, so I'm very happy.\"",
+      "ruby": "<ruby>見に<rt>みに</rt></ruby><ruby>来た<rt>きた</rt></ruby><ruby>人<rt>ひと</rt></ruby>は「4<ruby>頭<rt>とう</rt></ruby>をまとめて<ruby>見ら<rt>みら</rt></ruby>れることは<span class=\"vw\" data-ja=\"珍しい\" data-reading=\"めずらしい\" data-en=\"rare; unusual\"><ruby>珍しい<rt>めずらしい</rt></ruby></span>ので、とてもうれしいです」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "飼育員は「ラッコのかわいさだけでなく、たくましく生きる姿を、世界の人たちに伝えたい」と話しています。",
+      "zh": "饲养员说：“不仅是海獭的可爱，还想把它们顽强生活的样子传达给世界上的人们。”",
+      "en": "The keeper says, \"I want to show people around the world not only how cute sea otters are, but also how strongly they live.\"",
+      "ruby": "<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"(zoo / aquarium) keeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>は「ラッコのかわいさだけでなく、たくましく<ruby>生き<rt>いき</rt></ruby>る<span class=\"vw\" data-ja=\"姿\" data-reading=\"すがた\" data-en=\"figure; appearance; the way someone looks\"><ruby>姿<rt>すがた</rt></ruby></span>を、<ruby>世界<rt>せかい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちに<ruby>伝え<rt>つたえ</rt></ruby>たい」と<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "海遊館でラッコが見られるのは、何年ぶりですか。",
+      "ruby": "<ruby>海遊館<rt>かいゆうかん</rt></ruby>でラッコが<ruby>見ら<rt>みら</rt></ruby>れるのは、<ruby>何年<rt>なんねん</rt></ruby>ぶりですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About nine years."
+    },
+    {
+      "speaker": "slow",
+      "text": "何頭のラッコが公開されましたか。",
+      "ruby": "<ruby>何頭<rt>なんとう</rt></ruby>のラッコが<span class=\"vw\" data-ja=\"公開\" data-reading=\"こうかい\" data-en=\"public display; showing to the public\"><ruby>公開<rt>こうかい</rt></ruby></span>されましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Four."
+    },
+    {
+      "speaker": "slow",
+      "text": "ラッコたちは、どこで保護されましたか。",
+      "ruby": "ラッコたちは、どこで<ruby>保護<rt>ほご</rt></ruby>されましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "In Alaska, in the United States."
+    },
+    {
+      "speaker": "slow",
+      "text": "ラッコたちは、何歳ぐらいですか。",
+      "ruby": "ラッコたちは、<ruby>何歳<rt>なんさい</rt></ruby>ぐらいですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Just a little over one year old."
+    },
+    {
+      "speaker": "slow",
+      "text": "飼育員は、準備のために何回アラスカへ行きましたか。",
+      "ruby": "<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"(zoo / aquarium) keeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>は、<ruby>準備<rt>じゅんび</rt></ruby>のために<ruby>何回<rt>なんかい</rt></ruby>アラスカへ<ruby>行き<rt>いき</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Three times."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
