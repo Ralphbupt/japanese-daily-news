@@ -1,0 +1,479 @@
+{
+  "episode": 333,
+  "title": "東京都心の雨の量、今年は2230ミリ　88年ぶりに最多",
+  "titleZh": "东京市中心年降水量2230毫米，88年来最多",
+  "titleEn": "Central Tokyo's rainfall hits a record 2,230 mm, the most in 88 years",
+  "date": "2026-12-09",
+  "source": "東京新聞、読売新聞、日本経済新聞、時事通信",
+  "level": "N5-N4",
+  "contentVersion": "2026120901",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "量",
+      "reading": "りょう",
+      "en": "amount; quantity",
+      "zh": "量；数量"
+    },
+    {
+      "ja": "記録",
+      "reading": "きろく",
+      "en": "record",
+      "zh": "纪录；记录"
+    },
+    {
+      "ja": "倍",
+      "reading": "ばい",
+      "en": "times (as much); -fold",
+      "zh": "倍"
+    },
+    {
+      "ja": "次々に",
+      "reading": "つぎつぎに",
+      "en": "one after another",
+      "zh": "接连不断地"
+    },
+    {
+      "ja": "とどまる",
+      "reading": "とどまる",
+      "en": "to stay; to remain in place",
+      "zh": "停留；留下"
+    },
+    {
+      "ja": "続けて",
+      "reading": "つづけて",
+      "en": "in a row; continuously",
+      "zh": "连续；接连"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜によると",
+      "meaning": "according to ~",
+      "meaningZh": "根据……；据……说",
+      "formation": "Noun + によると",
+      "example": "気象庁によると、150年ぐらい前に記録を取り始めてから、いちばん多い量です。",
+      "translation": "According to the Japan Meteorological Agency, this is the largest amount since records began about 150 years ago.",
+      "note": "Names the source of information, common in news.",
+      "noteZh": "表示信息来源，新闻中很常用。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜てから",
+      "meaning": "since ~; after ~",
+      "meaningZh": "……之后；自从……以来",
+      "formation": "Verb て-form + から",
+      "example": "記録を取り始めてから、いちばん多い量です。",
+      "translation": "It is the largest amount since records began.",
+      "note": "Marks the starting point of a period or the first of two actions.",
+      "noteZh": "表示某段时间的起点，或两个动作中先发生的那个。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜ぶりに",
+      "meaning": "for the first time in (a period)",
+      "meaningZh": "时隔……",
+      "formation": "Time period + ぶりに",
+      "example": "88年ぶりに、記録が新しくなりました。",
+      "translation": "The record was broken for the first time in 88 years.",
+      "note": "Says something happened again after a long gap.",
+      "noteZh": "表示隔了很长时间之后再次发生。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜なので",
+      "meaning": "because ~; so ~",
+      "meaningZh": "因为……所以……",
+      "formation": "Noun / な-adj + なので; Verb plain form + ので",
+      "example": "いつもの年は約1600ミリなので、今年はその1.4倍ぐらい降りました。",
+      "translation": "A usual year gets about 1,600 millimeters, so this year about 1.4 times that much fell.",
+      "note": "Gives a reason in a soft, polite-sounding way.",
+      "noteZh": "以较委婉的语气说明原因或依据。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "東京の都心で、今年降った雨の量が、7日までに2230ミリになりました。\n东京市中心今年的降水量截至7日达到了2230毫米。\n量 = amount; quantity",
+    "気象庁によると、150年ぐらい前に記録を取り始めてから、いちばん多い量です。\n据日本气象厅说，这是大约150年前开始记录以来最多的。\n記録 = record",
+    "これまでいちばん多かったのは、1938年の2229.6ミリでした。\n此前的最高纪录是1938年的2229.6毫米。",
+    "88年ぶりに、記録が新しくなりました。\n时隔88年，纪录被刷新了。",
+    "いつもの年は約1600ミリなので、今年はその1.4倍ぐらい降りました。\n往年的降水量约为1600毫米，所以今年下了往年的1.4倍左右。\n倍 = times (as much); -fold",
+    "今年は、台風が次々に来ました。\n今年台风接连不断地到来。\n次々に = one after another",
+    "雨を降らせる「前線」も、長い間とどまりました。\n带来降雨的“锋面”也长时间停留不动。\nとどまる = to stay; to remain in place",
+    "8月27日からは、37日続けて雨が降って、これも今までで一番長い記録になりました。\n从8月27日起连续37天下雨，这也创下了史上最长纪录。\n続けて = in a row; continuously",
+    "9月の1か月だけで、約700ミリの雨が降りました。\n仅9月一个月就下了约700毫米的雨。",
+    "千葉市でも、今年の雨の量は2337ミリになって、今までで一番多くなりました。\n千叶市今年的降水量也达到了2337毫米，创下了史上最多纪录。"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December ninth: central Tokyo has had more rain this year than in any year on record. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "東京の都心で、今年降った雨の量が、7日までに2230ミリになりました。",
+      "zh": "东京市中心今年的降水量截至7日达到了2230毫米。",
+      "en": "In central Tokyo, the amount of rain that has fallen this year reached 2,230 millimeters by the 7th.",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>で、<ruby>今年<rt>ことし</rt></ruby><ruby>降っ<rt>ふっ</rt></ruby>た<ruby>雨<rt>あめ</rt></ruby>の<span class=\"vw\" data-ja=\"量\" data-reading=\"りょう\" data-en=\"amount; quantity\"><ruby>量<rt>りょう</rt></ruby></span>が、<ruby>7日<rt>なのか</rt></ruby>までに2230ミリになりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "気象庁によると、150年ぐらい前に記録を取り始めてから、いちばん多い量です。",
+      "zh": "据日本气象厅说，这是大约150年前开始记录以来最多的。",
+      "en": "According to the Japan Meteorological Agency, this is the largest amount since records began about 150 years ago.",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>によると、150<ruby>年<rt>ねん</rt></ruby>ぐらい<ruby>前<rt>まえ</rt></ruby>に<span class=\"vw\" data-ja=\"記録\" data-reading=\"きろく\" data-en=\"record\"><ruby>記録<rt>きろく</rt></ruby></span>を<ruby>取り<rt>とり</rt></ruby><ruby>始め<rt>はじめ</rt></ruby>てから、いちばん<ruby>多い<rt>おおい</rt></ruby><span class=\"vw\" data-ja=\"量\" data-reading=\"りょう\" data-en=\"amount; quantity\"><ruby>量<rt>りょう</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "これまでいちばん多かったのは、1938年の2229.6ミリでした。",
+      "zh": "此前的最高纪录是1938年的2229.6毫米。",
+      "en": "The highest until now was 2,229.6 millimeters, in 1938.",
+      "ruby": "これまでいちばん<ruby>多か<rt>おおか</rt></ruby>ったのは、1938<ruby>年<rt>ねん</rt></ruby>の2229.6ミリでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "88年ぶりに、記録が新しくなりました。",
+      "zh": "时隔88年，纪录被刷新了。",
+      "en": "The record was broken for the first time in 88 years.",
+      "ruby": "88<ruby>年<rt>ねん</rt></ruby>ぶりに、<span class=\"vw\" data-ja=\"記録\" data-reading=\"きろく\" data-en=\"record\"><ruby>記録<rt>きろく</rt></ruby></span>が<ruby>新しく<rt>あたらしく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "いつもの年は約1600ミリなので、今年はその1.4倍ぐらい降りました。",
+      "zh": "往年的降水量约为1600毫米，所以今年下了往年的1.4倍左右。",
+      "en": "A usual year gets about 1,600 millimeters, so this year about 1.4 times that much fell.",
+      "ruby": "いつもの<ruby>年<rt>とし</rt></ruby>は<ruby>約<rt>やく</rt></ruby>1600ミリなので、<ruby>今年<rt>ことし</rt></ruby>はその1.4<span class=\"vw\" data-ja=\"倍\" data-reading=\"ばい\" data-en=\"times (as much); -fold\"><ruby>倍<rt>ばい</rt></ruby></span>ぐらい<ruby>降り<rt>ふり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年は、台風が次々に来ました。",
+      "zh": "今年台风接连不断地到来。",
+      "en": "This year, typhoons came one after another.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>は、<ruby>台風<rt>たいふう</rt></ruby>が<span class=\"vw\" data-ja=\"次々に\" data-reading=\"つぎつぎに\" data-en=\"one after another\"><ruby>次々<rt>つぎつぎ</rt></ruby>に</span><ruby>来ま<rt>きま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "雨を降らせる「前線」も、長い間とどまりました。",
+      "zh": "带来降雨的“锋面”也长时间停留不动。",
+      "en": "Rain-bringing weather fronts also stayed in place for a long time.",
+      "ruby": "<ruby>雨<rt>あめ</rt></ruby>を<ruby>降ら<rt>ふら</rt></ruby>せる「<ruby>前線<rt>ぜんせん</rt></ruby>」も、<ruby>長い<rt>ながい</rt></ruby><ruby>間<rt>あいだ</rt></ruby>とどまりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "8月27日からは、37日続けて雨が降って、これも今までで一番長い記録になりました。",
+      "zh": "从8月27日起连续37天下雨，这也创下了史上最长纪录。",
+      "en": "From August 27, it rained for 37 days in a row, which was also the longest streak on record.",
+      "ruby": "8<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>からは、37<ruby>日<rt>にち</rt></ruby><span class=\"vw\" data-ja=\"続けて\" data-reading=\"つづけて\" data-en=\"in a row; continuously\"><ruby>続け<rt>つづけ</rt></ruby>て</span><ruby>雨<rt>あめ</rt></ruby>が<ruby>降っ<rt>ふっ</rt></ruby>て、これも<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>長い<rt>ながい</rt></ruby><span class=\"vw\" data-ja=\"記録\" data-reading=\"きろく\" data-en=\"record\"><ruby>記録<rt>きろく</rt></ruby></span>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "9月の1か月だけで、約700ミリの雨が降りました。",
+      "zh": "仅9月一个月就下了约700毫米的雨。",
+      "en": "In September alone, about 700 millimeters of rain fell.",
+      "ruby": "9<ruby>月<rt>がつ</rt></ruby>の1か<ruby>月<rt>げつ</rt></ruby>だけで、<ruby>約<rt>やく</rt></ruby>700ミリの<ruby>雨<rt>あめ</rt></ruby>が<ruby>降り<rt>ふり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "千葉市でも、今年の雨の量は2337ミリになって、今までで一番多くなりました。",
+      "zh": "千叶市今年的降水量也达到了2337毫米，创下了史上最多纪录。",
+      "en": "In Chiba City too, this year's rainfall reached 2,337 millimeters, the most ever.",
+      "ruby": "<ruby>千葉市<rt>ちばし</rt></ruby>でも、<ruby>今年<rt>ことし</rt></ruby>の<ruby>雨<rt>あめ</rt></ruby>の<span class=\"vw\" data-ja=\"量\" data-reading=\"りょう\" data-en=\"amount; quantity\"><ruby>量<rt>りょう</rt></ruby></span>は2337ミリになって、<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>多く<rt>おおく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "東京の都心で、今年降った雨の量が、7日までに2230ミリになりました。",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>で、<ruby>今年<rt>ことし</rt></ruby><ruby>降っ<rt>ふっ</rt></ruby>た<ruby>雨<rt>あめ</rt></ruby>の<span class=\"vw\" data-ja=\"量\" data-reading=\"りょう\" data-en=\"amount; quantity\"><ruby>量<rt>りょう</rt></ruby></span>が、<ruby>7日<rt>なのか</rt></ruby>までに2230ミリになりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Central Tokyo has had two thousand two hundred thirty millimeters of rain this year, up to the seventh."
+    },
+    {
+      "speaker": "vocab",
+      "text": "量",
+      "ruby": "<span class=\"vw\" data-ja=\"量\" data-reading=\"りょう\" data-en=\"amount; quantity\"><ruby>量<rt>りょう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means amount or quantity."
+    },
+    {
+      "speaker": "slow",
+      "text": "気象庁によると、150年ぐらい前に記録を取り始めてから、いちばん多い量です。",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>によると、150<ruby>年<rt>ねん</rt></ruby>ぐらい<ruby>前<rt>まえ</rt></ruby>に<span class=\"vw\" data-ja=\"記録\" data-reading=\"きろく\" data-en=\"record\"><ruby>記録<rt>きろく</rt></ruby></span>を<ruby>取り<rt>とり</rt></ruby><ruby>始め<rt>はじめ</rt></ruby>てから、いちばん<ruby>多い<rt>おおい</rt></ruby><span class=\"vw\" data-ja=\"量\" data-reading=\"りょう\" data-en=\"amount; quantity\"><ruby>量<rt>りょう</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The weather agency says this is the most since records began about one hundred fifty years ago."
+    },
+    {
+      "speaker": "vocab",
+      "text": "記録",
+      "ruby": "<span class=\"vw\" data-ja=\"記録\" data-reading=\"きろく\" data-en=\"record\"><ruby>記録<rt>きろく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a record, like written data, or a record that can be broken."
+    },
+    {
+      "speaker": "slow",
+      "text": "これまでいちばん多かったのは、1938年の2229.6ミリでした。",
+      "ruby": "これまでいちばん<ruby>多か<rt>おおか</rt></ruby>ったのは、1938<ruby>年<rt>ねん</rt></ruby>の2229.6ミリでした。"
+    },
+    {
+      "speaker": "host",
+      "text": "The highest until now was in nineteen thirty-eight, just a little less."
+    },
+    {
+      "speaker": "slow",
+      "text": "88年ぶりに、記録が新しくなりました。",
+      "ruby": "88<ruby>年<rt>ねん</rt></ruby>ぶりに、<span class=\"vw\" data-ja=\"記録\" data-reading=\"きろく\" data-en=\"record\"><ruby>記録<rt>きろく</rt></ruby></span>が<ruby>新しく<rt>あたらしく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The record was broken for the first time in eighty-eight years."
+    },
+    {
+      "speaker": "slow",
+      "text": "いつもの年は約1600ミリなので、今年はその1.4倍ぐらい降りました。",
+      "ruby": "いつもの<ruby>年<rt>とし</rt></ruby>は<ruby>約<rt>やく</rt></ruby>1600ミリなので、<ruby>今年<rt>ことし</rt></ruby>はその1.4<span class=\"vw\" data-ja=\"倍\" data-reading=\"ばい\" data-en=\"times (as much); -fold\"><ruby>倍<rt>ばい</rt></ruby></span>ぐらい<ruby>降り<rt>ふり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A usual year gets about sixteen hundred millimeters, so this year had about one point four times as much."
+    },
+    {
+      "speaker": "vocab",
+      "text": "倍",
+      "ruby": "<span class=\"vw\" data-ja=\"倍\" data-reading=\"ばい\" data-en=\"times (as much); -fold\"><ruby>倍<rt>ばい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means times, as in two times or three times as much."
+    },
+    {
+      "speaker": "slow",
+      "text": "今年は、台風が次々に来ました。",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>は、<ruby>台風<rt>たいふう</rt></ruby>が<span class=\"vw\" data-ja=\"次々に\" data-reading=\"つぎつぎに\" data-en=\"one after another\"><ruby>次々<rt>つぎつぎ</rt></ruby>に</span><ruby>来ま<rt>きま</rt></ruby>した。"
+    },
+    {
+      "speaker": "host",
+      "text": "This year, typhoons came one after another."
+    },
+    {
+      "speaker": "vocab",
+      "text": "次々に",
+      "ruby": "<span class=\"vw\" data-ja=\"次々に\" data-reading=\"つぎつぎに\" data-en=\"one after another\"><ruby>次々<rt>つぎつぎ</rt></ruby>に</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means one after another."
+    },
+    {
+      "speaker": "slow",
+      "text": "雨を降らせる「前線」も、長い間とどまりました。",
+      "ruby": "<ruby>雨<rt>あめ</rt></ruby>を<ruby>降ら<rt>ふら</rt></ruby>せる「<ruby>前線<rt>ぜんせん</rt></ruby>」も、<ruby>長い<rt>ながい</rt></ruby><ruby>間<rt>あいだ</rt></ruby>とどまりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Weather fronts that bring rain also stayed for a long time."
+    },
+    {
+      "speaker": "vocab",
+      "text": "とどまる",
+      "ruby": "<span class=\"vw\" data-ja=\"とどまる\" data-reading=\"とどまる\" data-en=\"to stay; to remain in place\">とどまる</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to stay in one place, without moving on."
+    },
+    {
+      "speaker": "slow",
+      "text": "8月27日からは、37日続けて雨が降って、これも今までで一番長い記録になりました。",
+      "ruby": "8<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>からは、37<ruby>日<rt>にち</rt></ruby><span class=\"vw\" data-ja=\"続けて\" data-reading=\"つづけて\" data-en=\"in a row; continuously\"><ruby>続け<rt>つづけ</rt></ruby>て</span><ruby>雨<rt>あめ</rt></ruby>が<ruby>降っ<rt>ふっ</rt></ruby>て、これも<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>長い<rt>ながい</rt></ruby><span class=\"vw\" data-ja=\"記録\" data-reading=\"きろく\" data-en=\"record\"><ruby>記録<rt>きろく</rt></ruby></span>になりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "From August twenty-seventh, it rained thirty-seven days in a row, also a record."
+    },
+    {
+      "speaker": "vocab",
+      "text": "続けて",
+      "ruby": "<span class=\"vw\" data-ja=\"続けて\" data-reading=\"つづけて\" data-en=\"in a row; continuously\"><ruby>続け<rt>つづけ</rt></ruby>て</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means in a row, or continuously."
+    },
+    {
+      "speaker": "slow",
+      "text": "9月の1か月だけで、約700ミリの雨が降りました。",
+      "ruby": "9<ruby>月<rt>がつ</rt></ruby>の1か<ruby>月<rt>げつ</rt></ruby>だけで、<ruby>約<rt>やく</rt></ruby>700ミリの<ruby>雨<rt>あめ</rt></ruby>が<ruby>降り<rt>ふり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "In September alone, about seven hundred millimeters fell."
+    },
+    {
+      "speaker": "slow",
+      "text": "千葉市でも、今年の雨の量は2337ミリになって、今までで一番多くなりました。",
+      "ruby": "<ruby>千葉市<rt>ちばし</rt></ruby>でも、<ruby>今年<rt>ことし</rt></ruby>の<ruby>雨<rt>あめ</rt></ruby>の<span class=\"vw\" data-ja=\"量\" data-reading=\"りょう\" data-en=\"amount; quantity\"><ruby>量<rt>りょう</rt></ruby></span>は2337ミリになって、<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>多く<rt>おおく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Chiba City, next to Tokyo, also had its rainiest year ever."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "東京の都心で、今年降った雨の量が、7日までに2230ミリになりました。",
+      "zh": "东京市中心今年的降水量截至7日达到了2230毫米。",
+      "en": "In central Tokyo, the amount of rain that has fallen this year reached 2,230 millimeters by the 7th.",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>で、<ruby>今年<rt>ことし</rt></ruby><ruby>降っ<rt>ふっ</rt></ruby>た<ruby>雨<rt>あめ</rt></ruby>の<span class=\"vw\" data-ja=\"量\" data-reading=\"りょう\" data-en=\"amount; quantity\"><ruby>量<rt>りょう</rt></ruby></span>が、<ruby>7日<rt>なのか</rt></ruby>までに2230ミリになりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "気象庁によると、150年ぐらい前に記録を取り始めてから、いちばん多い量です。",
+      "zh": "据日本气象厅说，这是大约150年前开始记录以来最多的。",
+      "en": "According to the Japan Meteorological Agency, this is the largest amount since records began about 150 years ago.",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>によると、150<ruby>年<rt>ねん</rt></ruby>ぐらい<ruby>前<rt>まえ</rt></ruby>に<span class=\"vw\" data-ja=\"記録\" data-reading=\"きろく\" data-en=\"record\"><ruby>記録<rt>きろく</rt></ruby></span>を<ruby>取り<rt>とり</rt></ruby><ruby>始め<rt>はじめ</rt></ruby>てから、いちばん<ruby>多い<rt>おおい</rt></ruby><span class=\"vw\" data-ja=\"量\" data-reading=\"りょう\" data-en=\"amount; quantity\"><ruby>量<rt>りょう</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "これまでいちばん多かったのは、1938年の2229.6ミリでした。",
+      "zh": "此前的最高纪录是1938年的2229.6毫米。",
+      "en": "The highest until now was 2,229.6 millimeters, in 1938.",
+      "ruby": "これまでいちばん<ruby>多か<rt>おおか</rt></ruby>ったのは、1938<ruby>年<rt>ねん</rt></ruby>の2229.6ミリでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "88年ぶりに、記録が新しくなりました。",
+      "zh": "时隔88年，纪录被刷新了。",
+      "en": "The record was broken for the first time in 88 years.",
+      "ruby": "88<ruby>年<rt>ねん</rt></ruby>ぶりに、<span class=\"vw\" data-ja=\"記録\" data-reading=\"きろく\" data-en=\"record\"><ruby>記録<rt>きろく</rt></ruby></span>が<ruby>新しく<rt>あたらしく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "いつもの年は約1600ミリなので、今年はその1.4倍ぐらい降りました。",
+      "zh": "往年的降水量约为1600毫米，所以今年下了往年的1.4倍左右。",
+      "en": "A usual year gets about 1,600 millimeters, so this year about 1.4 times that much fell.",
+      "ruby": "いつもの<ruby>年<rt>とし</rt></ruby>は<ruby>約<rt>やく</rt></ruby>1600ミリなので、<ruby>今年<rt>ことし</rt></ruby>はその1.4<span class=\"vw\" data-ja=\"倍\" data-reading=\"ばい\" data-en=\"times (as much); -fold\"><ruby>倍<rt>ばい</rt></ruby></span>ぐらい<ruby>降り<rt>ふり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年は、台風が次々に来ました。",
+      "zh": "今年台风接连不断地到来。",
+      "en": "This year, typhoons came one after another.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>は、<ruby>台風<rt>たいふう</rt></ruby>が<span class=\"vw\" data-ja=\"次々に\" data-reading=\"つぎつぎに\" data-en=\"one after another\"><ruby>次々<rt>つぎつぎ</rt></ruby>に</span><ruby>来ま<rt>きま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "雨を降らせる「前線」も、長い間とどまりました。",
+      "zh": "带来降雨的“锋面”也长时间停留不动。",
+      "en": "Rain-bringing weather fronts also stayed in place for a long time.",
+      "ruby": "<ruby>雨<rt>あめ</rt></ruby>を<ruby>降ら<rt>ふら</rt></ruby>せる「<ruby>前線<rt>ぜんせん</rt></ruby>」も、<ruby>長い<rt>ながい</rt></ruby><ruby>間<rt>あいだ</rt></ruby>とどまりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "8月27日からは、37日続けて雨が降って、これも今までで一番長い記録になりました。",
+      "zh": "从8月27日起连续37天下雨，这也创下了史上最长纪录。",
+      "en": "From August 27, it rained for 37 days in a row, which was also the longest streak on record.",
+      "ruby": "8<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>からは、37<ruby>日<rt>にち</rt></ruby><span class=\"vw\" data-ja=\"続けて\" data-reading=\"つづけて\" data-en=\"in a row; continuously\"><ruby>続け<rt>つづけ</rt></ruby>て</span><ruby>雨<rt>あめ</rt></ruby>が<ruby>降っ<rt>ふっ</rt></ruby>て、これも<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>長い<rt>ながい</rt></ruby><span class=\"vw\" data-ja=\"記録\" data-reading=\"きろく\" data-en=\"record\"><ruby>記録<rt>きろく</rt></ruby></span>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "9月の1か月だけで、約700ミリの雨が降りました。",
+      "zh": "仅9月一个月就下了约700毫米的雨。",
+      "en": "In September alone, about 700 millimeters of rain fell.",
+      "ruby": "9<ruby>月<rt>がつ</rt></ruby>の1か<ruby>月<rt>げつ</rt></ruby>だけで、<ruby>約<rt>やく</rt></ruby>700ミリの<ruby>雨<rt>あめ</rt></ruby>が<ruby>降り<rt>ふり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "千葉市でも、今年の雨の量は2337ミリになって、今までで一番多くなりました。",
+      "zh": "千叶市今年的降水量也达到了2337毫米，创下了史上最多纪录。",
+      "en": "In Chiba City too, this year's rainfall reached 2,337 millimeters, the most ever.",
+      "ruby": "<ruby>千葉市<rt>ちばし</rt></ruby>でも、<ruby>今年<rt>ことし</rt></ruby>の<ruby>雨<rt>あめ</rt></ruby>の<span class=\"vw\" data-ja=\"量\" data-reading=\"りょう\" data-en=\"amount; quantity\"><ruby>量<rt>りょう</rt></ruby></span>は2337ミリになって、<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>多く<rt>おおく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "東京の都心で、今年降った雨の量は、何ミリになりましたか。",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>で、<ruby>今年<rt>ことし</rt></ruby><ruby>降っ<rt>ふっ</rt></ruby>た<ruby>雨<rt>あめ</rt></ruby>の<span class=\"vw\" data-ja=\"量\" data-reading=\"りょう\" data-en=\"amount; quantity\"><ruby>量<rt>りょう</rt></ruby></span>は、<ruby>何<rt>なん</rt></ruby>ミリになりましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Two thousand two hundred thirty millimeters."
+    },
+    {
+      "speaker": "slow",
+      "text": "何年ぶりに、記録が新しくなりましたか。",
+      "ruby": "<ruby>何年<rt>なんねん</rt></ruby>ぶりに、<span class=\"vw\" data-ja=\"記録\" data-reading=\"きろく\" data-en=\"record\"><ruby>記録<rt>きろく</rt></ruby></span>が<ruby>新しく<rt>あたらしく</rt></ruby>なりましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "For the first time in eighty-eight years."
+    },
+    {
+      "speaker": "slow",
+      "text": "8月27日から、何日続けて雨が降りましたか。",
+      "ruby": "8<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>から、<ruby>何日<rt>なんにち</rt></ruby><span class=\"vw\" data-ja=\"続けて\" data-reading=\"つづけて\" data-en=\"in a row; continuously\"><ruby>続け<rt>つづけ</rt></ruby>て</span><ruby>雨<rt>あめ</rt></ruby>が<ruby>降り<rt>ふり</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Thirty-seven days."
+    },
+    {
+      "speaker": "slow",
+      "text": "9月の1か月だけで、どのぐらい雨が降りましたか。",
+      "ruby": "9<ruby>月<rt>がつ</rt></ruby>の1か<ruby>月<rt>げつ</rt></ruby>だけで、どのぐらい<ruby>雨<rt>あめ</rt></ruby>が<ruby>降り<rt>ふり</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About seven hundred millimeters."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
