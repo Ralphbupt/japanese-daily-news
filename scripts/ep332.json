@@ -1,0 +1,630 @@
+{
+  "episode": 332,
+  "title": "京都市バス、観光客は360円・市民は200円に　全国初の「二重価格」",
+  "titleZh": "京都市营公交将实行双重价格：游客360日元，市民200日元",
+  "titleEn": "Kyoto city buses to charge visitors 360 yen, residents 200 yen",
+  "date": "2026-12-08",
+  "source": "ABCニュース、共同通信、8and",
+  "level": "N4-N3",
+  "contentVersion": "2026120801",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "運賃",
+      "reading": "うんちん",
+      "en": "fare (for a bus, train, etc.)",
+      "zh": "车费；票价"
+    },
+    {
+      "ja": "可決する",
+      "reading": "かけつする",
+      "en": "to pass (a bill or plan) by vote",
+      "zh": "表决通过"
+    },
+    {
+      "ja": "一方",
+      "reading": "いっぽう",
+      "en": "on the other hand; meanwhile",
+      "zh": "另一方面"
+    },
+    {
+      "ja": "混雑する",
+      "reading": "こんざつする",
+      "en": "to be crowded; to be congested",
+      "zh": "拥挤；混杂"
+    },
+    {
+      "ja": "確認する",
+      "reading": "かくにんする",
+      "en": "to check; to confirm",
+      "zh": "确认"
+    },
+    {
+      "ja": "割引",
+      "reading": "わりびき",
+      "en": "discount",
+      "zh": "折扣；打折"
+    },
+    {
+      "ja": "目指す",
+      "reading": "めざす",
+      "en": "to aim for",
+      "zh": "以……为目标"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜かどうか",
+      "meaning": "whether or not ~",
+      "meaningZh": "是否……",
+      "formation": "Noun / plain form + かどうか",
+      "example": "市民かどうかは、前もってマイナンバーカードを交通系ICカードなどと結びつけて、確認します。",
+      "translation": "Whether someone is a resident is checked by linking their My Number card to a transit IC card in advance.",
+      "note": "Turns a yes/no question into a part of a sentence.",
+      "noteZh": "把“是不是”的疑问变成句子的一部分。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ば",
+      "meaning": "if ~",
+      "meaningZh": "如果……的话",
+      "formation": "Verb ば-form (始まる → 始まれば)",
+      "example": "公共の交通で二重価格が始まれば、全国で初めてです。",
+      "translation": "If dual pricing starts on public transport, it will be the first in Japan.",
+      "note": "A condition: if the first part happens, the second follows.",
+      "noteZh": "表示条件：前项成立，后项就会发生。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜てもらいたい",
+      "meaning": "to want someone to do ~",
+      "meaningZh": "希望别人（为自己）做……",
+      "formation": "Verb て-form + もらいたい",
+      "example": "観光客が来ることのよさを市民に感じてもらいたいと考えています。",
+      "translation": "The city wants residents to feel the good side of tourists coming.",
+      "note": "The person who does the action is marked with に.",
+      "noteZh": "做动作的人用“に”表示。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜予定です",
+      "meaning": "plan to ~; be scheduled to ~",
+      "meaningZh": "计划……；预定……",
+      "formation": "Verb dictionary form + 予定です",
+      "example": "市の外から学校に通う人のためには、割引の乗車券も売る予定です。",
+      "translation": "The city also plans to sell discount tickets for people who come to school from outside the city.",
+      "note": "Used for decided plans and schedules.",
+      "noteZh": "用于已经决定的计划或日程。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "京都市の議会は8日、市バスの運賃を、市民とそれ以外の人で変える「二重価格」の案を可決しました。\n京都市议会8日通过了一项方案，对市营公交车实行“双重价格”，市民与非市民的票价不同。\n運賃 = fare (for a bus, train, etc.)\n可決する = to pass (a bill or plan) by vote",
+    "公共の交通で二重価格が始まれば、全国で初めてです。\n如果公共交通开始实行双重价格，这将是全国首例。",
+    "今、市バスの運賃は、大人1回230円です。\n目前，市营公交车的票价是成人每次230日元。",
+    "新しい運賃では、京都市民は200円に安くなります。\n按照新票价，京都市民的票价将降到200日元。",
+    "一方、観光客など、市民ではない人は360円に上がります。\n另一方面，游客等非市民的票价将涨到360日元。\n一方 = on the other hand; meanwhile",
+    "市民ではない人の運賃は、市民の1.8倍になります。\n非市民的票价将是市民的1.8倍。",
+    "京都では観光客が増えて、バスが混雑し、市民が乗りにくくなっていました。\n在京都，游客增多导致公交车拥挤，市民越来越难坐上车。\n混雑する = to be crowded; to be congested",
+    "市は、市民の運賃を安くして、観光客が来ることのよさを市民に感じてもらいたいと考えています。\n市政府希望通过降低市民票价，让市民感受到游客到来带来的好处。",
+    "市民かどうかは、前もってマイナンバーカードを交通系ICカードなどと結びつけて、確認します。\n是否为市民，将通过事先把“个人编号卡”与交通IC卡等绑定来确认。\n確認する = to check; to confirm",
+    "ただし、現金で払うと、市民も200円にはなりません。\n不过，如果用现金支付，市民也不能享受200日元的票价。",
+    "市の外から学校に通う人のためには、割引の乗車券も売る予定です。\n对于从市外来上学的人，还计划出售打折乘车券。\n割引 = discount",
+    "市は、来年度のうちに新しい運賃を始めることを目指しています。\n市政府的目标是在下个年度内开始实行新票价。\n目指す = to aim for",
+    "また、京都市は、有名な観光地の二条城でも、二重価格を始めます。\n此外，京都市还将在著名景点二条城实行双重价格。",
+    "来年6月から、二条城の料金は、市民が1000円、市民以外は2000円になります。\n从明年6月起，二条城的门票价格将变为市民1000日元、非市民2000日元。",
+    "今の料金は1300円で、増えたお金は、古い建物を守ることなどに使われます。\n现在的价格是1300日元，增加的收入将用于保护古老建筑等。"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December eighth: Kyoto will charge visitors more than locals to ride its city buses. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "京都市の議会は8日、市バスの運賃を、市民とそれ以外の人で変える「二重価格」の案を可決しました。",
+      "zh": "京都市议会8日通过了一项方案，对市营公交车实行“双重价格”，市民与非市民的票价不同。",
+      "en": "On the 8th, the Kyoto city council passed a plan for \"dual pricing\" that sets different city bus fares for residents and everyone else.",
+      "ruby": "<ruby>京都市<rt>きょうとし</rt></ruby>の<ruby>議会<rt>ぎかい</rt></ruby>は<ruby>8日<rt>ようか</rt></ruby>、<ruby>市<rt>し</rt></ruby>バスの<span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>を、<ruby>市民<rt>しみん</rt></ruby>とそれ<ruby>以外<rt>いがい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>で<ruby>変え<rt>かえ</rt></ruby>る「<ruby>二重<rt>にじゅう</rt></ruby><ruby>価格<rt>かかく</rt></ruby>」の<ruby>案<rt>あん</rt></ruby>を<ruby>可決<rt>かけつ</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "公共の交通で二重価格が始まれば、全国で初めてです。",
+      "zh": "如果公共交通开始实行双重价格，这将是全国首例。",
+      "en": "If dual pricing starts on public transport, it will be the first time in Japan.",
+      "ruby": "<ruby>公共<rt>こうきょう</rt></ruby>の<ruby>交通<rt>こうつう</rt></ruby>で<ruby>二重<rt>にじゅう</rt></ruby><ruby>価格<rt>かかく</rt></ruby>が<ruby>始ま<rt>はじま</rt></ruby>れば、<ruby>全国<rt>ぜんこく</rt></ruby>で<ruby>初めて<rt>はじめて</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "今、市バスの運賃は、大人1回230円です。",
+      "zh": "目前，市营公交车的票价是成人每次230日元。",
+      "en": "Right now, the city bus fare is 230 yen per ride for adults.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、<ruby>市<rt>し</rt></ruby>バスの<span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>は、<ruby>大人<rt>おとな</rt></ruby>1<ruby>回<rt>かい</rt></ruby>230<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "新しい運賃では、京都市民は200円に安くなります。",
+      "zh": "按照新票价，京都市民的票价将降到200日元。",
+      "en": "Under the new fares, Kyoto residents will pay less: 200 yen.",
+      "ruby": "<ruby>新しい<rt>あたらしい</rt></ruby><span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>では、<ruby>京都市民<rt>きょうとしみん</rt></ruby>は200<ruby>円<rt>えん</rt></ruby>に<ruby>安く<rt>やすく</rt></ruby>なります。"
+    },
+    {
+      "speaker": "news",
+      "text": "一方、観光客など、市民ではない人は360円に上がります。",
+      "zh": "另一方面，游客等非市民的票价将涨到360日元。",
+      "en": "On the other hand, tourists and others who are not residents will pay more: 360 yen.",
+      "ruby": "<span class=\"vw\" data-ja=\"一方\" data-reading=\"いっぽう\" data-en=\"on the other hand; meanwhile\"><ruby>一方<rt>いっぽう</rt></ruby></span>、<ruby>観光客<rt>かんこうきゃく</rt></ruby>など、<ruby>市民<rt>しみん</rt></ruby>ではない<ruby>人<rt>ひと</rt></ruby>は360<ruby>円<rt>えん</rt></ruby>に<ruby>上が<rt>あが</rt></ruby>ります。"
+    },
+    {
+      "speaker": "news",
+      "text": "市民ではない人の運賃は、市民の1.8倍になります。",
+      "zh": "非市民的票价将是市民的1.8倍。",
+      "en": "The fare for non-residents will be 1.8 times the resident fare.",
+      "ruby": "<ruby>市民<rt>しみん</rt></ruby>ではない<ruby>人<rt>ひと</rt></ruby>の<span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>は、<ruby>市民<rt>しみん</rt></ruby>の1.8<ruby>倍<rt>ばい</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "京都では観光客が増えて、バスが混雑し、市民が乗りにくくなっていました。",
+      "zh": "在京都，游客增多导致公交车拥挤，市民越来越难坐上车。",
+      "en": "In Kyoto, tourists have increased, buses have become crowded, and it has become hard for residents to ride.",
+      "ruby": "<ruby>京都<rt>きょうと</rt></ruby>では<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>増え<rt>ふえ</rt></ruby>て、バスが<ruby>混雑<rt>こんざつ</rt></ruby>し、<ruby>市民<rt>しみん</rt></ruby>が<ruby>乗り<rt>のり</rt></ruby>にくくなっていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "市は、市民の運賃を安くして、観光客が来ることのよさを市民に感じてもらいたいと考えています。",
+      "zh": "市政府希望通过降低市民票价，让市民感受到游客到来带来的好处。",
+      "en": "The city hopes that by lowering residents' fares, residents will feel the benefits of tourists coming.",
+      "ruby": "<ruby>市<rt>し</rt></ruby>は、<ruby>市民<rt>しみん</rt></ruby>の<span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>を<ruby>安く<rt>やすく</rt></ruby>して、<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>来る<rt>くる</rt></ruby>ことのよさを<ruby>市民<rt>しみん</rt></ruby>に<ruby>感じ<rt>かんじ</rt></ruby>てもらいたいと<ruby>考え<rt>かんがえ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "市民かどうかは、前もってマイナンバーカードを交通系ICカードなどと結びつけて、確認します。",
+      "zh": "是否为市民，将通过事先把“个人编号卡”与交通IC卡等绑定来确认。",
+      "en": "Whether someone is a resident will be checked by linking their My Number card in advance to a transit IC card or similar.",
+      "ruby": "<ruby>市民<rt>しみん</rt></ruby>かどうかは、<ruby>前<rt>まえ</rt></ruby>もってマイナンバーカードを<ruby>交通<rt>こうつう</rt></ruby><ruby>系<rt>けい</rt></ruby>ICカードなどと<ruby>結び<rt>むすび</rt></ruby>つけて、<ruby>確認し<rt>かくにんし</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "ただし、現金で払うと、市民も200円にはなりません。",
+      "zh": "不过，如果用现金支付，市民也不能享受200日元的票价。",
+      "en": "However, if you pay in cash, even residents will not get the 200-yen fare.",
+      "ruby": "ただし、<ruby>現金<rt>げんきん</rt></ruby>で<ruby>払う<rt>はらう</rt></ruby>と、<ruby>市民<rt>しみん</rt></ruby>も200<ruby>円<rt>えん</rt></ruby>にはなりません。"
+    },
+    {
+      "speaker": "news",
+      "text": "市の外から学校に通う人のためには、割引の乗車券も売る予定です。",
+      "zh": "对于从市外来上学的人，还计划出售打折乘车券。",
+      "en": "For people who come from outside the city to go to school, the city also plans to sell discount tickets.",
+      "ruby": "<ruby>市<rt>し</rt></ruby>の<ruby>外<rt>そと</rt></ruby>から<ruby>学校<rt>がっこう</rt></ruby>に<ruby>通う<rt>かよう</rt></ruby><ruby>人<rt>ひと</rt></ruby>のためには、<span class=\"vw\" data-ja=\"割引\" data-reading=\"わりびき\" data-en=\"discount\"><ruby>割引<rt>わりびき</rt></ruby></span>の<ruby>乗車券<rt>じょうしゃけん</rt></ruby>も<ruby>売る<rt>うる</rt></ruby><ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "市は、来年度のうちに新しい運賃を始めることを目指しています。",
+      "zh": "市政府的目标是在下个年度内开始实行新票价。",
+      "en": "The city aims to start the new fares within the next fiscal year.",
+      "ruby": "<ruby>市<rt>し</rt></ruby>は、<ruby>来年度<rt>らいねんど</rt></ruby>のうちに<ruby>新しい<rt>あたらしい</rt></ruby><span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>を<ruby>始め<rt>はじめ</rt></ruby>ることを<ruby>目指し<rt>めざし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "また、京都市は、有名な観光地の二条城でも、二重価格を始めます。",
+      "zh": "此外，京都市还将在著名景点二条城实行双重价格。",
+      "en": "Kyoto City will also start dual pricing at Nijo Castle, a famous tourist spot.",
+      "tts": "また、京都市は、有名な観光地のにじょうじょうでも、二重価格を始めます。",
+      "ruby": "また、<ruby>京都市<rt>きょうとし</rt></ruby>は、<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>観光地<rt>かんこうち</rt></ruby>の<ruby>二条城<rt>にじょうじょう</rt></ruby>でも、<ruby>二重<rt>にじゅう</rt></ruby><ruby>価格<rt>かかく</rt></ruby>を<ruby>始め<rt>はじめ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "来年6月から、二条城の料金は、市民が1000円、市民以外は2000円になります。",
+      "zh": "从明年6月起，二条城的门票价格将变为市民1000日元、非市民2000日元。",
+      "en": "From June next year, the Nijo Castle fee will be 1,000 yen for residents and 2,000 yen for everyone else.",
+      "tts": "来年6月から、にじょうじょうの料金は、市民が1000円、市民以外は2000円になります。",
+      "ruby": "<ruby>来年<rt>らいねん</rt></ruby>6<ruby>月<rt>がつ</rt></ruby>から、<ruby>二条城<rt>にじょうじょう</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>は、<ruby>市民<rt>しみん</rt></ruby>が1000<ruby>円<rt>えん</rt></ruby>、<ruby>市民<rt>しみん</rt></ruby><ruby>以外<rt>いがい</rt></ruby>は2000<ruby>円<rt>えん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "今の料金は1300円で、増えたお金は、古い建物を守ることなどに使われます。",
+      "zh": "现在的价格是1300日元，增加的收入将用于保护古老建筑等。",
+      "en": "The current fee is 1,300 yen, and the extra money will be used for things like protecting the old buildings.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>は1300<ruby>円<rt>えん</rt></ruby>で、<ruby>増え<rt>ふえ</rt></ruby>たお<ruby>金<rt>かね</rt></ruby>は、<ruby>古い<rt>ふるい</rt></ruby><ruby>建物<rt>たてもの</rt></ruby>を<ruby>守る<rt>まもる</rt></ruby>ことなどに<ruby>使わ<rt>つかわ</rt></ruby>れます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "京都市の議会は8日、市バスの運賃を、市民とそれ以外の人で変える「二重価格」の案を可決しました。",
+      "ruby": "<ruby>京都市<rt>きょうとし</rt></ruby>の<ruby>議会<rt>ぎかい</rt></ruby>は<ruby>8日<rt>ようか</rt></ruby>、<ruby>市<rt>し</rt></ruby>バスの<span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>を、<ruby>市民<rt>しみん</rt></ruby>とそれ<ruby>以外<rt>いがい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>で<ruby>変え<rt>かえ</rt></ruby>る「<ruby>二重<rt>にじゅう</rt></ruby><ruby>価格<rt>かかく</rt></ruby>」の<ruby>案<rt>あん</rt></ruby>を<ruby>可決<rt>かけつ</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Kyoto's city council voted on the eighth for dual pricing: different bus fares for residents and for everyone else."
+    },
+    {
+      "speaker": "vocab",
+      "text": "運賃",
+      "ruby": "<span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means fare, the price of a ride."
+    },
+    {
+      "speaker": "vocab",
+      "text": "可決する",
+      "ruby": "<span class=\"vw\" data-ja=\"可決する\" data-reading=\"かけつする\" data-en=\"to pass (a bill or plan) by vote\"><ruby>可決<rt>かけつ</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to pass a plan by a vote."
+    },
+    {
+      "speaker": "slow",
+      "text": "公共の交通で二重価格が始まれば、全国で初めてです。",
+      "ruby": "<ruby>公共<rt>こうきょう</rt></ruby>の<ruby>交通<rt>こうつう</rt></ruby>で<ruby>二重<rt>にじゅう</rt></ruby><ruby>価格<rt>かかく</rt></ruby>が<ruby>始ま<rt>はじま</rt></ruby>れば、<ruby>全国<rt>ぜんこく</rt></ruby>で<ruby>初めて<rt>はじめて</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "If it starts, it will be the first dual pricing on public transport anywhere in Japan."
+    },
+    {
+      "speaker": "slow",
+      "text": "今、市バスの運賃は、大人1回230円です。",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、<ruby>市<rt>し</rt></ruby>バスの<span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>は、<ruby>大人<rt>おとな</rt></ruby>1<ruby>回<rt>かい</rt></ruby>230<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Right now, an adult city bus ride costs two hundred thirty yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "新しい運賃では、京都市民は200円に安くなります。",
+      "ruby": "<ruby>新しい<rt>あたらしい</rt></ruby><span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>では、<ruby>京都市民<rt>きょうとしみん</rt></ruby>は200<ruby>円<rt>えん</rt></ruby>に<ruby>安く<rt>やすく</rt></ruby>なります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Under the new fares, Kyoto residents will pay less: two hundred yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "一方、観光客など、市民ではない人は360円に上がります。",
+      "ruby": "<span class=\"vw\" data-ja=\"一方\" data-reading=\"いっぽう\" data-en=\"on the other hand; meanwhile\"><ruby>一方<rt>いっぽう</rt></ruby></span>、<ruby>観光客<rt>かんこうきゃく</rt></ruby>など、<ruby>市民<rt>しみん</rt></ruby>ではない<ruby>人<rt>ひと</rt></ruby>は360<ruby>円<rt>えん</rt></ruby>に<ruby>上が<rt>あが</rt></ruby>ります。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the other hand, tourists and other non-residents will pay three hundred sixty yen."
+    },
+    {
+      "speaker": "vocab",
+      "text": "一方",
+      "ruby": "<span class=\"vw\" data-ja=\"一方\" data-reading=\"いっぽう\" data-en=\"on the other hand; meanwhile\"><ruby>一方<rt>いっぽう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means on the other hand."
+    },
+    {
+      "speaker": "slow",
+      "text": "市民ではない人の運賃は、市民の1.8倍になります。",
+      "ruby": "<ruby>市民<rt>しみん</rt></ruby>ではない<ruby>人<rt>ひと</rt></ruby>の<span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>は、<ruby>市民<rt>しみん</rt></ruby>の1.8<ruby>倍<rt>ばい</rt></ruby>になります。"
+    },
+    {
+      "speaker": "host",
+      "text": "That is one point eight times the resident fare."
+    },
+    {
+      "speaker": "slow",
+      "text": "京都では観光客が増えて、バスが混雑し、市民が乗りにくくなっていました。",
+      "ruby": "<ruby>京都<rt>きょうと</rt></ruby>では<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>増え<rt>ふえ</rt></ruby>て、バスが<ruby>混雑<rt>こんざつ</rt></ruby>し、<ruby>市民<rt>しみん</rt></ruby>が<ruby>乗り<rt>のり</rt></ruby>にくくなっていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "More tourists have made buses crowded in Kyoto, and hard for residents to get on."
+    },
+    {
+      "speaker": "vocab",
+      "text": "混雑する",
+      "ruby": "<span class=\"vw\" data-ja=\"混雑する\" data-reading=\"こんざつする\" data-en=\"to be crowded; to be congested\"><ruby>混雑<rt>こんざつ</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to be crowded."
+    },
+    {
+      "speaker": "slow",
+      "text": "市は、市民の運賃を安くして、観光客が来ることのよさを市民に感じてもらいたいと考えています。",
+      "ruby": "<ruby>市<rt>し</rt></ruby>は、<ruby>市民<rt>しみん</rt></ruby>の<span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>を<ruby>安く<rt>やすく</rt></ruby>して、<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>来る<rt>くる</rt></ruby>ことのよさを<ruby>市民<rt>しみん</rt></ruby>に<ruby>感じ<rt>かんじ</rt></ruby>てもらいたいと<ruby>考え<rt>かんがえ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The city wants cheaper fares to let residents feel the good side of tourism."
+    },
+    {
+      "speaker": "slow",
+      "text": "市民かどうかは、前もってマイナンバーカードを交通系ICカードなどと結びつけて、確認します。",
+      "ruby": "<ruby>市民<rt>しみん</rt></ruby>かどうかは、<ruby>前<rt>まえ</rt></ruby>もってマイナンバーカードを<ruby>交通<rt>こうつう</rt></ruby><ruby>系<rt>けい</rt></ruby>ICカードなどと<ruby>結び<rt>むすび</rt></ruby>つけて、<ruby>確認し<rt>かくにんし</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "To check who is a resident, people link their national ID card to a transit card or similar in advance."
+    },
+    {
+      "speaker": "vocab",
+      "text": "確認する",
+      "ruby": "<span class=\"vw\" data-ja=\"確認する\" data-reading=\"かくにんする\" data-en=\"to check; to confirm\"><ruby>確認す<rt>かくにんす</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to check or confirm."
+    },
+    {
+      "speaker": "slow",
+      "text": "ただし、現金で払うと、市民も200円にはなりません。",
+      "ruby": "ただし、<ruby>現金<rt>げんきん</rt></ruby>で<ruby>払う<rt>はらう</rt></ruby>と、<ruby>市民<rt>しみん</rt></ruby>も200<ruby>円<rt>えん</rt></ruby>にはなりません。"
+    },
+    {
+      "speaker": "host",
+      "text": "But if you pay in cash, even residents don't get the two-hundred-yen fare."
+    },
+    {
+      "speaker": "slow",
+      "text": "市の外から学校に通う人のためには、割引の乗車券も売る予定です。",
+      "ruby": "<ruby>市<rt>し</rt></ruby>の<ruby>外<rt>そと</rt></ruby>から<ruby>学校<rt>がっこう</rt></ruby>に<ruby>通う<rt>かよう</rt></ruby><ruby>人<rt>ひと</rt></ruby>のためには、<span class=\"vw\" data-ja=\"割引\" data-reading=\"わりびき\" data-en=\"discount\"><ruby>割引<rt>わりびき</rt></ruby></span>の<ruby>乗車券<rt>じょうしゃけん</rt></ruby>も<ruby>売る<rt>うる</rt></ruby><ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The city also plans to sell discount tickets for students who come from outside the city."
+    },
+    {
+      "speaker": "vocab",
+      "text": "割引",
+      "ruby": "<span class=\"vw\" data-ja=\"割引\" data-reading=\"わりびき\" data-en=\"discount\"><ruby>割引<rt>わりびき</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a discount."
+    },
+    {
+      "speaker": "slow",
+      "text": "市は、来年度のうちに新しい運賃を始めることを目指しています。",
+      "ruby": "<ruby>市<rt>し</rt></ruby>は、<ruby>来年度<rt>らいねんど</rt></ruby>のうちに<ruby>新しい<rt>あたらしい</rt></ruby><span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>を<ruby>始め<rt>はじめ</rt></ruby>ることを<ruby>目指し<rt>めざし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The city aims to start the new fares during the next fiscal year."
+    },
+    {
+      "speaker": "vocab",
+      "text": "目指す",
+      "ruby": "<span class=\"vw\" data-ja=\"目指す\" data-reading=\"めざす\" data-en=\"to aim for\"><ruby>目指す<rt>めざす</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to aim for something."
+    },
+    {
+      "speaker": "slow",
+      "text": "また、京都市は、有名な観光地の二条城でも、二重価格を始めます。",
+      "tts": "また、京都市は、有名な観光地のにじょうじょうでも、二重価格を始めます。",
+      "ruby": "また、<ruby>京都市<rt>きょうとし</rt></ruby>は、<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>観光地<rt>かんこうち</rt></ruby>の<ruby>二条城<rt>にじょうじょう</rt></ruby>でも、<ruby>二重<rt>にじゅう</rt></ruby><ruby>価格<rt>かかく</rt></ruby>を<ruby>始め<rt>はじめ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Kyoto will also bring dual pricing to Nijo Castle, a famous sightseeing spot."
+    },
+    {
+      "speaker": "slow",
+      "text": "来年6月から、二条城の料金は、市民が1000円、市民以外は2000円になります。",
+      "tts": "来年6月から、にじょうじょうの料金は、市民が1000円、市民以外は2000円になります。",
+      "ruby": "<ruby>来年<rt>らいねん</rt></ruby>6<ruby>月<rt>がつ</rt></ruby>から、<ruby>二条城<rt>にじょうじょう</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>は、<ruby>市民<rt>しみん</rt></ruby>が1000<ruby>円<rt>えん</rt></ruby>、<ruby>市民<rt>しみん</rt></ruby><ruby>以外<rt>いがい</rt></ruby>は2000<ruby>円<rt>えん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "host",
+      "text": "From next June, the castle will cost one thousand yen for residents and two thousand for everyone else."
+    },
+    {
+      "speaker": "slow",
+      "text": "今の料金は1300円で、増えたお金は、古い建物を守ることなどに使われます。",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>は1300<ruby>円<rt>えん</rt></ruby>で、<ruby>増え<rt>ふえ</rt></ruby>たお<ruby>金<rt>かね</rt></ruby>は、<ruby>古い<rt>ふるい</rt></ruby><ruby>建物<rt>たてもの</rt></ruby>を<ruby>守る<rt>まもる</rt></ruby>ことなどに<ruby>使わ<rt>つかわ</rt></ruby>れます。"
+    },
+    {
+      "speaker": "host",
+      "text": "It now costs one thousand three hundred yen. The extra money will help protect the old buildings."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "京都市の議会は8日、市バスの運賃を、市民とそれ以外の人で変える「二重価格」の案を可決しました。",
+      "zh": "京都市议会8日通过了一项方案，对市营公交车实行“双重价格”，市民与非市民的票价不同。",
+      "en": "On the 8th, the Kyoto city council passed a plan for \"dual pricing\" that sets different city bus fares for residents and everyone else.",
+      "ruby": "<ruby>京都市<rt>きょうとし</rt></ruby>の<ruby>議会<rt>ぎかい</rt></ruby>は<ruby>8日<rt>ようか</rt></ruby>、<ruby>市<rt>し</rt></ruby>バスの<span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>を、<ruby>市民<rt>しみん</rt></ruby>とそれ<ruby>以外<rt>いがい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>で<ruby>変え<rt>かえ</rt></ruby>る「<ruby>二重<rt>にじゅう</rt></ruby><ruby>価格<rt>かかく</rt></ruby>」の<ruby>案<rt>あん</rt></ruby>を<ruby>可決<rt>かけつ</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "公共の交通で二重価格が始まれば、全国で初めてです。",
+      "zh": "如果公共交通开始实行双重价格，这将是全国首例。",
+      "en": "If dual pricing starts on public transport, it will be the first time in Japan.",
+      "ruby": "<ruby>公共<rt>こうきょう</rt></ruby>の<ruby>交通<rt>こうつう</rt></ruby>で<ruby>二重<rt>にじゅう</rt></ruby><ruby>価格<rt>かかく</rt></ruby>が<ruby>始ま<rt>はじま</rt></ruby>れば、<ruby>全国<rt>ぜんこく</rt></ruby>で<ruby>初めて<rt>はじめて</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "今、市バスの運賃は、大人1回230円です。",
+      "zh": "目前，市营公交车的票价是成人每次230日元。",
+      "en": "Right now, the city bus fare is 230 yen per ride for adults.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、<ruby>市<rt>し</rt></ruby>バスの<span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>は、<ruby>大人<rt>おとな</rt></ruby>1<ruby>回<rt>かい</rt></ruby>230<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "新しい運賃では、京都市民は200円に安くなります。",
+      "zh": "按照新票价，京都市民的票价将降到200日元。",
+      "en": "Under the new fares, Kyoto residents will pay less: 200 yen.",
+      "ruby": "<ruby>新しい<rt>あたらしい</rt></ruby><span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>では、<ruby>京都市民<rt>きょうとしみん</rt></ruby>は200<ruby>円<rt>えん</rt></ruby>に<ruby>安く<rt>やすく</rt></ruby>なります。"
+    },
+    {
+      "speaker": "news",
+      "text": "一方、観光客など、市民ではない人は360円に上がります。",
+      "zh": "另一方面，游客等非市民的票价将涨到360日元。",
+      "en": "On the other hand, tourists and others who are not residents will pay more: 360 yen.",
+      "ruby": "<span class=\"vw\" data-ja=\"一方\" data-reading=\"いっぽう\" data-en=\"on the other hand; meanwhile\"><ruby>一方<rt>いっぽう</rt></ruby></span>、<ruby>観光客<rt>かんこうきゃく</rt></ruby>など、<ruby>市民<rt>しみん</rt></ruby>ではない<ruby>人<rt>ひと</rt></ruby>は360<ruby>円<rt>えん</rt></ruby>に<ruby>上が<rt>あが</rt></ruby>ります。"
+    },
+    {
+      "speaker": "news",
+      "text": "市民ではない人の運賃は、市民の1.8倍になります。",
+      "zh": "非市民的票价将是市民的1.8倍。",
+      "en": "The fare for non-residents will be 1.8 times the resident fare.",
+      "ruby": "<ruby>市民<rt>しみん</rt></ruby>ではない<ruby>人<rt>ひと</rt></ruby>の<span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>は、<ruby>市民<rt>しみん</rt></ruby>の1.8<ruby>倍<rt>ばい</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "京都では観光客が増えて、バスが混雑し、市民が乗りにくくなっていました。",
+      "zh": "在京都，游客增多导致公交车拥挤，市民越来越难坐上车。",
+      "en": "In Kyoto, tourists have increased, buses have become crowded, and it has become hard for residents to ride.",
+      "ruby": "<ruby>京都<rt>きょうと</rt></ruby>では<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>増え<rt>ふえ</rt></ruby>て、バスが<ruby>混雑<rt>こんざつ</rt></ruby>し、<ruby>市民<rt>しみん</rt></ruby>が<ruby>乗り<rt>のり</rt></ruby>にくくなっていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "市は、市民の運賃を安くして、観光客が来ることのよさを市民に感じてもらいたいと考えています。",
+      "zh": "市政府希望通过降低市民票价，让市民感受到游客到来带来的好处。",
+      "en": "The city hopes that by lowering residents' fares, residents will feel the benefits of tourists coming.",
+      "ruby": "<ruby>市<rt>し</rt></ruby>は、<ruby>市民<rt>しみん</rt></ruby>の<span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>を<ruby>安く<rt>やすく</rt></ruby>して、<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>来る<rt>くる</rt></ruby>ことのよさを<ruby>市民<rt>しみん</rt></ruby>に<ruby>感じ<rt>かんじ</rt></ruby>てもらいたいと<ruby>考え<rt>かんがえ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "市民かどうかは、前もってマイナンバーカードを交通系ICカードなどと結びつけて、確認します。",
+      "zh": "是否为市民，将通过事先把“个人编号卡”与交通IC卡等绑定来确认。",
+      "en": "Whether someone is a resident will be checked by linking their My Number card in advance to a transit IC card or similar.",
+      "ruby": "<ruby>市民<rt>しみん</rt></ruby>かどうかは、<ruby>前<rt>まえ</rt></ruby>もってマイナンバーカードを<ruby>交通<rt>こうつう</rt></ruby><ruby>系<rt>けい</rt></ruby>ICカードなどと<ruby>結び<rt>むすび</rt></ruby>つけて、<ruby>確認し<rt>かくにんし</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "ただし、現金で払うと、市民も200円にはなりません。",
+      "zh": "不过，如果用现金支付，市民也不能享受200日元的票价。",
+      "en": "However, if you pay in cash, even residents will not get the 200-yen fare.",
+      "ruby": "ただし、<ruby>現金<rt>げんきん</rt></ruby>で<ruby>払う<rt>はらう</rt></ruby>と、<ruby>市民<rt>しみん</rt></ruby>も200<ruby>円<rt>えん</rt></ruby>にはなりません。"
+    },
+    {
+      "speaker": "news",
+      "text": "市の外から学校に通う人のためには、割引の乗車券も売る予定です。",
+      "zh": "对于从市外来上学的人，还计划出售打折乘车券。",
+      "en": "For people who come from outside the city to go to school, the city also plans to sell discount tickets.",
+      "ruby": "<ruby>市<rt>し</rt></ruby>の<ruby>外<rt>そと</rt></ruby>から<ruby>学校<rt>がっこう</rt></ruby>に<ruby>通う<rt>かよう</rt></ruby><ruby>人<rt>ひと</rt></ruby>のためには、<span class=\"vw\" data-ja=\"割引\" data-reading=\"わりびき\" data-en=\"discount\"><ruby>割引<rt>わりびき</rt></ruby></span>の<ruby>乗車券<rt>じょうしゃけん</rt></ruby>も<ruby>売る<rt>うる</rt></ruby><ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "市は、来年度のうちに新しい運賃を始めることを目指しています。",
+      "zh": "市政府的目标是在下个年度内开始实行新票价。",
+      "en": "The city aims to start the new fares within the next fiscal year.",
+      "ruby": "<ruby>市<rt>し</rt></ruby>は、<ruby>来年度<rt>らいねんど</rt></ruby>のうちに<ruby>新しい<rt>あたらしい</rt></ruby><span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>を<ruby>始め<rt>はじめ</rt></ruby>ることを<ruby>目指し<rt>めざし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "また、京都市は、有名な観光地の二条城でも、二重価格を始めます。",
+      "zh": "此外，京都市还将在著名景点二条城实行双重价格。",
+      "en": "Kyoto City will also start dual pricing at Nijo Castle, a famous tourist spot.",
+      "tts": "また、京都市は、有名な観光地のにじょうじょうでも、二重価格を始めます。",
+      "ruby": "また、<ruby>京都市<rt>きょうとし</rt></ruby>は、<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>観光地<rt>かんこうち</rt></ruby>の<ruby>二条城<rt>にじょうじょう</rt></ruby>でも、<ruby>二重<rt>にじゅう</rt></ruby><ruby>価格<rt>かかく</rt></ruby>を<ruby>始め<rt>はじめ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "来年6月から、二条城の料金は、市民が1000円、市民以外は2000円になります。",
+      "zh": "从明年6月起，二条城的门票价格将变为市民1000日元、非市民2000日元。",
+      "en": "From June next year, the Nijo Castle fee will be 1,000 yen for residents and 2,000 yen for everyone else.",
+      "tts": "来年6月から、にじょうじょうの料金は、市民が1000円、市民以外は2000円になります。",
+      "ruby": "<ruby>来年<rt>らいねん</rt></ruby>6<ruby>月<rt>がつ</rt></ruby>から、<ruby>二条城<rt>にじょうじょう</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>は、<ruby>市民<rt>しみん</rt></ruby>が1000<ruby>円<rt>えん</rt></ruby>、<ruby>市民<rt>しみん</rt></ruby><ruby>以外<rt>いがい</rt></ruby>は2000<ruby>円<rt>えん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "今の料金は1300円で、増えたお金は、古い建物を守ることなどに使われます。",
+      "zh": "现在的价格是1300日元，增加的收入将用于保护古老建筑等。",
+      "en": "The current fee is 1,300 yen, and the extra money will be used for things like protecting the old buildings.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>は1300<ruby>円<rt>えん</rt></ruby>で、<ruby>増え<rt>ふえ</rt></ruby>たお<ruby>金<rt>かね</rt></ruby>は、<ruby>古い<rt>ふるい</rt></ruby><ruby>建物<rt>たてもの</rt></ruby>を<ruby>守る<rt>まもる</rt></ruby>ことなどに<ruby>使わ<rt>つかわ</rt></ruby>れます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "今、市バスの運賃は、大人1回いくらですか。",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、<ruby>市<rt>し</rt></ruby>バスの<span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>は、<ruby>大人<rt>おとな</rt></ruby>1<ruby>回<rt>かい</rt></ruby>いくらですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Two hundred thirty yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "新しい運賃では、京都市民はいくらになりますか。",
+      "ruby": "<ruby>新しい<rt>あたらしい</rt></ruby><span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>では、<ruby>京都市民<rt>きょうとしみん</rt></ruby>はいくらになりますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Two hundred yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "市民ではない人の運賃は、市民の何倍になりますか。",
+      "ruby": "<ruby>市民<rt>しみん</rt></ruby>ではない<ruby>人<rt>ひと</rt></ruby>の<span class=\"vw\" data-ja=\"運賃\" data-reading=\"うんちん\" data-en=\"fare (for a bus, train, etc.)\"><ruby>運賃<rt>うんちん</rt></ruby></span>は、<ruby>市民<rt>しみん</rt></ruby>の<ruby>何倍<rt>なんばい</rt></ruby>になりますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "One point eight times."
+    },
+    {
+      "speaker": "slow",
+      "text": "現金で払うと、市民も200円になりますか。",
+      "ruby": "<ruby>現金<rt>げんきん</rt></ruby>で<ruby>払う<rt>はらう</rt></ruby>と、<ruby>市民<rt>しみん</rt></ruby>も200<ruby>円<rt>えん</rt></ruby>になりますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "No. Paying in cash, even residents don't get it."
+    },
+    {
+      "speaker": "slow",
+      "text": "二条城の新しい料金は、いつから始まりますか。",
+      "tts": "にじょうじょうの新しい料金は、いつから始まりますか。",
+      "ruby": "<ruby>二条城<rt>にじょうじょう</rt></ruby>の<ruby>新しい<rt>あたらしい</rt></ruby><ruby>料金<rt>りょうきん</rt></ruby>は、いつから<ruby>始まり<rt>はじまり</rt></ruby>ますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "From June next year."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
