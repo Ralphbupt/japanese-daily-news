@@ -1,0 +1,490 @@
+{
+  "episode": 335,
+  "title": "岩手サファリパーク、来年8月で閉園へ　動物は約480頭",
+  "titleZh": "岩手野生动物园明年8月闭园，约480头动物将转移",
+  "titleEn": "Iwate Safari Park, home to about 480 animals, to close next August",
+  "date": "2026-12-10",
+  "source": "IBC岩手放送、テレビ岩手、河北新報",
+  "level": "N5-N4",
+  "contentVersion": "2026121001",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "閉園",
+      "reading": "へいえん",
+      "en": "closing (of a zoo or park)",
+      "zh": "闭园；关闭（动物园、公园等）"
+    },
+    {
+      "ja": "戻る",
+      "reading": "もどる",
+      "en": "to come back; to return",
+      "zh": "回来；返回"
+    },
+    {
+      "ja": "えさ",
+      "reading": "えさ",
+      "en": "(animal) feed; food for animals",
+      "zh": "饲料；（动物的）食物"
+    },
+    {
+      "ja": "減る",
+      "reading": "へる",
+      "en": "to decrease; to go down",
+      "zh": "减少"
+    },
+    {
+      "ja": "移る",
+      "reading": "うつる",
+      "en": "to move (to another place)",
+      "zh": "转移；搬到"
+    },
+    {
+      "ja": "相談する",
+      "reading": "そうだんする",
+      "en": "to talk over; to consult",
+      "zh": "商量；商谈"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ことになりました",
+      "meaning": "it has been decided that ~",
+      "meaningZh": "决定……了（非本人意志的决定）",
+      "formation": "Verb (dictionary form) + ことになりました",
+      "example": "「岩手サファリパーク」が、来年の8月31日で閉園することになりました。",
+      "translation": "It has been decided that Iwate Safari Park will close on August 31 next year.",
+      "note": "Reports a decision made by others or by circumstances, common in news.",
+      "noteZh": "表示由他人或情况决定的事，新闻中很常用。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ことができます",
+      "meaning": "can ~; be able to ~",
+      "meaningZh": "能……；可以……",
+      "formation": "Verb (dictionary form) + ことができます",
+      "example": "お客さんは、バスに乗って、近くから動物を見ることができます。",
+      "translation": "Visitors can ride a bus and see the animals up close.",
+      "note": "A polite, clear way to say what is possible.",
+      "noteZh": "礼貌而清楚地表达“能够做某事”。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜ようにするためです",
+      "meaning": "it is so that ~",
+      "meaningZh": "是为了让……",
+      "formation": "Verb (potential / plain form) + ようにするためです",
+      "example": "8月の終わりまで開けるのは、夏休みに子どもたちが来られるようにするためです。",
+      "translation": "It stays open until the end of August so that children can come during summer vacation.",
+      "note": "Explains the purpose of an action, often after 〜のは.",
+      "noteZh": "说明某个做法的目的，常和“〜のは”一起用。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜予定です",
+      "meaning": "plan to ~; be scheduled to ~",
+      "meaningZh": "预定……；计划……",
+      "formation": "Verb (dictionary form) + 予定です",
+      "example": "動物たちは、同じグループのほかのサファリパークなどに移る予定です。",
+      "translation": "The animals are expected to move to other safari parks in the same group.",
+      "note": "States a plan or schedule.",
+      "noteZh": "表示计划或日程安排。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "岩手県一関市にある「岩手サファリパーク」が、来年の8月31日で閉園することになりました。\n位于岩手县一关市的“岩手野生动物园”将于明年8月31日闭园。\n閉園 = closing (of a zoo or park)",
+    "このサファリパークは、2008年4月にオープンしました。\n这座野生动物园于2008年4月开业。",
+    "今、ライオンやキリン、ゾウなど、およそ480頭の動物がいます。\n目前园内有狮子、长颈鹿、大象等约480头动物。",
+    "お客さんは、バスに乗って、近くから動物を見ることができます。\n游客可以乘坐巴士，近距离观看动物。",
+    "しかし、東日本大震災やコロナのあと、お客さんがあまり戻りませんでした。\n但是，在东日本大地震和新冠疫情之后，游客一直没怎么回来。\n戻る = to come back; to return",
+    "それに、物価が上がって、動物のえさや燃料のお金が高くなりました。\n而且，物价上涨，动物饲料和燃料的费用都变贵了。\nえさ = (animal) feed; food for animals",
+    "支配人は、まわりの地域で子どもや住む人が減ったことが、特に大きかったと話しています。\n园长说，周边地区儿童和居民减少的影响尤其大。\n減る = to decrease; to go down",
+    "8月の終わりまで開けるのは、夏休みに子どもたちが来られるようにするためです。\n之所以开到8月底，是为了让孩子们暑假期间还能来玩。",
+    "動物たちは、同じグループのほかのサファリパークなどに移る予定です。\n动物们预计将转移到同一集团旗下的其他野生动物园等地。\n移る = to move (to another place)",
+    "ここで働くおよそ35人については、ほかの場所に移ることなどを、これから相談します。\n对于在这里工作的约35名员工，园方将与他们商量调往其他地方等事宜。\n相談する = to talk over; to consult"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December tenth: a safari park in northern Japan with about four hundred eighty animals says it will close next summer. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "岩手県一関市にある「岩手サファリパーク」が、来年の8月31日で閉園することになりました。",
+      "zh": "位于岩手县一关市的“岩手野生动物园”将于明年8月31日闭园。",
+      "en": "Iwate Safari Park in Ichinoseki City, Iwate Prefecture, will close on August 31 next year.",
+      "tts": "岩手県いちのせきしにある「岩手サファリパーク」が、来年の8月31日で閉園することになりました。",
+      "ruby": "<ruby>岩手県<rt>いわてけん</rt></ruby><ruby>一関<rt>いちのせき</rt></ruby><ruby>市<rt>し</rt></ruby>にある「<ruby>岩手<rt>いわて</rt></ruby>サファリパーク」が、<ruby>来年<rt>らいねん</rt></ruby>の8<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>で<span class=\"vw\" data-ja=\"閉園\" data-reading=\"へいえん\" data-en=\"closing (of a zoo or park)\"><ruby>閉園<rt>へいえん</rt></ruby></span>することになりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "このサファリパークは、2008年4月にオープンしました。",
+      "zh": "这座野生动物园于2008年4月开业。",
+      "en": "The safari park opened in April 2008.",
+      "ruby": "このサファリパークは、2008<ruby>年<rt>ねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>にオープンしました。"
+    },
+    {
+      "speaker": "news",
+      "text": "今、ライオンやキリン、ゾウなど、およそ480頭の動物がいます。",
+      "zh": "目前园内有狮子、长颈鹿、大象等约480头动物。",
+      "en": "It now has about 480 animals, including lions, giraffes and elephants.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、ライオンやキリン、ゾウなど、およそ480<ruby>頭<rt>とう</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>がいます。",
+      "tts": "今、ライオンやキリン、ゾウなど、およそ480とうの動物がいます。"
+    },
+    {
+      "speaker": "news",
+      "text": "お客さんは、バスに乗って、近くから動物を見ることができます。",
+      "zh": "游客可以乘坐巴士，近距离观看动物。",
+      "en": "Visitors can ride a bus and see the animals up close.",
+      "ruby": "お<ruby>客<rt>きゃく</rt></ruby>さんは、バスに<ruby>乗って<rt>のって</rt></ruby>、<ruby>近く<rt>ちかく</rt></ruby>から<ruby>動物<rt>どうぶつ</rt></ruby>を<ruby>見る<rt>みる</rt></ruby>ことができます。"
+    },
+    {
+      "speaker": "news",
+      "text": "しかし、東日本大震災やコロナのあと、お客さんがあまり戻りませんでした。",
+      "zh": "但是，在东日本大地震和新冠疫情之后，游客一直没怎么回来。",
+      "en": "But after the Great East Japan Earthquake and COVID, visitors did not really come back.",
+      "ruby": "しかし、<ruby>東日本<rt>ひがしにほん</rt></ruby><ruby>大震災<rt>だいしんさい</rt></ruby>やコロナのあと、お<ruby>客<rt>きゃく</rt></ruby>さんがあまり<ruby>戻り<rt>もどり</rt></ruby>ませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "それに、物価が上がって、動物のえさや燃料のお金が高くなりました。",
+      "zh": "而且，物价上涨，动物饲料和燃料的费用都变贵了。",
+      "en": "On top of that, prices rose, and the cost of animal feed and fuel went up.",
+      "ruby": "それに、<ruby>物価<rt>ぶっか</rt></ruby>が<ruby>上が<rt>あが</rt></ruby>って、<ruby>動物<rt>どうぶつ</rt></ruby>のえさや<ruby>燃料<rt>ねんりょう</rt></ruby>のお<ruby>金<rt>かね</rt></ruby>が<ruby>高く<rt>たかく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "支配人は、まわりの地域で子どもや住む人が減ったことが、特に大きかったと話しています。",
+      "zh": "园长说，周边地区儿童和居民减少的影响尤其大。",
+      "en": "The manager says the drop in children and residents in the surrounding area had an especially big effect.",
+      "ruby": "<ruby>支配人<rt>しはいにん</rt></ruby>は、まわりの<ruby>地域<rt>ちいき</rt></ruby>で<ruby>子ども<rt>こども</rt></ruby>や<ruby>住む<rt>すむ</rt></ruby><ruby>人<rt>ひと</rt></ruby>が<ruby>減っ<rt>へっ</rt></ruby>たことが、<ruby>特に<rt>とくに</rt></ruby><ruby>大きか<rt>おおきか</rt></ruby>ったと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "8月の終わりまで開けるのは、夏休みに子どもたちが来られるようにするためです。",
+      "zh": "之所以开到8月底，是为了让孩子们暑假期间还能来玩。",
+      "en": "It will stay open until the end of August so that children can visit during the summer vacation.",
+      "ruby": "8<ruby>月<rt>がつ</rt></ruby>の<ruby>終わり<rt>おわり</rt></ruby>まで<ruby>開け<rt>あけ</rt></ruby>るのは、<ruby>夏休み<rt>なつやすみ</rt></ruby>に<ruby>子ども<rt>こども</rt></ruby>たちが<ruby>来ら<rt>こら</rt></ruby>れるようにするためです。",
+      "tts": "8月の終わりまであけるのは、夏休みに子どもたちが来られるようにするためです。"
+    },
+    {
+      "speaker": "news",
+      "text": "動物たちは、同じグループのほかのサファリパークなどに移る予定です。",
+      "zh": "动物们预计将转移到同一集团旗下的其他野生动物园等地。",
+      "en": "The animals are expected to move to other safari parks and facilities in the same group.",
+      "ruby": "<ruby>動物<rt>どうぶつ</rt></ruby>たちは、<ruby>同じ<rt>おなじ</rt></ruby>グループのほかのサファリパークなどに<span class=\"vw\" data-ja=\"移る\" data-reading=\"うつる\" data-en=\"to move (to another place)\"><ruby>移る<rt>うつる</rt></ruby></span><ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "ここで働くおよそ35人については、ほかの場所に移ることなどを、これから相談します。",
+      "zh": "对于在这里工作的约35名员工，园方将与他们商量调往其他地方等事宜。",
+      "en": "For the roughly 35 people who work there, the company will discuss options such as moving to other workplaces.",
+      "ruby": "ここで<ruby>働く<rt>はたらく</rt></ruby>およそ35<ruby>人<rt>にん</rt></ruby>については、ほかの<ruby>場所<rt>ばしょ</rt></ruby>に<span class=\"vw\" data-ja=\"移る\" data-reading=\"うつる\" data-en=\"to move (to another place)\"><ruby>移る<rt>うつる</rt></ruby></span>ことなどを、これから<ruby>相談<rt>そうだん</rt></ruby>します。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "岩手県一関市にある「岩手サファリパーク」が、来年の8月31日で閉園することになりました。",
+      "tts": "岩手県いちのせきしにある「岩手サファリパーク」が、来年の8月31日で閉園することになりました。",
+      "ruby": "<ruby>岩手県<rt>いわてけん</rt></ruby><ruby>一関<rt>いちのせき</rt></ruby><ruby>市<rt>し</rt></ruby>にある「<ruby>岩手<rt>いわて</rt></ruby>サファリパーク」が、<ruby>来年<rt>らいねん</rt></ruby>の8<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>で<span class=\"vw\" data-ja=\"閉園\" data-reading=\"へいえん\" data-en=\"closing (of a zoo or park)\"><ruby>閉園<rt>へいえん</rt></ruby></span>することになりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Iwate Safari Park, in Ichinoseki City in Iwate, will close on August thirty-first next year."
+    },
+    {
+      "speaker": "vocab",
+      "text": "閉園",
+      "ruby": "<span class=\"vw\" data-ja=\"閉園\" data-reading=\"へいえん\" data-en=\"closing (of a zoo or park)\"><ruby>閉園<rt>へいえん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means closing a zoo or park for good."
+    },
+    {
+      "speaker": "slow",
+      "text": "このサファリパークは、2008年4月にオープンしました。",
+      "ruby": "このサファリパークは、2008<ruby>年<rt>ねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>にオープンしました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The safari park opened in April two thousand eight."
+    },
+    {
+      "speaker": "slow",
+      "text": "今、ライオンやキリン、ゾウなど、およそ480頭の動物がいます。",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、ライオンやキリン、ゾウなど、およそ480<ruby>頭<rt>とう</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>がいます。",
+      "tts": "今、ライオンやキリン、ゾウなど、およそ480とうの動物がいます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Right now it has about four hundred eighty animals, like lions, giraffes and elephants."
+    },
+    {
+      "speaker": "slow",
+      "text": "お客さんは、バスに乗って、近くから動物を見ることができます。",
+      "ruby": "お<ruby>客<rt>きゃく</rt></ruby>さんは、バスに<ruby>乗って<rt>のって</rt></ruby>、<ruby>近く<rt>ちかく</rt></ruby>から<ruby>動物<rt>どうぶつ</rt></ruby>を<ruby>見る<rt>みる</rt></ruby>ことができます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Visitors can ride a bus and see the animals up close."
+    },
+    {
+      "speaker": "slow",
+      "text": "しかし、東日本大震災やコロナのあと、お客さんがあまり戻りませんでした。",
+      "ruby": "しかし、<ruby>東日本<rt>ひがしにほん</rt></ruby><ruby>大震災<rt>だいしんさい</rt></ruby>やコロナのあと、お<ruby>客<rt>きゃく</rt></ruby>さんがあまり<ruby>戻り<rt>もどり</rt></ruby>ませんでした。"
+    },
+    {
+      "speaker": "host",
+      "text": "But after the big earthquake of twenty eleven and COVID, visitors did not really come back."
+    },
+    {
+      "speaker": "vocab",
+      "text": "戻る",
+      "ruby": "<span class=\"vw\" data-ja=\"戻る\" data-reading=\"もどる\" data-en=\"to come back; to return\"><ruby>戻る<rt>もどる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to come back, or to return."
+    },
+    {
+      "speaker": "slow",
+      "text": "それに、物価が上がって、動物のえさや燃料のお金が高くなりました。",
+      "ruby": "それに、<ruby>物価<rt>ぶっか</rt></ruby>が<ruby>上が<rt>あが</rt></ruby>って、<ruby>動物<rt>どうぶつ</rt></ruby>のえさや<ruby>燃料<rt>ねんりょう</rt></ruby>のお<ruby>金<rt>かね</rt></ruby>が<ruby>高く<rt>たかく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On top of that, prices went up, and feed and fuel for the animals became more expensive."
+    },
+    {
+      "speaker": "vocab",
+      "text": "えさ",
+      "ruby": "<span class=\"vw\" data-ja=\"えさ\" data-reading=\"えさ\" data-en=\"(animal) feed; food for animals\">えさ</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means food for animals, or feed."
+    },
+    {
+      "speaker": "slow",
+      "text": "支配人は、まわりの地域で子どもや住む人が減ったことが、特に大きかったと話しています。",
+      "ruby": "<ruby>支配人<rt>しはいにん</rt></ruby>は、まわりの<ruby>地域<rt>ちいき</rt></ruby>で<ruby>子ども<rt>こども</rt></ruby>や<ruby>住む<rt>すむ</rt></ruby><ruby>人<rt>ひと</rt></ruby>が<ruby>減っ<rt>へっ</rt></ruby>たことが、<ruby>特に<rt>とくに</rt></ruby><ruby>大きか<rt>おおきか</rt></ruby>ったと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The manager says that fewer children and fewer residents in the area was an especially big reason."
+    },
+    {
+      "speaker": "vocab",
+      "text": "減る",
+      "ruby": "<span class=\"vw\" data-ja=\"減る\" data-reading=\"へる\" data-en=\"to decrease; to go down\"><ruby>減る<rt>へる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to decrease, or to go down in number."
+    },
+    {
+      "speaker": "slow",
+      "text": "8月の終わりまで開けるのは、夏休みに子どもたちが来られるようにするためです。",
+      "ruby": "8<ruby>月<rt>がつ</rt></ruby>の<ruby>終わり<rt>おわり</rt></ruby>まで<ruby>開け<rt>あけ</rt></ruby>るのは、<ruby>夏休み<rt>なつやすみ</rt></ruby>に<ruby>子ども<rt>こども</rt></ruby>たちが<ruby>来ら<rt>こら</rt></ruby>れるようにするためです。",
+      "tts": "8月の終わりまであけるのは、夏休みに子どもたちが来られるようにするためです。"
+    },
+    {
+      "speaker": "host",
+      "text": "The park will stay open until the end of August so children can come during summer vacation."
+    },
+    {
+      "speaker": "slow",
+      "text": "動物たちは、同じグループのほかのサファリパークなどに移る予定です。",
+      "ruby": "<ruby>動物<rt>どうぶつ</rt></ruby>たちは、<ruby>同じ<rt>おなじ</rt></ruby>グループのほかのサファリパークなどに<span class=\"vw\" data-ja=\"移る\" data-reading=\"うつる\" data-en=\"to move (to another place)\"><ruby>移る<rt>うつる</rt></ruby></span><ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The animals are expected to move to other safari parks in the same group."
+    },
+    {
+      "speaker": "vocab",
+      "text": "移る",
+      "ruby": "<span class=\"vw\" data-ja=\"移る\" data-reading=\"うつる\" data-en=\"to move (to another place)\"><ruby>移る<rt>うつる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to move to a new place."
+    },
+    {
+      "speaker": "slow",
+      "text": "ここで働くおよそ35人については、ほかの場所に移ることなどを、これから相談します。",
+      "ruby": "ここで<ruby>働く<rt>はたらく</rt></ruby>およそ35<ruby>人<rt>にん</rt></ruby>については、ほかの<ruby>場所<rt>ばしょ</rt></ruby>に<span class=\"vw\" data-ja=\"移る\" data-reading=\"うつる\" data-en=\"to move (to another place)\"><ruby>移る<rt>うつる</rt></ruby></span>ことなどを、これから<ruby>相談<rt>そうだん</rt></ruby>します。"
+    },
+    {
+      "speaker": "host",
+      "text": "For the about thirty-five staff, the company will now talk with them about things like moving to other workplaces."
+    },
+    {
+      "speaker": "vocab",
+      "text": "相談する",
+      "ruby": "<span class=\"vw\" data-ja=\"相談する\" data-reading=\"そうだんする\" data-en=\"to talk over; to consult\"><ruby>相談<rt>そうだん</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to talk something over, or to consult."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "岩手県一関市にある「岩手サファリパーク」が、来年の8月31日で閉園することになりました。",
+      "zh": "位于岩手县一关市的“岩手野生动物园”将于明年8月31日闭园。",
+      "en": "Iwate Safari Park in Ichinoseki City, Iwate Prefecture, will close on August 31 next year.",
+      "tts": "岩手県いちのせきしにある「岩手サファリパーク」が、来年の8月31日で閉園することになりました。",
+      "ruby": "<ruby>岩手県<rt>いわてけん</rt></ruby><ruby>一関<rt>いちのせき</rt></ruby><ruby>市<rt>し</rt></ruby>にある「<ruby>岩手<rt>いわて</rt></ruby>サファリパーク」が、<ruby>来年<rt>らいねん</rt></ruby>の8<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>で<span class=\"vw\" data-ja=\"閉園\" data-reading=\"へいえん\" data-en=\"closing (of a zoo or park)\"><ruby>閉園<rt>へいえん</rt></ruby></span>することになりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "このサファリパークは、2008年4月にオープンしました。",
+      "zh": "这座野生动物园于2008年4月开业。",
+      "en": "The safari park opened in April 2008.",
+      "ruby": "このサファリパークは、2008<ruby>年<rt>ねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>にオープンしました。"
+    },
+    {
+      "speaker": "news",
+      "text": "今、ライオンやキリン、ゾウなど、およそ480頭の動物がいます。",
+      "zh": "目前园内有狮子、长颈鹿、大象等约480头动物。",
+      "en": "It now has about 480 animals, including lions, giraffes and elephants.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、ライオンやキリン、ゾウなど、およそ480<ruby>頭<rt>とう</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>がいます。",
+      "tts": "今、ライオンやキリン、ゾウなど、およそ480とうの動物がいます。"
+    },
+    {
+      "speaker": "news",
+      "text": "お客さんは、バスに乗って、近くから動物を見ることができます。",
+      "zh": "游客可以乘坐巴士，近距离观看动物。",
+      "en": "Visitors can ride a bus and see the animals up close.",
+      "ruby": "お<ruby>客<rt>きゃく</rt></ruby>さんは、バスに<ruby>乗って<rt>のって</rt></ruby>、<ruby>近く<rt>ちかく</rt></ruby>から<ruby>動物<rt>どうぶつ</rt></ruby>を<ruby>見る<rt>みる</rt></ruby>ことができます。"
+    },
+    {
+      "speaker": "news",
+      "text": "しかし、東日本大震災やコロナのあと、お客さんがあまり戻りませんでした。",
+      "zh": "但是，在东日本大地震和新冠疫情之后，游客一直没怎么回来。",
+      "en": "But after the Great East Japan Earthquake and COVID, visitors did not really come back.",
+      "ruby": "しかし、<ruby>東日本<rt>ひがしにほん</rt></ruby><ruby>大震災<rt>だいしんさい</rt></ruby>やコロナのあと、お<ruby>客<rt>きゃく</rt></ruby>さんがあまり<ruby>戻り<rt>もどり</rt></ruby>ませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "それに、物価が上がって、動物のえさや燃料のお金が高くなりました。",
+      "zh": "而且，物价上涨，动物饲料和燃料的费用都变贵了。",
+      "en": "On top of that, prices rose, and the cost of animal feed and fuel went up.",
+      "ruby": "それに、<ruby>物価<rt>ぶっか</rt></ruby>が<ruby>上が<rt>あが</rt></ruby>って、<ruby>動物<rt>どうぶつ</rt></ruby>のえさや<ruby>燃料<rt>ねんりょう</rt></ruby>のお<ruby>金<rt>かね</rt></ruby>が<ruby>高く<rt>たかく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "支配人は、まわりの地域で子どもや住む人が減ったことが、特に大きかったと話しています。",
+      "zh": "园长说，周边地区儿童和居民减少的影响尤其大。",
+      "en": "The manager says the drop in children and residents in the surrounding area had an especially big effect.",
+      "ruby": "<ruby>支配人<rt>しはいにん</rt></ruby>は、まわりの<ruby>地域<rt>ちいき</rt></ruby>で<ruby>子ども<rt>こども</rt></ruby>や<ruby>住む<rt>すむ</rt></ruby><ruby>人<rt>ひと</rt></ruby>が<ruby>減っ<rt>へっ</rt></ruby>たことが、<ruby>特に<rt>とくに</rt></ruby><ruby>大きか<rt>おおきか</rt></ruby>ったと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "8月の終わりまで開けるのは、夏休みに子どもたちが来られるようにするためです。",
+      "zh": "之所以开到8月底，是为了让孩子们暑假期间还能来玩。",
+      "en": "It will stay open until the end of August so that children can visit during the summer vacation.",
+      "ruby": "8<ruby>月<rt>がつ</rt></ruby>の<ruby>終わり<rt>おわり</rt></ruby>まで<ruby>開け<rt>あけ</rt></ruby>るのは、<ruby>夏休み<rt>なつやすみ</rt></ruby>に<ruby>子ども<rt>こども</rt></ruby>たちが<ruby>来ら<rt>こら</rt></ruby>れるようにするためです。",
+      "tts": "8月の終わりまであけるのは、夏休みに子どもたちが来られるようにするためです。"
+    },
+    {
+      "speaker": "news",
+      "text": "動物たちは、同じグループのほかのサファリパークなどに移る予定です。",
+      "zh": "动物们预计将转移到同一集团旗下的其他野生动物园等地。",
+      "en": "The animals are expected to move to other safari parks and facilities in the same group.",
+      "ruby": "<ruby>動物<rt>どうぶつ</rt></ruby>たちは、<ruby>同じ<rt>おなじ</rt></ruby>グループのほかのサファリパークなどに<span class=\"vw\" data-ja=\"移る\" data-reading=\"うつる\" data-en=\"to move (to another place)\"><ruby>移る<rt>うつる</rt></ruby></span><ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "ここで働くおよそ35人については、ほかの場所に移ることなどを、これから相談します。",
+      "zh": "对于在这里工作的约35名员工，园方将与他们商量调往其他地方等事宜。",
+      "en": "For the roughly 35 people who work there, the company will discuss options such as moving to other workplaces.",
+      "ruby": "ここで<ruby>働く<rt>はたらく</rt></ruby>およそ35<ruby>人<rt>にん</rt></ruby>については、ほかの<ruby>場所<rt>ばしょ</rt></ruby>に<span class=\"vw\" data-ja=\"移る\" data-reading=\"うつる\" data-en=\"to move (to another place)\"><ruby>移る<rt>うつる</rt></ruby></span>ことなどを、これから<ruby>相談<rt>そうだん</rt></ruby>します。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "岩手サファリパークは、いつ閉園しますか。",
+      "ruby": "<ruby>岩手<rt>いわて</rt></ruby>サファリパークは、いつ<span class=\"vw\" data-ja=\"閉園\" data-reading=\"へいえん\" data-en=\"closing (of a zoo or park)\"><ruby>閉園<rt>へいえん</rt></ruby></span>しますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "On August thirty-first next year."
+    },
+    {
+      "speaker": "slow",
+      "text": "今、動物は何頭ぐらいいますか。",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、<ruby>動物<rt>どうぶつ</rt></ruby>は<ruby>何頭<rt>なんとう</rt></ruby>ぐらいいますか。",
+      "tts": "今、動物はなんとうぐらいいますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About four hundred eighty."
+    },
+    {
+      "speaker": "slow",
+      "text": "どうして8月の終わりまで開けますか。",
+      "ruby": "どうして8<ruby>月<rt>がつ</rt></ruby>の<ruby>終わり<rt>おわり</rt></ruby>まで<ruby>開け<rt>あけ</rt></ruby>ますか。",
+      "tts": "どうして8月の終わりまであけますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "So that children can come during summer vacation."
+    },
+    {
+      "speaker": "slow",
+      "text": "動物たちは、どこに移る予定ですか。",
+      "ruby": "<ruby>動物<rt>どうぶつ</rt></ruby>たちは、どこに<span class=\"vw\" data-ja=\"移る\" data-reading=\"うつる\" data-en=\"to move (to another place)\"><ruby>移る<rt>うつる</rt></ruby></span><ruby>予定<rt>よてい</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "To other safari parks in the same group."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
