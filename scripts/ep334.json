@@ -1,0 +1,652 @@
+{
+  "episode": 334,
+  "title": "落雷で止まった日本一高い観覧車、1年ぶりに再開へ",
+  "titleZh": "因雷击停运的日本最高摩天轮，时隔一年将重新开放",
+  "titleEn": "Japan's tallest Ferris wheel, stopped by lightning, to reopen after a year",
+  "date": "2026-12-09",
+  "source": "NHK、読売テレビ、東京新聞、共同通信、読売新聞",
+  "level": "N4-N3",
+  "contentVersion": "2026120901",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "再開する",
+      "reading": "さいかいする",
+      "en": "to reopen; to resume",
+      "zh": "重新开始；恢复"
+    },
+    {
+      "ja": "影響",
+      "reading": "えいきょう",
+      "en": "effect; influence",
+      "zh": "影响"
+    },
+    {
+      "ja": "故障する",
+      "reading": "こしょうする",
+      "en": "to break down (a machine)",
+      "zh": "（机器）出故障"
+    },
+    {
+      "ja": "閉じ込める",
+      "reading": "とじこめる",
+      "en": "to shut in; to trap",
+      "zh": "关在里面；困住"
+    },
+    {
+      "ja": "助け出す",
+      "reading": "たすけだす",
+      "en": "to rescue; to help out",
+      "zh": "救出"
+    },
+    {
+      "ja": "対策",
+      "reading": "たいさく",
+      "en": "measures; countermeasure",
+      "zh": "对策；措施"
+    },
+    {
+      "ja": "近づく",
+      "reading": "ちかづく",
+      "en": "to approach; to come close",
+      "zh": "靠近；接近"
+    },
+    {
+      "ja": "仕組み",
+      "reading": "しくみ",
+      "en": "system; mechanism",
+      "zh": "机制；构造"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ぶりに",
+      "meaning": "for the first time in (a period)",
+      "meaningZh": "时隔……",
+      "formation": "Time period + ぶりに",
+      "example": "15日、約1年ぶりに営業を再開します。",
+      "translation": "It reopens on the 15th, for the first time in about a year.",
+      "note": "Says something happens again after a long gap.",
+      "noteZh": "表示隔了很长时间之后再次发生。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ためです",
+      "meaning": "it is because ~",
+      "meaningZh": "这是因为……",
+      "formation": "Verb plain form + ためです",
+      "example": "観覧車を動かすシステムが、故障したためです。",
+      "translation": "This was because the system that moves the wheel broke down.",
+      "note": "Gives the reason for what was just said; a formal, news-style way to explain a cause.",
+      "noteZh": "说明前面所述事情的原因，是新闻中常用的正式说法。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜ないようにする",
+      "meaning": "to make sure not to ~",
+      "meaningZh": "尽量不……；设法不让……",
+      "formation": "Verb ない-form + ようにする",
+      "example": "雷が近づいてきたら、お客さんを観覧車に乗せないようにします。",
+      "translation": "When lightning comes close, they will make sure not to let customers board.",
+      "note": "Describes a rule or effort to avoid something.",
+      "noteZh": "表示为避免某事而定下规则或努力。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜ても",
+      "meaning": "even if ~",
+      "meaningZh": "即使……也……",
+      "formation": "Verb て-form + も",
+      "example": "システムが故障しても観覧車を動かせます。",
+      "translation": "The wheel can move even if the system breaks down.",
+      "note": "The result stays the same whatever the condition.",
+      "noteZh": "表示无论条件如何，结果都不变。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ように (purpose)",
+      "meaning": "so that ~",
+      "meaningZh": "为了……；以便……",
+      "formation": "Verb dictionary / potential / ない-form + ように",
+      "example": "システムが故障しても観覧車を動かせるように、新しい仕組みも作りました。",
+      "translation": "They built a new mechanism so that the wheel can move even if the system breaks down.",
+      "note": "States the goal of an action, often with a potential verb.",
+      "noteZh": "表示行为的目的，前面常接可能形动词。",
+      "level": "N3"
+    }
+  ],
+  "practiceZh": [
+    "大阪府吹田市にある、日本で一番高い観覧車「オオサカホイール」が、15日、約1年ぶりに営業を再開します。\n位于大阪府吹田市的日本最高摩天轮“大阪摩天轮”将于15日恢复营业，时隔约1年。\n再開する = to reopen; to resume",
+    "高さは123メートルで、大きな商業施設「エキスポシティ」の中にあります。\n摩天轮高123米，位于大型商业设施“EXPOCITY”内。",
+    "観覧車には72のゴンドラがあって、1周は約18分です。\n摩天轮有72个吊厢，转一圈约18分钟。",
+    "去年の11月25日の夜、雷の影響で停電が起きて、観覧車が急に止まりました。\n去年11月25日晚上，因雷击影响发生停电，摩天轮突然停了下来。\n影響 = effect; influence",
+    "観覧車を動かすシステムが、故障したためです。\n这是因为驱动摩天轮的系统发生了故障。\n故障する = to break down (a machine)",
+    "ゴンドラの中には、9つのグループの約20人が閉じ込められました。\n9组约20人被困在吊厢里。\n閉じ込める = to shut in; to trap",
+    "消防は、はしご車も使って、乗客を助け出しました。\n消防部门还动用了云梯车，把乘客救了出来。\n助け出す = to rescue; to help out",
+    "全員が外に出られたのは、次の日の午前2時40分ごろでした。\n所有人都出来时，已是第二天凌晨2点40分左右。",
+    "長い人は約9時間もゴンドラの中にいましたが、けがをした人はいませんでした。\n最长的人在吊厢里待了约9个小时，但没有人受伤。",
+    "それから観覧車は、1年ぐらい営業を休んでいました。\n此后，摩天轮停业了大约1年。",
+    "運営する会社は、この間に、安全のための対策を強くしました。\n运营公司在此期间加强了安全措施。\n対策 = measures; countermeasure",
+    "まず、雷の情報を、リアルタイムで確認できるシステムを入れました。\n首先，引进了可以实时确认雷电信息的系统。",
+    "雷が近づいてきたら、お客さんを観覧車に乗せないようにします。\n如果雷电靠近，就不让游客乘坐摩天轮。\n近づく = to approach; to come close",
+    "また、システムが故障しても観覧車を動かせるように、新しい仕組みも作りました。\n另外，为了即使系统出故障也能让摩天轮转动，还建立了新的机制。\n仕組み = system; mechanism",
+    "そして、全部のゴンドラに、水やカイロなど、もしものときのための物を置きました。\n并且，在所有吊厢里放置了水、暖宝宝等应急物品。"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December ninth: Japan's tallest Ferris wheel, stopped by lightning last year, is about to reopen. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "大阪府吹田市にある、日本で一番高い観覧車「オオサカホイール」が、15日、約1年ぶりに営業を再開します。",
+      "zh": "位于大阪府吹田市的日本最高摩天轮“大阪摩天轮”将于15日恢复营业，时隔约1年。",
+      "en": "The Osaka Wheel, Japan's tallest Ferris wheel, in Suita, Osaka Prefecture, will reopen on the 15th for the first time in about a year.",
+      "tts": "大阪府すいた市にある、日本で一番高い観覧車「オオサカホイール」が、15日、約1年ぶりに営業を再開します。",
+      "ruby": "<ruby>大阪府<rt>おおさかふ</rt></ruby><ruby>吹田市<rt>すいたし</rt></ruby>にある、<ruby>日本<rt>にほん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>高い<rt>たかい</rt></ruby><ruby>観覧車<rt>かんらんしゃ</rt></ruby>「オオサカホイール」が、15<ruby>日<rt>にち</rt></ruby>、<ruby>約<rt>やく</rt></ruby>1<ruby>年<rt>ねん</rt></ruby>ぶりに<ruby>営業<rt>えいぎょう</rt></ruby>を<ruby>再開<rt>さいかい</rt></ruby>します。"
+    },
+    {
+      "speaker": "news",
+      "text": "高さは123メートルで、大きな商業施設「エキスポシティ」の中にあります。",
+      "zh": "摩天轮高123米，位于大型商业设施“EXPOCITY”内。",
+      "en": "It is 123 meters tall and stands inside Expocity, a large shopping complex.",
+      "ruby": "<ruby>高さ<rt>たかさ</rt></ruby>は123メートルで、<ruby>大き<rt>おおき</rt></ruby>な<ruby>商業<rt>しょうぎょう</rt></ruby><ruby>施設<rt>しせつ</rt></ruby>「エキスポシティ」の<ruby>中に<rt>なかに</rt></ruby>あります。"
+    },
+    {
+      "speaker": "news",
+      "text": "観覧車には72のゴンドラがあって、1周は約18分です。",
+      "zh": "摩天轮有72个吊厢，转一圈约18分钟。",
+      "en": "The wheel has 72 gondolas, and one turn takes about 18 minutes.",
+      "ruby": "<ruby>観覧車<rt>かんらんしゃ</rt></ruby>には72のゴンドラがあって、1<ruby>周<rt>しゅう</rt></ruby>は<ruby>約<rt>やく</rt></ruby>18<ruby>分<rt>ふん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "去年の11月25日の夜、雷の影響で停電が起きて、観覧車が急に止まりました。",
+      "zh": "去年11月25日晚上，因雷击影响发生停电，摩天轮突然停了下来。",
+      "en": "On the night of November 25 last year, lightning caused a power cut, and the wheel suddenly stopped.",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>の11<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>雷<rt>かみなり</rt></ruby>の<span class=\"vw\" data-ja=\"影響\" data-reading=\"えいきょう\" data-en=\"effect; influence\"><ruby>影響<rt>えいきょう</rt></ruby></span>で<ruby>停電<rt>ていでん</rt></ruby>が<ruby>起き<rt>おき</rt></ruby>て、<ruby>観覧車<rt>かんらんしゃ</rt></ruby>が<ruby>急に<rt>きゅうに</rt></ruby><ruby>止まり<rt>とまり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "観覧車を動かすシステムが、故障したためです。",
+      "zh": "这是因为驱动摩天轮的系统发生了故障。",
+      "en": "This was because the system that moves the wheel broke down.",
+      "ruby": "<ruby>観覧車<rt>かんらんしゃ</rt></ruby>を<ruby>動か<rt>うごか</rt></ruby>すシステムが、<ruby>故障<rt>こしょう</rt></ruby>したためです。"
+    },
+    {
+      "speaker": "news",
+      "text": "ゴンドラの中には、9つのグループの約20人が閉じ込められました。",
+      "zh": "9组约20人被困在吊厢里。",
+      "en": "About 20 people in 9 groups were trapped inside the gondolas.",
+      "ruby": "ゴンドラの<ruby>中に<rt>なかに</rt></ruby>は、9つのグループの<ruby>約<rt>やく</rt></ruby>20<ruby>人<rt>にん</rt></ruby>が<ruby>閉じ込め<rt>とじこめ</rt></ruby>られました。"
+    },
+    {
+      "speaker": "news",
+      "text": "消防は、はしご車も使って、乗客を助け出しました。",
+      "zh": "消防部门还动用了云梯车，把乘客救了出来。",
+      "en": "Firefighters rescued the riders, also using ladder trucks.",
+      "ruby": "<ruby>消防<rt>しょうぼう</rt></ruby>は、はしご<ruby>車<rt>くるま</rt></ruby>も<ruby>使って<rt>つかって</rt></ruby>、<ruby>乗客<rt>じょうきゃく</rt></ruby>を<ruby>助け<rt>たすけ</rt></ruby><ruby>出し<rt>だし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "全員が外に出られたのは、次の日の午前2時40分ごろでした。",
+      "zh": "所有人都出来时，已是第二天凌晨2点40分左右。",
+      "en": "It was around 2:40 the next morning when everyone was finally out.",
+      "ruby": "<ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>外<rt>そと</rt></ruby>に<ruby>出ら<rt>でら</rt></ruby>れたのは、<ruby>次の<rt>つぎの</rt></ruby><ruby>日<rt>ひ</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>2<ruby>時<rt>じ</rt></ruby>40<ruby>分<rt>ふん</rt></ruby>ごろでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "長い人は約9時間もゴンドラの中にいましたが、けがをした人はいませんでした。",
+      "zh": "最长的人在吊厢里待了约9个小时，但没有人受伤。",
+      "en": "Some were in a gondola for as long as about 9 hours, but no one was hurt.",
+      "ruby": "<ruby>長い<rt>ながい</rt></ruby><ruby>人<rt>ひと</rt></ruby>は<ruby>約<rt>やく</rt></ruby>9<ruby>時間<rt>じかん</rt></ruby>もゴンドラの<ruby>中に<rt>なかに</rt></ruby>いましたが、けがをした<ruby>人<rt>ひと</rt></ruby>はいませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "それから観覧車は、1年ぐらい営業を休んでいました。",
+      "zh": "此后，摩天轮停业了大约1年。",
+      "en": "After that, the wheel was closed for about a year.",
+      "ruby": "それから<ruby>観覧車<rt>かんらんしゃ</rt></ruby>は、1<ruby>年<rt>ねん</rt></ruby>ぐらい<ruby>営業<rt>えいぎょう</rt></ruby>を<ruby>休ん<rt>やすん</rt></ruby>でいました。"
+    },
+    {
+      "speaker": "news",
+      "text": "運営する会社は、この間に、安全のための対策を強くしました。",
+      "zh": "运营公司在此期间加强了安全措施。",
+      "en": "During that time, the operating company strengthened its safety measures.",
+      "ruby": "<ruby>運営<rt>うんえい</rt></ruby>する<ruby>会社<rt>かいしゃ</rt></ruby>は、この<ruby>間に<rt>あいだに</rt></ruby>、<ruby>安全<rt>あんぜん</rt></ruby>のための<span class=\"vw\" data-ja=\"対策\" data-reading=\"たいさく\" data-en=\"measures; countermeasure\"><ruby>対策<rt>たいさく</rt></ruby></span>を<ruby>強く<rt>つよく</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "まず、雷の情報を、リアルタイムで確認できるシステムを入れました。",
+      "zh": "首先，引进了可以实时确认雷电信息的系统。",
+      "en": "First, it brought in a system that checks lightning information in real time.",
+      "ruby": "まず、<ruby>雷<rt>かみなり</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を、リアルタイムで<ruby>確認<rt>かくにん</rt></ruby>できるシステムを<ruby>入れ<rt>いれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "雷が近づいてきたら、お客さんを観覧車に乗せないようにします。",
+      "zh": "如果雷电靠近，就不让游客乘坐摩天轮。",
+      "en": "When lightning comes close, it will not let customers board the wheel.",
+      "ruby": "<ruby>雷<rt>かみなり</rt></ruby>が<ruby>近づ<rt>ちかづ</rt></ruby>いてきたら、お<ruby>客<rt>きゃく</rt></ruby>さんを<ruby>観覧車<rt>かんらんしゃ</rt></ruby>に<ruby>乗せ<rt>のせ</rt></ruby>ないようにします。"
+    },
+    {
+      "speaker": "news",
+      "text": "また、システムが故障しても観覧車を動かせるように、新しい仕組みも作りました。",
+      "zh": "另外，为了即使系统出故障也能让摩天轮转动，还建立了新的机制。",
+      "en": "It also built a new backup so the wheel can still move even if the system breaks down.",
+      "ruby": "また、システムが<ruby>故障<rt>こしょう</rt></ruby>しても<ruby>観覧車<rt>かんらんしゃ</rt></ruby>を<ruby>動か<rt>うごか</rt></ruby>せるように、<ruby>新しい<rt>あたらしい</rt></ruby><span class=\"vw\" data-ja=\"仕組み\" data-reading=\"しくみ\" data-en=\"system; mechanism\"><ruby>仕組み<rt>しくみ</rt></ruby></span>も<ruby>作り<rt>つくり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "そして、全部のゴンドラに、水やカイロなど、もしものときのための物を置きました。",
+      "zh": "并且，在所有吊厢里放置了水、暖宝宝等应急物品。",
+      "en": "And it put water, heat packs and other emergency items in every gondola.",
+      "ruby": "そして、<ruby>全部<rt>ぜんぶ</rt></ruby>のゴンドラに、<ruby>水<rt>みず</rt></ruby>やカイロなど、もしものときのための<ruby>物<rt>もの</rt></ruby>を<ruby>置き<rt>おき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "大阪府吹田市にある、日本で一番高い観覧車「オオサカホイール」が、15日、約1年ぶりに営業を再開します。",
+      "tts": "大阪府すいた市にある、日本で一番高い観覧車「オオサカホイール」が、15日、約1年ぶりに営業を再開します。",
+      "ruby": "<ruby>大阪府<rt>おおさかふ</rt></ruby><ruby>吹田市<rt>すいたし</rt></ruby>にある、<ruby>日本<rt>にほん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>高い<rt>たかい</rt></ruby><ruby>観覧車<rt>かんらんしゃ</rt></ruby>「オオサカホイール」が、15<ruby>日<rt>にち</rt></ruby>、<ruby>約<rt>やく</rt></ruby>1<ruby>年<rt>ねん</rt></ruby>ぶりに<ruby>営業<rt>えいぎょう</rt></ruby>を<ruby>再開<rt>さいかい</rt></ruby>します。"
+    },
+    {
+      "speaker": "host",
+      "text": "Japan's tallest Ferris wheel, the Osaka Wheel, reopens on the fifteenth after about a year."
+    },
+    {
+      "speaker": "vocab",
+      "text": "再開する",
+      "ruby": "<span class=\"vw\" data-ja=\"再開する\" data-reading=\"さいかいする\" data-en=\"to reopen; to resume\"><ruby>再開<rt>さいかい</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to start again, to reopen."
+    },
+    {
+      "speaker": "slow",
+      "text": "高さは123メートルで、大きな商業施設「エキスポシティ」の中にあります。",
+      "ruby": "<ruby>高さ<rt>たかさ</rt></ruby>は123メートルで、<ruby>大き<rt>おおき</rt></ruby>な<ruby>商業<rt>しょうぎょう</rt></ruby><ruby>施設<rt>しせつ</rt></ruby>「エキスポシティ」の<ruby>中に<rt>なかに</rt></ruby>あります。"
+    },
+    {
+      "speaker": "host",
+      "text": "It is one hundred twenty-three meters tall, inside a big shopping complex."
+    },
+    {
+      "speaker": "slow",
+      "text": "観覧車には72のゴンドラがあって、1周は約18分です。",
+      "ruby": "<ruby>観覧車<rt>かんらんしゃ</rt></ruby>には72のゴンドラがあって、1<ruby>周<rt>しゅう</rt></ruby>は<ruby>約<rt>やく</rt></ruby>18<ruby>分<rt>ふん</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "It has seventy-two gondolas, and one turn takes about eighteen minutes."
+    },
+    {
+      "speaker": "slow",
+      "text": "去年の11月25日の夜、雷の影響で停電が起きて、観覧車が急に止まりました。",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>の11<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>雷<rt>かみなり</rt></ruby>の<span class=\"vw\" data-ja=\"影響\" data-reading=\"えいきょう\" data-en=\"effect; influence\"><ruby>影響<rt>えいきょう</rt></ruby></span>で<ruby>停電<rt>ていでん</rt></ruby>が<ruby>起き<rt>おき</rt></ruby>て、<ruby>観覧車<rt>かんらんしゃ</rt></ruby>が<ruby>急に<rt>きゅうに</rt></ruby><ruby>止まり<rt>とまり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the night of November twenty-fifth last year, lightning caused a power cut and the wheel suddenly stopped."
+    },
+    {
+      "speaker": "vocab",
+      "text": "影響",
+      "ruby": "<span class=\"vw\" data-ja=\"影響\" data-reading=\"えいきょう\" data-en=\"effect; influence\"><ruby>影響<rt>えいきょう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means effect or influence."
+    },
+    {
+      "speaker": "slow",
+      "text": "観覧車を動かすシステムが、故障したためです。",
+      "ruby": "<ruby>観覧車<rt>かんらんしゃ</rt></ruby>を<ruby>動か<rt>うごか</rt></ruby>すシステムが、<ruby>故障<rt>こしょう</rt></ruby>したためです。"
+    },
+    {
+      "speaker": "host",
+      "text": "The system that moves the wheel had broken down."
+    },
+    {
+      "speaker": "vocab",
+      "text": "故障する",
+      "ruby": "<span class=\"vw\" data-ja=\"故障する\" data-reading=\"こしょうする\" data-en=\"to break down (a machine)\"><ruby>故障<rt>こしょう</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a machine breaks down."
+    },
+    {
+      "speaker": "slow",
+      "text": "ゴンドラの中には、9つのグループの約20人が閉じ込められました。",
+      "ruby": "ゴンドラの<ruby>中に<rt>なかに</rt></ruby>は、9つのグループの<ruby>約<rt>やく</rt></ruby>20<ruby>人<rt>にん</rt></ruby>が<ruby>閉じ込め<rt>とじこめ</rt></ruby>られました。"
+    },
+    {
+      "speaker": "host",
+      "text": "About twenty people in nine groups were trapped in the gondolas."
+    },
+    {
+      "speaker": "vocab",
+      "text": "閉じ込める",
+      "ruby": "<span class=\"vw\" data-ja=\"閉じ込める\" data-reading=\"とじこめる\" data-en=\"to shut in; to trap\"><ruby>閉じ込め<rt>とじこめ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to shut someone in. Here it is passive: they were trapped."
+    },
+    {
+      "speaker": "slow",
+      "text": "消防は、はしご車も使って、乗客を助け出しました。",
+      "ruby": "<ruby>消防<rt>しょうぼう</rt></ruby>は、はしご<ruby>車<rt>くるま</rt></ruby>も<ruby>使って<rt>つかって</rt></ruby>、<ruby>乗客<rt>じょうきゃく</rt></ruby>を<ruby>助け<rt>たすけ</rt></ruby><ruby>出し<rt>だし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Firefighters rescued the riders, also using ladder trucks."
+    },
+    {
+      "speaker": "vocab",
+      "text": "助け出す",
+      "ruby": "<span class=\"vw\" data-ja=\"助け出す\" data-reading=\"たすけだす\" data-en=\"to rescue; to help out\"><ruby>助け<rt>たすけ</rt></ruby><ruby>出す<rt>だす</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to rescue someone and get them out."
+    },
+    {
+      "speaker": "slow",
+      "text": "全員が外に出られたのは、次の日の午前2時40分ごろでした。",
+      "ruby": "<ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>外<rt>そと</rt></ruby>に<ruby>出ら<rt>でら</rt></ruby>れたのは、<ruby>次の<rt>つぎの</rt></ruby><ruby>日<rt>ひ</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>2<ruby>時<rt>じ</rt></ruby>40<ruby>分<rt>ふん</rt></ruby>ごろでした。"
+    },
+    {
+      "speaker": "host",
+      "text": "Everyone was out by around two forty the next morning."
+    },
+    {
+      "speaker": "slow",
+      "text": "長い人は約9時間もゴンドラの中にいましたが、けがをした人はいませんでした。",
+      "ruby": "<ruby>長い<rt>ながい</rt></ruby><ruby>人<rt>ひと</rt></ruby>は<ruby>約<rt>やく</rt></ruby>9<ruby>時間<rt>じかん</rt></ruby>もゴンドラの<ruby>中に<rt>なかに</rt></ruby>いましたが、けがをした<ruby>人<rt>ひと</rt></ruby>はいませんでした。"
+    },
+    {
+      "speaker": "host",
+      "text": "Some spent about nine hours inside, but nobody was hurt."
+    },
+    {
+      "speaker": "slow",
+      "text": "それから観覧車は、1年ぐらい営業を休んでいました。",
+      "ruby": "それから<ruby>観覧車<rt>かんらんしゃ</rt></ruby>は、1<ruby>年<rt>ねん</rt></ruby>ぐらい<ruby>営業<rt>えいぎょう</rt></ruby>を<ruby>休ん<rt>やすん</rt></ruby>でいました。"
+    },
+    {
+      "speaker": "host",
+      "text": "After that, the wheel was closed for about a year."
+    },
+    {
+      "speaker": "slow",
+      "text": "運営する会社は、この間に、安全のための対策を強くしました。",
+      "ruby": "<ruby>運営<rt>うんえい</rt></ruby>する<ruby>会社<rt>かいしゃ</rt></ruby>は、この<ruby>間に<rt>あいだに</rt></ruby>、<ruby>安全<rt>あんぜん</rt></ruby>のための<span class=\"vw\" data-ja=\"対策\" data-reading=\"たいさく\" data-en=\"measures; countermeasure\"><ruby>対策<rt>たいさく</rt></ruby></span>を<ruby>強く<rt>つよく</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Meanwhile, the operating company made its safety measures stronger."
+    },
+    {
+      "speaker": "vocab",
+      "text": "対策",
+      "ruby": "<span class=\"vw\" data-ja=\"対策\" data-reading=\"たいさく\" data-en=\"measures; countermeasure\"><ruby>対策<rt>たいさく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means measures, steps taken against a problem."
+    },
+    {
+      "speaker": "slow",
+      "text": "まず、雷の情報を、リアルタイムで確認できるシステムを入れました。",
+      "ruby": "まず、<ruby>雷<rt>かみなり</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を、リアルタイムで<ruby>確認<rt>かくにん</rt></ruby>できるシステムを<ruby>入れ<rt>いれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "First, it added a system to check lightning information in real time."
+    },
+    {
+      "speaker": "slow",
+      "text": "雷が近づいてきたら、お客さんを観覧車に乗せないようにします。",
+      "ruby": "<ruby>雷<rt>かみなり</rt></ruby>が<ruby>近づ<rt>ちかづ</rt></ruby>いてきたら、お<ruby>客<rt>きゃく</rt></ruby>さんを<ruby>観覧車<rt>かんらんしゃ</rt></ruby>に<ruby>乗せ<rt>のせ</rt></ruby>ないようにします。"
+    },
+    {
+      "speaker": "host",
+      "text": "When lightning comes near, riders won't be allowed on."
+    },
+    {
+      "speaker": "vocab",
+      "text": "近づく",
+      "ruby": "<span class=\"vw\" data-ja=\"近づく\" data-reading=\"ちかづく\" data-en=\"to approach; to come close\"><ruby>近づ<rt>ちかづ</rt></ruby>く</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to come close."
+    },
+    {
+      "speaker": "slow",
+      "text": "また、システムが故障しても観覧車を動かせるように、新しい仕組みも作りました。",
+      "ruby": "また、システムが<ruby>故障<rt>こしょう</rt></ruby>しても<ruby>観覧車<rt>かんらんしゃ</rt></ruby>を<ruby>動か<rt>うごか</rt></ruby>せるように、<ruby>新しい<rt>あたらしい</rt></ruby><span class=\"vw\" data-ja=\"仕組み\" data-reading=\"しくみ\" data-en=\"system; mechanism\"><ruby>仕組み<rt>しくみ</rt></ruby></span>も<ruby>作り<rt>つくり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "It also made a new backup so the wheel can move even if the system fails."
+    },
+    {
+      "speaker": "vocab",
+      "text": "仕組み",
+      "ruby": "<span class=\"vw\" data-ja=\"仕組み\" data-reading=\"しくみ\" data-en=\"system; mechanism\"><ruby>仕組み<rt>しくみ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a system or mechanism, how something works."
+    },
+    {
+      "speaker": "slow",
+      "text": "そして、全部のゴンドラに、水やカイロなど、もしものときのための物を置きました。",
+      "ruby": "そして、<ruby>全部<rt>ぜんぶ</rt></ruby>のゴンドラに、<ruby>水<rt>みず</rt></ruby>やカイロなど、もしものときのための<ruby>物<rt>もの</rt></ruby>を<ruby>置き<rt>おき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "And every gondola now has water, heat packs and other things for emergencies."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "大阪府吹田市にある、日本で一番高い観覧車「オオサカホイール」が、15日、約1年ぶりに営業を再開します。",
+      "zh": "位于大阪府吹田市的日本最高摩天轮“大阪摩天轮”将于15日恢复营业，时隔约1年。",
+      "en": "The Osaka Wheel, Japan's tallest Ferris wheel, in Suita, Osaka Prefecture, will reopen on the 15th for the first time in about a year.",
+      "tts": "大阪府すいた市にある、日本で一番高い観覧車「オオサカホイール」が、15日、約1年ぶりに営業を再開します。",
+      "ruby": "<ruby>大阪府<rt>おおさかふ</rt></ruby><ruby>吹田市<rt>すいたし</rt></ruby>にある、<ruby>日本<rt>にほん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>高い<rt>たかい</rt></ruby><ruby>観覧車<rt>かんらんしゃ</rt></ruby>「オオサカホイール」が、15<ruby>日<rt>にち</rt></ruby>、<ruby>約<rt>やく</rt></ruby>1<ruby>年<rt>ねん</rt></ruby>ぶりに<ruby>営業<rt>えいぎょう</rt></ruby>を<ruby>再開<rt>さいかい</rt></ruby>します。"
+    },
+    {
+      "speaker": "news",
+      "text": "高さは123メートルで、大きな商業施設「エキスポシティ」の中にあります。",
+      "zh": "摩天轮高123米，位于大型商业设施“EXPOCITY”内。",
+      "en": "It is 123 meters tall and stands inside Expocity, a large shopping complex.",
+      "ruby": "<ruby>高さ<rt>たかさ</rt></ruby>は123メートルで、<ruby>大き<rt>おおき</rt></ruby>な<ruby>商業<rt>しょうぎょう</rt></ruby><ruby>施設<rt>しせつ</rt></ruby>「エキスポシティ」の<ruby>中に<rt>なかに</rt></ruby>あります。"
+    },
+    {
+      "speaker": "news",
+      "text": "観覧車には72のゴンドラがあって、1周は約18分です。",
+      "zh": "摩天轮有72个吊厢，转一圈约18分钟。",
+      "en": "The wheel has 72 gondolas, and one turn takes about 18 minutes.",
+      "ruby": "<ruby>観覧車<rt>かんらんしゃ</rt></ruby>には72のゴンドラがあって、1<ruby>周<rt>しゅう</rt></ruby>は<ruby>約<rt>やく</rt></ruby>18<ruby>分<rt>ふん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "去年の11月25日の夜、雷の影響で停電が起きて、観覧車が急に止まりました。",
+      "zh": "去年11月25日晚上，因雷击影响发生停电，摩天轮突然停了下来。",
+      "en": "On the night of November 25 last year, lightning caused a power cut, and the wheel suddenly stopped.",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>の11<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>雷<rt>かみなり</rt></ruby>の<span class=\"vw\" data-ja=\"影響\" data-reading=\"えいきょう\" data-en=\"effect; influence\"><ruby>影響<rt>えいきょう</rt></ruby></span>で<ruby>停電<rt>ていでん</rt></ruby>が<ruby>起き<rt>おき</rt></ruby>て、<ruby>観覧車<rt>かんらんしゃ</rt></ruby>が<ruby>急に<rt>きゅうに</rt></ruby><ruby>止まり<rt>とまり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "観覧車を動かすシステムが、故障したためです。",
+      "zh": "这是因为驱动摩天轮的系统发生了故障。",
+      "en": "This was because the system that moves the wheel broke down.",
+      "ruby": "<ruby>観覧車<rt>かんらんしゃ</rt></ruby>を<ruby>動か<rt>うごか</rt></ruby>すシステムが、<ruby>故障<rt>こしょう</rt></ruby>したためです。"
+    },
+    {
+      "speaker": "news",
+      "text": "ゴンドラの中には、9つのグループの約20人が閉じ込められました。",
+      "zh": "9组约20人被困在吊厢里。",
+      "en": "About 20 people in 9 groups were trapped inside the gondolas.",
+      "ruby": "ゴンドラの<ruby>中に<rt>なかに</rt></ruby>は、9つのグループの<ruby>約<rt>やく</rt></ruby>20<ruby>人<rt>にん</rt></ruby>が<ruby>閉じ込め<rt>とじこめ</rt></ruby>られました。"
+    },
+    {
+      "speaker": "news",
+      "text": "消防は、はしご車も使って、乗客を助け出しました。",
+      "zh": "消防部门还动用了云梯车，把乘客救了出来。",
+      "en": "Firefighters rescued the riders, also using ladder trucks.",
+      "ruby": "<ruby>消防<rt>しょうぼう</rt></ruby>は、はしご<ruby>車<rt>くるま</rt></ruby>も<ruby>使って<rt>つかって</rt></ruby>、<ruby>乗客<rt>じょうきゃく</rt></ruby>を<ruby>助け<rt>たすけ</rt></ruby><ruby>出し<rt>だし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "全員が外に出られたのは、次の日の午前2時40分ごろでした。",
+      "zh": "所有人都出来时，已是第二天凌晨2点40分左右。",
+      "en": "It was around 2:40 the next morning when everyone was finally out.",
+      "ruby": "<ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>外<rt>そと</rt></ruby>に<ruby>出ら<rt>でら</rt></ruby>れたのは、<ruby>次の<rt>つぎの</rt></ruby><ruby>日<rt>ひ</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>2<ruby>時<rt>じ</rt></ruby>40<ruby>分<rt>ふん</rt></ruby>ごろでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "長い人は約9時間もゴンドラの中にいましたが、けがをした人はいませんでした。",
+      "zh": "最长的人在吊厢里待了约9个小时，但没有人受伤。",
+      "en": "Some were in a gondola for as long as about 9 hours, but no one was hurt.",
+      "ruby": "<ruby>長い<rt>ながい</rt></ruby><ruby>人<rt>ひと</rt></ruby>は<ruby>約<rt>やく</rt></ruby>9<ruby>時間<rt>じかん</rt></ruby>もゴンドラの<ruby>中に<rt>なかに</rt></ruby>いましたが、けがをした<ruby>人<rt>ひと</rt></ruby>はいませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "それから観覧車は、1年ぐらい営業を休んでいました。",
+      "zh": "此后，摩天轮停业了大约1年。",
+      "en": "After that, the wheel was closed for about a year.",
+      "ruby": "それから<ruby>観覧車<rt>かんらんしゃ</rt></ruby>は、1<ruby>年<rt>ねん</rt></ruby>ぐらい<ruby>営業<rt>えいぎょう</rt></ruby>を<ruby>休ん<rt>やすん</rt></ruby>でいました。"
+    },
+    {
+      "speaker": "news",
+      "text": "運営する会社は、この間に、安全のための対策を強くしました。",
+      "zh": "运营公司在此期间加强了安全措施。",
+      "en": "During that time, the operating company strengthened its safety measures.",
+      "ruby": "<ruby>運営<rt>うんえい</rt></ruby>する<ruby>会社<rt>かいしゃ</rt></ruby>は、この<ruby>間に<rt>あいだに</rt></ruby>、<ruby>安全<rt>あんぜん</rt></ruby>のための<span class=\"vw\" data-ja=\"対策\" data-reading=\"たいさく\" data-en=\"measures; countermeasure\"><ruby>対策<rt>たいさく</rt></ruby></span>を<ruby>強く<rt>つよく</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "まず、雷の情報を、リアルタイムで確認できるシステムを入れました。",
+      "zh": "首先，引进了可以实时确认雷电信息的系统。",
+      "en": "First, it brought in a system that checks lightning information in real time.",
+      "ruby": "まず、<ruby>雷<rt>かみなり</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を、リアルタイムで<ruby>確認<rt>かくにん</rt></ruby>できるシステムを<ruby>入れ<rt>いれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "雷が近づいてきたら、お客さんを観覧車に乗せないようにします。",
+      "zh": "如果雷电靠近，就不让游客乘坐摩天轮。",
+      "en": "When lightning comes close, it will not let customers board the wheel.",
+      "ruby": "<ruby>雷<rt>かみなり</rt></ruby>が<ruby>近づ<rt>ちかづ</rt></ruby>いてきたら、お<ruby>客<rt>きゃく</rt></ruby>さんを<ruby>観覧車<rt>かんらんしゃ</rt></ruby>に<ruby>乗せ<rt>のせ</rt></ruby>ないようにします。"
+    },
+    {
+      "speaker": "news",
+      "text": "また、システムが故障しても観覧車を動かせるように、新しい仕組みも作りました。",
+      "zh": "另外，为了即使系统出故障也能让摩天轮转动，还建立了新的机制。",
+      "en": "It also built a new backup so the wheel can still move even if the system breaks down.",
+      "ruby": "また、システムが<ruby>故障<rt>こしょう</rt></ruby>しても<ruby>観覧車<rt>かんらんしゃ</rt></ruby>を<ruby>動か<rt>うごか</rt></ruby>せるように、<ruby>新しい<rt>あたらしい</rt></ruby><span class=\"vw\" data-ja=\"仕組み\" data-reading=\"しくみ\" data-en=\"system; mechanism\"><ruby>仕組み<rt>しくみ</rt></ruby></span>も<ruby>作り<rt>つくり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "そして、全部のゴンドラに、水やカイロなど、もしものときのための物を置きました。",
+      "zh": "并且，在所有吊厢里放置了水、暖宝宝等应急物品。",
+      "en": "And it put water, heat packs and other emergency items in every gondola.",
+      "ruby": "そして、<ruby>全部<rt>ぜんぶ</rt></ruby>のゴンドラに、<ruby>水<rt>みず</rt></ruby>やカイロなど、もしものときのための<ruby>物<rt>もの</rt></ruby>を<ruby>置き<rt>おき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "オオサカホイールの高さは、何メートルですか。",
+      "ruby": "オオサカホイールの<ruby>高さ<rt>たかさ</rt></ruby>は、<ruby>何<rt>なに</rt></ruby>メートルですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "One hundred twenty-three meters."
+    },
+    {
+      "speaker": "slow",
+      "text": "ゴンドラの中に閉じ込められたのは、何人ぐらいですか。",
+      "ruby": "ゴンドラの<ruby>中に<rt>なかに</rt></ruby><ruby>閉じ込め<rt>とじこめ</rt></ruby>られたのは、<ruby>何人<rt>なんにん</rt></ruby>ぐらいですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About twenty people."
+    },
+    {
+      "speaker": "slow",
+      "text": "長い人は、何時間ぐらいゴンドラの中にいましたか。",
+      "ruby": "<ruby>長い<rt>ながい</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、<ruby>何時間<rt>なんじかん</rt></ruby>ぐらいゴンドラの<ruby>中に<rt>なかに</rt></ruby>いましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About nine hours."
+    },
+    {
+      "speaker": "slow",
+      "text": "雷が近づいてきたら、どうしますか。",
+      "ruby": "<ruby>雷<rt>かみなり</rt></ruby>が<ruby>近づ<rt>ちかづ</rt></ruby>いてきたら、どうしますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Customers won't be allowed to ride."
+    },
+    {
+      "speaker": "slow",
+      "text": "全部のゴンドラに、何を置きましたか。",
+      "ruby": "<ruby>全部<rt>ぜんぶ</rt></ruby>のゴンドラに、<ruby>何を<rt>なにを</rt></ruby><ruby>置き<rt>おき</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Water, heat packs and other emergency items."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
