@@ -1,0 +1,653 @@
+{
+  "episode": 336,
+  "title": "鳥取の池の底から「名探偵コナン」の絵、本物のセル画か",
+  "titleZh": "鸟取池塘底部惊现《名侦探柯南》画，或为真赛璐珞原画",
+  "titleEn": "A Detective Conan picture, maybe a real anime cel, found in a Tottori pond",
+  "date": "2026-12-10",
+  "source": "BSS山陰放送、日本海テレビ",
+  "level": "N4-N3",
+  "contentVersion": "2026121001",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "見つかる",
+      "reading": "みつかる",
+      "en": "to be found",
+      "zh": "被找到；被发现"
+    },
+    {
+      "ja": "取り除く",
+      "reading": "とりのぞく",
+      "en": "to remove; to get rid of",
+      "zh": "除去；清除"
+    },
+    {
+      "ja": "泥",
+      "reading": "どろ",
+      "en": "mud",
+      "zh": "泥；淤泥"
+    },
+    {
+      "ja": "話題",
+      "reading": "わだい",
+      "en": "topic; talk of the town",
+      "zh": "话题"
+    },
+    {
+      "ja": "投稿する",
+      "reading": "とうこうする",
+      "en": "to post (online)",
+      "zh": "发帖；投稿"
+    },
+    {
+      "ja": "鳥肌が立つ",
+      "reading": "とりはだがたつ",
+      "en": "to get goosebumps",
+      "zh": "起鸡皮疙瘩"
+    },
+    {
+      "ja": "捨てる",
+      "reading": "すてる",
+      "en": "to throw away",
+      "zh": "扔掉；丢弃"
+    },
+    {
+      "ja": "保管する",
+      "reading": "ほかんする",
+      "en": "to keep (safely); to store",
+      "zh": "保管"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ために",
+      "meaning": "in order to ~",
+      "meaningZh": "为了……",
+      "formation": "Verb (dictionary form) + ために",
+      "example": "外国から来た生き物を取り除くために、池の水を抜いていました。",
+      "translation": "They were draining the pond to remove living things from other countries.",
+      "note": "Shows the purpose of an action.",
+      "noteZh": "表示动作的目的。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜と（すると）",
+      "meaning": "when ~, then (something happened)",
+      "meaningZh": "一……就……；……之后（发生了）",
+      "formation": "Verb (dictionary form) + と、past result",
+      "example": "代表がSNSに写真を投稿すると、10日の朝までに400万回以上見られました。",
+      "translation": "When the leader posted photos on social media, they were viewed over 4 million times by the morning of the 10th.",
+      "note": "Links an action to what happened right after it; すると at the start of a sentence means \"then\".",
+      "noteZh": "连接一个动作和紧接着发生的结果；句首的すると意为“结果、于是”。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜かもしれない",
+      "meaning": "might ~; may ~",
+      "meaningZh": "也许……；可能……",
+      "formation": "Plain form / Noun + かもしれない",
+      "example": "本物の「セル画」かもしれないと話題になっています。",
+      "translation": "People are talking about the possibility that it is a real cel.",
+      "note": "Shows a possibility the speaker is not sure about.",
+      "noteZh": "表示说话人不确定的可能性。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜のではないか",
+      "meaning": "isn't it that ~; probably ~",
+      "meaningZh": "是不是……；恐怕是……吧",
+      "formation": "Plain form + のではないか（Noun + ではないか）",
+      "example": "ずいぶん前に捨てられたのではないかと話しています。",
+      "translation": "He says it was probably thrown away a long time ago.",
+      "note": "A soft way to give a guess, common in news.",
+      "noteZh": "委婉地表达推测，新闻中很常用。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜てほしい",
+      "meaning": "want (someone) to ~",
+      "meaningZh": "希望（别人）……",
+      "formation": "Verb て-form + ほしい",
+      "example": "自然を大切にしてほしいと話しています。",
+      "translation": "He says he wants people to take care of nature.",
+      "note": "Expresses a wish for someone else to do something.",
+      "noteZh": "表示希望别人做某事。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "鳥取市にある池の底から、人気アニメ「名探偵コナン」の絵が見つかりました。\n在鸟取市一处池塘的底部，发现了人气动画《名侦探柯南》的画。\n見つかる = to be found",
+    "見つけたのは、鳥取県で池や川などの自然を守る活動をしている団体です。\n发现它的是一个在鸟取县开展保护池塘、河流等自然环境活动的团体。",
+    "12月7日、団体の人たちは、外国から来た生き物を取り除くために、池の水を抜いていました。\n12月7日，该团体的人为了清除从外国来的生物，正在抽干池塘的水。\n取り除く = to remove; to get rid of",
+    "すると、池の底の泥の中から、コナンの絵が出てきました。\n结果，从池底的淤泥中冒出了柯南的画。\n泥 = mud",
+    "絵は、金色の額縁と一緒に、ほかのごみの中に落ちていました。\n画和一个金色画框一起，落在其他垃圾之中。",
+    "泥で汚れていましたが、絵はきれいに残っていました。\n虽然沾满了泥，但画保存得很完好。",
+    "アニメを作るときに使った、本物の「セル画」かもしれないと話題になっています。\n有人说它可能是制作动画时使用过的真正“赛璐珞画”，引起了热议。\n話題 = topic; talk of the town",
+    "SNSでは、1999年に放送された回の絵ではないかという声が出ています。\n社交媒体上有人认为，这可能是1999年播出的那一集里的画。",
+    "そのころのアニメは、まだセル画を使って作られていました。\n那个时候的动画还是用赛璐珞画制作的。",
+    "団体の代表が9日にSNSに写真を投稿すると、10日の朝までに400万回以上見られました。\n该团体的代表9日在社交媒体上发布照片后，到10日早上浏览量已超过400万次。\n投稿する = to post (online)",
+    "「さすが鳥取」「すごすぎて鳥肌が立った」などのコメントが集まっています。\n“不愧是鸟取”“太厉害了，起鸡皮疙瘩了”等评论纷纷涌来。\n鳥肌が立つ = to get goosebumps",
+    "鳥取県は、コナンの作者、青山剛昌さんのふるさとです。\n鸟取县是柯南的作者青山刚昌的故乡。",
+    "代表は、池のまわりは前は竹やぶだったので、ずいぶん前に捨てられたのではないかと話しています。\n代表说，池塘周围以前是竹林，所以这幅画可能是很久以前被丢弃的。\n捨てる = to throw away",
+    "そして、池にものを捨てるのはいけないことで、自然を大切にしてほしいと話しています。\n他还说，往池塘里扔东西是不对的，希望大家爱护自然。",
+    "絵は今、作業をした人が大切に保管していて、これから作者の記念館などに相談する予定です。\n这幅画目前由参与作业的人妥善保管，今后打算与作者的纪念馆等进行商量。\n保管する = to keep (safely); to store"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December tenth: volunteers drained a pond in western Japan and found something nobody expected in the mud. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "鳥取市にある池の底から、人気アニメ「名探偵コナン」の絵が見つかりました。",
+      "zh": "在鸟取市一处池塘的底部，发现了人气动画《名侦探柯南》的画。",
+      "en": "A picture from the popular anime Detective Conan was found at the bottom of a pond in Tottori City.",
+      "ruby": "<ruby>鳥取市<rt>とっとりし</rt></ruby>にある<ruby>池<rt>いけ</rt></ruby>の<ruby>底<rt>そこ</rt></ruby>から、<ruby>人気<rt>にんき</rt></ruby>アニメ「<ruby>名探偵<rt>めいたんてい</rt></ruby>コナン」の<ruby>絵<rt>え</rt></ruby>が<ruby>見つ<rt>みつ</rt></ruby>かりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "見つけたのは、鳥取県で池や川などの自然を守る活動をしている団体です。",
+      "zh": "发现它的是一个在鸟取县开展保护池塘、河流等自然环境活动的团体。",
+      "en": "It was found by a group that works to protect nature such as ponds and rivers in Tottori Prefecture.",
+      "ruby": "<ruby>見つ<rt>みつ</rt></ruby>けたのは、<ruby>鳥取県<rt>とっとりけん</rt></ruby>で<ruby>池<rt>いけ</rt></ruby>や<ruby>川<rt>かわ</rt></ruby>などの<ruby>自然<rt>しぜん</rt></ruby>を<ruby>守る<rt>まもる</rt></ruby><ruby>活動<rt>かつどう</rt></ruby>をしている<ruby>団体<rt>だんたい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月7日、団体の人たちは、外国から来た生き物を取り除くために、池の水を抜いていました。",
+      "zh": "12月7日，该团体的人为了清除从外国来的生物，正在抽干池塘的水。",
+      "en": "On December 7, members of the group were draining the pond to remove living things that came from other countries.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>、<ruby>団体<rt>だんたい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは、<ruby>外国<rt>がいこく</rt></ruby>から<ruby>来た<rt>きた</rt></ruby><ruby>生き物<rt>いきもの</rt></ruby>を<span class=\"vw\" data-ja=\"取り除く\" data-reading=\"とりのぞく\" data-en=\"to remove; to get rid of\"><ruby>取り除く<rt>とりのぞく</rt></ruby></span>ために、<ruby>池<rt>いけ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>を<ruby>抜い<rt>ぬい</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "すると、池の底の泥の中から、コナンの絵が出てきました。",
+      "zh": "结果，从池底的淤泥中冒出了柯南的画。",
+      "en": "Then a Conan picture turned up in the mud at the bottom of the pond.",
+      "ruby": "すると、<ruby>池<rt>いけ</rt></ruby>の<ruby>底<rt>そこ</rt></ruby>の<span class=\"vw\" data-ja=\"泥\" data-reading=\"どろ\" data-en=\"mud\"><ruby>泥<rt>どろ</rt></ruby></span>の<ruby>中<rt>なか</rt></ruby>から、コナンの<ruby>絵<rt>え</rt></ruby>が<ruby>出て<rt>でて</rt></ruby>きました。"
+    },
+    {
+      "speaker": "news",
+      "text": "絵は、金色の額縁と一緒に、ほかのごみの中に落ちていました。",
+      "zh": "画和一个金色画框一起，落在其他垃圾之中。",
+      "en": "The picture was lying among other trash, together with a gold picture frame.",
+      "ruby": "<ruby>絵<rt>え</rt></ruby>は、<ruby>金色<rt>きんいろ</rt></ruby>の<ruby>額縁<rt>がくぶち</rt></ruby>と<ruby>一緒に<rt>いっしょに</rt></ruby>、ほかのごみの<ruby>中に<rt>なかに</rt></ruby><ruby>落ち<rt>おち</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "泥で汚れていましたが、絵はきれいに残っていました。",
+      "zh": "虽然沾满了泥，但画保存得很完好。",
+      "en": "It was dirty with mud, but the picture itself was still in good shape.",
+      "ruby": "<span class=\"vw\" data-ja=\"泥\" data-reading=\"どろ\" data-en=\"mud\"><ruby>泥<rt>どろ</rt></ruby></span>で<ruby>汚れ<rt>よごれ</rt></ruby>ていましたが、<ruby>絵<rt>え</rt></ruby>はきれいに<ruby>残っ<rt>のこっ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "アニメを作るときに使った、本物の「セル画」かもしれないと話題になっています。",
+      "zh": "有人说它可能是制作动画时使用过的真正“赛璐珞画”，引起了热议。",
+      "en": "People are talking about the possibility that it is a real animation cel used to make the anime.",
+      "ruby": "アニメを<ruby>作る<rt>つくる</rt></ruby>ときに<ruby>使った<rt>つかった</rt></ruby>、<ruby>本物<rt>ほんもの</rt></ruby>の「セル<ruby>画<rt>が</rt></ruby>」かもしれないと<span class=\"vw\" data-ja=\"話題\" data-reading=\"わだい\" data-en=\"topic; talk of the town\"><ruby>話題<rt>わだい</rt></ruby></span>になっています。"
+    },
+    {
+      "speaker": "news",
+      "text": "SNSでは、1999年に放送された回の絵ではないかという声が出ています。",
+      "zh": "社交媒体上有人认为，这可能是1999年播出的那一集里的画。",
+      "en": "On social media, some say it may be from an episode broadcast in 1999.",
+      "ruby": "SNSでは、1999<ruby>年<rt>ねん</rt></ruby>に<ruby>放送<rt>ほうそう</rt></ruby>された<ruby>回<rt>かい</rt></ruby>の<ruby>絵<rt>え</rt></ruby>ではないかという<ruby>声<rt>こえ</rt></ruby>が<ruby>出て<rt>でて</rt></ruby>います。"
+    },
+    {
+      "speaker": "news",
+      "text": "そのころのアニメは、まだセル画を使って作られていました。",
+      "zh": "那个时候的动画还是用赛璐珞画制作的。",
+      "en": "Back then, the anime was still made using cels.",
+      "ruby": "そのころのアニメは、まだセル<ruby>画<rt>が</rt></ruby>を<ruby>使って<rt>つかって</rt></ruby><ruby>作ら<rt>つくら</rt></ruby>れていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "団体の代表が9日にSNSに写真を投稿すると、10日の朝までに400万回以上見られました。",
+      "zh": "该团体的代表9日在社交媒体上发布照片后，到10日早上浏览量已超过400万次。",
+      "en": "After the group's leader posted photos on social media on the 9th, they were viewed more than 4 million times by the morning of the 10th.",
+      "ruby": "<ruby>団体<rt>だんたい</rt></ruby>の<ruby>代表<rt>だいひょう</rt></ruby>が<ruby>9日<rt>ここのか</rt></ruby>にSNSに<ruby>写真<rt>しゃしん</rt></ruby>を<span class=\"vw\" data-ja=\"投稿する\" data-reading=\"とうこうする\" data-en=\"to post (online)\"><ruby>投稿<rt>とうこう</rt></ruby>すると</span>、<ruby>10日<rt>とおか</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>までに400<ruby>万回<rt>まんかい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>見ら<rt>みら</rt></ruby>れました。"
+    },
+    {
+      "speaker": "news",
+      "text": "「さすが鳥取」「すごすぎて鳥肌が立った」などのコメントが集まっています。",
+      "zh": "“不愧是鸟取”“太厉害了，起鸡皮疙瘩了”等评论纷纷涌来。",
+      "en": "Comments such as \"Only in Tottori\" and \"So amazing it gave me goosebumps\" have been pouring in.",
+      "ruby": "「さすが<ruby>鳥取<rt>とっとり</rt></ruby>」「すごすぎて<ruby>鳥肌<rt>とりはだ</rt></ruby>が<ruby>立っ<rt>たっ</rt></ruby>た」などのコメントが<ruby>集ま<rt>あつま</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "鳥取県は、コナンの作者、青山剛昌さんのふるさとです。",
+      "zh": "鸟取县是柯南的作者青山刚昌的故乡。",
+      "en": "Tottori Prefecture is the hometown of Gosho Aoyama, the creator of Conan.",
+      "tts": "鳥取県は、コナンの作者、あおやまごうしょうさんのふるさとです。",
+      "ruby": "<ruby>鳥取県<rt>とっとりけん</rt></ruby>は、コナンの<ruby>作者<rt>さくしゃ</rt></ruby>、<ruby>青山<rt>あおやま</rt></ruby><ruby>剛昌<rt>ごうしょう</rt></ruby>さんのふるさとです。"
+    },
+    {
+      "speaker": "news",
+      "text": "代表は、池のまわりは前は竹やぶだったので、ずいぶん前に捨てられたのではないかと話しています。",
+      "zh": "代表说，池塘周围以前是竹林，所以这幅画可能是很久以前被丢弃的。",
+      "en": "The leader says the area around the pond used to be a bamboo thicket, so the picture was probably thrown away a long time ago.",
+      "ruby": "<ruby>代表<rt>だいひょう</rt></ruby>は、<ruby>池<rt>いけ</rt></ruby>のまわりは<ruby>前<rt>まえ</rt></ruby>は<ruby>竹<rt>たけ</rt></ruby>やぶだったので、ずいぶん<ruby>前<rt>まえ</rt></ruby>に<ruby>捨て<rt>すて</rt></ruby>られたのではないかと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "そして、池にものを捨てるのはいけないことで、自然を大切にしてほしいと話しています。",
+      "zh": "他还说，往池塘里扔东西是不对的，希望大家爱护自然。",
+      "en": "He also says that throwing things into ponds is wrong, and he wants people to take care of nature.",
+      "ruby": "そして、<ruby>池<rt>いけ</rt></ruby>にものを<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>るのはいけないことで</span>、<ruby>自然<rt>しぜん</rt></ruby>を<ruby>大切<rt>たいせつ</rt></ruby>にしてほしいと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "絵は今、作業をした人が大切に保管していて、これから作者の記念館などに相談する予定です。",
+      "zh": "这幅画目前由参与作业的人妥善保管，今后打算与作者的纪念馆等进行商量。",
+      "en": "The picture is now being carefully kept by one of the workers, and the group plans to consult the creator's museum and others.",
+      "ruby": "<ruby>絵<rt>え</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>作業<rt>さぎょう</rt></ruby>をした<ruby>人<rt>ひと</rt></ruby>が<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>保管<rt>ほかん</rt></ruby>していて、これから<ruby>作者<rt>さくしゃ</rt></ruby>の<ruby>記念館<rt>きねんかん</rt></ruby>などに<ruby>相談<rt>そうだん</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "鳥取市にある池の底から、人気アニメ「名探偵コナン」の絵が見つかりました。",
+      "ruby": "<ruby>鳥取市<rt>とっとりし</rt></ruby>にある<ruby>池<rt>いけ</rt></ruby>の<ruby>底<rt>そこ</rt></ruby>から、<ruby>人気<rt>にんき</rt></ruby>アニメ「<ruby>名探偵<rt>めいたんてい</rt></ruby>コナン」の<ruby>絵<rt>え</rt></ruby>が<ruby>見つ<rt>みつ</rt></ruby>かりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A picture from the popular anime Detective Conan was found at the bottom of a pond in Tottori City."
+    },
+    {
+      "speaker": "vocab",
+      "text": "見つかる",
+      "ruby": "<span class=\"vw\" data-ja=\"見つかる\" data-reading=\"みつかる\" data-en=\"to be found\"><ruby>見つ<rt>みつ</rt></ruby>かる</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to be found."
+    },
+    {
+      "speaker": "slow",
+      "text": "見つけたのは、鳥取県で池や川などの自然を守る活動をしている団体です。",
+      "ruby": "<ruby>見つ<rt>みつ</rt></ruby>けたのは、<ruby>鳥取県<rt>とっとりけん</rt></ruby>で<ruby>池<rt>いけ</rt></ruby>や<ruby>川<rt>かわ</rt></ruby>などの<ruby>自然<rt>しぜん</rt></ruby>を<ruby>守る<rt>まもる</rt></ruby><ruby>活動<rt>かつどう</rt></ruby>をしている<ruby>団体<rt>だんたい</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "A group that protects nature, like ponds and rivers, found it."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月7日、団体の人たちは、外国から来た生き物を取り除くために、池の水を抜いていました。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>、<ruby>団体<rt>だんたい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは、<ruby>外国<rt>がいこく</rt></ruby>から<ruby>来た<rt>きた</rt></ruby><ruby>生き物<rt>いきもの</rt></ruby>を<span class=\"vw\" data-ja=\"取り除く\" data-reading=\"とりのぞく\" data-en=\"to remove; to get rid of\"><ruby>取り除く<rt>とりのぞく</rt></ruby></span>ために、<ruby>池<rt>いけ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>を<ruby>抜い<rt>ぬい</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On December seventh, they were draining the pond to remove living things from other countries."
+    },
+    {
+      "speaker": "vocab",
+      "text": "取り除く",
+      "ruby": "<span class=\"vw\" data-ja=\"取り除く\" data-reading=\"とりのぞく\" data-en=\"to remove; to get rid of\"><ruby>取り除く<rt>とりのぞく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to remove, to get rid of."
+    },
+    {
+      "speaker": "slow",
+      "text": "すると、池の底の泥の中から、コナンの絵が出てきました。",
+      "ruby": "すると、<ruby>池<rt>いけ</rt></ruby>の<ruby>底<rt>そこ</rt></ruby>の<span class=\"vw\" data-ja=\"泥\" data-reading=\"どろ\" data-en=\"mud\"><ruby>泥<rt>どろ</rt></ruby></span>の<ruby>中<rt>なか</rt></ruby>から、コナンの<ruby>絵<rt>え</rt></ruby>が<ruby>出て<rt>でて</rt></ruby>きました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Then a Conan picture came out of the mud on the bottom."
+    },
+    {
+      "speaker": "vocab",
+      "text": "泥",
+      "ruby": "<span class=\"vw\" data-ja=\"泥\" data-reading=\"どろ\" data-en=\"mud\"><ruby>泥<rt>どろ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means mud."
+    },
+    {
+      "speaker": "slow",
+      "text": "絵は、金色の額縁と一緒に、ほかのごみの中に落ちていました。",
+      "ruby": "<ruby>絵<rt>え</rt></ruby>は、<ruby>金色<rt>きんいろ</rt></ruby>の<ruby>額縁<rt>がくぶち</rt></ruby>と<ruby>一緒に<rt>いっしょに</rt></ruby>、ほかのごみの<ruby>中に<rt>なかに</rt></ruby><ruby>落ち<rt>おち</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "It was lying in other trash, with a gold picture frame."
+    },
+    {
+      "speaker": "slow",
+      "text": "泥で汚れていましたが、絵はきれいに残っていました。",
+      "ruby": "<span class=\"vw\" data-ja=\"泥\" data-reading=\"どろ\" data-en=\"mud\"><ruby>泥<rt>どろ</rt></ruby></span>で<ruby>汚れ<rt>よごれ</rt></ruby>ていましたが、<ruby>絵<rt>え</rt></ruby>はきれいに<ruby>残っ<rt>のこっ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "It was muddy, but the picture was still in good shape."
+    },
+    {
+      "speaker": "slow",
+      "text": "アニメを作るときに使った、本物の「セル画」かもしれないと話題になっています。",
+      "ruby": "アニメを<ruby>作る<rt>つくる</rt></ruby>ときに<ruby>使った<rt>つかった</rt></ruby>、<ruby>本物<rt>ほんもの</rt></ruby>の「セル<ruby>画<rt>が</rt></ruby>」かもしれないと<span class=\"vw\" data-ja=\"話題\" data-reading=\"わだい\" data-en=\"topic; talk of the town\"><ruby>話題<rt>わだい</rt></ruby></span>になっています。"
+    },
+    {
+      "speaker": "host",
+      "text": "People say it may be a real animation cel, used to make the anime."
+    },
+    {
+      "speaker": "vocab",
+      "text": "話題",
+      "ruby": "<span class=\"vw\" data-ja=\"話題\" data-reading=\"わだい\" data-en=\"topic; talk of the town\"><ruby>話題<rt>わだい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a topic people are talking about."
+    },
+    {
+      "speaker": "slow",
+      "text": "SNSでは、1999年に放送された回の絵ではないかという声が出ています。",
+      "ruby": "SNSでは、1999<ruby>年<rt>ねん</rt></ruby>に<ruby>放送<rt>ほうそう</rt></ruby>された<ruby>回<rt>かい</rt></ruby>の<ruby>絵<rt>え</rt></ruby>ではないかという<ruby>声<rt>こえ</rt></ruby>が<ruby>出て<rt>でて</rt></ruby>います。"
+    },
+    {
+      "speaker": "host",
+      "text": "On social media, some say it's from an episode aired in nineteen ninety-nine."
+    },
+    {
+      "speaker": "slow",
+      "text": "そのころのアニメは、まだセル画を使って作られていました。",
+      "ruby": "そのころのアニメは、まだセル<ruby>画<rt>が</rt></ruby>を<ruby>使って<rt>つかって</rt></ruby><ruby>作ら<rt>つくら</rt></ruby>れていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Back then, the anime was still made with cels."
+    },
+    {
+      "speaker": "slow",
+      "text": "団体の代表が9日にSNSに写真を投稿すると、10日の朝までに400万回以上見られました。",
+      "ruby": "<ruby>団体<rt>だんたい</rt></ruby>の<ruby>代表<rt>だいひょう</rt></ruby>が<ruby>9日<rt>ここのか</rt></ruby>にSNSに<ruby>写真<rt>しゃしん</rt></ruby>を<span class=\"vw\" data-ja=\"投稿する\" data-reading=\"とうこうする\" data-en=\"to post (online)\"><ruby>投稿<rt>とうこう</rt></ruby>すると</span>、<ruby>10日<rt>とおか</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>までに400<ruby>万回<rt>まんかい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>見ら<rt>みら</rt></ruby>れました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The leader posted photos on the ninth, and by the next morning they had over four million views."
+    },
+    {
+      "speaker": "vocab",
+      "text": "投稿する",
+      "ruby": "<span class=\"vw\" data-ja=\"投稿する\" data-reading=\"とうこうする\" data-en=\"to post (online)\"><ruby>投稿<rt>とうこう</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to post something online."
+    },
+    {
+      "speaker": "slow",
+      "text": "「さすが鳥取」「すごすぎて鳥肌が立った」などのコメントが集まっています。",
+      "ruby": "「さすが<ruby>鳥取<rt>とっとり</rt></ruby>」「すごすぎて<ruby>鳥肌<rt>とりはだ</rt></ruby>が<ruby>立っ<rt>たっ</rt></ruby>た」などのコメントが<ruby>集ま<rt>あつま</rt></ruby>っています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Comments like \"Only in Tottori\" and \"So amazing it gave me goosebumps\" are pouring in."
+    },
+    {
+      "speaker": "vocab",
+      "text": "鳥肌が立つ",
+      "ruby": "<span class=\"vw\" data-ja=\"鳥肌が立つ\" data-reading=\"とりはだがたつ\" data-en=\"to get goosebumps\"><ruby>鳥肌<rt>とりはだ</rt></ruby>が<ruby>立つ<rt>たつ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to get goosebumps."
+    },
+    {
+      "speaker": "slow",
+      "text": "鳥取県は、コナンの作者、青山剛昌さんのふるさとです。",
+      "tts": "鳥取県は、コナンの作者、あおやまごうしょうさんのふるさとです。",
+      "ruby": "<ruby>鳥取県<rt>とっとりけん</rt></ruby>は、コナンの<ruby>作者<rt>さくしゃ</rt></ruby>、<ruby>青山<rt>あおやま</rt></ruby><ruby>剛昌<rt>ごうしょう</rt></ruby>さんのふるさとです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Tottori is the hometown of Conan's creator."
+    },
+    {
+      "speaker": "slow",
+      "text": "代表は、池のまわりは前は竹やぶだったので、ずいぶん前に捨てられたのではないかと話しています。",
+      "ruby": "<ruby>代表<rt>だいひょう</rt></ruby>は、<ruby>池<rt>いけ</rt></ruby>のまわりは<ruby>前<rt>まえ</rt></ruby>は<ruby>竹<rt>たけ</rt></ruby>やぶだったので、ずいぶん<ruby>前<rt>まえ</rt></ruby>に<ruby>捨て<rt>すて</rt></ruby>られたのではないかと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The leader thinks it was thrown away long ago, since the area used to be bamboo thicket."
+    },
+    {
+      "speaker": "vocab",
+      "text": "捨てる",
+      "ruby": "<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to throw away."
+    },
+    {
+      "speaker": "slow",
+      "text": "そして、池にものを捨てるのはいけないことで、自然を大切にしてほしいと話しています。",
+      "ruby": "そして、<ruby>池<rt>いけ</rt></ruby>にものを<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>るのはいけないことで</span>、<ruby>自然<rt>しぜん</rt></ruby>を<ruby>大切<rt>たいせつ</rt></ruby>にしてほしいと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "He says throwing things into ponds is wrong, and asks people to take care of nature."
+    },
+    {
+      "speaker": "slow",
+      "text": "絵は今、作業をした人が大切に保管していて、これから作者の記念館などに相談する予定です。",
+      "ruby": "<ruby>絵<rt>え</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>作業<rt>さぎょう</rt></ruby>をした<ruby>人<rt>ひと</rt></ruby>が<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>保管<rt>ほかん</rt></ruby>していて、これから<ruby>作者<rt>さくしゃ</rt></ruby>の<ruby>記念館<rt>きねんかん</rt></ruby>などに<ruby>相談<rt>そうだん</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "A worker is keeping it safe, and the group will consult the creator's museum."
+    },
+    {
+      "speaker": "vocab",
+      "text": "保管する",
+      "ruby": "<span class=\"vw\" data-ja=\"保管する\" data-reading=\"ほかんする\" data-en=\"to keep (safely); to store\"><ruby>保管<rt>ほかん</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to keep something safely."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "鳥取市にある池の底から、人気アニメ「名探偵コナン」の絵が見つかりました。",
+      "zh": "在鸟取市一处池塘的底部，发现了人气动画《名侦探柯南》的画。",
+      "en": "A picture from the popular anime Detective Conan was found at the bottom of a pond in Tottori City.",
+      "ruby": "<ruby>鳥取市<rt>とっとりし</rt></ruby>にある<ruby>池<rt>いけ</rt></ruby>の<ruby>底<rt>そこ</rt></ruby>から、<ruby>人気<rt>にんき</rt></ruby>アニメ「<ruby>名探偵<rt>めいたんてい</rt></ruby>コナン」の<ruby>絵<rt>え</rt></ruby>が<ruby>見つ<rt>みつ</rt></ruby>かりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "見つけたのは、鳥取県で池や川などの自然を守る活動をしている団体です。",
+      "zh": "发现它的是一个在鸟取县开展保护池塘、河流等自然环境活动的团体。",
+      "en": "It was found by a group that works to protect nature such as ponds and rivers in Tottori Prefecture.",
+      "ruby": "<ruby>見つ<rt>みつ</rt></ruby>けたのは、<ruby>鳥取県<rt>とっとりけん</rt></ruby>で<ruby>池<rt>いけ</rt></ruby>や<ruby>川<rt>かわ</rt></ruby>などの<ruby>自然<rt>しぜん</rt></ruby>を<ruby>守る<rt>まもる</rt></ruby><ruby>活動<rt>かつどう</rt></ruby>をしている<ruby>団体<rt>だんたい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月7日、団体の人たちは、外国から来た生き物を取り除くために、池の水を抜いていました。",
+      "zh": "12月7日，该团体的人为了清除从外国来的生物，正在抽干池塘的水。",
+      "en": "On December 7, members of the group were draining the pond to remove living things that came from other countries.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>、<ruby>団体<rt>だんたい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは、<ruby>外国<rt>がいこく</rt></ruby>から<ruby>来た<rt>きた</rt></ruby><ruby>生き物<rt>いきもの</rt></ruby>を<span class=\"vw\" data-ja=\"取り除く\" data-reading=\"とりのぞく\" data-en=\"to remove; to get rid of\"><ruby>取り除く<rt>とりのぞく</rt></ruby></span>ために、<ruby>池<rt>いけ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>を<ruby>抜い<rt>ぬい</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "すると、池の底の泥の中から、コナンの絵が出てきました。",
+      "zh": "结果，从池底的淤泥中冒出了柯南的画。",
+      "en": "Then a Conan picture turned up in the mud at the bottom of the pond.",
+      "ruby": "すると、<ruby>池<rt>いけ</rt></ruby>の<ruby>底<rt>そこ</rt></ruby>の<span class=\"vw\" data-ja=\"泥\" data-reading=\"どろ\" data-en=\"mud\"><ruby>泥<rt>どろ</rt></ruby></span>の<ruby>中<rt>なか</rt></ruby>から、コナンの<ruby>絵<rt>え</rt></ruby>が<ruby>出て<rt>でて</rt></ruby>きました。"
+    },
+    {
+      "speaker": "news",
+      "text": "絵は、金色の額縁と一緒に、ほかのごみの中に落ちていました。",
+      "zh": "画和一个金色画框一起，落在其他垃圾之中。",
+      "en": "The picture was lying among other trash, together with a gold picture frame.",
+      "ruby": "<ruby>絵<rt>え</rt></ruby>は、<ruby>金色<rt>きんいろ</rt></ruby>の<ruby>額縁<rt>がくぶち</rt></ruby>と<ruby>一緒に<rt>いっしょに</rt></ruby>、ほかのごみの<ruby>中に<rt>なかに</rt></ruby><ruby>落ち<rt>おち</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "泥で汚れていましたが、絵はきれいに残っていました。",
+      "zh": "虽然沾满了泥，但画保存得很完好。",
+      "en": "It was dirty with mud, but the picture itself was still in good shape.",
+      "ruby": "<span class=\"vw\" data-ja=\"泥\" data-reading=\"どろ\" data-en=\"mud\"><ruby>泥<rt>どろ</rt></ruby></span>で<ruby>汚れ<rt>よごれ</rt></ruby>ていましたが、<ruby>絵<rt>え</rt></ruby>はきれいに<ruby>残っ<rt>のこっ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "アニメを作るときに使った、本物の「セル画」かもしれないと話題になっています。",
+      "zh": "有人说它可能是制作动画时使用过的真正“赛璐珞画”，引起了热议。",
+      "en": "People are talking about the possibility that it is a real animation cel used to make the anime.",
+      "ruby": "アニメを<ruby>作る<rt>つくる</rt></ruby>ときに<ruby>使った<rt>つかった</rt></ruby>、<ruby>本物<rt>ほんもの</rt></ruby>の「セル<ruby>画<rt>が</rt></ruby>」かもしれないと<span class=\"vw\" data-ja=\"話題\" data-reading=\"わだい\" data-en=\"topic; talk of the town\"><ruby>話題<rt>わだい</rt></ruby></span>になっています。"
+    },
+    {
+      "speaker": "news",
+      "text": "SNSでは、1999年に放送された回の絵ではないかという声が出ています。",
+      "zh": "社交媒体上有人认为，这可能是1999年播出的那一集里的画。",
+      "en": "On social media, some say it may be from an episode broadcast in 1999.",
+      "ruby": "SNSでは、1999<ruby>年<rt>ねん</rt></ruby>に<ruby>放送<rt>ほうそう</rt></ruby>された<ruby>回<rt>かい</rt></ruby>の<ruby>絵<rt>え</rt></ruby>ではないかという<ruby>声<rt>こえ</rt></ruby>が<ruby>出て<rt>でて</rt></ruby>います。"
+    },
+    {
+      "speaker": "news",
+      "text": "そのころのアニメは、まだセル画を使って作られていました。",
+      "zh": "那个时候的动画还是用赛璐珞画制作的。",
+      "en": "Back then, the anime was still made using cels.",
+      "ruby": "そのころのアニメは、まだセル<ruby>画<rt>が</rt></ruby>を<ruby>使って<rt>つかって</rt></ruby><ruby>作ら<rt>つくら</rt></ruby>れていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "団体の代表が9日にSNSに写真を投稿すると、10日の朝までに400万回以上見られました。",
+      "zh": "该团体的代表9日在社交媒体上发布照片后，到10日早上浏览量已超过400万次。",
+      "en": "After the group's leader posted photos on social media on the 9th, they were viewed more than 4 million times by the morning of the 10th.",
+      "ruby": "<ruby>団体<rt>だんたい</rt></ruby>の<ruby>代表<rt>だいひょう</rt></ruby>が<ruby>9日<rt>ここのか</rt></ruby>にSNSに<ruby>写真<rt>しゃしん</rt></ruby>を<span class=\"vw\" data-ja=\"投稿する\" data-reading=\"とうこうする\" data-en=\"to post (online)\"><ruby>投稿<rt>とうこう</rt></ruby>すると</span>、<ruby>10日<rt>とおか</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>までに400<ruby>万回<rt>まんかい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>見ら<rt>みら</rt></ruby>れました。"
+    },
+    {
+      "speaker": "news",
+      "text": "「さすが鳥取」「すごすぎて鳥肌が立った」などのコメントが集まっています。",
+      "zh": "“不愧是鸟取”“太厉害了，起鸡皮疙瘩了”等评论纷纷涌来。",
+      "en": "Comments such as \"Only in Tottori\" and \"So amazing it gave me goosebumps\" have been pouring in.",
+      "ruby": "「さすが<ruby>鳥取<rt>とっとり</rt></ruby>」「すごすぎて<ruby>鳥肌<rt>とりはだ</rt></ruby>が<ruby>立っ<rt>たっ</rt></ruby>た」などのコメントが<ruby>集ま<rt>あつま</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "鳥取県は、コナンの作者、青山剛昌さんのふるさとです。",
+      "zh": "鸟取县是柯南的作者青山刚昌的故乡。",
+      "en": "Tottori Prefecture is the hometown of Gosho Aoyama, the creator of Conan.",
+      "tts": "鳥取県は、コナンの作者、あおやまごうしょうさんのふるさとです。",
+      "ruby": "<ruby>鳥取県<rt>とっとりけん</rt></ruby>は、コナンの<ruby>作者<rt>さくしゃ</rt></ruby>、<ruby>青山<rt>あおやま</rt></ruby><ruby>剛昌<rt>ごうしょう</rt></ruby>さんのふるさとです。"
+    },
+    {
+      "speaker": "news",
+      "text": "代表は、池のまわりは前は竹やぶだったので、ずいぶん前に捨てられたのではないかと話しています。",
+      "zh": "代表说，池塘周围以前是竹林，所以这幅画可能是很久以前被丢弃的。",
+      "en": "The leader says the area around the pond used to be a bamboo thicket, so the picture was probably thrown away a long time ago.",
+      "ruby": "<ruby>代表<rt>だいひょう</rt></ruby>は、<ruby>池<rt>いけ</rt></ruby>のまわりは<ruby>前<rt>まえ</rt></ruby>は<ruby>竹<rt>たけ</rt></ruby>やぶだったので、ずいぶん<ruby>前<rt>まえ</rt></ruby>に<ruby>捨て<rt>すて</rt></ruby>られたのではないかと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "そして、池にものを捨てるのはいけないことで、自然を大切にしてほしいと話しています。",
+      "zh": "他还说，往池塘里扔东西是不对的，希望大家爱护自然。",
+      "en": "He also says that throwing things into ponds is wrong, and he wants people to take care of nature.",
+      "ruby": "そして、<ruby>池<rt>いけ</rt></ruby>にものを<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>るのはいけないことで</span>、<ruby>自然<rt>しぜん</rt></ruby>を<ruby>大切<rt>たいせつ</rt></ruby>にしてほしいと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "絵は今、作業をした人が大切に保管していて、これから作者の記念館などに相談する予定です。",
+      "zh": "这幅画目前由参与作业的人妥善保管，今后打算与作者的纪念馆等进行商量。",
+      "en": "The picture is now being carefully kept by one of the workers, and the group plans to consult the creator's museum and others.",
+      "ruby": "<ruby>絵<rt>え</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>作業<rt>さぎょう</rt></ruby>をした<ruby>人<rt>ひと</rt></ruby>が<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>保管<rt>ほかん</rt></ruby>していて、これから<ruby>作者<rt>さくしゃ</rt></ruby>の<ruby>記念館<rt>きねんかん</rt></ruby>などに<ruby>相談<rt>そうだん</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "団体の人たちは、何のために池の水を抜いていましたか。",
+      "ruby": "<ruby>団体<rt>だんたい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは、<ruby>何の<rt>なんの</rt></ruby>ために<ruby>池<rt>いけ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>を<ruby>抜い<rt>ぬい</rt></ruby>ていましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "To remove living things that came from other countries."
+    },
+    {
+      "speaker": "slow",
+      "text": "コナンの絵は、何と一緒に落ちていましたか。",
+      "ruby": "コナンの<ruby>絵<rt>え</rt></ruby>は、<ruby>何<rt>なに</rt></ruby>と<ruby>一緒に<rt>いっしょに</rt></ruby><ruby>落ち<rt>おち</rt></ruby>ていましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "With a gold picture frame."
+    },
+    {
+      "speaker": "slow",
+      "text": "写真は10日の朝までに、何回以上見られましたか。",
+      "tts": "写真はとおかの朝までに、なんかい以上見られましたか。",
+      "ruby": "<ruby>写真<rt>しゃしん</rt></ruby>は<ruby>10日<rt>とおか</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>までに、<ruby>何回<rt>なんかい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>見ら<rt>みら</rt></ruby>れましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "More than four million times."
+    },
+    {
+      "speaker": "slow",
+      "text": "鳥取県は、だれのふるさとですか。",
+      "ruby": "<ruby>鳥取県<rt>とっとりけん</rt></ruby>は、だれのふるさとですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "The hometown of Conan's creator."
+    },
+    {
+      "speaker": "slow",
+      "text": "代表は、絵はいつごろ捨てられたと考えていますか。",
+      "ruby": "<ruby>代表<rt>だいひょう</rt></ruby>は、<ruby>絵<rt>え</rt></ruby>はいつごろ<ruby>捨て<rt>すて</rt></ruby>られたと<ruby>考え<rt>かんがえ</rt></ruby>ていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "A long time ago."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
