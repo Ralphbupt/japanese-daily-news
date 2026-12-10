@@ -1,0 +1,511 @@
+{
+  "episode": 337,
+  "title": "夜行特急「ルナ・アズール」、全部個室で品川から青森へ",
+  "titleZh": "JR东日本新夜行特快“月亮蓝”全为包厢，品川直达青森",
+  "titleEn": "Luna Azul, a new all-private-room night train from Tokyo to Aomori",
+  "date": "2026-12-11",
+  "source": "JR東日本、トラベル Watch、鉄道ファン・railf.jp",
+  "level": "N5-N4",
+  "contentVersion": "2026121101",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "発表する",
+      "reading": "はっぴょうする",
+      "en": "to announce",
+      "zh": "发表；宣布"
+    },
+    {
+      "ja": "旅",
+      "reading": "たび",
+      "en": "trip; journey",
+      "zh": "旅行"
+    },
+    {
+      "ja": "個室",
+      "reading": "こしつ",
+      "en": "private room",
+      "zh": "单间；包厢"
+    },
+    {
+      "ja": "途中",
+      "reading": "とちゅう",
+      "en": "on the way; partway",
+      "zh": "途中；半路"
+    },
+    {
+      "ja": "降りる",
+      "reading": "おりる",
+      "en": "to get off (a train, bus)",
+      "zh": "下（车）"
+    },
+    {
+      "ja": "片道",
+      "reading": "かたみち",
+      "en": "one way",
+      "zh": "单程"
+    },
+    {
+      "ja": "抽選",
+      "reading": "ちゅうせん",
+      "en": "lottery; drawing",
+      "zh": "抽签；抽选"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ながら",
+      "meaning": "while ~ing",
+      "meaningZh": "一边……一边……",
+      "formation": "Verb ます-stem + ながら",
+      "example": "乗る人は、列車の中で寝ながら、夜の旅を楽しむことができます。",
+      "translation": "Passengers can enjoy a night trip while sleeping on the train.",
+      "note": "Two actions done at the same time; the main action comes last.",
+      "noteZh": "表示两个动作同时进行，主要动作放在后面。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ことができる",
+      "meaning": "can ~; be able to ~",
+      "meaningZh": "能……；可以……",
+      "formation": "Verb (dictionary form) + ことができる",
+      "example": "乗る人は、電車を降りて、買い物などをすることができます。",
+      "translation": "Passengers can get off the train and go shopping.",
+      "note": "A polite, slightly formal way to say something is possible.",
+      "noteZh": "表示能够、可以做某事，语气比较正式。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜という意味",
+      "meaning": "means ~",
+      "meaningZh": "是……的意思",
+      "formation": "Word / phrase + という意味です",
+      "example": "「ルナ・アズール」は、スペイン語で「青い月」という意味です。",
+      "translation": "Luna Azul means \"blue moon\" in Spanish.",
+      "note": "Used to explain what a word means.",
+      "noteZh": "用来解释某个词的意思。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜予定です",
+      "meaning": "be planned to ~; be scheduled to ~",
+      "meaningZh": "预定……；计划……",
+      "formation": "Verb (dictionary form) / Noun の + 予定です",
+      "example": "列車は1週間に2回ぐらい往復する予定です。",
+      "translation": "The train is planned to make about two round trips a week.",
+      "note": "Shows a plan or schedule that has been decided.",
+      "noteZh": "表示已经决定的计划或日程。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜も",
+      "meaning": "also; there are even ~ (some)",
+      "meaningZh": "也有……",
+      "formation": "Noun + もあります",
+      "example": "途中の駅では、10分から30分ぐらい止まる駅もあります。",
+      "translation": "Some stations along the way have stops of about 10 to 30 minutes.",
+      "note": "〜もあります means \"there are also some ~\", not all.",
+      "noteZh": "〜もあります表示“也有一些……”，并非全部。",
+      "level": "N5"
+    }
+  ],
+  "practiceZh": [
+    "JR東日本は、新しい夜の特急列車「ルナ・アズール」を、来年の4月16日から走らせると発表しました。\nJR东日本宣布，新的夜间特快列车“Luna Azul（月亮蓝）”将从明年4月16日开始运行。\n発表する = to announce",
+    "列車は、東京の品川駅を夕方6時に出て、次の日の朝10時半に青森駅に着きます。\n列车傍晚6点从东京的品川站出发，第二天早上10点半到达青森站。",
+    "乗る人は、列車の中で寝ながら、夜の旅を楽しむことができます。\n乘客可以在列车上一边睡觉，一边享受夜间旅行。\n旅 = trip; journey",
+    "席は全部「個室」で、10両の列車に95の部屋があります。\n所有座位都是“单间包厢”，10节车厢的列车上共有95个房间。\n個室 = private room",
+    "一人で使う部屋や、家族で使える4人の部屋などがあります。\n有一个人用的房间，也有一家人可以用的4人房间等。",
+    "途中の駅では、10分から30分ぐらい止まる駅もあります。\n途中有些车站会停车10分钟到30分钟左右。\n途中 = on the way; partway",
+    "乗る人は、電車を降りて、買い物などをすることができます。\n乘客可以下车去买东西等。\n降りる = to get off (a train, bus)",
+    "値段は、片道一人2万9000円からです。\n票价为单程每人2万9000日元起。\n片道 = one way",
+    "「ルナ・アズール」は、スペイン語で「青い月」という意味です。\n“Luna Azul”在西班牙语里是“蓝色的月亮”的意思。",
+    "列車は1週間に2回ぐらい往復する予定で、切符はしばらく全部「抽選」で売ります。\n列车预计每周往返2次左右，车票暂时全部通过“抽签”销售。\n抽選 = lottery; drawing"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December eleventh: a new night train with only private rooms will run from Tokyo to the far north of Japan. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "JR東日本は、新しい夜の特急列車「ルナ・アズール」を、来年の4月16日から走らせると発表しました。",
+      "zh": "JR东日本宣布，新的夜间特快列车“Luna Azul（月亮蓝）”将从明年4月16日开始运行。",
+      "en": "JR East announced that it will start running a new night limited express train, Luna Azul, from April 16 next year.",
+      "ruby": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>夜<rt>よる</rt></ruby>の<ruby>特急列車<rt>とっきゅうれっしゃ</rt></ruby>「ルナ・アズール」を、<ruby>来年<rt>らいねん</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby>16<ruby>日<rt>にち</rt></ruby>から<ruby>走ら<rt>はしら</rt></ruby>せると<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "列車は、東京の品川駅を夕方6時に出て、次の日の朝10時半に青森駅に着きます。",
+      "zh": "列车傍晚6点从东京的品川站出发，第二天早上10点半到达青森站。",
+      "en": "The train leaves Shinagawa Station in Tokyo at 6 in the evening and arrives at Aomori Station at 10:30 the next morning.",
+      "ruby": "<ruby>列車<rt>れっしゃ</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>品川駅<rt>しながわえき</rt></ruby>を<ruby>夕方<rt>ゆうがた</rt></ruby>6<ruby>時<rt>じ</rt></ruby>に<ruby>出て<rt>でて</rt></ruby>、<ruby>次の<rt>つぎの</rt></ruby><ruby>日<rt>ひ</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>10<ruby>時半<rt>じはん</rt></ruby>に<ruby>青森駅<rt>あおもりえき</rt></ruby>に<ruby>着き<rt>つき</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "乗る人は、列車の中で寝ながら、夜の旅を楽しむことができます。",
+      "zh": "乘客可以在列车上一边睡觉，一边享受夜间旅行。",
+      "en": "Passengers can enjoy a night trip while sleeping on the train.",
+      "ruby": "<ruby>乗る<rt>のる</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、<ruby>列車<rt>れっしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>寝な<rt>ねな</rt></ruby>がら、<ruby>夜<rt>よる</rt></ruby>の<span class=\"vw\" data-ja=\"旅\" data-reading=\"たび\" data-en=\"trip; journey\"><ruby>旅<rt>たび</rt></ruby></span>を<ruby>楽し<rt>たのし</rt></ruby>むことができます。"
+    },
+    {
+      "speaker": "news",
+      "text": "席は全部「個室」で、10両の列車に95の部屋があります。",
+      "zh": "所有座位都是“单间包厢”，10节车厢的列车上共有95个房间。",
+      "en": "All the seats are private rooms, and the 10-car train has 95 rooms.",
+      "tts": "席は全部「個室」で、じゅうりょうの列車に95の部屋があります。",
+      "ruby": "<ruby>席<rt>せき</rt></ruby>は<ruby>全部<rt>ぜんぶ</rt></ruby>「<span class=\"vw\" data-ja=\"個室\" data-reading=\"こしつ\" data-en=\"private room\"><ruby>個室<rt>こしつ</rt></ruby></span>」で、10<ruby>両<rt>りょう</rt></ruby>の<ruby>列車<rt>れっしゃ</rt></ruby>に95の<ruby>部屋<rt>へや</rt></ruby>があります。"
+    },
+    {
+      "speaker": "news",
+      "text": "一人で使う部屋や、家族で使える4人の部屋などがあります。",
+      "zh": "有一个人用的房间，也有一家人可以用的4人房间等。",
+      "en": "There are rooms for one person, rooms for four that a family can use, and more.",
+      "ruby": "<ruby>一人<rt>ひとり</rt></ruby>で<ruby>使う<rt>つかう</rt></ruby><ruby>部屋<rt>へや</rt></ruby>や、<ruby>家族<rt>かぞく</rt></ruby>で<ruby>使え<rt>つかえ</rt></ruby>る4<ruby>人<rt>にん</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>などがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "途中の駅では、10分から30分ぐらい止まる駅もあります。",
+      "zh": "途中有些车站会停车10分钟到30分钟左右。",
+      "en": "At some stations along the way, the train stops for about 10 to 30 minutes.",
+      "ruby": "<span class=\"vw\" data-ja=\"途中\" data-reading=\"とちゅう\" data-en=\"on the way; partway\"><ruby>途中<rt>とちゅう</rt></ruby></span>の<ruby>駅<rt>えき</rt></ruby>では、10<ruby>分<rt>ふん</rt></ruby>から30<ruby>分<rt>ふん</rt></ruby>ぐらい<ruby>止ま<rt>とま</rt></ruby>る<ruby>駅<rt>えき</rt></ruby>もあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "乗る人は、電車を降りて、買い物などをすることができます。",
+      "zh": "乘客可以下车去买东西等。",
+      "en": "Passengers can get off the train and do things like shopping.",
+      "ruby": "<ruby>乗る<rt>のる</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>降り<rt>おり</rt></ruby>て、<ruby>買い物<rt>かいもの</rt></ruby>などをすることができます。"
+    },
+    {
+      "speaker": "news",
+      "text": "値段は、片道一人2万9000円からです。",
+      "zh": "票价为单程每人2万9000日元起。",
+      "en": "Prices start at 29,000 yen per person, one way.",
+      "ruby": "<ruby>値段<rt>ねだん</rt></ruby>は、<span class=\"vw\" data-ja=\"片道\" data-reading=\"かたみち\" data-en=\"one way\"><ruby>片道<rt>かたみち</rt></ruby></span><ruby>一人<rt>ひとり</rt></ruby>2<ruby>万<rt>まん</rt></ruby>9000<ruby>円<rt>えん</rt></ruby>からです。"
+    },
+    {
+      "speaker": "news",
+      "text": "「ルナ・アズール」は、スペイン語で「青い月」という意味です。",
+      "zh": "“Luna Azul”在西班牙语里是“蓝色的月亮”的意思。",
+      "en": "Luna Azul means \"blue moon\" in Spanish.",
+      "ruby": "「ルナ・アズール」は、スペイン<ruby>語<rt>ご</rt></ruby>で「<ruby>青い<rt>あおい</rt></ruby><ruby>月<rt>つき</rt></ruby>」という<ruby>意味<rt>いみ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "列車は1週間に2回ぐらい往復する予定で、切符はしばらく全部「抽選」で売ります。",
+      "zh": "列车预计每周往返2次左右，车票暂时全部通过“抽签”销售。",
+      "en": "The train is planned to make about two round trips a week, and for now all tickets will be sold by lottery.",
+      "tts": "列車は1しゅうかんに2回ぐらい往復する予定で、切符はしばらく全部「抽選」で売ります。",
+      "ruby": "<ruby>列車<rt>れっしゃ</rt></ruby>は1<ruby>週間<rt>しゅうかん</rt></ruby>に2<ruby>回<rt>かい</rt></ruby>ぐらい<ruby>往復<rt>おうふく</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>で、<ruby>切符<rt>きっぷ</rt></ruby>はしばらく<ruby>全部<rt>ぜんぶ</rt></ruby>「<span class=\"vw\" data-ja=\"抽選\" data-reading=\"ちゅうせん\" data-en=\"lottery; drawing\"><ruby>抽選<rt>ちゅうせん</rt></ruby></span>」で<ruby>売り<rt>うり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "JR東日本は、新しい夜の特急列車「ルナ・アズール」を、来年の4月16日から走らせると発表しました。",
+      "ruby": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>夜<rt>よる</rt></ruby>の<ruby>特急列車<rt>とっきゅうれっしゃ</rt></ruby>「ルナ・アズール」を、<ruby>来年<rt>らいねん</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby>16<ruby>日<rt>にち</rt></ruby>から<ruby>走ら<rt>はしら</rt></ruby>せると<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "JR East announced it will start running a new night limited express train, called Luna Azul, from April sixteenth next year."
+    },
+    {
+      "speaker": "vocab",
+      "text": "発表する",
+      "ruby": "<span class=\"vw\" data-ja=\"発表する\" data-reading=\"はっぴょうする\" data-en=\"to announce\"><ruby>発表<rt>はっぴょう</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to announce."
+    },
+    {
+      "speaker": "slow",
+      "text": "列車は、東京の品川駅を夕方6時に出て、次の日の朝10時半に青森駅に着きます。",
+      "ruby": "<ruby>列車<rt>れっしゃ</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>品川駅<rt>しながわえき</rt></ruby>を<ruby>夕方<rt>ゆうがた</rt></ruby>6<ruby>時<rt>じ</rt></ruby>に<ruby>出て<rt>でて</rt></ruby>、<ruby>次の<rt>つぎの</rt></ruby><ruby>日<rt>ひ</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>10<ruby>時半<rt>じはん</rt></ruby>に<ruby>青森駅<rt>あおもりえき</rt></ruby>に<ruby>着き<rt>つき</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "The train leaves Shinagawa Station in Tokyo at six in the evening and arrives at Aomori Station at ten thirty the next morning."
+    },
+    {
+      "speaker": "slow",
+      "text": "乗る人は、列車の中で寝ながら、夜の旅を楽しむことができます。",
+      "ruby": "<ruby>乗る<rt>のる</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、<ruby>列車<rt>れっしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>寝な<rt>ねな</rt></ruby>がら、<ruby>夜<rt>よる</rt></ruby>の<span class=\"vw\" data-ja=\"旅\" data-reading=\"たび\" data-en=\"trip; journey\"><ruby>旅<rt>たび</rt></ruby></span>を<ruby>楽し<rt>たのし</rt></ruby>むことができます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Passengers can sleep on the train and enjoy a trip through the night."
+    },
+    {
+      "speaker": "vocab",
+      "text": "旅",
+      "ruby": "<span class=\"vw\" data-ja=\"旅\" data-reading=\"たび\" data-en=\"trip; journey\"><ruby>旅<rt>たび</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a trip or a journey."
+    },
+    {
+      "speaker": "slow",
+      "text": "席は全部「個室」で、10両の列車に95の部屋があります。",
+      "tts": "席は全部「個室」で、じゅうりょうの列車に95の部屋があります。",
+      "ruby": "<ruby>席<rt>せき</rt></ruby>は<ruby>全部<rt>ぜんぶ</rt></ruby>「<span class=\"vw\" data-ja=\"個室\" data-reading=\"こしつ\" data-en=\"private room\"><ruby>個室<rt>こしつ</rt></ruby></span>」で、10<ruby>両<rt>りょう</rt></ruby>の<ruby>列車<rt>れっしゃ</rt></ruby>に95の<ruby>部屋<rt>へや</rt></ruby>があります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Every seat is a private room, and the ten-car train has ninety-five rooms."
+    },
+    {
+      "speaker": "vocab",
+      "text": "個室",
+      "ruby": "<span class=\"vw\" data-ja=\"個室\" data-reading=\"こしつ\" data-en=\"private room\"><ruby>個室<rt>こしつ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a private room."
+    },
+    {
+      "speaker": "slow",
+      "text": "一人で使う部屋や、家族で使える4人の部屋などがあります。",
+      "ruby": "<ruby>一人<rt>ひとり</rt></ruby>で<ruby>使う<rt>つかう</rt></ruby><ruby>部屋<rt>へや</rt></ruby>や、<ruby>家族<rt>かぞく</rt></ruby>で<ruby>使え<rt>つかえ</rt></ruby>る4<ruby>人<rt>にん</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>などがあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "There are rooms for one person, and rooms for four that a family can use."
+    },
+    {
+      "speaker": "slow",
+      "text": "途中の駅では、10分から30分ぐらい止まる駅もあります。",
+      "ruby": "<span class=\"vw\" data-ja=\"途中\" data-reading=\"とちゅう\" data-en=\"on the way; partway\"><ruby>途中<rt>とちゅう</rt></ruby></span>の<ruby>駅<rt>えき</rt></ruby>では、10<ruby>分<rt>ふん</rt></ruby>から30<ruby>分<rt>ふん</rt></ruby>ぐらい<ruby>止ま<rt>とま</rt></ruby>る<ruby>駅<rt>えき</rt></ruby>もあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "At some stations along the way, the train stops for about ten to thirty minutes."
+    },
+    {
+      "speaker": "vocab",
+      "text": "途中",
+      "ruby": "<span class=\"vw\" data-ja=\"途中\" data-reading=\"とちゅう\" data-en=\"on the way; partway\"><ruby>途中<rt>とちゅう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means on the way, or partway."
+    },
+    {
+      "speaker": "slow",
+      "text": "乗る人は、電車を降りて、買い物などをすることができます。",
+      "ruby": "<ruby>乗る<rt>のる</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>降り<rt>おり</rt></ruby>て、<ruby>買い物<rt>かいもの</rt></ruby>などをすることができます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Passengers can get off the train and go shopping."
+    },
+    {
+      "speaker": "vocab",
+      "text": "降りる",
+      "ruby": "<span class=\"vw\" data-ja=\"降りる\" data-reading=\"おりる\" data-en=\"to get off (a train, bus)\"><ruby>降り<rt>おり</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to get off a train or bus."
+    },
+    {
+      "speaker": "slow",
+      "text": "値段は、片道一人2万9000円からです。",
+      "ruby": "<ruby>値段<rt>ねだん</rt></ruby>は、<span class=\"vw\" data-ja=\"片道\" data-reading=\"かたみち\" data-en=\"one way\"><ruby>片道<rt>かたみち</rt></ruby></span><ruby>一人<rt>ひとり</rt></ruby>2<ruby>万<rt>まん</rt></ruby>9000<ruby>円<rt>えん</rt></ruby>からです。"
+    },
+    {
+      "speaker": "host",
+      "text": "The price starts at twenty-nine thousand yen per person, one way."
+    },
+    {
+      "speaker": "vocab",
+      "text": "片道",
+      "ruby": "<span class=\"vw\" data-ja=\"片道\" data-reading=\"かたみち\" data-en=\"one way\"><ruby>片道<rt>かたみち</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means one way, not a round trip."
+    },
+    {
+      "speaker": "slow",
+      "text": "「ルナ・アズール」は、スペイン語で「青い月」という意味です。",
+      "ruby": "「ルナ・アズール」は、スペイン<ruby>語<rt>ご</rt></ruby>で「<ruby>青い<rt>あおい</rt></ruby><ruby>月<rt>つき</rt></ruby>」という<ruby>意味<rt>いみ</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Luna Azul means blue moon in Spanish."
+    },
+    {
+      "speaker": "slow",
+      "text": "列車は1週間に2回ぐらい往復する予定で、切符はしばらく全部「抽選」で売ります。",
+      "tts": "列車は1しゅうかんに2回ぐらい往復する予定で、切符はしばらく全部「抽選」で売ります。",
+      "ruby": "<ruby>列車<rt>れっしゃ</rt></ruby>は1<ruby>週間<rt>しゅうかん</rt></ruby>に2<ruby>回<rt>かい</rt></ruby>ぐらい<ruby>往復<rt>おうふく</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>で、<ruby>切符<rt>きっぷ</rt></ruby>はしばらく<ruby>全部<rt>ぜんぶ</rt></ruby>「<span class=\"vw\" data-ja=\"抽選\" data-reading=\"ちゅうせん\" data-en=\"lottery; drawing\"><ruby>抽選<rt>ちゅうせん</rt></ruby></span>」で<ruby>売り<rt>うり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "The train will make about two round trips a week, and for now all tickets will be sold by lottery."
+    },
+    {
+      "speaker": "vocab",
+      "text": "抽選",
+      "ruby": "<span class=\"vw\" data-ja=\"抽選\" data-reading=\"ちゅうせん\" data-en=\"lottery; drawing\"><ruby>抽選<rt>ちゅうせん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a lottery, or a drawing."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "JR東日本は、新しい夜の特急列車「ルナ・アズール」を、来年の4月16日から走らせると発表しました。",
+      "zh": "JR东日本宣布，新的夜间特快列车“Luna Azul（月亮蓝）”将从明年4月16日开始运行。",
+      "en": "JR East announced that it will start running a new night limited express train, Luna Azul, from April 16 next year.",
+      "ruby": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>夜<rt>よる</rt></ruby>の<ruby>特急列車<rt>とっきゅうれっしゃ</rt></ruby>「ルナ・アズール」を、<ruby>来年<rt>らいねん</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby>16<ruby>日<rt>にち</rt></ruby>から<ruby>走ら<rt>はしら</rt></ruby>せると<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "列車は、東京の品川駅を夕方6時に出て、次の日の朝10時半に青森駅に着きます。",
+      "zh": "列车傍晚6点从东京的品川站出发，第二天早上10点半到达青森站。",
+      "en": "The train leaves Shinagawa Station in Tokyo at 6 in the evening and arrives at Aomori Station at 10:30 the next morning.",
+      "ruby": "<ruby>列車<rt>れっしゃ</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>品川駅<rt>しながわえき</rt></ruby>を<ruby>夕方<rt>ゆうがた</rt></ruby>6<ruby>時<rt>じ</rt></ruby>に<ruby>出て<rt>でて</rt></ruby>、<ruby>次の<rt>つぎの</rt></ruby><ruby>日<rt>ひ</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>10<ruby>時半<rt>じはん</rt></ruby>に<ruby>青森駅<rt>あおもりえき</rt></ruby>に<ruby>着き<rt>つき</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "乗る人は、列車の中で寝ながら、夜の旅を楽しむことができます。",
+      "zh": "乘客可以在列车上一边睡觉，一边享受夜间旅行。",
+      "en": "Passengers can enjoy a night trip while sleeping on the train.",
+      "ruby": "<ruby>乗る<rt>のる</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、<ruby>列車<rt>れっしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>寝な<rt>ねな</rt></ruby>がら、<ruby>夜<rt>よる</rt></ruby>の<span class=\"vw\" data-ja=\"旅\" data-reading=\"たび\" data-en=\"trip; journey\"><ruby>旅<rt>たび</rt></ruby></span>を<ruby>楽し<rt>たのし</rt></ruby>むことができます。"
+    },
+    {
+      "speaker": "news",
+      "text": "席は全部「個室」で、10両の列車に95の部屋があります。",
+      "zh": "所有座位都是“单间包厢”，10节车厢的列车上共有95个房间。",
+      "en": "All the seats are private rooms, and the 10-car train has 95 rooms.",
+      "tts": "席は全部「個室」で、じゅうりょうの列車に95の部屋があります。",
+      "ruby": "<ruby>席<rt>せき</rt></ruby>は<ruby>全部<rt>ぜんぶ</rt></ruby>「<span class=\"vw\" data-ja=\"個室\" data-reading=\"こしつ\" data-en=\"private room\"><ruby>個室<rt>こしつ</rt></ruby></span>」で、10<ruby>両<rt>りょう</rt></ruby>の<ruby>列車<rt>れっしゃ</rt></ruby>に95の<ruby>部屋<rt>へや</rt></ruby>があります。"
+    },
+    {
+      "speaker": "news",
+      "text": "一人で使う部屋や、家族で使える4人の部屋などがあります。",
+      "zh": "有一个人用的房间，也有一家人可以用的4人房间等。",
+      "en": "There are rooms for one person, rooms for four that a family can use, and more.",
+      "ruby": "<ruby>一人<rt>ひとり</rt></ruby>で<ruby>使う<rt>つかう</rt></ruby><ruby>部屋<rt>へや</rt></ruby>や、<ruby>家族<rt>かぞく</rt></ruby>で<ruby>使え<rt>つかえ</rt></ruby>る4<ruby>人<rt>にん</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>などがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "途中の駅では、10分から30分ぐらい止まる駅もあります。",
+      "zh": "途中有些车站会停车10分钟到30分钟左右。",
+      "en": "At some stations along the way, the train stops for about 10 to 30 minutes.",
+      "ruby": "<span class=\"vw\" data-ja=\"途中\" data-reading=\"とちゅう\" data-en=\"on the way; partway\"><ruby>途中<rt>とちゅう</rt></ruby></span>の<ruby>駅<rt>えき</rt></ruby>では、10<ruby>分<rt>ふん</rt></ruby>から30<ruby>分<rt>ふん</rt></ruby>ぐらい<ruby>止ま<rt>とま</rt></ruby>る<ruby>駅<rt>えき</rt></ruby>もあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "乗る人は、電車を降りて、買い物などをすることができます。",
+      "zh": "乘客可以下车去买东西等。",
+      "en": "Passengers can get off the train and do things like shopping.",
+      "ruby": "<ruby>乗る<rt>のる</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>降り<rt>おり</rt></ruby>て、<ruby>買い物<rt>かいもの</rt></ruby>などをすることができます。"
+    },
+    {
+      "speaker": "news",
+      "text": "値段は、片道一人2万9000円からです。",
+      "zh": "票价为单程每人2万9000日元起。",
+      "en": "Prices start at 29,000 yen per person, one way.",
+      "ruby": "<ruby>値段<rt>ねだん</rt></ruby>は、<span class=\"vw\" data-ja=\"片道\" data-reading=\"かたみち\" data-en=\"one way\"><ruby>片道<rt>かたみち</rt></ruby></span><ruby>一人<rt>ひとり</rt></ruby>2<ruby>万<rt>まん</rt></ruby>9000<ruby>円<rt>えん</rt></ruby>からです。"
+    },
+    {
+      "speaker": "news",
+      "text": "「ルナ・アズール」は、スペイン語で「青い月」という意味です。",
+      "zh": "“Luna Azul”在西班牙语里是“蓝色的月亮”的意思。",
+      "en": "Luna Azul means \"blue moon\" in Spanish.",
+      "ruby": "「ルナ・アズール」は、スペイン<ruby>語<rt>ご</rt></ruby>で「<ruby>青い<rt>あおい</rt></ruby><ruby>月<rt>つき</rt></ruby>」という<ruby>意味<rt>いみ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "列車は1週間に2回ぐらい往復する予定で、切符はしばらく全部「抽選」で売ります。",
+      "zh": "列车预计每周往返2次左右，车票暂时全部通过“抽签”销售。",
+      "en": "The train is planned to make about two round trips a week, and for now all tickets will be sold by lottery.",
+      "tts": "列車は1しゅうかんに2回ぐらい往復する予定で、切符はしばらく全部「抽選」で売ります。",
+      "ruby": "<ruby>列車<rt>れっしゃ</rt></ruby>は1<ruby>週間<rt>しゅうかん</rt></ruby>に2<ruby>回<rt>かい</rt></ruby>ぐらい<ruby>往復<rt>おうふく</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>で、<ruby>切符<rt>きっぷ</rt></ruby>はしばらく<ruby>全部<rt>ぜんぶ</rt></ruby>「<span class=\"vw\" data-ja=\"抽選\" data-reading=\"ちゅうせん\" data-en=\"lottery; drawing\"><ruby>抽選<rt>ちゅうせん</rt></ruby></span>」で<ruby>売り<rt>うり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "「ルナ・アズール」は、いつから走りますか。",
+      "ruby": "「ルナ・アズール」は、いつから<ruby>走り<rt>はしり</rt></ruby>ますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "From April sixteenth next year."
+    },
+    {
+      "speaker": "slow",
+      "text": "列車は、品川駅を何時に出ますか。",
+      "ruby": "<ruby>列車<rt>れっしゃ</rt></ruby>は、<ruby>品川駅<rt>しながわえき</rt></ruby>を<ruby>何時<rt>なんじ</rt></ruby>に<ruby>出ま<rt>でま</rt></ruby>すか。"
+    },
+    {
+      "speaker": "host",
+      "text": "At six in the evening."
+    },
+    {
+      "speaker": "slow",
+      "text": "値段は、片道いくらからですか。",
+      "ruby": "<ruby>値段<rt>ねだん</rt></ruby>は、<span class=\"vw\" data-ja=\"片道\" data-reading=\"かたみち\" data-en=\"one way\"><ruby>片道<rt>かたみち</rt></ruby></span>いくらからですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "From twenty-nine thousand yen per person."
+    },
+    {
+      "speaker": "slow",
+      "text": "「ルナ・アズール」は、どんな意味ですか。",
+      "ruby": "「ルナ・アズール」は、どんな<ruby>意味<rt>いみ</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "It means blue moon, in Spanish."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
