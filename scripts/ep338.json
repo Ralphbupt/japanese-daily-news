@@ -1,0 +1,649 @@
+{
+  "episode": 338,
+  "title": "年末年始の新幹線予約、ピークは12月29日と1月3日",
+  "titleZh": "年末年初新干线预订高峰：12月29日和1月3日",
+  "titleEn": "New Year shinkansen bookings peak on December 29 and January 3",
+  "date": "2026-12-11",
+  "source": "NHK、共同通信、テレビ朝日、JR東日本",
+  "level": "N4-N3",
+  "contentVersion": "2026121101",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "年末年始",
+      "reading": "ねんまつねんし",
+      "en": "year-end and New Year holidays",
+      "zh": "年末年初"
+    },
+    {
+      "ja": "混雑",
+      "reading": "こんざつ",
+      "en": "crowding; congestion",
+      "zh": "拥挤"
+    },
+    {
+      "ja": "見込み",
+      "reading": "みこみ",
+      "en": "expectation; forecast",
+      "zh": "预计；预期"
+    },
+    {
+      "ja": "一方で",
+      "reading": "いっぽうで",
+      "en": "on the other hand",
+      "zh": "另一方面"
+    },
+    {
+      "ja": "除く",
+      "reading": "のぞく",
+      "en": "to exclude; to leave out",
+      "zh": "除去；除外"
+    },
+    {
+      "ja": "満席",
+      "reading": "まんせき",
+      "en": "fully booked; all seats taken",
+      "zh": "满座"
+    },
+    {
+      "ja": "ずらす",
+      "reading": "ずらす",
+      "en": "to shift; to stagger",
+      "zh": "错开；挪开"
+    },
+    {
+      "ja": "呼びかける",
+      "reading": "よびかける",
+      "en": "to call on; to urge",
+      "zh": "呼吁；号召"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜と比べて",
+      "meaning": "compared with ~",
+      "meaningZh": "与……相比",
+      "formation": "Noun + と比べて",
+      "example": "去年の同じ時期と比べて、2%増えています。",
+      "translation": "That is up 2% from the same time last year.",
+      "note": "Sets up a comparison; the result of the comparison follows.",
+      "noteZh": "引出比较对象，后面接比较的结果。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜によると",
+      "meaning": "according to ~",
+      "meaningZh": "据……说；根据……",
+      "formation": "Noun + によると",
+      "example": "JR東日本によると、12月29日と30日の下りの新幹線は、夕方と夜を除いて、ほぼ満席です。",
+      "translation": "According to JR East, outbound shinkansen on December 29 and 30 are almost full, except in the evening and at night.",
+      "note": "Names the source of information; common in news.",
+      "noteZh": "表示信息来源，新闻中很常用。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜を除いて",
+      "meaning": "except ~; apart from ~",
+      "meaningZh": "除了……以外",
+      "formation": "Noun + を除いて",
+      "example": "夕方と夜を除いて、ほぼ満席です。",
+      "translation": "Almost full, except in the evening and at night.",
+      "note": "Leaves something out of what the rest of the sentence says.",
+      "noteZh": "把某部分排除在句子所说的范围之外。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜としては",
+      "meaning": "as for ~; for a ~",
+      "meaningZh": "作为……来说",
+      "formation": "Noun + としては",
+      "example": "これは、年末年始の一日の本数としては、これまでで一番多いということです。",
+      "translation": "That is the most trains ever for a single day over the New Year holidays.",
+      "note": "Limits the statement to a category or standpoint.",
+      "noteZh": "把话题限定在某个范畴或立场上来说。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜てほしい",
+      "meaning": "want (someone) to ~",
+      "meaningZh": "希望（别人）……",
+      "formation": "Verb て-form + ほしい",
+      "example": "早めに予約をして、日にちや時間をずらして利用してほしいと呼びかけています。",
+      "translation": "They are urging people to book early and travel on different days or at different times.",
+      "note": "Expresses a wish for someone else to do something.",
+      "noteZh": "表示希望别人做某事。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "JRの旅客6社は、年末年始の新幹線や在来線の、指定席の予約の状況を発表しました。\nJR六家客运公司公布了年末年初新干线和普通线路的对号座位预订情况。\n年末年始 = year-end and New Year holidays",
+    "期間は、12月25日から来年の1月5日までの12日間です。\n统计期间为12月25日到明年1月5日的12天。",
+    "12月9日までに予約された指定席は、全部で502万席でした。\n截至12月9日，已预订的对号座位共计502万个。",
+    "去年の同じ時期と比べて、2%増えています。\n与去年同期相比，增加了2%。",
+    "このうち新幹線は412万席で、去年より1%多くなりました。\n其中新干线为412万个座位，比去年多了1%。",
+    "混雑のピークは、東京などから地方へ向かう下りが12月29日、地方から戻る上りが1月3日の見込みです。\n预计拥挤高峰是：从东京等地前往地方的下行线在12月29日，从地方返回的上行线在1月3日。\n混雑 = crowding; congestion\n見込み = expectation; forecast",
+    "今年はカレンダーの日の並びがよくないため、ピークの日に予約が集まっています。\n今年因为日历上的日子排列不好，预订集中在高峰日。",
+    "路線別に見ると、東海道新幹線や、秋田新幹線、山形新幹線で予約が増えました。\n按线路来看，东海道新干线、秋田新干线和山形新干线的预订增加了。",
+    "一方で、北海道新幹線は9%、東北新幹線は4%、予約が減りました。\n另一方面，北海道新干线的预订减少了9%，东北新干线减少了4%。\n一方で = on the other hand",
+    "JR東日本によると、12月29日と30日の下りの新幹線は、夕方と夜を除いて、ほぼ満席です。\n据JR东日本介绍，12月29日和30日的下行新干线，除傍晚和夜间以外，几乎都已满座。\n除く = to exclude; to leave out\n満席 = fully booked; all seats taken",
+    "1月2日と3日の上りは、一日中ほぼ満席になっています。\n1月2日和3日的上行线全天几乎满座。",
+    "JR東海は、1月3日に、東海道新幹線を上りと下り合わせて486本走らせます。\nJR东海将在1月3日开行东海道新干线上下行合计486班。",
+    "これは、年末年始の一日の本数としては、これまでで一番多いということです。\n这是年末年初期间单日开行班次中历来最多的。",
+    "JRの各社は、早めに予約をして、日にちや時間をずらして利用してほしいと呼びかけています。\nJR各公司呼吁乘客尽早预订，并错开日期和时间出行。\nずらす = to shift; to stagger\n呼びかける = to call on; to urge"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December eleventh: Japan's rail companies say which days the bullet trains will be busiest over the New Year holidays. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "JRの旅客6社は、年末年始の新幹線や在来線の、指定席の予約の状況を発表しました。",
+      "zh": "JR六家客运公司公布了年末年初新干线和普通线路的对号座位预订情况。",
+      "en": "Japan's six JR passenger rail companies announced the reservation numbers for reserved seats on shinkansen and conventional lines over the New Year holidays.",
+      "ruby": "JRの<ruby>旅客<rt>りょきゃく</rt></ruby>6<ruby>社<rt>しゃ</rt></ruby>は、<span class=\"vw\" data-ja=\"年末年始\" data-reading=\"ねんまつねんし\" data-en=\"year-end and New Year holidays\"><ruby>年末年始<rt>ねんまつねんし</rt></ruby></span>の<ruby>新幹線<rt>しんかんせん</rt></ruby>や<ruby>在来線<rt>ざいらいせん</rt></ruby>の、<ruby>指定席<rt>していせき</rt></ruby>の<ruby>予約<rt>よやく</rt></ruby>の<ruby>状況<rt>じょうきょう</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "期間は、12月25日から来年の1月5日までの12日間です。",
+      "zh": "统计期间为12月25日到明年1月5日的12天。",
+      "en": "The period is the 12 days from December 25 to January 5 next year.",
+      "tts": "期間は、12月25日から来年の1月5日までのじゅうににちかんです。",
+      "ruby": "<ruby>期間<rt>きかん</rt></ruby>は、12<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>から<ruby>来年<rt>らいねん</rt></ruby>の1<ruby>月<rt>がつ</rt></ruby><ruby>5日<rt>いつか</rt></ruby>までの12<ruby>日間<rt>にちかん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月9日までに予約された指定席は、全部で502万席でした。",
+      "zh": "截至12月9日，已预订的对号座位共计502万个。",
+      "en": "As of December 9, a total of 5.02 million reserved seats had been booked.",
+      "tts": "じゅうにがつここのかまでに予約された指定席は、全部で502万席でした。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby><ruby>9日<rt>ここのか</rt></ruby>までに<ruby>予約<rt>よやく</rt></ruby>された<ruby>指定席<rt>していせき</rt></ruby>は、<ruby>全部<rt>ぜんぶ</rt></ruby>で502<ruby>万<rt>まん</rt></ruby><ruby>席<rt>せき</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "去年の同じ時期と比べて、2%増えています。",
+      "zh": "与去年同期相比，增加了2%。",
+      "en": "That is up 2% from the same time last year.",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同じ<rt>おなじ</rt></ruby><ruby>時期<rt>じき</rt></ruby>と<ruby>比べ<rt>くらべ</rt></ruby>て、2%<ruby>増え<rt>ふえ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "このうち新幹線は412万席で、去年より1%多くなりました。",
+      "zh": "其中新干线为412万个座位，比去年多了1%。",
+      "en": "Of these, 4.12 million were shinkansen seats, 1% more than last year.",
+      "ruby": "このうち<ruby>新幹線<rt>しんかんせん</rt></ruby>は412<ruby>万<rt>まん</rt></ruby><ruby>席<rt>せき</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より1%<ruby>多く<rt>おおく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "混雑のピークは、東京などから地方へ向かう下りが12月29日、地方から戻る上りが1月3日の見込みです。",
+      "zh": "预计拥挤高峰是：从东京等地前往地方的下行线在12月29日，从地方返回的上行线在1月3日。",
+      "en": "Crowds are expected to peak on December 29 for trains heading out from Tokyo and other cities, and on January 3 for trains coming back.",
+      "tts": "混雑のピークは、東京などから地方へ向かうくだりが12月29日、地方から戻るのぼりが1月3日の見込みです。",
+      "ruby": "<span class=\"vw\" data-ja=\"混雑\" data-reading=\"こんざつ\" data-en=\"crowding; congestion\"><ruby>混雑<rt>こんざつ</rt></ruby></span>のピークは、<ruby>東京<rt>とうきょう</rt></ruby>などから<ruby>地方<rt>ちほう</rt></ruby>へ<ruby>向か<rt>むか</rt></ruby>う<ruby>下り<rt>くだり</rt></ruby>が12<ruby>月<rt>がつ</rt></ruby>29<ruby>日<rt>にち</rt></ruby>、<ruby>地方<rt>ちほう</rt></ruby>から<ruby>戻る<rt>もどる</rt></ruby><ruby>上り<rt>のぼり</rt></ruby>が1<ruby>月<rt>がつ</rt></ruby><ruby>3日<rt>みっか</rt></ruby>の<span class=\"vw\" data-ja=\"見込み\" data-reading=\"みこみ\" data-en=\"expectation; forecast\"><ruby>見込み<rt>みこみ</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年はカレンダーの日の並びがよくないため、ピークの日に予約が集まっています。",
+      "zh": "今年因为日历上的日子排列不好，预订集中在高峰日。",
+      "en": "Because of how the holidays fall on the calendar this year, bookings are concentrated on the peak days.",
+      "tts": "ことしはカレンダーのひのならびがよくないため、ピークの日に予約が集まっています。",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>はカレンダーの<ruby>日<rt>ひ</rt></ruby>の<ruby>並び<rt>ならび</rt></ruby>がよくないため、ピークの<ruby>日<rt>ひ</rt></ruby>に<ruby>予約<rt>よやく</rt></ruby>が<ruby>集ま<rt>あつま</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "路線別に見ると、東海道新幹線や、秋田新幹線、山形新幹線で予約が増えました。",
+      "zh": "按线路来看，东海道新干线、秋田新干线和山形新干线的预订增加了。",
+      "en": "By line, bookings rose on the Tokaido, Akita and Yamagata shinkansen.",
+      "ruby": "<ruby>路線別<rt>ろせんべつ</rt></ruby>に<ruby>見る<rt>みる</rt></ruby>と、<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>や、<ruby>秋田<rt>あきた</rt></ruby><ruby>新幹線<rt>しんかんせん</rt></ruby>、<ruby>山形新幹線<rt>やまがたしんかんせん</rt></ruby>で<ruby>予約<rt>よやく</rt></ruby>が<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "一方で、北海道新幹線は9%、東北新幹線は4%、予約が減りました。",
+      "zh": "另一方面，北海道新干线的预订减少了9%，东北新干线减少了4%。",
+      "en": "On the other hand, bookings fell 9% on the Hokkaido Shinkansen and 4% on the Tohoku Shinkansen.",
+      "ruby": "<span class=\"vw\" data-ja=\"一方で\" data-reading=\"いっぽうで\" data-en=\"on the other hand\"><ruby>一方<rt>いっぽう</rt></ruby>で</span>、<ruby>北海道<rt>ほっかいどう</rt></ruby><ruby>新幹線<rt>しんかんせん</rt></ruby>は9%、<ruby>東北新幹線<rt>とうほくしんかんせん</rt></ruby>は4%、<ruby>予約<rt>よやく</rt></ruby>が<ruby>減り<rt>へり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "JR東日本によると、12月29日と30日の下りの新幹線は、夕方と夜を除いて、ほぼ満席です。",
+      "zh": "据JR东日本介绍，12月29日和30日的下行新干线，除傍晚和夜间以外，几乎都已满座。",
+      "en": "According to JR East, outbound shinkansen on December 29 and 30 are almost full, except in the evening and at night.",
+      "tts": "JR東日本によると、12月29日と30日のくだりの新幹線は、夕方と夜を除いて、ほぼ満席です。",
+      "ruby": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>によると、12<ruby>月<rt>がつ</rt></ruby>29<ruby>日<rt>にち</rt></ruby>と30<ruby>日<rt>にち</rt></ruby>の<ruby>下り<rt>くだり</rt></ruby>の<ruby>新幹線<rt>しんかんせん</rt></ruby>は、<ruby>夕方<rt>ゆうがた</rt></ruby>と<ruby>夜<rt>よる</rt></ruby>を<ruby>除い<rt>のぞい</rt></ruby>て、ほぼ<span class=\"vw\" data-ja=\"満席\" data-reading=\"まんせき\" data-en=\"fully booked; all seats taken\"><ruby>満席<rt>まんせき</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "1月2日と3日の上りは、一日中ほぼ満席になっています。",
+      "zh": "1月2日和3日的上行线全天几乎满座。",
+      "en": "Return trains on January 2 and 3 are almost full all day.",
+      "tts": "1月2日と3日ののぼりは、一日中ほぼ満席になっています。",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby><ruby>2日<rt>ふつか</rt></ruby>と<ruby>3日<rt>みっか</rt></ruby>の<ruby>上り<rt>のぼり</rt></ruby>は、<ruby>一日中<rt>いちにちじゅう</rt></ruby>ほぼ<span class=\"vw\" data-ja=\"満席\" data-reading=\"まんせき\" data-en=\"fully booked; all seats taken\"><ruby>満席<rt>まんせき</rt></ruby></span>になっています。"
+    },
+    {
+      "speaker": "news",
+      "text": "JR東海は、1月3日に、東海道新幹線を上りと下り合わせて486本走らせます。",
+      "zh": "JR东海将在1月3日开行东海道新干线上下行合计486班。",
+      "en": "JR Central will run a total of 486 Tokaido Shinkansen trains in both directions on January 3.",
+      "tts": "JR東海は、1月3日に、東海道新幹線をのぼりとくだり合わせて、よんひゃくはちじゅうろっぽん走らせます。",
+      "ruby": "JR<ruby>東海<rt>とうかい</rt></ruby>は、1<ruby>月<rt>がつ</rt></ruby><ruby>3日<rt>みっか</rt></ruby>に、<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>を<ruby>上り<rt>のぼり</rt></ruby>と<ruby>下り<rt>くだり</rt></ruby><ruby>合わ<rt>あわ</rt></ruby>せて486<ruby>本<rt>ほん</rt></ruby><ruby>走ら<rt>はしら</rt></ruby>せます。"
+    },
+    {
+      "speaker": "news",
+      "text": "これは、年末年始の一日の本数としては、これまでで一番多いということです。",
+      "zh": "这是年末年初期间单日开行班次中历来最多的。",
+      "en": "That is the most trains ever for a single day over the New Year holidays.",
+      "ruby": "これは、<span class=\"vw\" data-ja=\"年末年始\" data-reading=\"ねんまつねんし\" data-en=\"year-end and New Year holidays\"><ruby>年末年始<rt>ねんまつねんし</rt></ruby></span>の<ruby>一日<rt>いちにち</rt></ruby>の<ruby>本数<rt>ほんすう</rt></ruby>としては、これまでで<ruby>一番<rt>いちばん</rt></ruby><ruby>多い<rt>おおい</rt></ruby>ということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "JRの各社は、早めに予約をして、日にちや時間をずらして利用してほしいと呼びかけています。",
+      "zh": "JR各公司呼吁乘客尽早预订，并错开日期和时间出行。",
+      "en": "The JR companies are urging people to book early and to travel on different days or at different times.",
+      "ruby": "JRの<ruby>各社<rt>かくしゃ</rt></ruby>は、<ruby>早め<rt>はやめ</rt></ruby>に<ruby>予約<rt>よやく</rt></ruby>をして、<ruby>日<rt>ひ</rt></ruby>にちや<ruby>時間<rt>じかん</rt></ruby>をずらして<ruby>利用<rt>りよう</rt></ruby>してほしいと<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "JRの旅客6社は、年末年始の新幹線や在来線の、指定席の予約の状況を発表しました。",
+      "ruby": "JRの<ruby>旅客<rt>りょきゃく</rt></ruby>6<ruby>社<rt>しゃ</rt></ruby>は、<span class=\"vw\" data-ja=\"年末年始\" data-reading=\"ねんまつねんし\" data-en=\"year-end and New Year holidays\"><ruby>年末年始<rt>ねんまつねんし</rt></ruby></span>の<ruby>新幹線<rt>しんかんせん</rt></ruby>や<ruby>在来線<rt>ざいらいせん</rt></ruby>の、<ruby>指定席<rt>していせき</rt></ruby>の<ruby>予約<rt>よやく</rt></ruby>の<ruby>状況<rt>じょうきょう</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Japan's six JR passenger rail companies announced bookings for reserved seats over the New Year holidays."
+    },
+    {
+      "speaker": "vocab",
+      "text": "年末年始",
+      "ruby": "<span class=\"vw\" data-ja=\"年末年始\" data-reading=\"ねんまつねんし\" data-en=\"year-end and New Year holidays\"><ruby>年末年始<rt>ねんまつねんし</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means the year-end and New Year holidays."
+    },
+    {
+      "speaker": "slow",
+      "text": "期間は、12月25日から来年の1月5日までの12日間です。",
+      "tts": "期間は、12月25日から来年の1月5日までのじゅうににちかんです。",
+      "ruby": "<ruby>期間<rt>きかん</rt></ruby>は、12<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>から<ruby>来年<rt>らいねん</rt></ruby>の1<ruby>月<rt>がつ</rt></ruby><ruby>5日<rt>いつか</rt></ruby>までの12<ruby>日間<rt>にちかん</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The period is twelve days, from December twenty-fifth to January fifth."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月9日までに予約された指定席は、全部で502万席でした。",
+      "tts": "じゅうにがつここのかまでに予約された指定席は、全部で502万席でした。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby><ruby>9日<rt>ここのか</rt></ruby>までに<ruby>予約<rt>よやく</rt></ruby>された<ruby>指定席<rt>していせき</rt></ruby>は、<ruby>全部<rt>ぜんぶ</rt></ruby>で502<ruby>万<rt>まん</rt></ruby><ruby>席<rt>せき</rt></ruby>でした。"
+    },
+    {
+      "speaker": "host",
+      "text": "By December ninth, five point zero two million reserved seats had been booked."
+    },
+    {
+      "speaker": "slow",
+      "text": "去年の同じ時期と比べて、2%増えています。",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同じ<rt>おなじ</rt></ruby><ruby>時期<rt>じき</rt></ruby>と<ruby>比べ<rt>くらべ</rt></ruby>て、2%<ruby>増え<rt>ふえ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "That's up two percent from the same time last year."
+    },
+    {
+      "speaker": "slow",
+      "text": "このうち新幹線は412万席で、去年より1%多くなりました。",
+      "ruby": "このうち<ruby>新幹線<rt>しんかんせん</rt></ruby>は412<ruby>万<rt>まん</rt></ruby><ruby>席<rt>せき</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より1%<ruby>多く<rt>おおく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Of those, four point one two million were bullet train seats, up one percent."
+    },
+    {
+      "speaker": "slow",
+      "text": "混雑のピークは、東京などから地方へ向かう下りが12月29日、地方から戻る上りが1月3日の見込みです。",
+      "tts": "混雑のピークは、東京などから地方へ向かうくだりが12月29日、地方から戻るのぼりが1月3日の見込みです。",
+      "ruby": "<span class=\"vw\" data-ja=\"混雑\" data-reading=\"こんざつ\" data-en=\"crowding; congestion\"><ruby>混雑<rt>こんざつ</rt></ruby></span>のピークは、<ruby>東京<rt>とうきょう</rt></ruby>などから<ruby>地方<rt>ちほう</rt></ruby>へ<ruby>向か<rt>むか</rt></ruby>う<ruby>下り<rt>くだり</rt></ruby>が12<ruby>月<rt>がつ</rt></ruby>29<ruby>日<rt>にち</rt></ruby>、<ruby>地方<rt>ちほう</rt></ruby>から<ruby>戻る<rt>もどる</rt></ruby><ruby>上り<rt>のぼり</rt></ruby>が1<ruby>月<rt>がつ</rt></ruby><ruby>3日<rt>みっか</rt></ruby>の<span class=\"vw\" data-ja=\"見込み\" data-reading=\"みこみ\" data-en=\"expectation; forecast\"><ruby>見込み<rt>みこみ</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The peak is expected on December twenty-ninth for trips out of the big cities, and January third for trips back."
+    },
+    {
+      "speaker": "vocab",
+      "text": "混雑",
+      "ruby": "<span class=\"vw\" data-ja=\"混雑\" data-reading=\"こんざつ\" data-en=\"crowding; congestion\"><ruby>混雑<rt>こんざつ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means crowding, congestion."
+    },
+    {
+      "speaker": "vocab",
+      "text": "見込み",
+      "ruby": "<span class=\"vw\" data-ja=\"見込み\" data-reading=\"みこみ\" data-en=\"expectation; forecast\"><ruby>見込み<rt>みこみ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means an expectation, a forecast."
+    },
+    {
+      "speaker": "slow",
+      "text": "今年はカレンダーの日の並びがよくないため、ピークの日に予約が集まっています。",
+      "tts": "ことしはカレンダーのひのならびがよくないため、ピークの日に予約が集まっています。",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>はカレンダーの<ruby>日<rt>ひ</rt></ruby>の<ruby>並び<rt>ならび</rt></ruby>がよくないため、ピークの<ruby>日<rt>ひ</rt></ruby>に<ruby>予約<rt>よやく</rt></ruby>が<ruby>集ま<rt>あつま</rt></ruby>っています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Because of how the holidays fall on the calendar, bookings are piling up on the peak days."
+    },
+    {
+      "speaker": "slow",
+      "text": "路線別に見ると、東海道新幹線や、秋田新幹線、山形新幹線で予約が増えました。",
+      "ruby": "<ruby>路線別<rt>ろせんべつ</rt></ruby>に<ruby>見る<rt>みる</rt></ruby>と、<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>や、<ruby>秋田<rt>あきた</rt></ruby><ruby>新幹線<rt>しんかんせん</rt></ruby>、<ruby>山形新幹線<rt>やまがたしんかんせん</rt></ruby>で<ruby>予約<rt>よやく</rt></ruby>が<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "By line, bookings rose on the Tokaido, Akita and Yamagata bullet trains."
+    },
+    {
+      "speaker": "slow",
+      "text": "一方で、北海道新幹線は9%、東北新幹線は4%、予約が減りました。",
+      "ruby": "<span class=\"vw\" data-ja=\"一方で\" data-reading=\"いっぽうで\" data-en=\"on the other hand\"><ruby>一方<rt>いっぽう</rt></ruby>で</span>、<ruby>北海道<rt>ほっかいどう</rt></ruby><ruby>新幹線<rt>しんかんせん</rt></ruby>は9%、<ruby>東北新幹線<rt>とうほくしんかんせん</rt></ruby>は4%、<ruby>予約<rt>よやく</rt></ruby>が<ruby>減り<rt>へり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the other hand, bookings fell nine percent on the Hokkaido line and four percent on the Tohoku line."
+    },
+    {
+      "speaker": "vocab",
+      "text": "一方で",
+      "ruby": "<span class=\"vw\" data-ja=\"一方で\" data-reading=\"いっぽうで\" data-en=\"on the other hand\"><ruby>一方<rt>いっぽう</rt></ruby>で</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means on the other hand."
+    },
+    {
+      "speaker": "slow",
+      "text": "JR東日本によると、12月29日と30日の下りの新幹線は、夕方と夜を除いて、ほぼ満席です。",
+      "tts": "JR東日本によると、12月29日と30日のくだりの新幹線は、夕方と夜を除いて、ほぼ満席です。",
+      "ruby": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>によると、12<ruby>月<rt>がつ</rt></ruby>29<ruby>日<rt>にち</rt></ruby>と30<ruby>日<rt>にち</rt></ruby>の<ruby>下り<rt>くだり</rt></ruby>の<ruby>新幹線<rt>しんかんせん</rt></ruby>は、<ruby>夕方<rt>ゆうがた</rt></ruby>と<ruby>夜<rt>よる</rt></ruby>を<ruby>除い<rt>のぞい</rt></ruby>て、ほぼ<span class=\"vw\" data-ja=\"満席\" data-reading=\"まんせき\" data-en=\"fully booked; all seats taken\"><ruby>満席<rt>まんせき</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "JR East says outbound trains on the twenty-ninth and thirtieth are almost full, except in the evening and at night."
+    },
+    {
+      "speaker": "vocab",
+      "text": "除く",
+      "ruby": "<span class=\"vw\" data-ja=\"除く\" data-reading=\"のぞく\" data-en=\"to exclude; to leave out\"><ruby>除く<rt>のぞく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to exclude, to leave out."
+    },
+    {
+      "speaker": "vocab",
+      "text": "満席",
+      "ruby": "<span class=\"vw\" data-ja=\"満席\" data-reading=\"まんせき\" data-en=\"fully booked; all seats taken\"><ruby>満席<rt>まんせき</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means all seats taken, fully booked."
+    },
+    {
+      "speaker": "slow",
+      "text": "1月2日と3日の上りは、一日中ほぼ満席になっています。",
+      "tts": "1月2日と3日ののぼりは、一日中ほぼ満席になっています。",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby><ruby>2日<rt>ふつか</rt></ruby>と<ruby>3日<rt>みっか</rt></ruby>の<ruby>上り<rt>のぼり</rt></ruby>は、<ruby>一日中<rt>いちにちじゅう</rt></ruby>ほぼ<span class=\"vw\" data-ja=\"満席\" data-reading=\"まんせき\" data-en=\"fully booked; all seats taken\"><ruby>満席<rt>まんせき</rt></ruby></span>になっています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Return trains on January second and third are almost full all day."
+    },
+    {
+      "speaker": "slow",
+      "text": "JR東海は、1月3日に、東海道新幹線を上りと下り合わせて486本走らせます。",
+      "tts": "JR東海は、1月3日に、東海道新幹線をのぼりとくだり合わせて、よんひゃくはちじゅうろっぽん走らせます。",
+      "ruby": "JR<ruby>東海<rt>とうかい</rt></ruby>は、1<ruby>月<rt>がつ</rt></ruby><ruby>3日<rt>みっか</rt></ruby>に、<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>を<ruby>上り<rt>のぼり</rt></ruby>と<ruby>下り<rt>くだり</rt></ruby><ruby>合わ<rt>あわ</rt></ruby>せて486<ruby>本<rt>ほん</rt></ruby><ruby>走ら<rt>はしら</rt></ruby>せます。"
+    },
+    {
+      "speaker": "host",
+      "text": "JR Central will run four hundred eighty-six Tokaido trains in both directions on January third."
+    },
+    {
+      "speaker": "slow",
+      "text": "これは、年末年始の一日の本数としては、これまでで一番多いということです。",
+      "ruby": "これは、<span class=\"vw\" data-ja=\"年末年始\" data-reading=\"ねんまつねんし\" data-en=\"year-end and New Year holidays\"><ruby>年末年始<rt>ねんまつねんし</rt></ruby></span>の<ruby>一日<rt>いちにち</rt></ruby>の<ruby>本数<rt>ほんすう</rt></ruby>としては、これまでで<ruby>一番<rt>いちばん</rt></ruby><ruby>多い<rt>おおい</rt></ruby>ということです。"
+    },
+    {
+      "speaker": "host",
+      "text": "That's the most ever for one day over the New Year holidays."
+    },
+    {
+      "speaker": "slow",
+      "text": "JRの各社は、早めに予約をして、日にちや時間をずらして利用してほしいと呼びかけています。",
+      "ruby": "JRの<ruby>各社<rt>かくしゃ</rt></ruby>は、<ruby>早め<rt>はやめ</rt></ruby>に<ruby>予約<rt>よやく</rt></ruby>をして、<ruby>日<rt>ひ</rt></ruby>にちや<ruby>時間<rt>じかん</rt></ruby>をずらして<ruby>利用<rt>りよう</rt></ruby>してほしいと<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The companies ask people to book early and travel on different days or at different times."
+    },
+    {
+      "speaker": "vocab",
+      "text": "ずらす",
+      "ruby": "<span class=\"vw\" data-ja=\"ずらす\" data-reading=\"ずらす\" data-en=\"to shift; to stagger\">ずらす</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to shift, to stagger."
+    },
+    {
+      "speaker": "vocab",
+      "text": "呼びかける",
+      "ruby": "<span class=\"vw\" data-ja=\"呼びかける\" data-reading=\"よびかける\" data-en=\"to call on; to urge\"><ruby>呼び<rt>よび</rt></ruby>かける</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to call on people, to urge."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "JRの旅客6社は、年末年始の新幹線や在来線の、指定席の予約の状況を発表しました。",
+      "zh": "JR六家客运公司公布了年末年初新干线和普通线路的对号座位预订情况。",
+      "en": "Japan's six JR passenger rail companies announced the reservation numbers for reserved seats on shinkansen and conventional lines over the New Year holidays.",
+      "ruby": "JRの<ruby>旅客<rt>りょきゃく</rt></ruby>6<ruby>社<rt>しゃ</rt></ruby>は、<span class=\"vw\" data-ja=\"年末年始\" data-reading=\"ねんまつねんし\" data-en=\"year-end and New Year holidays\"><ruby>年末年始<rt>ねんまつねんし</rt></ruby></span>の<ruby>新幹線<rt>しんかんせん</rt></ruby>や<ruby>在来線<rt>ざいらいせん</rt></ruby>の、<ruby>指定席<rt>していせき</rt></ruby>の<ruby>予約<rt>よやく</rt></ruby>の<ruby>状況<rt>じょうきょう</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "期間は、12月25日から来年の1月5日までの12日間です。",
+      "zh": "统计期间为12月25日到明年1月5日的12天。",
+      "en": "The period is the 12 days from December 25 to January 5 next year.",
+      "tts": "期間は、12月25日から来年の1月5日までのじゅうににちかんです。",
+      "ruby": "<ruby>期間<rt>きかん</rt></ruby>は、12<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>から<ruby>来年<rt>らいねん</rt></ruby>の1<ruby>月<rt>がつ</rt></ruby><ruby>5日<rt>いつか</rt></ruby>までの12<ruby>日間<rt>にちかん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月9日までに予約された指定席は、全部で502万席でした。",
+      "zh": "截至12月9日，已预订的对号座位共计502万个。",
+      "en": "As of December 9, a total of 5.02 million reserved seats had been booked.",
+      "tts": "じゅうにがつここのかまでに予約された指定席は、全部で502万席でした。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby><ruby>9日<rt>ここのか</rt></ruby>までに<ruby>予約<rt>よやく</rt></ruby>された<ruby>指定席<rt>していせき</rt></ruby>は、<ruby>全部<rt>ぜんぶ</rt></ruby>で502<ruby>万<rt>まん</rt></ruby><ruby>席<rt>せき</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "去年の同じ時期と比べて、2%増えています。",
+      "zh": "与去年同期相比，增加了2%。",
+      "en": "That is up 2% from the same time last year.",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同じ<rt>おなじ</rt></ruby><ruby>時期<rt>じき</rt></ruby>と<ruby>比べ<rt>くらべ</rt></ruby>て、2%<ruby>増え<rt>ふえ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "このうち新幹線は412万席で、去年より1%多くなりました。",
+      "zh": "其中新干线为412万个座位，比去年多了1%。",
+      "en": "Of these, 4.12 million were shinkansen seats, 1% more than last year.",
+      "ruby": "このうち<ruby>新幹線<rt>しんかんせん</rt></ruby>は412<ruby>万<rt>まん</rt></ruby><ruby>席<rt>せき</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より1%<ruby>多く<rt>おおく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "混雑のピークは、東京などから地方へ向かう下りが12月29日、地方から戻る上りが1月3日の見込みです。",
+      "zh": "预计拥挤高峰是：从东京等地前往地方的下行线在12月29日，从地方返回的上行线在1月3日。",
+      "en": "Crowds are expected to peak on December 29 for trains heading out from Tokyo and other cities, and on January 3 for trains coming back.",
+      "tts": "混雑のピークは、東京などから地方へ向かうくだりが12月29日、地方から戻るのぼりが1月3日の見込みです。",
+      "ruby": "<span class=\"vw\" data-ja=\"混雑\" data-reading=\"こんざつ\" data-en=\"crowding; congestion\"><ruby>混雑<rt>こんざつ</rt></ruby></span>のピークは、<ruby>東京<rt>とうきょう</rt></ruby>などから<ruby>地方<rt>ちほう</rt></ruby>へ<ruby>向か<rt>むか</rt></ruby>う<ruby>下り<rt>くだり</rt></ruby>が12<ruby>月<rt>がつ</rt></ruby>29<ruby>日<rt>にち</rt></ruby>、<ruby>地方<rt>ちほう</rt></ruby>から<ruby>戻る<rt>もどる</rt></ruby><ruby>上り<rt>のぼり</rt></ruby>が1<ruby>月<rt>がつ</rt></ruby><ruby>3日<rt>みっか</rt></ruby>の<span class=\"vw\" data-ja=\"見込み\" data-reading=\"みこみ\" data-en=\"expectation; forecast\"><ruby>見込み<rt>みこみ</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年はカレンダーの日の並びがよくないため、ピークの日に予約が集まっています。",
+      "zh": "今年因为日历上的日子排列不好，预订集中在高峰日。",
+      "en": "Because of how the holidays fall on the calendar this year, bookings are concentrated on the peak days.",
+      "tts": "ことしはカレンダーのひのならびがよくないため、ピークの日に予約が集まっています。",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>はカレンダーの<ruby>日<rt>ひ</rt></ruby>の<ruby>並び<rt>ならび</rt></ruby>がよくないため、ピークの<ruby>日<rt>ひ</rt></ruby>に<ruby>予約<rt>よやく</rt></ruby>が<ruby>集ま<rt>あつま</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "路線別に見ると、東海道新幹線や、秋田新幹線、山形新幹線で予約が増えました。",
+      "zh": "按线路来看，东海道新干线、秋田新干线和山形新干线的预订增加了。",
+      "en": "By line, bookings rose on the Tokaido, Akita and Yamagata shinkansen.",
+      "ruby": "<ruby>路線別<rt>ろせんべつ</rt></ruby>に<ruby>見る<rt>みる</rt></ruby>と、<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>や、<ruby>秋田<rt>あきた</rt></ruby><ruby>新幹線<rt>しんかんせん</rt></ruby>、<ruby>山形新幹線<rt>やまがたしんかんせん</rt></ruby>で<ruby>予約<rt>よやく</rt></ruby>が<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "一方で、北海道新幹線は9%、東北新幹線は4%、予約が減りました。",
+      "zh": "另一方面，北海道新干线的预订减少了9%，东北新干线减少了4%。",
+      "en": "On the other hand, bookings fell 9% on the Hokkaido Shinkansen and 4% on the Tohoku Shinkansen.",
+      "ruby": "<span class=\"vw\" data-ja=\"一方で\" data-reading=\"いっぽうで\" data-en=\"on the other hand\"><ruby>一方<rt>いっぽう</rt></ruby>で</span>、<ruby>北海道<rt>ほっかいどう</rt></ruby><ruby>新幹線<rt>しんかんせん</rt></ruby>は9%、<ruby>東北新幹線<rt>とうほくしんかんせん</rt></ruby>は4%、<ruby>予約<rt>よやく</rt></ruby>が<ruby>減り<rt>へり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "JR東日本によると、12月29日と30日の下りの新幹線は、夕方と夜を除いて、ほぼ満席です。",
+      "zh": "据JR东日本介绍，12月29日和30日的下行新干线，除傍晚和夜间以外，几乎都已满座。",
+      "en": "According to JR East, outbound shinkansen on December 29 and 30 are almost full, except in the evening and at night.",
+      "tts": "JR東日本によると、12月29日と30日のくだりの新幹線は、夕方と夜を除いて、ほぼ満席です。",
+      "ruby": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>によると、12<ruby>月<rt>がつ</rt></ruby>29<ruby>日<rt>にち</rt></ruby>と30<ruby>日<rt>にち</rt></ruby>の<ruby>下り<rt>くだり</rt></ruby>の<ruby>新幹線<rt>しんかんせん</rt></ruby>は、<ruby>夕方<rt>ゆうがた</rt></ruby>と<ruby>夜<rt>よる</rt></ruby>を<ruby>除い<rt>のぞい</rt></ruby>て、ほぼ<span class=\"vw\" data-ja=\"満席\" data-reading=\"まんせき\" data-en=\"fully booked; all seats taken\"><ruby>満席<rt>まんせき</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "1月2日と3日の上りは、一日中ほぼ満席になっています。",
+      "zh": "1月2日和3日的上行线全天几乎满座。",
+      "en": "Return trains on January 2 and 3 are almost full all day.",
+      "tts": "1月2日と3日ののぼりは、一日中ほぼ満席になっています。",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby><ruby>2日<rt>ふつか</rt></ruby>と<ruby>3日<rt>みっか</rt></ruby>の<ruby>上り<rt>のぼり</rt></ruby>は、<ruby>一日中<rt>いちにちじゅう</rt></ruby>ほぼ<span class=\"vw\" data-ja=\"満席\" data-reading=\"まんせき\" data-en=\"fully booked; all seats taken\"><ruby>満席<rt>まんせき</rt></ruby></span>になっています。"
+    },
+    {
+      "speaker": "news",
+      "text": "JR東海は、1月3日に、東海道新幹線を上りと下り合わせて486本走らせます。",
+      "zh": "JR东海将在1月3日开行东海道新干线上下行合计486班。",
+      "en": "JR Central will run a total of 486 Tokaido Shinkansen trains in both directions on January 3.",
+      "tts": "JR東海は、1月3日に、東海道新幹線をのぼりとくだり合わせて、よんひゃくはちじゅうろっぽん走らせます。",
+      "ruby": "JR<ruby>東海<rt>とうかい</rt></ruby>は、1<ruby>月<rt>がつ</rt></ruby><ruby>3日<rt>みっか</rt></ruby>に、<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>を<ruby>上り<rt>のぼり</rt></ruby>と<ruby>下り<rt>くだり</rt></ruby><ruby>合わ<rt>あわ</rt></ruby>せて486<ruby>本<rt>ほん</rt></ruby><ruby>走ら<rt>はしら</rt></ruby>せます。"
+    },
+    {
+      "speaker": "news",
+      "text": "これは、年末年始の一日の本数としては、これまでで一番多いということです。",
+      "zh": "这是年末年初期间单日开行班次中历来最多的。",
+      "en": "That is the most trains ever for a single day over the New Year holidays.",
+      "ruby": "これは、<span class=\"vw\" data-ja=\"年末年始\" data-reading=\"ねんまつねんし\" data-en=\"year-end and New Year holidays\"><ruby>年末年始<rt>ねんまつねんし</rt></ruby></span>の<ruby>一日<rt>いちにち</rt></ruby>の<ruby>本数<rt>ほんすう</rt></ruby>としては、これまでで<ruby>一番<rt>いちばん</rt></ruby><ruby>多い<rt>おおい</rt></ruby>ということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "JRの各社は、早めに予約をして、日にちや時間をずらして利用してほしいと呼びかけています。",
+      "zh": "JR各公司呼吁乘客尽早预订，并错开日期和时间出行。",
+      "en": "The JR companies are urging people to book early and to travel on different days or at different times.",
+      "ruby": "JRの<ruby>各社<rt>かくしゃ</rt></ruby>は、<ruby>早め<rt>はやめ</rt></ruby>に<ruby>予約<rt>よやく</rt></ruby>をして、<ruby>日<rt>ひ</rt></ruby>にちや<ruby>時間<rt>じかん</rt></ruby>をずらして<ruby>利用<rt>りよう</rt></ruby>してほしいと<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "年末年始の期間は、何日間ですか。",
+      "tts": "年末年始の期間は、なんにちかんですか。",
+      "ruby": "<span class=\"vw\" data-ja=\"年末年始\" data-reading=\"ねんまつねんし\" data-en=\"year-end and New Year holidays\"><ruby>年末年始<rt>ねんまつねんし</rt></ruby></span>の<ruby>期間<rt>きかん</rt></ruby>は、<ruby>何日間<rt>なんにちかん</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Twelve days, from December twenty-fifth to January fifth."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月9日までに予約された指定席は、全部で何席でしたか。",
+      "tts": "じゅうにがつここのかまでに予約された指定席は、全部で何席でしたか。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby><ruby>9日<rt>ここのか</rt></ruby>までに<ruby>予約<rt>よやく</rt></ruby>された<ruby>指定席<rt>していせき</rt></ruby>は、<ruby>全部<rt>ぜんぶ</rt></ruby>で<ruby>何<rt>なに</rt></ruby><ruby>席<rt>せき</rt></ruby>でしたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Five point zero two million seats."
+    },
+    {
+      "speaker": "slow",
+      "text": "上りのピークは、何月何日の見込みですか。",
+      "tts": "のぼりのピークは、何月何日の見込みですか。",
+      "ruby": "<ruby>上り<rt>のぼり</rt></ruby>のピークは、<ruby>何月何日<rt>なんがつなんにち</rt></ruby>の<span class=\"vw\" data-ja=\"見込み\" data-reading=\"みこみ\" data-en=\"expectation; forecast\"><ruby>見込み<rt>みこみ</rt></ruby></span>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "January third."
+    },
+    {
+      "speaker": "slow",
+      "text": "予約が減ったのは、どの新幹線ですか。",
+      "ruby": "<ruby>予約<rt>よやく</rt></ruby>が<ruby>減っ<rt>へっ</rt></ruby>たのは、どの<ruby>新幹線<rt>しんかんせん</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "The Hokkaido and Tohoku bullet trains."
+    },
+    {
+      "speaker": "slow",
+      "text": "JR東海は、1月3日に東海道新幹線を何本走らせますか。",
+      "ruby": "JR<ruby>東海<rt>とうかい</rt></ruby>は、1<ruby>月<rt>がつ</rt></ruby><ruby>3日<rt>みっか</rt></ruby>に<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>を<ruby>何本<rt>なんぼん</rt></ruby><ruby>走ら<rt>はしら</rt></ruby>せますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Four hundred eighty-six trains."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
