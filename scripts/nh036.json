@@ -1,0 +1,507 @@
+{
+  "episode": 36,
+  "title": "サントリーにサイバー攻撃、お酒や飲み物の出荷が1日ストップ",
+  "titleZh": "三得利遭网络攻击，酒和饮料出货停了一天",
+  "titleEn": "Cyberattack on Suntory halts drink and alcohol shipments for a day",
+  "date": "2026-12-11",
+  "source": "NHK / 共同通信 / TBS NEWS DIG / 読売新聞 / 読売テレビ / Impress Watch（アサヒの件）",
+  "level": "N3-N2",
+  "contentVersion": "2026121101",
+  "grammar": [
+    {
+      "pattern": "〜も含めて",
+      "meaning": "including ~",
+      "meaningZh": "包括……在内",
+      "formation": "Noun + も含めて",
+      "example": "会社は、サイバー攻撃かどうかも含めて、原因を調べていました。",
+      "translation": "The company had been investigating the cause, including whether it was a cyberattack.",
+      "note": "Adds one more item to what is covered, often a surprising or important one.",
+      "noteZh": "把某一项也包括进去，常用于强调重要或意外的一项。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜はずだった",
+      "meaning": "was supposed to ~ (but didn't)",
+      "meaningZh": "本应该……（但没有）",
+      "formation": "Plain form / Noun + の + はずだった",
+      "example": "今日届くはずだった商品が届いていない。",
+      "translation": "Goods that should have arrived today have not arrived.",
+      "note": "Expresses an expectation that did not come true.",
+      "noteZh": "表示原本预期的事情没有实现。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜を控える",
+      "meaning": "to refrain from ~",
+      "meaningZh": "避免……，暂不……",
+      "formation": "Noun + を控える",
+      "example": "「セキュリティの観点から回答を控える」としています。",
+      "translation": "It says it will refrain from answering for security reasons.",
+      "note": "A polite, formal way to say you will not do something.",
+      "noteZh": "礼貌、正式地表示不做某事。",
+      "level": "N2"
+    },
+    {
+      "pattern": "〜見込みだ",
+      "meaning": "is expected to ~",
+      "meaningZh": "预计……",
+      "formation": "Verb dictionary form + 見込みだ",
+      "example": "12日から出荷を再開できる見込みだということです。",
+      "translation": "It expects to be able to resume shipments from the 12th.",
+      "note": "Used in news for forecasts and plans that are likely but not certain.",
+      "noteZh": "新闻中用于表示很可能但尚未确定的预测或计划。",
+      "level": "N2"
+    },
+    {
+      "pattern": "〜に向けて",
+      "meaning": "toward ~, ahead of ~",
+      "meaningZh": "面向……，为了……",
+      "formation": "Noun + に向けて",
+      "example": "12月は、年末年始に向けて、お酒や飲み物の注文が増える時期です。",
+      "translation": "December is when orders for alcohol and drinks rise ahead of the holidays.",
+      "note": "Shows a goal or upcoming event that actions are aimed at.",
+      "noteZh": "表示行动所针对的目标或即将到来的事件。",
+      "level": "N2"
+    }
+  ],
+  "practiceZh": [
+    "攻撃を受けたのは、商品の出荷を管理するシステムです。\n遭到攻击的是管理商品出货的系统。\n「出荷」：出货，发货；「管理する」：管理",
+    "会社は、サイバー攻撃かどうかも含めて、原因を調べていました。\n公司当时正在调查原因，包括是否为网络攻击。\n「〜も含めて」：包括……在内",
+    "一部の卸売業者からは、「今日届くはずだった商品が届いていない」という声が上がっています。\n部分批发商表示：“今天本该送到的商品还没到。”\n「卸売業者」：批发商；「〜はずだった」：本应该……；「声が上がる」：有人发出声音",
+    "会社は、詳しい状況について、「セキュリティの観点から回答を控える」としています。\n关于详细情况，公司表示“出于安全考虑，不便回答”。\n「観点」：角度，观点；「控える」：避免，暂不",
+    "個人情報が漏れたかどうかについては、今、確認しているということです。\n至于个人信息是否泄露，据说目前正在确认。\n「漏れる」：泄露；「〜かどうか」：是否……",
+    "会社は、代わりのシステムを作っていて、12日から出荷を再開できる見込みだということです。\n公司正在搭建替代系统，预计从12日起可以恢复出货。\n「再開」：重新开始；「見込み」：预计"
+  ],
+  "characters": {
+    "guide": {
+      "voice": "Charon",
+      "role": "日本語の案内役",
+      "lang": "ja",
+      "rate": "+0%"
+    },
+    "news": {
+      "voice": "Leda",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "+0%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "出荷",
+      "reading": "しゅっか",
+      "en": "shipment, shipping",
+      "zh": "出货，发货"
+    },
+    {
+      "ja": "障害",
+      "reading": "しょうがい",
+      "en": "failure, outage",
+      "zh": "故障"
+    },
+    {
+      "ja": "卸売業者",
+      "reading": "おろしうりぎょうしゃ",
+      "en": "wholesaler",
+      "zh": "批发商"
+    },
+    {
+      "ja": "観点",
+      "reading": "かんてん",
+      "en": "point of view, standpoint",
+      "zh": "观点，角度"
+    },
+    {
+      "ja": "控える",
+      "reading": "ひかえる",
+      "en": "to refrain from",
+      "zh": "避免，暂不"
+    },
+    {
+      "ja": "漏れる",
+      "reading": "もれる",
+      "en": "to leak",
+      "zh": "泄露，漏出"
+    },
+    {
+      "ja": "再開",
+      "reading": "さいかい",
+      "en": "resumption, to resume",
+      "zh": "重新开始，恢复"
+    },
+    {
+      "ja": "見込み",
+      "reading": "みこみ",
+      "en": "expectation, outlook",
+      "zh": "预计，预期"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "サントリーは、何日の出荷の業務を止めましたか。",
+      "a": "11日です。お酒や清涼飲料の出荷を止めました。"
+    },
+    {
+      "q": "攻撃を受けたのは、どんなシステムですか。",
+      "a": "商品の出荷を管理するシステムです。"
+    },
+    {
+      "q": "出荷は、いつから再開できる見込みですか。",
+      "a": "12日からです。代わりのシステムを使います。"
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "guide",
+      "text": "こんにちは。日本語で聞くニュースです。今日は12月11日、金曜日です。",
+      "zh": "你好，这里是“用日语听新闻”。今天是12月11日，星期五。",
+      "en": "Hello, this is Japanese News to Listen To. Today is Friday, December 11th.",
+      "tts": "こんにちは。日本語で聞くニュースです。きょうは、じゅうにがつ、じゅういちにち、きんようびです。",
+      "ruby": "こんにちは。<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>聞く<rt>きく</rt></ruby>ニュースです。<ruby>今日<rt>きょう</rt></ruby>は12<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>、<ruby>金曜日<rt>きんようび</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "今日届くはずの飲み物が、届かない。大手の飲料メーカーで、そんなことが起きました。",
+      "zh": "今天本该送到的饮料，却没有送到。一家大型饮料厂商就发生了这样的事。",
+      "en": "Drinks that were supposed to arrive today don't arrive. That happened at a major beverage maker.",
+      "ruby": "<ruby>今日<rt>きょう</rt></ruby><ruby>届く<rt>とどく</rt></ruby>はずの<ruby>飲み物<rt>のみもの</rt></ruby>が、<ruby>届か<rt>とどか</rt></ruby>ない。<ruby>大手<rt>おおて</rt></ruby>の<ruby>飲料<rt>いんりょう</rt></ruby>メーカーで、そんなことが<ruby>起き<rt>おき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "飲料大手のサントリーホールディングスは11日、グループのシステムがサイバー攻撃を受けたと発表しました。",
+      "zh": "饮料巨头三得利控股11日宣布，集团的系统遭到了网络攻击。",
+      "en": "Beverage giant Suntory Holdings announced on the 11th that a group system had been hit by a cyberattack.",
+      "tts": "飲料大手のサントリーホールディングスはじゅういちにち、グループのシステムがサイバー攻撃を受けたと発表しました。",
+      "ruby": "<ruby>飲料<rt>いんりょう</rt></ruby><ruby>大手<rt>おおて</rt></ruby>のサントリーホールディングスは11<ruby>日<rt>にち</rt></ruby>、グループのシステムがサイバー<ruby>攻撃<rt>こうげき</rt></ruby>を<ruby>受け<rt>うけ</rt></ruby>たと<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "サントリーは、ビールやウイスキー、お茶やコーヒーなどを作って売っている会社です。",
+      "zh": "三得利是一家生产和销售啤酒、威士忌、茶和咖啡等的公司。",
+      "en": "Suntory is a company that makes and sells beer, whisky, tea, coffee and more.",
+      "ruby": "サントリーは、ビールやウイスキー、お<ruby>茶<rt>ちゃ</rt></ruby>やコーヒーなどを<ruby>作っ<rt>つくっ</rt></ruby>て<ruby>売っ<rt>うっ</rt></ruby>ている<ruby>会社<rt>かいしゃ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "攻撃を受けたのは、商品の出荷を管理するシステムです。",
+      "zh": "遭到攻击的是管理商品出货的系统。",
+      "en": "The system that was attacked is the one that manages product shipments.",
+      "ruby": "<ruby>攻撃<rt>こうげき</rt></ruby>を<ruby>受け<rt>うけ</rt></ruby>たのは、<ruby>商品<rt>しょうひん</rt></ruby>の<span class=\"vw\" data-ja=\"出荷\" data-reading=\"しゅっか\" data-en=\"shipment, shipping\"><ruby>出荷<rt>しゅっか</rt></ruby></span>を<ruby>管理<rt>かんり</rt></ruby>するシステムです。"
+    },
+    {
+      "speaker": "news",
+      "text": "このシステムでは、10日から障害が起きていました。",
+      "zh": "这个系统从10日起就发生了故障。",
+      "en": "That system had been down since the 10th.",
+      "tts": "このシステムでは、とおかから障害が起きていました。",
+      "ruby": "このシステムでは、<ruby>10日<rt>とおか</rt></ruby>から<span class=\"vw\" data-ja=\"障害\" data-reading=\"しょうがい\" data-en=\"failure, outage\"><ruby>障害<rt>しょうがい</rt></ruby></span>が<ruby>起き<rt>おき</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は、サイバー攻撃かどうかも含めて、原因を調べていました。",
+      "zh": "公司当时正在调查原因，包括是否为网络攻击。",
+      "en": "The company had been investigating the cause, including whether it was a cyberattack.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、サイバー<ruby>攻撃<rt>こうげき</rt></ruby>かどうかも<ruby>含め<rt>ふくめ</rt></ruby>て、<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調べ<rt>しらべ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "この影響で、サントリーは、11日のお酒や清涼飲料の出荷の業務を止めました。",
+      "zh": "受此影响，三得利停止了11日酒类和清凉饮料的出货业务。",
+      "en": "Because of this, Suntory stopped shipping alcoholic drinks and soft drinks on the 11th.",
+      "tts": "この影響で、サントリーは、じゅういちにちのお酒や清涼飲料の出荷の業務を止めました。",
+      "ruby": "この<ruby>影響<rt>えいきょう</rt></ruby>で、サントリーは、11<ruby>日<rt>にち</rt></ruby>のお<ruby>酒<rt>さけ</rt></ruby>や<ruby>清涼飲料<rt>せいりょういんりょう</rt></ruby>の<span class=\"vw\" data-ja=\"出荷\" data-reading=\"しゅっか\" data-en=\"shipment, shipping\"><ruby>出荷<rt>しゅっか</rt></ruby></span>の<ruby>業務<rt>ぎょうむ</rt></ruby>を<ruby>止め<rt>とめ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "一部の卸売業者からは、「今日届くはずだった商品が届いていない」という声が上がっています。",
+      "zh": "部分批发商表示：“今天本该送到的商品还没到。”",
+      "en": "Some wholesalers have said that \"goods that should have arrived today have not arrived.\"",
+      "ruby": "<ruby>一部<rt>いちぶ</rt></ruby>の<span class=\"vw\" data-ja=\"卸売業者\" data-reading=\"おろしうりぎょうしゃ\" data-en=\"wholesaler\"><ruby>卸売<rt>おろしうり</rt></ruby><ruby>業者<rt>ぎょうしゃ</rt></ruby></span>からは、「<ruby>今日<rt>きょう</rt></ruby><ruby>届く<rt>とどく</rt></ruby>はずだった<ruby>商品<rt>しょうひん</rt></ruby>が<ruby>届い<rt>とどい</rt></ruby>ていない」という<ruby>声<rt>こえ</rt></ruby>が<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は、詳しい状況について、「セキュリティの観点から回答を控える」としています。",
+      "zh": "关于详细情况，公司表示“出于安全考虑，不便回答”。",
+      "en": "The company says it will \"refrain from answering for security reasons\" about the details.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>詳しい<rt>くわしい</rt></ruby><ruby>状況<rt>じょうきょう</rt></ruby>について、「セキュリティの<span class=\"vw\" data-ja=\"観点\" data-reading=\"かんてん\" data-en=\"point of view, standpoint\"><ruby>観点<rt>かんてん</rt></ruby></span>から<ruby>回答<rt>かいとう</rt></ruby>を<span class=\"vw\" data-ja=\"控える\" data-reading=\"ひかえる\" data-en=\"to refrain from\"><ruby>控え<rt>ひかえ</rt></ruby>る</span>」としています。"
+    },
+    {
+      "speaker": "news",
+      "text": "個人情報が漏れたかどうかについては、今、確認しているということです。",
+      "zh": "至于个人信息是否泄露，据说目前正在确认。",
+      "en": "Whether personal information was leaked is still being checked, it says.",
+      "ruby": "<ruby>個人情報<rt>こじんじょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たかどうかについては、<ruby>今<rt>いま</rt></ruby>、<ruby>確認し<rt>かくにんし</rt></ruby>ているということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は、代わりのシステムを作っていて、12日から出荷を再開できる見込みだということです。",
+      "zh": "公司正在搭建替代系统，预计从12日起可以恢复出货。",
+      "en": "The company is building a replacement system and expects to be able to resume shipments from the 12th.",
+      "tts": "会社は、代わりのシステムを作っていて、じゅうににちから出荷を再開できる見込みだということです。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>代わり<rt>かわり</rt></ruby>のシステムを<ruby>作っ<rt>つくっ</rt></ruby>ていて、12<ruby>日<rt>にち</rt></ruby>から<span class=\"vw\" data-ja=\"出荷\" data-reading=\"しゅっか\" data-en=\"shipment, shipping\"><ruby>出荷<rt>しゅっか</rt></ruby></span>を<span class=\"vw\" data-ja=\"再開\" data-reading=\"さいかい\" data-en=\"resumption, to resume\"><ruby>再開<rt>さいかい</rt></ruby></span>できる<span class=\"vw\" data-ja=\"見込み\" data-reading=\"みこみ\" data-en=\"expectation, outlook\"><ruby>見込み<rt>みこみ</rt></ruby></span>だということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "サントリーホールディングスは、「お客様、お得意先様にはご迷惑、ご心配をおかけしますことをおわび申し上げます」とコメントしています。",
+      "zh": "三得利控股发表评论说：“给顾客和客户带来麻烦和担忧，我们深表歉意。”",
+      "en": "Suntory Holdings commented, \"We apologize for the trouble and worry this causes our customers and business partners.\"",
+      "ruby": "サントリーホールディングスは、「お<ruby>客様<rt>きゃくさま</rt></ruby>、お<ruby>得意先<rt>とくいさき</rt></ruby><ruby>様<rt>さま</rt></ruby>にはご<ruby>迷惑<rt>めいわく</rt></ruby>、ご<ruby>心配<rt>しんぱい</rt></ruby>をおかけしますことをおわび<ruby>申し上げ<rt>もうしあげ</rt></ruby>ます」とコメントしています。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月は、年末年始に向けて、お酒や飲み物の注文が増える時期です。",
+      "zh": "12月是临近年末年初、酒类和饮料订单增加的时期。",
+      "en": "December is when orders for alcohol and drinks rise ahead of the year-end and New Year holidays.",
+      "tts": "じゅうにがつは、年末年始に向けて、お酒や飲み物の注文が増える時期です。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>は、<ruby>年末年始<rt>ねんまつねんし</rt></ruby>に<ruby>向け<rt>むけ</rt></ruby>て、お<ruby>酒<rt>さけ</rt></ruby>や<ruby>飲み物<rt>のみもの</rt></ruby>の<ruby>注文<rt>ちゅうもん</rt></ruby>が<ruby>増え<rt>ふえ</rt></ruby>る<ruby>時期<rt>じき</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "飲料大手では、去年9月にも、アサヒグループホールディングスがサイバー攻撃を受けました。",
+      "zh": "在饮料巨头中，去年9月朝日集团控股也曾遭到网络攻击。",
+      "en": "Among the big beverage makers, Asahi Group Holdings was also hit by a cyberattack last September.",
+      "tts": "飲料大手では、去年くがつにも、アサヒグループホールディングスがサイバー攻撃を受けました。",
+      "ruby": "<ruby>飲料<rt>いんりょう</rt></ruby><ruby>大手<rt>おおて</rt></ruby>では、<ruby>去年<rt>きょねん</rt></ruby>9<ruby>月<rt>がつ</rt></ruby>にも、アサヒグループホールディングスがサイバー<ruby>攻撃<rt>こうげき</rt></ruby>を<ruby>受け<rt>うけ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "このときも、商品の出荷が一時止まるなどの影響が出ました。",
+      "zh": "当时也出现了商品出货一度停止等影响。",
+      "en": "That time too, product shipments were temporarily halted, among other effects.",
+      "ruby": "このときも、<ruby>商品<rt>しょうひん</rt></ruby>の<span class=\"vw\" data-ja=\"出荷\" data-reading=\"しゅっか\" data-en=\"shipment, shipping\"><ruby>出荷<rt>しゅっか</rt></ruby></span>が<ruby>一時<rt>いちじ</rt></ruby><ruby>止ま<rt>とま</rt></ruby>るなどの<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "アサヒでは、一部の商品がお店に届くのが遅れました。",
+      "zh": "在朝日，部分商品送到店里的时间被推迟了。",
+      "en": "At Asahi, some products were late reaching stores.",
+      "ruby": "アサヒでは、<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>商品<rt>しょうひん</rt></ruby>がお<ruby>店<rt>みせ</rt></ruby>に<ruby>届く<rt>とどく</rt></ruby>のが<ruby>遅れ<rt>おくれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "guide",
+      "text": "自動販売機やコンビニで、サントリーの飲み物を見ない日は、ほとんどないかもしれません。",
+      "zh": "在自动售货机和便利店，几乎没有一天看不到三得利的饮料吧。",
+      "en": "There's hardly a day you don't see Suntory drinks in vending machines or convenience stores.",
+      "ruby": "<ruby>自動販売機<rt>じどうはんばいき</rt></ruby>やコンビニで、サントリーの<ruby>飲み物<rt>のみもの</rt></ruby>を<ruby>見な<rt>みな</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>は、ほとんどないかもしれません。"
+    },
+    {
+      "speaker": "guide",
+      "text": "今回、攻撃を受けたのは、商品を、どこに、いくつ送るかを管理するシステムです。",
+      "zh": "这次遭到攻击的，是管理商品送往哪里、送多少的系统。",
+      "en": "What was attacked this time is the system that manages where products go and how many are sent.",
+      "ruby": "<ruby>今回<rt>こんかい</rt></ruby>、<ruby>攻撃<rt>こうげき</rt></ruby>を<ruby>受け<rt>うけ</rt></ruby>たのは、<ruby>商品<rt>しょうひん</rt></ruby>を、どこに、いくつ<ruby>送る<rt>おくる</rt></ruby>かを<ruby>管理<rt>かんり</rt></ruby>するシステムです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "飲み物がたくさんあっても、このシステムが動かないと、お店に送ることができません。",
+      "zh": "即使有很多饮料，这个系统不运转，也没法送到店里。",
+      "en": "Even with plenty of drinks on hand, they can't be sent to stores if this system isn't working.",
+      "ruby": "<ruby>飲み物<rt>のみもの</rt></ruby>がたくさんあっても、このシステムが<ruby>動か<rt>うごか</rt></ruby>ないと、お<ruby>店<rt>みせ</rt></ruby>に<ruby>送る<rt>おくる</rt></ruby>ことができません。"
+    },
+    {
+      "speaker": "guide",
+      "text": "卸売業者というのは、メーカーから商品を買って、スーパーや酒屋などに届ける会社のことです。",
+      "zh": "批发商是指从厂家买进商品，再送到超市和酒铺等的公司。",
+      "en": "A wholesaler is a company that buys goods from makers and delivers them to supermarkets, liquor stores and so on.",
+      "ruby": "<span class=\"vw\" data-ja=\"卸売業者\" data-reading=\"おろしうりぎょうしゃ\" data-en=\"wholesaler\"><ruby>卸売<rt>おろしうり</rt></ruby><ruby>業者<rt>ぎょうしゃ</rt></ruby></span>というのは、メーカーから<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>買っ<rt>かっ</rt></ruby>て、スーパーや<ruby>酒屋<rt>さかや</rt></ruby>などに<ruby>届け<rt>とどけ</rt></ruby>る<ruby>会社<rt>かいしゃ</rt></ruby>のことです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "その卸売業者から、「届くはずの商品が届かない」という声が出ました。",
+      "zh": "正是这些批发商说“本该送到的商品没送到”。",
+      "en": "It was those wholesalers who said goods that were supposed to arrive did not.",
+      "ruby": "その<span class=\"vw\" data-ja=\"卸売業者\" data-reading=\"おろしうりぎょうしゃ\" data-en=\"wholesaler\"><ruby>卸売<rt>おろしうり</rt></ruby><ruby>業者<rt>ぎょうしゃ</rt></ruby></span>から、「<ruby>届く<rt>とどく</rt></ruby>はずの<ruby>商品<rt>しょうひん</rt></ruby>が<ruby>届か<rt>とどか</rt></ruby>ない」という<ruby>声<rt>こえ</rt></ruby>が<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "guide",
+      "text": "しかも、12月は、忘年会やお正月の準備で、お酒や飲み物がよく売れる時期です。",
+      "zh": "而且，12月因为年终聚会和准备过年，正是酒和饮料卖得好的时候。",
+      "en": "What's more, December is when alcohol and drinks sell well, for year-end parties and New Year preparations.",
+      "tts": "しかも、じゅうにがつは、忘年会やお正月の準備で、お酒や飲み物がよく売れる時期です。",
+      "ruby": "しかも、12<ruby>月<rt>がつ</rt></ruby>は、<ruby>忘年会<rt>ぼうねんかい</rt></ruby>やお<ruby>正月<rt>しょうがつ</rt></ruby>の<ruby>準備<rt>じゅんび</rt></ruby>で、お<ruby>酒<rt>さけ</rt></ruby>や<ruby>飲み物<rt>のみもの</rt></ruby>がよく<ruby>売れ<rt>うれ</rt></ruby>る<ruby>時期<rt>じき</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "そんな大事な時期に、出荷が丸一日止まってしまいました。",
+      "zh": "在这么重要的时期，出货整整停了一天。",
+      "en": "At such an important time, shipments stopped for a whole day.",
+      "ruby": "そんな<ruby>大事<rt>だいじ</rt></ruby>な<ruby>時期<rt>じき</rt></ruby>に、<span class=\"vw\" data-ja=\"出荷\" data-reading=\"しゅっか\" data-en=\"shipment, shipping\"><ruby>出荷<rt>しゅっか</rt></ruby></span>が<ruby>丸一日<rt>まるいちにち</rt></ruby><ruby>止ま<rt>とま</rt></ruby>ってしまいました。"
+    },
+    {
+      "speaker": "guide",
+      "text": "会社は、代わりのシステムを使って、12日から出荷を再開する見込みです。",
+      "zh": "公司预计用替代系统从12日起恢复出货。",
+      "en": "The company expects to resume shipments from the 12th using a replacement system.",
+      "tts": "会社は、代わりのシステムを使って、じゅうににちから出荷を再開する見込みです。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>代わり<rt>かわり</rt></ruby>のシステムを<ruby>使って<rt>つかって</rt></ruby>、12<ruby>日<rt>にち</rt></ruby>から<span class=\"vw\" data-ja=\"出荷\" data-reading=\"しゅっか\" data-en=\"shipment, shipping\"><ruby>出荷<rt>しゅっか</rt></ruby></span>を<span class=\"vw\" data-ja=\"再開\" data-reading=\"さいかい\" data-en=\"resumption, to resume\"><ruby>再開<rt>さいかい</rt></ruby></span>する<span class=\"vw\" data-ja=\"見込み\" data-reading=\"みこみ\" data-en=\"expectation, outlook\"><ruby>見込み<rt>みこみ</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "一日で再開できるなら、少しほっとしますね。",
+      "zh": "如果一天就能恢复，倒是让人松了口气。",
+      "en": "If it can restart after one day, that's a bit of a relief.",
+      "ruby": "<ruby>一日<rt>ついたち</rt></ruby>で<span class=\"vw\" data-ja=\"再開\" data-reading=\"さいかい\" data-en=\"resumption, to resume\"><ruby>再開<rt>さいかい</rt></ruby></span>できるなら、<ruby>少し<rt>すこし</rt></ruby>ほっとしますね。"
+    },
+    {
+      "speaker": "guide",
+      "text": "ただ、個人情報が漏れたかどうかは、まだ分かっていません。",
+      "zh": "不过，个人信息是否泄露还不清楚。",
+      "en": "However, it's not yet known whether personal information was leaked.",
+      "ruby": "ただ、<ruby>個人情報<rt>こじんじょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たかどうかは、まだ<ruby>分か<rt>わか</rt></ruby>っていません。"
+    },
+    {
+      "speaker": "guide",
+      "text": "去年は、同じ飲料大手のアサヒも、サイバー攻撃で出荷が止まりました。",
+      "zh": "去年，同为饮料巨头的朝日也因网络攻击导致出货停止。",
+      "en": "Last year, Asahi, another big beverage maker, also had shipments stopped by a cyberattack.",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>は、<ruby>同じ<rt>おなじ</rt></ruby><ruby>飲料<rt>いんりょう</rt></ruby><ruby>大手<rt>おおて</rt></ruby>のアサヒも、サイバー<ruby>攻撃<rt>こうげき</rt></ruby>で<span class=\"vw\" data-ja=\"出荷\" data-reading=\"しゅっか\" data-en=\"shipment, shipping\"><ruby>出荷<rt>しゅっか</rt></ruby></span>が<ruby>止まり<rt>とまり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "guide",
+      "text": "アサヒのときは、元の状態に戻すまでに、何か月もかかりました。",
+      "zh": "朝日那次，花了好几个月才恢复原状。",
+      "en": "In Asahi's case, it took months to get back to normal.",
+      "ruby": "アサヒのときは、<ruby>元の<rt>もとの</rt></ruby><ruby>状態<rt>じょうたい</rt></ruby>に<ruby>戻す<rt>もどす</rt></ruby>までに、<ruby>何か月<rt>なんかげつ</rt></ruby>もかかりました。"
+    },
+    {
+      "speaker": "guide",
+      "text": "会社のシステムが一つ止まるだけで、私たちの身近な商品にも影響が出ることがあります。",
+      "zh": "公司的一个系统停下来，就可能影响到我们身边的商品。",
+      "en": "Just one company system going down can affect products close to our everyday lives.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>のシステムが<ruby>一つ<rt>ひとつ</rt></ruby><ruby>止ま<rt>とま</rt></ruby>るだけで、<ruby>私たち<rt>わたしたち</rt></ruby>の<ruby>身近<rt>みじか</rt></ruby>な<ruby>商品<rt>しょうひん</rt></ruby>にも<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出る<rt>でる</rt></ruby>ことがあります。"
+    },
+    {
+      "speaker": "guide",
+      "text": "いつも何気なく買っている飲み物も、たくさんのシステムに支えられて、お店に並んでいるんですね。",
+      "zh": "我们平时随手买的饮料，也是靠许多系统支撑，才摆上了货架。",
+      "en": "Even the drinks we buy without a second thought reach store shelves thanks to many systems.",
+      "ruby": "いつも<ruby>何気な<rt>なにげな</rt></ruby>く<ruby>買っ<rt>かっ</rt></ruby>ている<ruby>飲み物<rt>のみもの</rt></ruby>も、たくさんのシステムに<ruby>支え<rt>ささえ</rt></ruby>られて、お<ruby>店<rt>みせ</rt></ruby>に<ruby>並ん<rt>ならん</rt></ruby>でいるんですね。"
+    },
+    {
+      "speaker": "guide",
+      "text": "それでは、もう一度、ニュースを聞いてみましょう。今度は、さっきより分かるはずです。",
+      "zh": "那么，我们再听一遍新闻吧。这次应该比刚才更容易听懂了。",
+      "en": "Now let's listen to the news once more. This time it should be easier to follow.",
+      "break": true,
+      "ruby": "それでは、もう<ruby>一度<rt>いちど</rt></ruby>、ニュースを<ruby>聞い<rt>きい</rt></ruby>てみましょう。<ruby>今度<rt>こんど</rt></ruby>は、さっきより<ruby>分か<rt>わか</rt></ruby>るはずです。"
+    },
+    {
+      "speaker": "news",
+      "text": "飲料大手のサントリーホールディングスは11日、グループのシステムがサイバー攻撃を受けたと発表しました。",
+      "zh": "饮料巨头三得利控股11日宣布，集团的系统遭到了网络攻击。",
+      "en": "Beverage giant Suntory Holdings announced on the 11th that a group system had been hit by a cyberattack.",
+      "tts": "飲料大手のサントリーホールディングスはじゅういちにち、グループのシステムがサイバー攻撃を受けたと発表しました。",
+      "ruby": "<ruby>飲料<rt>いんりょう</rt></ruby><ruby>大手<rt>おおて</rt></ruby>のサントリーホールディングスは11<ruby>日<rt>にち</rt></ruby>、グループのシステムがサイバー<ruby>攻撃<rt>こうげき</rt></ruby>を<ruby>受け<rt>うけ</rt></ruby>たと<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "サントリーは、ビールやウイスキー、お茶やコーヒーなどを作って売っている会社です。",
+      "zh": "三得利是一家生产和销售啤酒、威士忌、茶和咖啡等的公司。",
+      "en": "Suntory is a company that makes and sells beer, whisky, tea, coffee and more.",
+      "ruby": "サントリーは、ビールやウイスキー、お<ruby>茶<rt>ちゃ</rt></ruby>やコーヒーなどを<ruby>作っ<rt>つくっ</rt></ruby>て<ruby>売っ<rt>うっ</rt></ruby>ている<ruby>会社<rt>かいしゃ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "攻撃を受けたのは、商品の出荷を管理するシステムです。",
+      "zh": "遭到攻击的是管理商品出货的系统。",
+      "en": "The system that was attacked is the one that manages product shipments.",
+      "ruby": "<ruby>攻撃<rt>こうげき</rt></ruby>を<ruby>受け<rt>うけ</rt></ruby>たのは、<ruby>商品<rt>しょうひん</rt></ruby>の<span class=\"vw\" data-ja=\"出荷\" data-reading=\"しゅっか\" data-en=\"shipment, shipping\"><ruby>出荷<rt>しゅっか</rt></ruby></span>を<ruby>管理<rt>かんり</rt></ruby>するシステムです。"
+    },
+    {
+      "speaker": "news",
+      "text": "このシステムでは、10日から障害が起きていました。",
+      "zh": "这个系统从10日起就发生了故障。",
+      "en": "That system had been down since the 10th.",
+      "tts": "このシステムでは、とおかから障害が起きていました。",
+      "ruby": "このシステムでは、<ruby>10日<rt>とおか</rt></ruby>から<span class=\"vw\" data-ja=\"障害\" data-reading=\"しょうがい\" data-en=\"failure, outage\"><ruby>障害<rt>しょうがい</rt></ruby></span>が<ruby>起き<rt>おき</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は、サイバー攻撃かどうかも含めて、原因を調べていました。",
+      "zh": "公司当时正在调查原因，包括是否为网络攻击。",
+      "en": "The company had been investigating the cause, including whether it was a cyberattack.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、サイバー<ruby>攻撃<rt>こうげき</rt></ruby>かどうかも<ruby>含め<rt>ふくめ</rt></ruby>て、<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調べ<rt>しらべ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "この影響で、サントリーは、11日のお酒や清涼飲料の出荷の業務を止めました。",
+      "zh": "受此影响，三得利停止了11日酒类和清凉饮料的出货业务。",
+      "en": "Because of this, Suntory stopped shipping alcoholic drinks and soft drinks on the 11th.",
+      "tts": "この影響で、サントリーは、じゅういちにちのお酒や清涼飲料の出荷の業務を止めました。",
+      "ruby": "この<ruby>影響<rt>えいきょう</rt></ruby>で、サントリーは、11<ruby>日<rt>にち</rt></ruby>のお<ruby>酒<rt>さけ</rt></ruby>や<ruby>清涼飲料<rt>せいりょういんりょう</rt></ruby>の<span class=\"vw\" data-ja=\"出荷\" data-reading=\"しゅっか\" data-en=\"shipment, shipping\"><ruby>出荷<rt>しゅっか</rt></ruby></span>の<ruby>業務<rt>ぎょうむ</rt></ruby>を<ruby>止め<rt>とめ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "一部の卸売業者からは、「今日届くはずだった商品が届いていない」という声が上がっています。",
+      "zh": "部分批发商表示：“今天本该送到的商品还没到。”",
+      "en": "Some wholesalers have said that \"goods that should have arrived today have not arrived.\"",
+      "ruby": "<ruby>一部<rt>いちぶ</rt></ruby>の<span class=\"vw\" data-ja=\"卸売業者\" data-reading=\"おろしうりぎょうしゃ\" data-en=\"wholesaler\"><ruby>卸売<rt>おろしうり</rt></ruby><ruby>業者<rt>ぎょうしゃ</rt></ruby></span>からは、「<ruby>今日<rt>きょう</rt></ruby><ruby>届く<rt>とどく</rt></ruby>はずだった<ruby>商品<rt>しょうひん</rt></ruby>が<ruby>届い<rt>とどい</rt></ruby>ていない」という<ruby>声<rt>こえ</rt></ruby>が<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は、詳しい状況について、「セキュリティの観点から回答を控える」としています。",
+      "zh": "关于详细情况，公司表示“出于安全考虑，不便回答”。",
+      "en": "The company says it will \"refrain from answering for security reasons\" about the details.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>詳しい<rt>くわしい</rt></ruby><ruby>状況<rt>じょうきょう</rt></ruby>について、「セキュリティの<span class=\"vw\" data-ja=\"観点\" data-reading=\"かんてん\" data-en=\"point of view, standpoint\"><ruby>観点<rt>かんてん</rt></ruby></span>から<ruby>回答<rt>かいとう</rt></ruby>を<span class=\"vw\" data-ja=\"控える\" data-reading=\"ひかえる\" data-en=\"to refrain from\"><ruby>控え<rt>ひかえ</rt></ruby>る</span>」としています。"
+    },
+    {
+      "speaker": "news",
+      "text": "個人情報が漏れたかどうかについては、今、確認しているということです。",
+      "zh": "至于个人信息是否泄露，据说目前正在确认。",
+      "en": "Whether personal information was leaked is still being checked, it says.",
+      "ruby": "<ruby>個人情報<rt>こじんじょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たかどうかについては、<ruby>今<rt>いま</rt></ruby>、<ruby>確認し<rt>かくにんし</rt></ruby>ているということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は、代わりのシステムを作っていて、12日から出荷を再開できる見込みだということです。",
+      "zh": "公司正在搭建替代系统，预计从12日起可以恢复出货。",
+      "en": "The company is building a replacement system and expects to be able to resume shipments from the 12th.",
+      "tts": "会社は、代わりのシステムを作っていて、じゅうににちから出荷を再開できる見込みだということです。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>代わり<rt>かわり</rt></ruby>のシステムを<ruby>作っ<rt>つくっ</rt></ruby>ていて、12<ruby>日<rt>にち</rt></ruby>から<span class=\"vw\" data-ja=\"出荷\" data-reading=\"しゅっか\" data-en=\"shipment, shipping\"><ruby>出荷<rt>しゅっか</rt></ruby></span>を<span class=\"vw\" data-ja=\"再開\" data-reading=\"さいかい\" data-en=\"resumption, to resume\"><ruby>再開<rt>さいかい</rt></ruby></span>できる<span class=\"vw\" data-ja=\"見込み\" data-reading=\"みこみ\" data-en=\"expectation, outlook\"><ruby>見込み<rt>みこみ</rt></ruby></span>だということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "サントリーホールディングスは、「お客様、お得意先様にはご迷惑、ご心配をおかけしますことをおわび申し上げます」とコメントしています。",
+      "zh": "三得利控股发表评论说：“给顾客和客户带来麻烦和担忧，我们深表歉意。”",
+      "en": "Suntory Holdings commented, \"We apologize for the trouble and worry this causes our customers and business partners.\"",
+      "ruby": "サントリーホールディングスは、「お<ruby>客様<rt>きゃくさま</rt></ruby>、お<ruby>得意先<rt>とくいさき</rt></ruby><ruby>様<rt>さま</rt></ruby>にはご<ruby>迷惑<rt>めいわく</rt></ruby>、ご<ruby>心配<rt>しんぱい</rt></ruby>をおかけしますことをおわび<ruby>申し上げ<rt>もうしあげ</rt></ruby>ます」とコメントしています。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月は、年末年始に向けて、お酒や飲み物の注文が増える時期です。",
+      "zh": "12月是临近年末年初、酒类和饮料订单增加的时期。",
+      "en": "December is when orders for alcohol and drinks rise ahead of the year-end and New Year holidays.",
+      "tts": "じゅうにがつは、年末年始に向けて、お酒や飲み物の注文が増える時期です。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>は、<ruby>年末年始<rt>ねんまつねんし</rt></ruby>に<ruby>向け<rt>むけ</rt></ruby>て、お<ruby>酒<rt>さけ</rt></ruby>や<ruby>飲み物<rt>のみもの</rt></ruby>の<ruby>注文<rt>ちゅうもん</rt></ruby>が<ruby>増え<rt>ふえ</rt></ruby>る<ruby>時期<rt>じき</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "飲料大手では、去年9月にも、アサヒグループホールディングスがサイバー攻撃を受けました。",
+      "zh": "在饮料巨头中，去年9月朝日集团控股也曾遭到网络攻击。",
+      "en": "Among the big beverage makers, Asahi Group Holdings was also hit by a cyberattack last September.",
+      "tts": "飲料大手では、去年くがつにも、アサヒグループホールディングスがサイバー攻撃を受けました。",
+      "ruby": "<ruby>飲料<rt>いんりょう</rt></ruby><ruby>大手<rt>おおて</rt></ruby>では、<ruby>去年<rt>きょねん</rt></ruby>9<ruby>月<rt>がつ</rt></ruby>にも、アサヒグループホールディングスがサイバー<ruby>攻撃<rt>こうげき</rt></ruby>を<ruby>受け<rt>うけ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "このときも、商品の出荷が一時止まるなどの影響が出ました。",
+      "zh": "当时也出现了商品出货一度停止等影响。",
+      "en": "That time too, product shipments were temporarily halted, among other effects.",
+      "ruby": "このときも、<ruby>商品<rt>しょうひん</rt></ruby>の<span class=\"vw\" data-ja=\"出荷\" data-reading=\"しゅっか\" data-en=\"shipment, shipping\"><ruby>出荷<rt>しゅっか</rt></ruby></span>が<ruby>一時<rt>いちじ</rt></ruby><ruby>止ま<rt>とま</rt></ruby>るなどの<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "アサヒでは、一部の商品がお店に届くのが遅れました。",
+      "zh": "在朝日，部分商品送到店里的时间被推迟了。",
+      "en": "At Asahi, some products were late reaching stores.",
+      "ruby": "アサヒでは、<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>商品<rt>しょうひん</rt></ruby>がお<ruby>店<rt>みせ</rt></ruby>に<ruby>届く<rt>とどく</rt></ruby>のが<ruby>遅れ<rt>おくれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "guide",
+      "text": "あなたがいつも買う飲み物が、お店から急になくなったら、代わりに何を飲みますか。今日も聞いてくださって、ありがとうございました。また明日。",
+      "zh": "如果你常买的饮料突然从店里消失了，你会改喝什么呢？感谢今天的收听，明天见。",
+      "en": "If the drink you always buy suddenly disappeared from stores, what would you drink instead? Thanks for listening today. See you tomorrow.",
+      "ruby": "あなたがいつも<ruby>買う<rt>かう</rt></ruby><ruby>飲み物<rt>のみもの</rt></ruby>が、お<ruby>店<rt>みせ</rt></ruby>から<ruby>急に<rt>きゅうに</rt></ruby>なくなったら、<ruby>代わり<rt>かわり</rt></ruby>に<ruby>何を<rt>なにを</rt></ruby><ruby>飲み<rt>のみ</rt></ruby>ますか。<ruby>今日<rt>きょう</rt></ruby>も<ruby>聞い<rt>きい</rt></ruby>てくださって、ありがとうございました。また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
