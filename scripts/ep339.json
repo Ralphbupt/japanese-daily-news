@@ -1,0 +1,511 @@
+{
+  "episode": 339,
+  "title": "駅の落とし物で飾ったクリスマスツリー、北九州のJR折尾駅",
+  "titleZh": "用车站失物装饰的圣诞树亮相北九州JR折尾站",
+  "titleEn": "A Christmas tree decorated with a station's lost-and-found items",
+  "date": "2026-12-12",
+  "source": "NHK、RKB毎日放送、JR九州",
+  "level": "N5-N4",
+  "contentVersion": "2026121201",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "登場",
+      "reading": "とうじょう",
+      "en": "appearance; to appear (登場する)",
+      "zh": "登场；出现"
+    },
+    {
+      "ja": "落とし物",
+      "reading": "おとしもの",
+      "en": "lost item; something dropped",
+      "zh": "失物；遗失物"
+    },
+    {
+      "ja": "飾る",
+      "reading": "かざる",
+      "en": "to decorate",
+      "zh": "装饰"
+    },
+    {
+      "ja": "持ち主",
+      "reading": "もちぬし",
+      "en": "owner",
+      "zh": "物主；主人"
+    },
+    {
+      "ja": "捨てる",
+      "reading": "すてる",
+      "en": "to throw away",
+      "zh": "扔掉；丢弃"
+    },
+    {
+      "ja": "笑顔",
+      "reading": "えがお",
+      "en": "smiling face; smile",
+      "zh": "笑脸；笑容"
+    },
+    {
+      "ja": "渡す",
+      "reading": "わたす",
+      "en": "to hand over; to give",
+      "zh": "交给；递给"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜のは初めてです",
+      "meaning": "it is the first time to ~",
+      "meaningZh": "做……还是第一次",
+      "formation": "Verb (dictionary form) + のは初めてです",
+      "example": "折尾駅で、このようなツリーを作るのは初めてです。",
+      "translation": "This is the first time Orio Station has made a tree like this.",
+      "note": "の turns the verb phrase into a noun; 初めて says it has never happened before.",
+      "noteZh": "の把动词短语名词化，初めて表示以前从未有过。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜と一緒に",
+      "meaning": "together with ~",
+      "meaningZh": "和……一起",
+      "formation": "Noun + と一緒に + Verb",
+      "example": "生徒10人と駅員が、一緒に飾りつけをしました。",
+      "translation": "Ten students and station staff decorated it together.",
+      "note": "一緒に means together; と marks the people you do it with.",
+      "noteZh": "一緒に表示“一起”，と表示一起做事的对象。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜予定です",
+      "meaning": "it is planned that ~; is expected to ~",
+      "meaningZh": "预定……；计划……",
+      "formation": "Verb (dictionary form) + 予定です",
+      "example": "飾りは、全部で100個から200個ぐらいになる予定です。",
+      "translation": "There are expected to be about 100 to 200 decorations in all.",
+      "note": "Used for plans and schedules that are already decided.",
+      "noteZh": "用于已经定下来的计划或安排。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜として",
+      "meaning": "as ~ (in the role of ~)",
+      "meaningZh": "作为……",
+      "formation": "Noun + として",
+      "example": "この飾りをプレゼントとして、新しい持ち主に渡します。",
+      "translation": "They give these decorations to new owners as presents.",
+      "note": "Says what role or form something takes.",
+      "noteZh": "表示以某种身份、形式或用途。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "福岡県北九州市のJR折尾駅に、少し変わったクリスマスツリーが登場しました。\n福冈县北九州市的JR折尾站出现了一棵有点特别的圣诞树。\n登場 = appearance; to appear",
+    "ツリーは、駅の落とし物などで飾られています。\n这棵树是用车站的失物等装饰的。\n落とし物 = lost item\n飾る = to decorate",
+    "折尾駅で、このようなツリーを作るのは初めてです。\n折尾站做这样的圣诞树还是第一次。",
+    "12月10日、自由ケ丘高校の生徒10人と駅員が、一緒に飾りつけをしました。\n12月10日，自由丘高中的10名学生和车站工作人员一起装饰了圣诞树。",
+    "ツリーの高さは、2メートル以上あります。\n圣诞树高2米以上。",
+    "飾りになったのは、長い間、持ち主が見つからなかった駅の落とし物です。\n用作装饰的，是长时间没有找到失主的车站失物。\n持ち主 = owner",
+    "生徒たちが家から持ってきた、いらない物も使いました。\n学生们从家里带来的不需要的东西也用上了。",
+    "テーマは「捨てるものから、笑顔をつくる」です。\n主题是“用要扔掉的东西，创造笑容”。\n捨てる = to throw away\n笑顔 = smile",
+    "飾りは、全部で100個から200個ぐらいになる予定です。\n装饰品预计总共有100到200个左右。",
+    "12月25日には、この飾りをプレゼントとして、新しい持ち主に渡す会を開きます。\n12月25日将举办活动，把这些装饰品作为礼物送给新的主人。\n渡す = to hand over"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December twelfth: a train station in southwestern Japan has a Christmas tree with very unusual decorations. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "福岡県北九州市のJR折尾駅に、少し変わったクリスマスツリーが登場しました。",
+      "zh": "福冈县北九州市的JR折尾站出现了一棵有点特别的圣诞树。",
+      "en": "A slightly unusual Christmas tree has appeared at JR Orio Station in Kitakyushu, Fukuoka Prefecture.",
+      "tts": "福岡県北九州市のJRおりお駅に、少し変わったクリスマスツリーが登場しました。",
+      "ruby": "<ruby>福岡県<rt>ふくおかけん</rt></ruby><ruby>北九州市<rt>きたきゅうしゅうし</rt></ruby>のJR<ruby>折尾駅<rt>おりおえき</rt></ruby>に、<ruby>少し<rt>すこし</rt></ruby><ruby>変わ<rt>かわ</rt></ruby>ったクリスマスツリーが<span class=\"vw\" data-ja=\"登場\" data-reading=\"とうじょう\" data-en=\"appearance; to appear (登場する)\"><ruby>登場<rt>とうじょう</rt></ruby></span>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ツリーは、駅の落とし物などで飾られています。",
+      "zh": "这棵树是用车站的失物等装饰的。",
+      "en": "The tree is decorated with things such as items lost at the station.",
+      "ruby": "ツリーは、<ruby>駅<rt>えき</rt></ruby>の<span class=\"vw\" data-ja=\"落とし物\" data-reading=\"おとしもの\" data-en=\"lost item; something dropped\"><ruby>落とし物<rt>おとしもの</rt></ruby></span>などで<ruby>飾ら<rt>かざら</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "折尾駅で、このようなツリーを作るのは初めてです。",
+      "zh": "折尾站做这样的圣诞树还是第一次。",
+      "en": "This is the first time Orio Station has made a tree like this.",
+      "tts": "おりお駅で、このようなツリーを作るのは初めてです。",
+      "ruby": "<ruby>折尾駅<rt>おりおえき</rt></ruby>で、このようなツリーを<ruby>作る<rt>つくる</rt></ruby>のは<ruby>初めて<rt>はじめて</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月10日、自由ケ丘高校の生徒10人と駅員が、一緒に飾りつけをしました。",
+      "zh": "12月10日，自由丘高中的10名学生和车站工作人员一起装饰了圣诞树。",
+      "en": "On December 10, 10 students from Jiyugaoka High School decorated it together with station staff.",
+      "tts": "じゅうにがつとおか、じゆうがおか高校の生徒10人と駅員が、一緒に飾りつけをしました。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby><ruby>10日<rt>とおか</rt></ruby>、<ruby>自由ケ丘<rt>じゆうがおか</rt></ruby><ruby>高校<rt>こうこう</rt></ruby>の<ruby>生徒<rt>せいと</rt></ruby>10<ruby>人<rt>にん</rt></ruby>と<ruby>駅員<rt>えきいん</rt></ruby>が、<ruby>一緒に<rt>いっしょに</rt></ruby><ruby>飾り<rt>かざり</rt></ruby>つけをしました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ツリーの高さは、2メートル以上あります。",
+      "zh": "圣诞树高2米以上。",
+      "en": "The tree is more than 2 meters tall.",
+      "ruby": "ツリーの<ruby>高さ<rt>たかさ</rt></ruby>は、2メートル<ruby>以上<rt>いじょう</rt></ruby>あります。"
+    },
+    {
+      "speaker": "news",
+      "text": "飾りになったのは、長い間、持ち主が見つからなかった駅の落とし物です。",
+      "zh": "用作装饰的，是长时间没有找到失主的车站失物。",
+      "en": "The decorations are lost items from the station whose owners were not found for a long time.",
+      "ruby": "<ruby>飾り<rt>かざり</rt></ruby>になったのは、<ruby>長い間<rt>ながいあいだ</rt></ruby>、<span class=\"vw\" data-ja=\"持ち主\" data-reading=\"もちぬし\" data-en=\"owner\"><ruby>持ち主<rt>もちぬし</rt></ruby></span>が<ruby>見つ<rt>みつ</rt></ruby>からなかった<ruby>駅<rt>えき</rt></ruby>の<span class=\"vw\" data-ja=\"落とし物\" data-reading=\"おとしもの\" data-en=\"lost item; something dropped\"><ruby>落とし物<rt>おとしもの</rt></ruby></span>です。",
+      "tts": "飾りになったのは、ながいあいだ、持ち主が見つからなかった駅の落とし物です。"
+    },
+    {
+      "speaker": "news",
+      "text": "生徒たちが家から持ってきた、いらない物も使いました。",
+      "zh": "学生们从家里带来的不需要的东西也用上了。",
+      "en": "Things the students brought from home and no longer needed were also used.",
+      "ruby": "<ruby>生徒<rt>せいと</rt></ruby>たちが<ruby>家<rt>いえ</rt></ruby>から<ruby>持っ<rt>もっ</rt></ruby>てきた、いらない<ruby>物<rt>もの</rt></ruby>も<ruby>使い<rt>つかい</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "テーマは「捨てるものから、笑顔をつくる」です。",
+      "zh": "主题是“用要扔掉的东西，创造笑容”。",
+      "en": "The theme is \"Making smiles from things that would be thrown away.\"",
+      "ruby": "テーマは「<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>るものから</span>、<span class=\"vw\" data-ja=\"笑顔\" data-reading=\"えがお\" data-en=\"smiling face; smile\"><ruby>笑顔<rt>えがお</rt></ruby></span>をつくる」です。"
+    },
+    {
+      "speaker": "news",
+      "text": "飾りは、全部で100個から200個ぐらいになる予定です。",
+      "zh": "装饰品预计总共有100到200个左右。",
+      "en": "There are expected to be about 100 to 200 decorations in all.",
+      "tts": "飾りは、全部でひゃっこからにひゃっこぐらいになる予定です。",
+      "ruby": "<ruby>飾り<rt>かざり</rt></ruby>は、<ruby>全部<rt>ぜんぶ</rt></ruby>で100<ruby>個<rt>こ</rt></ruby>から200<ruby>個<rt>こ</rt></ruby>ぐらいになる<ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月25日には、この飾りをプレゼントとして、新しい持ち主に渡す会を開きます。",
+      "zh": "12月25日将举办活动，把这些装饰品作为礼物送给新的主人。",
+      "en": "On December 25, there will be an event to give the decorations to new owners as presents.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>には、この<ruby>飾り<rt>かざり</rt></ruby>をプレゼントとして、<ruby>新しい<rt>あたらしい</rt></ruby><span class=\"vw\" data-ja=\"持ち主\" data-reading=\"もちぬし\" data-en=\"owner\"><ruby>持ち主<rt>もちぬし</rt></ruby></span>に<span class=\"vw\" data-ja=\"渡す\" data-reading=\"わたす\" data-en=\"to hand over; to give\"><ruby>渡す<rt>わたす</rt></ruby></span><ruby>会<rt>かい</rt></ruby>を<ruby>開き<rt>ひらき</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "福岡県北九州市のJR折尾駅に、少し変わったクリスマスツリーが登場しました。",
+      "tts": "福岡県北九州市のJRおりお駅に、少し変わったクリスマスツリーが登場しました。",
+      "ruby": "<ruby>福岡県<rt>ふくおかけん</rt></ruby><ruby>北九州市<rt>きたきゅうしゅうし</rt></ruby>のJR<ruby>折尾駅<rt>おりおえき</rt></ruby>に、<ruby>少し<rt>すこし</rt></ruby><ruby>変わ<rt>かわ</rt></ruby>ったクリスマスツリーが<span class=\"vw\" data-ja=\"登場\" data-reading=\"とうじょう\" data-en=\"appearance; to appear (登場する)\"><ruby>登場<rt>とうじょう</rt></ruby></span>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A slightly unusual Christmas tree has appeared at Orio Station in Kitakyushu."
+    },
+    {
+      "speaker": "vocab",
+      "text": "登場",
+      "ruby": "<span class=\"vw\" data-ja=\"登場\" data-reading=\"とうじょう\" data-en=\"appearance; to appear (登場する)\"><ruby>登場<rt>とうじょう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to appear, to make an appearance."
+    },
+    {
+      "speaker": "slow",
+      "text": "ツリーは、駅の落とし物などで飾られています。",
+      "ruby": "ツリーは、<ruby>駅<rt>えき</rt></ruby>の<span class=\"vw\" data-ja=\"落とし物\" data-reading=\"おとしもの\" data-en=\"lost item; something dropped\"><ruby>落とし物<rt>おとしもの</rt></ruby></span>などで<ruby>飾ら<rt>かざら</rt></ruby>れています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The tree is decorated with things like items lost at the station."
+    },
+    {
+      "speaker": "vocab",
+      "text": "落とし物",
+      "ruby": "<span class=\"vw\" data-ja=\"落とし物\" data-reading=\"おとしもの\" data-en=\"lost item; something dropped\"><ruby>落とし物<rt>おとしもの</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a lost item, something someone dropped or left behind."
+    },
+    {
+      "speaker": "vocab",
+      "text": "飾る",
+      "ruby": "<span class=\"vw\" data-ja=\"飾る\" data-reading=\"かざる\" data-en=\"to decorate\"><ruby>飾る<rt>かざる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to decorate."
+    },
+    {
+      "speaker": "slow",
+      "text": "折尾駅で、このようなツリーを作るのは初めてです。",
+      "tts": "おりお駅で、このようなツリーを作るのは初めてです。",
+      "ruby": "<ruby>折尾駅<rt>おりおえき</rt></ruby>で、このようなツリーを<ruby>作る<rt>つくる</rt></ruby>のは<ruby>初めて<rt>はじめて</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "This is the first time the station has made a tree like this."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月10日、自由ケ丘高校の生徒10人と駅員が、一緒に飾りつけをしました。",
+      "tts": "じゅうにがつとおか、じゆうがおか高校の生徒10人と駅員が、一緒に飾りつけをしました。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby><ruby>10日<rt>とおか</rt></ruby>、<ruby>自由ケ丘<rt>じゆうがおか</rt></ruby><ruby>高校<rt>こうこう</rt></ruby>の<ruby>生徒<rt>せいと</rt></ruby>10<ruby>人<rt>にん</rt></ruby>と<ruby>駅員<rt>えきいん</rt></ruby>が、<ruby>一緒に<rt>いっしょに</rt></ruby><ruby>飾り<rt>かざり</rt></ruby>つけをしました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On December tenth, ten high school students and station staff decorated it together."
+    },
+    {
+      "speaker": "slow",
+      "text": "ツリーの高さは、2メートル以上あります。",
+      "ruby": "ツリーの<ruby>高さ<rt>たかさ</rt></ruby>は、2メートル<ruby>以上<rt>いじょう</rt></ruby>あります。"
+    },
+    {
+      "speaker": "host",
+      "text": "The tree is more than two meters tall."
+    },
+    {
+      "speaker": "slow",
+      "text": "飾りになったのは、長い間、持ち主が見つからなかった駅の落とし物です。",
+      "ruby": "<ruby>飾り<rt>かざり</rt></ruby>になったのは、<ruby>長い間<rt>ながいあいだ</rt></ruby>、<span class=\"vw\" data-ja=\"持ち主\" data-reading=\"もちぬし\" data-en=\"owner\"><ruby>持ち主<rt>もちぬし</rt></ruby></span>が<ruby>見つ<rt>みつ</rt></ruby>からなかった<ruby>駅<rt>えき</rt></ruby>の<span class=\"vw\" data-ja=\"落とし物\" data-reading=\"おとしもの\" data-en=\"lost item; something dropped\"><ruby>落とし物<rt>おとしもの</rt></ruby></span>です。",
+      "tts": "飾りになったのは、ながいあいだ、持ち主が見つからなかった駅の落とし物です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The decorations are lost items whose owners never came for them."
+    },
+    {
+      "speaker": "vocab",
+      "text": "持ち主",
+      "ruby": "<span class=\"vw\" data-ja=\"持ち主\" data-reading=\"もちぬし\" data-en=\"owner\"><ruby>持ち主<rt>もちぬし</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means the owner of a thing."
+    },
+    {
+      "speaker": "slow",
+      "text": "生徒たちが家から持ってきた、いらない物も使いました。",
+      "ruby": "<ruby>生徒<rt>せいと</rt></ruby>たちが<ruby>家<rt>いえ</rt></ruby>から<ruby>持っ<rt>もっ</rt></ruby>てきた、いらない<ruby>物<rt>もの</rt></ruby>も<ruby>使い<rt>つかい</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The students also used things from home that they didn't need anymore."
+    },
+    {
+      "speaker": "slow",
+      "text": "テーマは「捨てるものから、笑顔をつくる」です。",
+      "ruby": "テーマは「<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>るものから</span>、<span class=\"vw\" data-ja=\"笑顔\" data-reading=\"えがお\" data-en=\"smiling face; smile\"><ruby>笑顔<rt>えがお</rt></ruby></span>をつくる」です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The theme is: making smiles from things that would be thrown away."
+    },
+    {
+      "speaker": "vocab",
+      "text": "捨てる",
+      "ruby": "<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to throw away."
+    },
+    {
+      "speaker": "vocab",
+      "text": "笑顔",
+      "ruby": "<span class=\"vw\" data-ja=\"笑顔\" data-reading=\"えがお\" data-en=\"smiling face; smile\"><ruby>笑顔<rt>えがお</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a smiling face, a smile."
+    },
+    {
+      "speaker": "slow",
+      "text": "飾りは、全部で100個から200個ぐらいになる予定です。",
+      "tts": "飾りは、全部でひゃっこからにひゃっこぐらいになる予定です。",
+      "ruby": "<ruby>飾り<rt>かざり</rt></ruby>は、<ruby>全部<rt>ぜんぶ</rt></ruby>で100<ruby>個<rt>こ</rt></ruby>から200<ruby>個<rt>こ</rt></ruby>ぐらいになる<ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "There will be about one hundred to two hundred decorations in all."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月25日には、この飾りをプレゼントとして、新しい持ち主に渡す会を開きます。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>には、この<ruby>飾り<rt>かざり</rt></ruby>をプレゼントとして、<ruby>新しい<rt>あたらしい</rt></ruby><span class=\"vw\" data-ja=\"持ち主\" data-reading=\"もちぬし\" data-en=\"owner\"><ruby>持ち主<rt>もちぬし</rt></ruby></span>に<span class=\"vw\" data-ja=\"渡す\" data-reading=\"わたす\" data-en=\"to hand over; to give\"><ruby>渡す<rt>わたす</rt></ruby></span><ruby>会<rt>かい</rt></ruby>を<ruby>開き<rt>ひらき</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "On Christmas Day, there will be an event to give the decorations to new owners as presents."
+    },
+    {
+      "speaker": "vocab",
+      "text": "渡す",
+      "ruby": "<span class=\"vw\" data-ja=\"渡す\" data-reading=\"わたす\" data-en=\"to hand over; to give\"><ruby>渡す<rt>わたす</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to hand over, to give."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "福岡県北九州市のJR折尾駅に、少し変わったクリスマスツリーが登場しました。",
+      "zh": "福冈县北九州市的JR折尾站出现了一棵有点特别的圣诞树。",
+      "en": "A slightly unusual Christmas tree has appeared at JR Orio Station in Kitakyushu, Fukuoka Prefecture.",
+      "tts": "福岡県北九州市のJRおりお駅に、少し変わったクリスマスツリーが登場しました。",
+      "ruby": "<ruby>福岡県<rt>ふくおかけん</rt></ruby><ruby>北九州市<rt>きたきゅうしゅうし</rt></ruby>のJR<ruby>折尾駅<rt>おりおえき</rt></ruby>に、<ruby>少し<rt>すこし</rt></ruby><ruby>変わ<rt>かわ</rt></ruby>ったクリスマスツリーが<span class=\"vw\" data-ja=\"登場\" data-reading=\"とうじょう\" data-en=\"appearance; to appear (登場する)\"><ruby>登場<rt>とうじょう</rt></ruby></span>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ツリーは、駅の落とし物などで飾られています。",
+      "zh": "这棵树是用车站的失物等装饰的。",
+      "en": "The tree is decorated with things such as items lost at the station.",
+      "ruby": "ツリーは、<ruby>駅<rt>えき</rt></ruby>の<span class=\"vw\" data-ja=\"落とし物\" data-reading=\"おとしもの\" data-en=\"lost item; something dropped\"><ruby>落とし物<rt>おとしもの</rt></ruby></span>などで<ruby>飾ら<rt>かざら</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "折尾駅で、このようなツリーを作るのは初めてです。",
+      "zh": "折尾站做这样的圣诞树还是第一次。",
+      "en": "This is the first time Orio Station has made a tree like this.",
+      "tts": "おりお駅で、このようなツリーを作るのは初めてです。",
+      "ruby": "<ruby>折尾駅<rt>おりおえき</rt></ruby>で、このようなツリーを<ruby>作る<rt>つくる</rt></ruby>のは<ruby>初めて<rt>はじめて</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月10日、自由ケ丘高校の生徒10人と駅員が、一緒に飾りつけをしました。",
+      "zh": "12月10日，自由丘高中的10名学生和车站工作人员一起装饰了圣诞树。",
+      "en": "On December 10, 10 students from Jiyugaoka High School decorated it together with station staff.",
+      "tts": "じゅうにがつとおか、じゆうがおか高校の生徒10人と駅員が、一緒に飾りつけをしました。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby><ruby>10日<rt>とおか</rt></ruby>、<ruby>自由ケ丘<rt>じゆうがおか</rt></ruby><ruby>高校<rt>こうこう</rt></ruby>の<ruby>生徒<rt>せいと</rt></ruby>10<ruby>人<rt>にん</rt></ruby>と<ruby>駅員<rt>えきいん</rt></ruby>が、<ruby>一緒に<rt>いっしょに</rt></ruby><ruby>飾り<rt>かざり</rt></ruby>つけをしました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ツリーの高さは、2メートル以上あります。",
+      "zh": "圣诞树高2米以上。",
+      "en": "The tree is more than 2 meters tall.",
+      "ruby": "ツリーの<ruby>高さ<rt>たかさ</rt></ruby>は、2メートル<ruby>以上<rt>いじょう</rt></ruby>あります。"
+    },
+    {
+      "speaker": "news",
+      "text": "飾りになったのは、長い間、持ち主が見つからなかった駅の落とし物です。",
+      "zh": "用作装饰的，是长时间没有找到失主的车站失物。",
+      "en": "The decorations are lost items from the station whose owners were not found for a long time.",
+      "ruby": "<ruby>飾り<rt>かざり</rt></ruby>になったのは、<ruby>長い間<rt>ながいあいだ</rt></ruby>、<span class=\"vw\" data-ja=\"持ち主\" data-reading=\"もちぬし\" data-en=\"owner\"><ruby>持ち主<rt>もちぬし</rt></ruby></span>が<ruby>見つ<rt>みつ</rt></ruby>からなかった<ruby>駅<rt>えき</rt></ruby>の<span class=\"vw\" data-ja=\"落とし物\" data-reading=\"おとしもの\" data-en=\"lost item; something dropped\"><ruby>落とし物<rt>おとしもの</rt></ruby></span>です。",
+      "tts": "飾りになったのは、ながいあいだ、持ち主が見つからなかった駅の落とし物です。"
+    },
+    {
+      "speaker": "news",
+      "text": "生徒たちが家から持ってきた、いらない物も使いました。",
+      "zh": "学生们从家里带来的不需要的东西也用上了。",
+      "en": "Things the students brought from home and no longer needed were also used.",
+      "ruby": "<ruby>生徒<rt>せいと</rt></ruby>たちが<ruby>家<rt>いえ</rt></ruby>から<ruby>持っ<rt>もっ</rt></ruby>てきた、いらない<ruby>物<rt>もの</rt></ruby>も<ruby>使い<rt>つかい</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "テーマは「捨てるものから、笑顔をつくる」です。",
+      "zh": "主题是“用要扔掉的东西，创造笑容”。",
+      "en": "The theme is \"Making smiles from things that would be thrown away.\"",
+      "ruby": "テーマは「<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>るものから</span>、<span class=\"vw\" data-ja=\"笑顔\" data-reading=\"えがお\" data-en=\"smiling face; smile\"><ruby>笑顔<rt>えがお</rt></ruby></span>をつくる」です。"
+    },
+    {
+      "speaker": "news",
+      "text": "飾りは、全部で100個から200個ぐらいになる予定です。",
+      "zh": "装饰品预计总共有100到200个左右。",
+      "en": "There are expected to be about 100 to 200 decorations in all.",
+      "tts": "飾りは、全部でひゃっこからにひゃっこぐらいになる予定です。",
+      "ruby": "<ruby>飾り<rt>かざり</rt></ruby>は、<ruby>全部<rt>ぜんぶ</rt></ruby>で100<ruby>個<rt>こ</rt></ruby>から200<ruby>個<rt>こ</rt></ruby>ぐらいになる<ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月25日には、この飾りをプレゼントとして、新しい持ち主に渡す会を開きます。",
+      "zh": "12月25日将举办活动，把这些装饰品作为礼物送给新的主人。",
+      "en": "On December 25, there will be an event to give the decorations to new owners as presents.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>には、この<ruby>飾り<rt>かざり</rt></ruby>をプレゼントとして、<ruby>新しい<rt>あたらしい</rt></ruby><span class=\"vw\" data-ja=\"持ち主\" data-reading=\"もちぬし\" data-en=\"owner\"><ruby>持ち主<rt>もちぬし</rt></ruby></span>に<span class=\"vw\" data-ja=\"渡す\" data-reading=\"わたす\" data-en=\"to hand over; to give\"><ruby>渡す<rt>わたす</rt></ruby></span><ruby>会<rt>かい</rt></ruby>を<ruby>開き<rt>ひらき</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "ツリーは、何で飾られていますか。",
+      "ruby": "ツリーは、<ruby>何<rt>なに</rt></ruby>で<ruby>飾ら<rt>かざら</rt></ruby>れていますか。",
+      "tts": "ツリーは、なにで飾られていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Mostly with lost items from the station."
+    },
+    {
+      "speaker": "slow",
+      "text": "飾りつけをした高校生は、何人ですか。",
+      "tts": "飾りつけをした高校生は、なんにんですか。",
+      "ruby": "<ruby>飾り<rt>かざり</rt></ruby>つけをした<ruby>高校生<rt>こうこうせい</rt></ruby>は、<ruby>何人<rt>なんにん</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Ten students."
+    },
+    {
+      "speaker": "slow",
+      "text": "ツリーの高さは、どのくらいですか。",
+      "ruby": "ツリーの<ruby>高さ<rt>たかさ</rt></ruby>は、どのくらいですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "More than two meters."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月25日に、飾りをどうしますか。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>に、<ruby>飾り<rt>かざり</rt></ruby>をどうしますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "They give them to new owners as presents."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
