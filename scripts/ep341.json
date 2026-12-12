@@ -1,0 +1,523 @@
+{
+  "episode": 341,
+  "title": "雪が少なく、山形・蔵王のスキー場がオープンできず",
+  "titleZh": "雪量不足，山形藏王滑雪场无法开业",
+  "titleEn": "Not enough snow: Zao ski resort can't open for the season",
+  "date": "2026-12-13",
+  "source": "YBC山形放送、NHK、ツーリズムメディアサービス",
+  "level": "N5-N4",
+  "contentVersion": "2026121301",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December thirteenth: ski season should be starting in Japan, but there just isn't enough snow. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "12月になりましたが、雪が少なくて、オープンできないスキー場が増えています。",
+      "zh": "已经到了12月，但因为雪太少，无法开业的滑雪场越来越多。",
+      "en": "It is already December, but more and more ski resorts cannot open because there is too little snow.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>になりましたが、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>少なく<rt>すくなく</rt></ruby>て、オープンできないスキー<ruby>場<rt>じょう</rt></ruby>が<ruby>増え<rt>ふえ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "山形県の蔵王温泉スキー場は、12日にオープンする予定でした。",
+      "zh": "山形县的藏王温泉滑雪场原定12日开业。",
+      "en": "Zao Onsen Ski Resort in Yamagata Prefecture was planning to open on the 12th.",
+      "tts": "山形県のざおうおんせんスキー場は、じゅうににちにオープンする予定でした。",
+      "ruby": "<ruby>山形県<rt>やまがたけん</rt></ruby>の<ruby>蔵王温泉<rt>ざおうおんせん</rt></ruby>スキー<ruby>場<rt>じょう</rt></ruby>は、12<ruby>日<rt>にち</rt></ruby>にオープンする<ruby>予定<rt>よてい</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "しかし、雪が足りないため、オープンを延ばしました。",
+      "zh": "但是，因为雪不够，开业推迟了。",
+      "en": "However, because there was not enough snow, it put off the opening.",
+      "ruby": "しかし、<ruby>雪<rt>ゆき</rt></ruby>が<span class=\"vw\" data-ja=\"足りない\" data-reading=\"たりない\" data-en=\"not enough; to be short of\"><ruby>足り<rt>たり</rt></ruby>ないため</span>、オープンを<ruby>延ば<rt>のば</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "11日の朝、ゲレンデの雪は約10センチで、地面が見えているところもありました。",
+      "zh": "11日早上，雪道上的雪只有约10厘米，有些地方连地面都露出来了。",
+      "en": "On the morning of the 11th, the snow on the slope was about 10 centimeters deep, and in some places the ground could be seen.",
+      "tts": "じゅういちにちの朝、ゲレンデの雪はやくじゅっセンチで、地面が見えているところもありました。",
+      "ruby": "11<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、ゲレンデの<ruby>雪<rt>ゆき</rt></ruby>は<ruby>約<rt>やく</rt></ruby>10センチで、<ruby>地面<rt>じめん</rt></ruby>が<ruby>見え<rt>みえ</rt></ruby>ているところもありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "11月には雪が50センチぐらい積もりましたが、最近の暖かさで解けてしまいました。",
+      "zh": "11月时积了大约50厘米的雪，但因为最近天气暖和，都融化了。",
+      "en": "In November, about 50 centimeters of snow piled up, but it melted in the recent warm weather.",
+      "tts": "じゅういちがつには雪がごじゅっセンチぐらい積もりましたが、最近の暖かさで解けてしまいました。",
+      "ruby": "11<ruby>月<rt>がつ</rt></ruby>には<ruby>雪<rt>ゆき</rt></ruby>が50センチぐらい<ruby>積も<rt>つも</rt></ruby>りましたが、<ruby>最近<rt>さいきん</rt></ruby>の<ruby>暖かさ<rt>あたたかさ</rt></ruby>で<ruby>解け<rt>とけ</rt></ruby>てしまいました。"
+    },
+    {
+      "speaker": "news",
+      "text": "東京から新幹線で来た客は「ちょっと残念です。もう一度来ようと思います」と話しました。",
+      "zh": "一位从东京坐新干线来的游客说：“有点遗憾。我打算再来一次。”",
+      "en": "A visitor who came from Tokyo by shinkansen said, \"It's a little disappointing. I think I'll come again.\"",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>から<ruby>新幹線<rt>しんかんせん</rt></ruby>で<ruby>来た<rt>きた</rt></ruby><ruby>客<rt>きゃく</rt></ruby>は「ちょっと<span class=\"vw\" data-ja=\"残念\" data-reading=\"ざんねん\" data-en=\"disappointing; a shame\"><ruby>残念<rt>ざんねん</rt></ruby></span>です。もう<ruby>一度<rt>いちど</rt></ruby><ruby>来よ<rt>こよ</rt></ruby>うと<ruby>思い<rt>おもい</rt></ruby>ます」と<ruby>話し<rt>はなし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "近くの別のスキー場も、11日にオープンする予定でしたが、雪が20センチしかなく、滑れませんでした。",
+      "zh": "附近另一家滑雪场原定11日开业，但雪只有20厘米，没法滑。",
+      "en": "Another ski resort nearby was also planning to open on the 11th, but there were only 20 centimeters of snow, so no one could ski.",
+      "tts": "近くの別のスキー場も、じゅういちにちにオープンする予定でしたが、雪がにじゅっセンチしかなく、滑れませんでした。",
+      "ruby": "<ruby>近く<rt>ちかく</rt></ruby>の<ruby>別の<rt>べつの</rt></ruby>スキー<ruby>場<rt>じょう</rt></ruby>も、11<ruby>日<rt>にち</rt></ruby>にオープンする<ruby>予定<rt>よてい</rt></ruby>でしたが、<ruby>雪<rt>ゆき</rt></ruby>が20センチしかなく、<ruby>滑れ<rt>すべれ</rt></ruby>ませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "このスキー場の社長は「雪が降ることを祈って、お客さんを待ちたい」と話しました。",
+      "zh": "这家滑雪场的社长说：“我们祈祷下雪，等待客人到来。”",
+      "en": "The president of this ski resort said, \"We will pray for snow and wait for our guests.\"",
+      "ruby": "このスキー<ruby>場<rt>じょう</rt></ruby>の<ruby>社長<rt>しゃちょう</rt></ruby>は「<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby>ことを<ruby>祈っ<rt>いのっ</rt></ruby>て、お<ruby>客<rt>きゃく</rt></ruby>さんを<ruby>待ち<rt>まち</rt></ruby>たい」と<ruby>話し<rt>はなし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "長野県や新潟県でも、雨で雪が解けて、休んでいるスキー場があります。",
+      "zh": "在长野县和新潟县，也有滑雪场因为下雨导致雪融化而暂停营业。",
+      "en": "In Nagano and Niigata prefectures too, some ski resorts have closed for now because rain melted the snow.",
+      "ruby": "<ruby>長野県<rt>ながのけん</rt></ruby>や<ruby>新潟県<rt>にいがたけん</rt></ruby>でも、<ruby>雨<rt>あめ</rt></ruby>で<ruby>雪<rt>ゆき</rt></ruby>が<ruby>解け<rt>とけ</rt></ruby>て、<ruby>休ん<rt>やすん</rt></ruby>でいるスキー<ruby>場<rt>じょう</rt></ruby>があります。"
+    },
+    {
+      "speaker": "news",
+      "text": "12日のあとも、たくさんの雪が降るという予報はありません。",
+      "zh": "12日以后，也没有会下大雪的预报。",
+      "en": "There is no forecast of heavy snow after the 12th either.",
+      "tts": "じゅうににちのあとも、たくさんの雪が降るという予報はありません。",
+      "ruby": "12<ruby>日<rt>にち</rt></ruby>のあとも、たくさんの<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby>という<span class=\"vw\" data-ja=\"予報\" data-reading=\"よほう\" data-en=\"forecast\"><ruby>予報<rt>よほう</rt></ruby></span>はありません。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月になりましたが、雪が少なくて、オープンできないスキー場が増えています。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>になりましたが、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>少なく<rt>すくなく</rt></ruby>て、オープンできないスキー<ruby>場<rt>じょう</rt></ruby>が<ruby>増え<rt>ふえ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "It's December, but more ski resorts can't open because there's too little snow."
+    },
+    {
+      "speaker": "slow",
+      "text": "山形県の蔵王温泉スキー場は、12日にオープンする予定でした。",
+      "tts": "山形県のざおうおんせんスキー場は、じゅうににちにオープンする予定でした。",
+      "ruby": "<ruby>山形県<rt>やまがたけん</rt></ruby>の<ruby>蔵王温泉<rt>ざおうおんせん</rt></ruby>スキー<ruby>場<rt>じょう</rt></ruby>は、12<ruby>日<rt>にち</rt></ruby>にオープンする<ruby>予定<rt>よてい</rt></ruby>でした。"
+    },
+    {
+      "speaker": "host",
+      "text": "Zao Onsen Ski Resort in Yamagata Prefecture was planning to open on the twelfth."
+    },
+    {
+      "speaker": "slow",
+      "text": "しかし、雪が足りないため、オープンを延ばしました。",
+      "ruby": "しかし、<ruby>雪<rt>ゆき</rt></ruby>が<span class=\"vw\" data-ja=\"足りない\" data-reading=\"たりない\" data-en=\"not enough; to be short of\"><ruby>足り<rt>たり</rt></ruby>ないため</span>、オープンを<ruby>延ば<rt>のば</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "But there wasn't enough snow, so it put off the opening."
+    },
+    {
+      "speaker": "vocab",
+      "text": "足りない",
+      "ruby": "<span class=\"vw\" data-ja=\"足りない\" data-reading=\"たりない\" data-en=\"not enough; to be short of\"><ruby>足り<rt>たり</rt></ruby>ない</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means not enough."
+    },
+    {
+      "speaker": "slow",
+      "text": "11日の朝、ゲレンデの雪は約10センチで、地面が見えているところもありました。",
+      "tts": "じゅういちにちの朝、ゲレンデの雪はやくじゅっセンチで、地面が見えているところもありました。",
+      "ruby": "11<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、ゲレンデの<ruby>雪<rt>ゆき</rt></ruby>は<ruby>約<rt>やく</rt></ruby>10センチで、<ruby>地面<rt>じめん</rt></ruby>が<ruby>見え<rt>みえ</rt></ruby>ているところもありました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the morning of the eleventh, there were only about ten centimeters of snow on the slope, and you could see the ground in places."
+    },
+    {
+      "speaker": "slow",
+      "text": "11月には雪が50センチぐらい積もりましたが、最近の暖かさで解けてしまいました。",
+      "tts": "じゅういちがつには雪がごじゅっセンチぐらい積もりましたが、最近の暖かさで解けてしまいました。",
+      "ruby": "11<ruby>月<rt>がつ</rt></ruby>には<ruby>雪<rt>ゆき</rt></ruby>が50センチぐらい<ruby>積も<rt>つも</rt></ruby>りましたが、<ruby>最近<rt>さいきん</rt></ruby>の<ruby>暖かさ<rt>あたたかさ</rt></ruby>で<ruby>解け<rt>とけ</rt></ruby>てしまいました。"
+    },
+    {
+      "speaker": "host",
+      "text": "In November, about fifty centimeters of snow piled up, but the recent warm weather melted it."
+    },
+    {
+      "speaker": "vocab",
+      "text": "積もる",
+      "ruby": "<span class=\"vw\" data-ja=\"積もる\" data-reading=\"つもる\" data-en=\"to pile up (snow); to accumulate\"><ruby>積も<rt>つも</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to pile up, the way snow builds up on the ground."
+    },
+    {
+      "speaker": "vocab",
+      "text": "解ける",
+      "ruby": "<span class=\"vw\" data-ja=\"解ける\" data-reading=\"とける\" data-en=\"to melt\"><ruby>解け<rt>とけ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to melt."
+    },
+    {
+      "speaker": "slow",
+      "text": "東京から新幹線で来た客は「ちょっと残念です。もう一度来ようと思います」と話しました。",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>から<ruby>新幹線<rt>しんかんせん</rt></ruby>で<ruby>来た<rt>きた</rt></ruby><ruby>客<rt>きゃく</rt></ruby>は「ちょっと<span class=\"vw\" data-ja=\"残念\" data-reading=\"ざんねん\" data-en=\"disappointing; a shame\"><ruby>残念<rt>ざんねん</rt></ruby></span>です。もう<ruby>一度<rt>いちど</rt></ruby><ruby>来よ<rt>こよ</rt></ruby>うと<ruby>思い<rt>おもい</rt></ruby>ます」と<ruby>話し<rt>はなし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A visitor who came from Tokyo by bullet train said, \"It's a bit of a shame. I think I'll come back again.\""
+    },
+    {
+      "speaker": "vocab",
+      "text": "残念",
+      "ruby": "<span class=\"vw\" data-ja=\"残念\" data-reading=\"ざんねん\" data-en=\"disappointing; a shame\"><ruby>残念<rt>ざんねん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means disappointing, a pity."
+    },
+    {
+      "speaker": "slow",
+      "text": "近くの別のスキー場も、11日にオープンする予定でしたが、雪が20センチしかなく、滑れませんでした。",
+      "tts": "近くの別のスキー場も、じゅういちにちにオープンする予定でしたが、雪がにじゅっセンチしかなく、滑れませんでした。",
+      "ruby": "<ruby>近く<rt>ちかく</rt></ruby>の<ruby>別の<rt>べつの</rt></ruby>スキー<ruby>場<rt>じょう</rt></ruby>も、11<ruby>日<rt>にち</rt></ruby>にオープンする<ruby>予定<rt>よてい</rt></ruby>でしたが、<ruby>雪<rt>ゆき</rt></ruby>が20センチしかなく、<ruby>滑れ<rt>すべれ</rt></ruby>ませんでした。"
+    },
+    {
+      "speaker": "host",
+      "text": "Another ski resort nearby planned to open on the eleventh, but with only twenty centimeters of snow, nobody could ski."
+    },
+    {
+      "speaker": "vocab",
+      "text": "滑る",
+      "ruby": "<span class=\"vw\" data-ja=\"滑る\" data-reading=\"すべる\" data-en=\"to slide; to ski\"><ruby>滑る<rt>すべる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to slide, and here, to ski."
+    },
+    {
+      "speaker": "slow",
+      "text": "このスキー場の社長は「雪が降ることを祈って、お客さんを待ちたい」と話しました。",
+      "ruby": "このスキー<ruby>場<rt>じょう</rt></ruby>の<ruby>社長<rt>しゃちょう</rt></ruby>は「<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby>ことを<ruby>祈っ<rt>いのっ</rt></ruby>て、お<ruby>客<rt>きゃく</rt></ruby>さんを<ruby>待ち<rt>まち</rt></ruby>たい」と<ruby>話し<rt>はなし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The president of that resort said they will pray for snow and wait for their guests."
+    },
+    {
+      "speaker": "vocab",
+      "text": "祈る",
+      "ruby": "<span class=\"vw\" data-ja=\"祈る\" data-reading=\"いのる\" data-en=\"to pray; to wish for\"><ruby>祈る<rt>いのる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to pray, to hope hard for something."
+    },
+    {
+      "speaker": "slow",
+      "text": "長野県や新潟県でも、雨で雪が解けて、休んでいるスキー場があります。",
+      "ruby": "<ruby>長野県<rt>ながのけん</rt></ruby>や<ruby>新潟県<rt>にいがたけん</rt></ruby>でも、<ruby>雨<rt>あめ</rt></ruby>で<ruby>雪<rt>ゆき</rt></ruby>が<ruby>解け<rt>とけ</rt></ruby>て、<ruby>休ん<rt>やすん</rt></ruby>でいるスキー<ruby>場<rt>じょう</rt></ruby>があります。"
+    },
+    {
+      "speaker": "host",
+      "text": "In Nagano and Niigata too, some ski resorts are closed for now because rain melted the snow."
+    },
+    {
+      "speaker": "slow",
+      "text": "12日のあとも、たくさんの雪が降るという予報はありません。",
+      "tts": "じゅうににちのあとも、たくさんの雪が降るという予報はありません。",
+      "ruby": "12<ruby>日<rt>にち</rt></ruby>のあとも、たくさんの<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby>という<span class=\"vw\" data-ja=\"予報\" data-reading=\"よほう\" data-en=\"forecast\"><ruby>予報<rt>よほう</rt></ruby></span>はありません。"
+    },
+    {
+      "speaker": "host",
+      "text": "There's no forecast of heavy snow after the twelfth, either."
+    },
+    {
+      "speaker": "vocab",
+      "text": "予報",
+      "ruby": "<span class=\"vw\" data-ja=\"予報\" data-reading=\"よほう\" data-en=\"forecast\"><ruby>予報<rt>よほう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a forecast, like a weather forecast."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "12月になりましたが、雪が少なくて、オープンできないスキー場が増えています。",
+      "zh": "已经到了12月，但因为雪太少，无法开业的滑雪场越来越多。",
+      "en": "It is already December, but more and more ski resorts cannot open because there is too little snow.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>になりましたが、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>少なく<rt>すくなく</rt></ruby>て、オープンできないスキー<ruby>場<rt>じょう</rt></ruby>が<ruby>増え<rt>ふえ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "山形県の蔵王温泉スキー場は、12日にオープンする予定でした。",
+      "zh": "山形县的藏王温泉滑雪场原定12日开业。",
+      "en": "Zao Onsen Ski Resort in Yamagata Prefecture was planning to open on the 12th.",
+      "tts": "山形県のざおうおんせんスキー場は、じゅうににちにオープンする予定でした。",
+      "ruby": "<ruby>山形県<rt>やまがたけん</rt></ruby>の<ruby>蔵王温泉<rt>ざおうおんせん</rt></ruby>スキー<ruby>場<rt>じょう</rt></ruby>は、12<ruby>日<rt>にち</rt></ruby>にオープンする<ruby>予定<rt>よてい</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "しかし、雪が足りないため、オープンを延ばしました。",
+      "zh": "但是，因为雪不够，开业推迟了。",
+      "en": "However, because there was not enough snow, it put off the opening.",
+      "ruby": "しかし、<ruby>雪<rt>ゆき</rt></ruby>が<span class=\"vw\" data-ja=\"足りない\" data-reading=\"たりない\" data-en=\"not enough; to be short of\"><ruby>足り<rt>たり</rt></ruby>ないため</span>、オープンを<ruby>延ば<rt>のば</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "11日の朝、ゲレンデの雪は約10センチで、地面が見えているところもありました。",
+      "zh": "11日早上，雪道上的雪只有约10厘米，有些地方连地面都露出来了。",
+      "en": "On the morning of the 11th, the snow on the slope was about 10 centimeters deep, and in some places the ground could be seen.",
+      "tts": "じゅういちにちの朝、ゲレンデの雪はやくじゅっセンチで、地面が見えているところもありました。",
+      "ruby": "11<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、ゲレンデの<ruby>雪<rt>ゆき</rt></ruby>は<ruby>約<rt>やく</rt></ruby>10センチで、<ruby>地面<rt>じめん</rt></ruby>が<ruby>見え<rt>みえ</rt></ruby>ているところもありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "11月には雪が50センチぐらい積もりましたが、最近の暖かさで解けてしまいました。",
+      "zh": "11月时积了大约50厘米的雪，但因为最近天气暖和，都融化了。",
+      "en": "In November, about 50 centimeters of snow piled up, but it melted in the recent warm weather.",
+      "tts": "じゅういちがつには雪がごじゅっセンチぐらい積もりましたが、最近の暖かさで解けてしまいました。",
+      "ruby": "11<ruby>月<rt>がつ</rt></ruby>には<ruby>雪<rt>ゆき</rt></ruby>が50センチぐらい<ruby>積も<rt>つも</rt></ruby>りましたが、<ruby>最近<rt>さいきん</rt></ruby>の<ruby>暖かさ<rt>あたたかさ</rt></ruby>で<ruby>解け<rt>とけ</rt></ruby>てしまいました。"
+    },
+    {
+      "speaker": "news",
+      "text": "東京から新幹線で来た客は「ちょっと残念です。もう一度来ようと思います」と話しました。",
+      "zh": "一位从东京坐新干线来的游客说：“有点遗憾。我打算再来一次。”",
+      "en": "A visitor who came from Tokyo by shinkansen said, \"It's a little disappointing. I think I'll come again.\"",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>から<ruby>新幹線<rt>しんかんせん</rt></ruby>で<ruby>来た<rt>きた</rt></ruby><ruby>客<rt>きゃく</rt></ruby>は「ちょっと<span class=\"vw\" data-ja=\"残念\" data-reading=\"ざんねん\" data-en=\"disappointing; a shame\"><ruby>残念<rt>ざんねん</rt></ruby></span>です。もう<ruby>一度<rt>いちど</rt></ruby><ruby>来よ<rt>こよ</rt></ruby>うと<ruby>思い<rt>おもい</rt></ruby>ます」と<ruby>話し<rt>はなし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "近くの別のスキー場も、11日にオープンする予定でしたが、雪が20センチしかなく、滑れませんでした。",
+      "zh": "附近另一家滑雪场原定11日开业，但雪只有20厘米，没法滑。",
+      "en": "Another ski resort nearby was also planning to open on the 11th, but there were only 20 centimeters of snow, so no one could ski.",
+      "tts": "近くの別のスキー場も、じゅういちにちにオープンする予定でしたが、雪がにじゅっセンチしかなく、滑れませんでした。",
+      "ruby": "<ruby>近く<rt>ちかく</rt></ruby>の<ruby>別の<rt>べつの</rt></ruby>スキー<ruby>場<rt>じょう</rt></ruby>も、11<ruby>日<rt>にち</rt></ruby>にオープンする<ruby>予定<rt>よてい</rt></ruby>でしたが、<ruby>雪<rt>ゆき</rt></ruby>が20センチしかなく、<ruby>滑れ<rt>すべれ</rt></ruby>ませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "このスキー場の社長は「雪が降ることを祈って、お客さんを待ちたい」と話しました。",
+      "zh": "这家滑雪场的社长说：“我们祈祷下雪，等待客人到来。”",
+      "en": "The president of this ski resort said, \"We will pray for snow and wait for our guests.\"",
+      "ruby": "このスキー<ruby>場<rt>じょう</rt></ruby>の<ruby>社長<rt>しゃちょう</rt></ruby>は「<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby>ことを<ruby>祈っ<rt>いのっ</rt></ruby>て、お<ruby>客<rt>きゃく</rt></ruby>さんを<ruby>待ち<rt>まち</rt></ruby>たい」と<ruby>話し<rt>はなし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "長野県や新潟県でも、雨で雪が解けて、休んでいるスキー場があります。",
+      "zh": "在长野县和新潟县，也有滑雪场因为下雨导致雪融化而暂停营业。",
+      "en": "In Nagano and Niigata prefectures too, some ski resorts have closed for now because rain melted the snow.",
+      "ruby": "<ruby>長野県<rt>ながのけん</rt></ruby>や<ruby>新潟県<rt>にいがたけん</rt></ruby>でも、<ruby>雨<rt>あめ</rt></ruby>で<ruby>雪<rt>ゆき</rt></ruby>が<ruby>解け<rt>とけ</rt></ruby>て、<ruby>休ん<rt>やすん</rt></ruby>でいるスキー<ruby>場<rt>じょう</rt></ruby>があります。"
+    },
+    {
+      "speaker": "news",
+      "text": "12日のあとも、たくさんの雪が降るという予報はありません。",
+      "zh": "12日以后，也没有会下大雪的预报。",
+      "en": "There is no forecast of heavy snow after the 12th either.",
+      "tts": "じゅうににちのあとも、たくさんの雪が降るという予報はありません。",
+      "ruby": "12<ruby>日<rt>にち</rt></ruby>のあとも、たくさんの<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby>という<span class=\"vw\" data-ja=\"予報\" data-reading=\"よほう\" data-en=\"forecast\"><ruby>予報<rt>よほう</rt></ruby></span>はありません。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "蔵王温泉スキー場は、何日にオープンする予定でしたか。",
+      "tts": "ざおうおんせんスキー場は、なんにちにオープンする予定でしたか。",
+      "ruby": "<ruby>蔵王温泉<rt>ざおうおんせん</rt></ruby>スキー<ruby>場<rt>じょう</rt></ruby>は、<ruby>何日<rt>なんにち</rt></ruby>にオープンする<ruby>予定<rt>よてい</rt></ruby>でしたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the twelfth."
+    },
+    {
+      "speaker": "slow",
+      "text": "11日の朝、ゲレンデの雪は何センチぐらいでしたか。",
+      "tts": "じゅういちにちの朝、ゲレンデの雪はなんセンチぐらいでしたか。",
+      "ruby": "11<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、ゲレンデの<ruby>雪<rt>ゆき</rt></ruby>は<ruby>何<rt>なに</rt></ruby>センチぐらいでしたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About ten centimeters."
+    },
+    {
+      "speaker": "slow",
+      "text": "11月に積もった雪は、どうなりましたか。",
+      "ruby": "11<ruby>月<rt>がつ</rt></ruby>に<ruby>積も<rt>つも</rt></ruby>った<ruby>雪<rt>ゆき</rt></ruby>は、どうなりましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "It melted in the recent warm weather."
+    },
+    {
+      "speaker": "slow",
+      "text": "長野県や新潟県では、何で雪が解けましたか。",
+      "tts": "長野県や新潟県では、なにで雪が解けましたか。",
+      "ruby": "<ruby>長野県<rt>ながのけん</rt></ruby>や<ruby>新潟県<rt>にいがたけん</rt></ruby>では、<ruby>何<rt>なに</rt></ruby>で<ruby>雪<rt>ゆき</rt></ruby>が<ruby>解け<rt>とけ</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Rain melted it."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "足りない",
+      "reading": "たりない",
+      "en": "not enough; to be short of",
+      "zh": "不够；不足"
+    },
+    {
+      "ja": "積もる",
+      "reading": "つもる",
+      "en": "to pile up (snow); to accumulate",
+      "zh": "积；堆积"
+    },
+    {
+      "ja": "解ける",
+      "reading": "とける",
+      "en": "to melt",
+      "zh": "融化"
+    },
+    {
+      "ja": "残念",
+      "reading": "ざんねん",
+      "en": "disappointing; a shame",
+      "zh": "遗憾；可惜"
+    },
+    {
+      "ja": "滑る",
+      "reading": "すべる",
+      "en": "to slide; to ski",
+      "zh": "滑；滑行"
+    },
+    {
+      "ja": "祈る",
+      "reading": "いのる",
+      "en": "to pray; to wish for",
+      "zh": "祈祷；祈求"
+    },
+    {
+      "ja": "予報",
+      "reading": "よほう",
+      "en": "forecast",
+      "zh": "预报"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜予定でした",
+      "meaning": "was planning to ~; was scheduled to ~",
+      "meaningZh": "原定……；本来计划……",
+      "formation": "Verb dictionary form + 予定でした",
+      "example": "山形県の蔵王温泉スキー場は、12日にオープンする予定でした。",
+      "translation": "Zao Onsen Ski Resort in Yamagata Prefecture was planning to open on the 12th.",
+      "note": "Talks about a plan that was made before; often the plan did not happen.",
+      "noteZh": "表示原来的计划，常暗示计划没有实现。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ため",
+      "meaning": "because ~",
+      "meaningZh": "因为……",
+      "formation": "Verb / い-adjective plain form + ため",
+      "example": "しかし、雪が足りないため、オープンを延ばしました。",
+      "translation": "However, because there was not enough snow, it put off the opening.",
+      "note": "A formal way to give a reason, common in the news.",
+      "noteZh": "比较正式的表示原因的说法，新闻中常用。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜てしまいました",
+      "meaning": "ended up ~; ~ completely (with regret)",
+      "meaningZh": "……了（表示遗憾或完成）",
+      "formation": "Verb て-form + しまいました",
+      "example": "11月には雪が50センチぐらい積もりましたが、最近の暖かさで解けてしまいました。",
+      "translation": "In November, about 50 centimeters of snow piled up, but it melted in the recent warm weather.",
+      "note": "Shows that something finished, often with a feeling of regret.",
+      "noteZh": "表示动作完成，常带有遗憾的语气。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜しか〜ない",
+      "meaning": "only ~",
+      "meaningZh": "只有……",
+      "formation": "Noun + しか + negative verb",
+      "example": "近くの別のスキー場も、11日にオープンする予定でしたが、雪が20センチしかなく、滑れませんでした。",
+      "translation": "Another ski resort nearby was also planning to open on the 11th, but there were only 20 centimeters of snow, so no one could ski.",
+      "note": "Stresses that the amount is small. The verb is always negative.",
+      "noteZh": "强调数量少，后面一定接否定形式。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ようと思います",
+      "meaning": "I think I'll ~; I'm going to ~",
+      "meaningZh": "打算……；想要……",
+      "formation": "Verb volitional form + と思います",
+      "example": "東京から新幹線で来た客は「ちょっと残念です。もう一度来ようと思います」と話しました。",
+      "translation": "A visitor who came from Tokyo by shinkansen said, \"It's a little disappointing. I think I'll come again.\"",
+      "note": "Tells the listener about your plan or intention.",
+      "noteZh": "表示说话人的打算或意图。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "12月になりましたが、雪が少なくて、オープンできないスキー場が増えています。\n已经到了12月，但因为雪太少，无法开业的滑雪场越来越多。",
+    "山形県の蔵王温泉スキー場は、12日にオープンする予定でした。\n山形县的藏王温泉滑雪场原定12日开业。",
+    "しかし、雪が足りないため、オープンを延ばしました。\n但是，因为雪不够，开业推迟了。\n足りない = not enough; to be short of",
+    "11日の朝、ゲレンデの雪は約10センチで、地面が見えているところもありました。\n11日早上，雪道上的雪只有约10厘米，有些地方连地面都露出来了。",
+    "11月には雪が50センチぐらい積もりましたが、最近の暖かさで解けてしまいました。\n11月时积了大约50厘米的雪，但因为最近天气暖和，都融化了。\n積もる = to pile up (snow); to accumulate\n解ける = to melt",
+    "東京から新幹線で来た客は「ちょっと残念です。もう一度来ようと思います」と話しました。\n一位从东京坐新干线来的游客说：“有点遗憾。我打算再来一次。”\n残念 = disappointing; a shame",
+    "近くの別のスキー場も、11日にオープンする予定でしたが、雪が20センチしかなく、滑れませんでした。\n附近另一家滑雪场原定11日开业，但雪只有20厘米，没法滑。\n滑る = to slide; to ski",
+    "このスキー場の社長は「雪が降ることを祈って、お客さんを待ちたい」と話しました。\n这家滑雪场的社长说：“我们祈祷下雪，等待客人到来。”\n祈る = to pray; to wish for",
+    "長野県や新潟県でも、雨で雪が解けて、休んでいるスキー場があります。\n在长野县和新潟县，也有滑雪场因为下雨导致雪融化而暂停营业。",
+    "12日のあとも、たくさんの雪が降るという予報はありません。\n12日以后，也没有会下大雪的预报。\n予報 = forecast"
+  ]
+}
