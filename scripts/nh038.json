@@ -1,0 +1,500 @@
+{
+  "episode": 38,
+  "title": "クルーズ船「飛鳥II」、夜の海で7時間以上動けず　1341人が乗船",
+  "titleZh": "邮轮“飞鸟II”夜间海上漂流7小时 船上1341人无人受伤",
+  "titleEn": "Cruise ship Asuka II drifts for 7 hours in Sagami Bay after generator room fire",
+  "date": "2026-12-13",
+  "source": "神奈川新聞（カナロコ） / テレビ朝日（ANN）",
+  "level": "N3-N2",
+  "contentVersion": "2026121301",
+  "grammar": [
+    {
+      "pattern": "〜によりますと",
+      "meaning": "according to ~",
+      "meaningZh": "据……说，根据……",
+      "formation": "Noun + によりますと",
+      "example": "船を運航する郵船クルーズによりますと、同じころ、主発電機のある部屋から火が出ました。",
+      "translation": "According to the operator, Yusen Cruise, a fire broke out at around the same time in the room housing the main generators.",
+      "note": "The polite news form of 〜によると; names the source of the information.",
+      "noteZh": "〜によると的礼貌说法，新闻中用来说明消息来源。",
+      "level": "N3"
+    },
+    {
+      "pattern": "このため",
+      "meaning": "because of this, as a result",
+      "meaningZh": "因此，由于这个原因",
+      "formation": "このため、+ result",
+      "example": "このため、船の電気の一部が使えなくなったということです。",
+      "translation": "Because of this, part of the ship's power could not be used.",
+      "note": "Links the previous sentence (the cause) to the result; common in news.",
+      "noteZh": "承接上一句的原因，引出结果，新闻中常用。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜にあたる",
+      "meaning": "to take on (a task), to be engaged in ~",
+      "meaningZh": "担任，从事（某项工作）",
+      "formation": "Noun + にあたる",
+      "example": "現場には、海上保安部の巡視船が向かい、警戒にあたりました。",
+      "translation": "A coast guard patrol ship went to the scene to keep watch.",
+      "note": "Formal; used for duties like 警戒, 調査, 対応.",
+      "noteZh": "较正式，常与警戒、调查、应对等工作搭配。",
+      "level": "N2"
+    },
+    {
+      "pattern": "〜ことになる",
+      "meaning": "it means that ~, it works out that ~",
+      "meaningZh": "也就是说……，算起来……",
+      "formation": "Verb plain form + ことになる",
+      "example": "夜の9時40分ごろからですから、7時間以上、自分の力では進めなかったことになります。",
+      "translation": "Since it started around 9:40 at night, that means the ship couldn't move on its own for more than seven hours.",
+      "note": "Draws a conclusion from facts or a calculation.",
+      "noteZh": "根据事实或计算得出结论。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜とは思わない",
+      "meaning": "to never imagine that ~",
+      "meaningZh": "没想到……",
+      "formation": "Plain form + とは思っていなかった",
+      "example": "楽しみにしていた旅が、こんな夜になるとは、乗っていた人たちも思っていなかったでしょう。",
+      "translation": "The people on board probably never imagined the trip they had looked forward to would turn into a night like this.",
+      "note": "とは stresses surprise at something unexpected.",
+      "noteZh": "「とは」强调出乎意料的惊讶。",
+      "level": "N2"
+    }
+  ],
+  "practiceZh": [
+    "12日の午後9時40分ごろ、船から海上保安部に、「エンジンが使えず、漂流している」と連絡がありました。\n12日晚上9点40分左右，船方向海上保安部报告称“引擎无法使用，正在漂流”。\n「漂流」：漂流；「〜ず」：不……（书面）",
+    "船を運航する郵船クルーズによりますと、同じころ、主発電機のある部屋から火が出ました。\n据运营该船的邮船邮轮公司介绍，大约同一时间，主发电机所在的舱室起火。\n「運航」：（船、飞机）运营；「発電機」：发电机；「〜によりますと」：据……说",
+    "このため、船の電気の一部が使えなくなったということです。\n因此，船上部分电力无法使用。\n「このため」：因此；「〜ということです」：据说",
+    "船には、乗客832人と乗組員509人の、合わせて1341人が乗っていました。\n船上共有1341人，其中乘客832人、船员509人。\n「乗組員」：船员；「合わせて」：合计",
+    "現場には、海上保安部の巡視船が向かい、警戒にあたりました。\n海上保安部的巡逻船赶赴现场进行警戒。\n「巡視船」：巡逻船；「警戒」：警戒；「〜にあたる」：从事……",
+    "火が出た原因は、海上保安部と会社が調べています。\n起火原因正在由海上保安部和公司进行调查。\n「原因」：原因；「調べる」：调查"
+  ],
+  "characters": {
+    "guide": {
+      "voice": "Charon",
+      "role": "日本語の案内役",
+      "lang": "ja",
+      "rate": "+0%"
+    },
+    "news": {
+      "voice": "Leda",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "+0%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "漂流",
+      "reading": "ひょうりゅう",
+      "en": "drifting",
+      "zh": "漂流"
+    },
+    {
+      "ja": "運航",
+      "reading": "うんこう",
+      "en": "operation (of ships or planes)",
+      "zh": "（船、飞机）运营，航行"
+    },
+    {
+      "ja": "発電機",
+      "reading": "はつでんき",
+      "en": "generator",
+      "zh": "发电机"
+    },
+    {
+      "ja": "乗組員",
+      "reading": "のりくみいん",
+      "en": "crew member",
+      "zh": "船员，机组人员"
+    },
+    {
+      "ja": "巡視船",
+      "reading": "じゅんしせん",
+      "en": "patrol ship",
+      "zh": "巡逻船"
+    },
+    {
+      "ja": "警戒",
+      "reading": "けいかい",
+      "en": "watch, vigilance",
+      "zh": "警戒，戒备"
+    },
+    {
+      "ja": "原因",
+      "reading": "げんいん",
+      "en": "cause",
+      "zh": "原因"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "船にはおよそ何人が乗っていましたか。",
+      "a": "1341人です。乗客が832人、乗組員が509人でした。"
+    },
+    {
+      "q": "火は、船のどこから出ましたか。",
+      "a": "主発電機のある部屋から出ました。"
+    },
+    {
+      "q": "エンジンが直ったのは、いつごろですか。",
+      "a": "13日の午前5時ごろです。"
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "guide",
+      "text": "こんにちは。日本語で聞くニュースです。今日は12月13日、日曜日です。",
+      "zh": "你好，这里是“用日语听新闻”。今天是12月13日，星期日。",
+      "en": "Hello, this is Japanese News to Listen To. Today is Sunday, December 13th.",
+      "tts": "こんにちは。日本語で聞くニュースです。きょうは、じゅうにがつ、じゅうさんにち、にちようびです。",
+      "ruby": "こんにちは。<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>聞く<rt>きく</rt></ruby>ニュースです。<ruby>今日<rt>きょう</rt></ruby>は12<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>、<ruby>日曜日<rt>にちようび</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "楽しい船の旅の途中、夜の海の上で、船のエンジンが止まってしまったら……。昨日の夜、本当にそんなことが起きました。",
+      "zh": "愉快的乘船旅行途中，如果在夜晚的海上船的引擎停了……昨天晚上，这样的事真的发生了。",
+      "en": "What if, in the middle of a fun cruise, the ship's engines stopped on the sea at night? Last night, that really happened.",
+      "ruby": "<ruby>楽しい<rt>たのしい</rt></ruby><ruby>船<rt>ふね</rt></ruby>の<ruby>旅<rt>たび</rt></ruby>の<ruby>途中<rt>とちゅう</rt></ruby>、<ruby>夜<rt>よる</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>の<ruby>上で<rt>うえで</rt></ruby>、<ruby>船<rt>ふね</rt></ruby>のエンジンが<ruby>止ま<rt>とま</rt></ruby>ってしまったら……。<ruby>昨日<rt>きのう</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>本当<rt>ほんとう</rt></ruby>にそんなことが<ruby>起き<rt>おき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "横浜港を出たクルーズ船「飛鳥II」が、12日の夜、神奈川県の相模湾で、一時、自分の力で進めなくなりました。",
+      "zh": "从横滨港出发的邮轮“飞鸟II”，12日夜间在神奈川县的相模湾一度无法依靠自身动力航行。",
+      "en": "The cruise ship Asuka II, which left Yokohama Port, was for a time unable to move under its own power in Sagami Bay, Kanagawa Prefecture, on the night of the 12th.",
+      "tts": "横浜港を出たクルーズ船「あすかツー」が、じゅうににちの夜、神奈川県のさがみわんで、一時、自分の力で進めなくなりました。",
+      "ruby": "<ruby>横浜港<rt>よこはまこう</rt></ruby>を<ruby>出た<rt>でた</rt></ruby>クルーズ<ruby>船<rt>ふね</rt></ruby>「<ruby>飛鳥<rt>あすか</rt></ruby>II」が、12<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>神奈川県<rt>かながわけん</rt></ruby>の<ruby>相模湾<rt>さがみわん</rt></ruby>で、<ruby>一時<rt>いちじ</rt></ruby>、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>で<ruby>進め<rt>すすめ</rt></ruby>なくなりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "飛鳥IIは、11日の午後5時に横浜港を出て、13日の午前9時に戻る予定でした。",
+      "zh": "飞鸟II于11日下午5点从横滨港出发，原定13日上午9点返回。",
+      "en": "Asuka II left Yokohama Port at 5 p.m. on the 11th and was due back at 9 a.m. on the 13th.",
+      "tts": "あすかツーは、じゅういちにちの午後ごじに横浜港を出て、じゅうさんにちの午前くじに戻る予定でした。",
+      "ruby": "<ruby>飛鳥<rt>あすか</rt></ruby>IIは、11<ruby>日<rt>にち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>5<ruby>時に<rt>じに</rt></ruby><ruby>横浜港<rt>よこはまこう</rt></ruby>を<ruby>出て<rt>でて</rt></ruby>、13<ruby>日<rt>にち</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>9<ruby>時に<rt>じに</rt></ruby><ruby>戻る<rt>もどる</rt></ruby><ruby>予定<rt>よてい</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "12日の午後9時40分ごろ、船から海上保安部に、「エンジンが使えず、漂流している」と連絡がありました。",
+      "zh": "12日晚上9点40分左右，船方向海上保安部报告称“引擎无法使用，正在漂流”。",
+      "en": "At around 9:40 p.m. on the 12th, the ship told the coast guard, \"Our engines can't be used and we are drifting.\"",
+      "tts": "じゅうににちの午後くじよんじゅっぷんごろ、船から海上保安部に、「エンジンが使えず、漂流している」と連絡がありました。",
+      "ruby": "12<ruby>日<rt>にち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>9<ruby>時<rt>じ</rt></ruby>40<ruby>分<rt>ふん</rt></ruby>ごろ、<ruby>船<rt>ふね</rt></ruby>から<ruby>海上<rt>かいじょう</rt></ruby><ruby>保安部<rt>ほあんぶ</rt></ruby>に、「エンジンが<ruby>使え<rt>つかえ</rt></ruby>ず、<span class=\"vw\" data-ja=\"漂流\" data-reading=\"ひょうりゅう\" data-en=\"drifting\"><ruby>漂流<rt>ひょうりゅう</rt></ruby></span>している」と<ruby>連絡<rt>れんらく</rt></ruby>がありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "場所は、江の島から南西におよそ24キロの海の上です。",
+      "zh": "地点位于江之岛西南方向约24公里的海面上。",
+      "en": "The location was at sea about 24 kilometers southwest of Enoshima.",
+      "tts": "場所は、えのしまから南西におよそ、にじゅうよんキロの海の上です。",
+      "ruby": "<ruby>場所<rt>ばしょ</rt></ruby>は、<ruby>江の島<rt>えのしま</rt></ruby>から<ruby>南西<rt>なんせい</rt></ruby>におよそ24キロの<ruby>海<rt>うみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "船を運航する郵船クルーズによりますと、同じころ、主発電機のある部屋から火が出ました。",
+      "zh": "据运营该船的邮船邮轮公司介绍，大约同一时间，主发电机所在的舱室起火。",
+      "en": "According to the operator, Yusen Cruise, a fire broke out at around the same time in the room housing the main generators.",
+      "tts": "船を運航するゆうせんクルーズによりますと、同じころ、しゅはつでんきのある部屋から火が出ました。",
+      "ruby": "<ruby>船<rt>ふね</rt></ruby>を<span class=\"vw\" data-ja=\"運航\" data-reading=\"うんこう\" data-en=\"operation (of ships or planes)\"><ruby>運航<rt>うんこう</rt></ruby></span>する<ruby>郵船<rt>ゆうせん</rt></ruby>クルーズによりますと、<ruby>同じ<rt>おなじ</rt></ruby>ころ、<ruby>主<rt>しゅ</rt></ruby><span class=\"vw\" data-ja=\"発電機\" data-reading=\"はつでんき\" data-en=\"generator\"><ruby>発電機<rt>はつでんき</rt></ruby></span>のある<ruby>部屋<rt>へや</rt></ruby>から<ruby>火<rt>ひ</rt></ruby>が<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "このため、船の電気の一部が使えなくなったということです。",
+      "zh": "因此，船上部分电力无法使用。",
+      "en": "Because of this, part of the ship's power could not be used.",
+      "ruby": "このため、<ruby>船<rt>ふね</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>が<ruby>使え<rt>つかえ</rt></ruby>なくなったということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "火は、乗組員が消して、もう消えています。",
+      "zh": "火已由船员扑灭。",
+      "en": "The crew put out the fire, and it is now out.",
+      "ruby": "<ruby>火<rt>ひ</rt></ruby>は、<span class=\"vw\" data-ja=\"乗組員\" data-reading=\"のりくみいん\" data-en=\"crew member\"><ruby>乗組員<rt>のりくみいん</rt></ruby></span>が<ruby>消し<rt>けし</rt></ruby>て、もう<ruby>消え<rt>きえ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "船には、乗客832人と乗組員509人の、合わせて1341人が乗っていました。",
+      "zh": "船上共有1341人，其中乘客832人、船员509人。",
+      "en": "There were 1,341 people on board: 832 passengers and 509 crew members.",
+      "tts": "船には、乗客はっぴゃくさんじゅうににんと乗組員ごひゃくきゅうにんの、合わせてせんさんびゃくよんじゅういちにんが乗っていました。",
+      "ruby": "<ruby>船<rt>ふね</rt></ruby>には、<ruby>乗客<rt>じょうきゃく</rt></ruby>832<ruby>人<rt>にん</rt></ruby>と<span class=\"vw\" data-ja=\"乗組員\" data-reading=\"のりくみいん\" data-en=\"crew member\"><ruby>乗組員<rt>のりくみいん</rt></ruby></span>509<ruby>人<rt>にん</rt></ruby>の、<ruby>合わ<rt>あわ</rt></ruby>せて1341<ruby>人<rt>ひと</rt></ruby>が<ruby>乗って<rt>のって</rt></ruby>いました。"
+    },
+    {
+      "speaker": "news",
+      "text": "けがをした人はいませんでした。",
+      "zh": "没有人受伤。",
+      "en": "No one was injured.",
+      "ruby": "けがをした<ruby>人<rt>ひと</rt></ruby>はいませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "海に油が流れ出ることもありませんでした。",
+      "zh": "也没有燃油流入海中。",
+      "en": "No oil leaked into the sea either.",
+      "ruby": "<ruby>海<rt>うみ</rt></ruby>に<ruby>油<rt>あぶら</rt></ruby>が<ruby>流れ<rt>ながれ</rt></ruby><ruby>出る<rt>でる</rt></ruby>こともありませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "現場には、海上保安部の巡視船が向かい、警戒にあたりました。",
+      "zh": "海上保安部的巡逻船赶赴现场进行警戒。",
+      "en": "A coast guard patrol ship went to the scene to keep watch.",
+      "ruby": "<ruby>現場<rt>げんば</rt></ruby>には、<ruby>海上<rt>かいじょう</rt></ruby><ruby>保安部<rt>ほあんぶ</rt></ruby>の<span class=\"vw\" data-ja=\"巡視船\" data-reading=\"じゅんしせん\" data-en=\"patrol ship\"><ruby>巡視<rt>じゅんし</rt></ruby><ruby>船<rt>ふね</rt></ruby></span>が<ruby>向かい<rt>むかい</rt></ruby>、<span class=\"vw\" data-ja=\"警戒\" data-reading=\"けいかい\" data-en=\"watch, vigilance\"><ruby>警戒<rt>けいかい</rt></ruby></span>にあたりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "エンジンは13日の午前5時ごろに直り、船は、また自分の力で進めるようになりました。",
+      "zh": "引擎于13日上午5点左右修复，船再次能够依靠自身动力航行。",
+      "en": "The engines were fixed at around 5 a.m. on the 13th, and the ship could move under its own power again.",
+      "tts": "エンジンはじゅうさんにちの午前ごじごろに直り、船は、また自分の力で進めるようになりました。",
+      "ruby": "エンジンは13<ruby>日<rt>にち</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>5<ruby>時<rt>じ</rt></ruby>ごろに<ruby>直り<rt>なおり</rt></ruby>、<ruby>船<rt>ふね</rt></ruby>は、また<ruby>自分<rt>じぶん</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>で<ruby>進め<rt>すすめ</rt></ruby>るようになりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "船は今、横浜港に着くための準備を進めているということです。",
+      "zh": "据悉，该船目前正在为停靠横滨港做准备。",
+      "en": "The ship is now preparing to dock at Yokohama Port.",
+      "ruby": "<ruby>船<rt>ふね</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>横浜港<rt>よこはまこう</rt></ruby>に<ruby>着く<rt>つく</rt></ruby>ための<ruby>準備<rt>じゅんび</rt></ruby>を<ruby>進め<rt>すすめ</rt></ruby>ているということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "火が出た原因は、海上保安部と会社が調べています。",
+      "zh": "起火原因正在由海上保安部和公司进行调查。",
+      "en": "The coast guard and the company are investigating the cause of the fire.",
+      "ruby": "<ruby>火<rt>ひ</rt></ruby>が<ruby>出た<rt>でた</rt></ruby><span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause\"><ruby>原因<rt>げんいん</rt></ruby></span>は、<ruby>海上<rt>かいじょう</rt></ruby><ruby>保安部<rt>ほあんぶ</rt></ruby>と<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>調べ<rt>しらべ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は、「ご心配とご迷惑をおかけしていることを、おわび申し上げます」とコメントしています。",
+      "zh": "公司发表评论称：“对于给大家带来的担心和不便，我们深表歉意。”",
+      "en": "The company said in a comment, \"We apologize for the worry and inconvenience we have caused.\"",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、「ご<ruby>心配<rt>しんぱい</rt></ruby>とご<ruby>迷惑<rt>めいわく</rt></ruby>をおかけしていることを、おわび<ruby>申し上げ<rt>もうしあげ</rt></ruby>ます」とコメントしています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "飛鳥IIは、横浜港を中心に、日本のいろいろな港を回る、大きなクルーズ船です。",
+      "zh": "飞鸟II是一艘以横滨港为中心、往返日本各地港口的大型邮轮。",
+      "en": "Asuka II is a large cruise ship that sails to ports around Japan, mainly from Yokohama.",
+      "tts": "あすかツーは、横浜港を中心に、日本のいろいろな港を回る、大きなクルーズ船です。",
+      "ruby": "<ruby>飛鳥<rt>あすか</rt></ruby>IIは、<ruby>横浜港<rt>よこはまこう</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に、<ruby>日本<rt>にほん</rt></ruby>のいろいろな<ruby>港<rt>みなと</rt></ruby>を<ruby>回る<rt>まわる</rt></ruby>、<ruby>大き<rt>おおき</rt></ruby>なクルーズ<ruby>船<rt>ふね</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "今回は、11日の夕方に出て、13日の朝に帰ってくる、短い船の旅でした。",
+      "zh": "这次是11日傍晚出发、13日早上返回的短途航行。",
+      "en": "This time it was a short trip, leaving on the evening of the 11th and coming back on the morning of the 13th.",
+      "tts": "今回は、じゅういちにちの夕方に出て、じゅうさんにちの朝に帰ってくる、短い船の旅でした。",
+      "ruby": "<ruby>今回<rt>こんかい</rt></ruby>は、11<ruby>日<rt>にち</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>に<ruby>出て<rt>でて</rt></ruby>、13<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>に<ruby>帰っ<rt>かえっ</rt></ruby>てくる、<ruby>短い<rt>みじかい</rt></ruby><ruby>船<rt>ふね</rt></ruby>の<ruby>旅<rt>たび</rt></ruby>でした。"
+    },
+    {
+      "speaker": "guide",
+      "text": "その二日目の夜に、電気を作る発電機の部屋から、火が出ました。",
+      "zh": "就在第二天夜里，发电的发电机舱起了火。",
+      "en": "On the second night, a fire started in the room with the generators that make electricity.",
+      "ruby": "その<ruby>二日目<rt>ふつかめ</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>に、<ruby>電気<rt>でんき</rt></ruby>を<ruby>作る<rt>つくる</rt></ruby><span class=\"vw\" data-ja=\"発電機\" data-reading=\"はつでんき\" data-en=\"generator\"><ruby>発電機<rt>はつでんき</rt></ruby></span>の<ruby>部屋<rt>へや</rt></ruby>から、<ruby>火<rt>ひ</rt></ruby>が<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "guide",
+      "text": "同じころ、エンジンも動かなくなって、船は海の上で流されていました。",
+      "zh": "大约同时，引擎也停了，船在海上随波漂流。",
+      "en": "Around the same time the engines stopped too, and the ship was drifting on the sea.",
+      "ruby": "<ruby>同じ<rt>おなじ</rt></ruby>ころ、エンジンも<ruby>動か<rt>うごか</rt></ruby>なくなって、<ruby>船<rt>ふね</rt></ruby>は<ruby>海<rt>うみ</rt></ruby>の<ruby>上で<rt>うえで</rt></ruby><ruby>流さ<rt>ながさ</rt></ruby>れていました。"
+    },
+    {
+      "speaker": "guide",
+      "text": "エンジンが直ったのは、次の日の朝5時ごろです。",
+      "zh": "引擎修好时，已经是第二天早上5点左右。",
+      "en": "The engines were not fixed until around 5 the next morning.",
+      "tts": "エンジンが直ったのは、次の日の朝ごじごろです。",
+      "ruby": "エンジンが<ruby>直っ<rt>なおっ</rt></ruby>たのは、<ruby>次の<rt>つぎの</rt></ruby><ruby>日<rt>ひ</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>5<ruby>時<rt>じ</rt></ruby>ごろです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "夜の9時40分ごろからですから、7時間以上、自分の力では進めなかったことになります。",
+      "zh": "从晚上9点40分左右算起，也就是说有7个多小时无法依靠自身动力前进。",
+      "en": "Since it started around 9:40 at night, that means the ship couldn't move on its own for more than seven hours.",
+      "tts": "夜のくじよんじゅっぷんごろからですから、ななじかん以上、自分の力では進めなかったことになります。",
+      "ruby": "<ruby>夜<rt>よる</rt></ruby>の9<ruby>時<rt>じ</rt></ruby>40<ruby>分<rt>ふん</rt></ruby>ごろからですから、7<ruby>時間<rt>じかん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>では<ruby>進め<rt>すすめ</rt></ruby>なかったことになります。"
+    },
+    {
+      "speaker": "guide",
+      "text": "船の中では、明かりも、料理も、エアコンも、電気がなければ使えません。",
+      "zh": "在船上，照明、做饭、空调，没有电都用不了。",
+      "en": "On a ship, lights, cooking and air conditioning all need electricity.",
+      "ruby": "<ruby>船<rt>ふね</rt></ruby>の<ruby>中<rt>なか</rt></ruby>では、<ruby>明かり<rt>あかり</rt></ruby>も、<ruby>料理<rt>りょうり</rt></ruby>も、エアコンも、<ruby>電気<rt>でんき</rt></ruby>がなければ<ruby>使え<rt>つかえ</rt></ruby>ません。"
+    },
+    {
+      "speaker": "guide",
+      "text": "それに、海の上では、ほかの場所へすぐに移ることもできません。",
+      "zh": "而且在海上，也无法马上转移到别的地方。",
+      "en": "And at sea, you can't quickly move somewhere else.",
+      "ruby": "それに、<ruby>海<rt>うみ</rt></ruby>の<ruby>上で<rt>うえで</rt></ruby>は、ほかの<ruby>場所<rt>ばしょ</rt></ruby>へすぐに<ruby>移る<rt>うつる</rt></ruby>こともできません。"
+    },
+    {
+      "speaker": "guide",
+      "text": "1341人が乗っていた船で、けがをした人が一人もいなかったのは、本当によかったです。",
+      "zh": "载有1341人的船上，没有一个人受伤，真是万幸。",
+      "en": "It's a real relief that no one was hurt on a ship carrying 1,341 people.",
+      "tts": "せんさんびゃくよんじゅういちにんが乗っていた船で、けがをした人が一人もいなかったのは、本当によかったです。",
+      "ruby": "1341<ruby>人<rt>ひと</rt></ruby>が<ruby>乗って<rt>のって</rt></ruby>いた<ruby>船<rt>ふね</rt></ruby>で、けがをした<ruby>人<rt>ひと</rt></ruby>が<ruby>一人<rt>ひとり</rt></ruby>もいなかったのは、<ruby>本当<rt>ほんとう</rt></ruby>によかったです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "火は乗組員が消して、海上保安部の巡視船も、近くで見守っていました。",
+      "zh": "火由船员扑灭，海上保安部的巡逻船也在附近守护。",
+      "en": "The crew put out the fire, and a coast guard patrol ship watched over from nearby.",
+      "ruby": "<ruby>火<rt>ひ</rt></ruby>は<span class=\"vw\" data-ja=\"乗組員\" data-reading=\"のりくみいん\" data-en=\"crew member\"><ruby>乗組員<rt>のりくみいん</rt></ruby></span>が<ruby>消し<rt>けし</rt></ruby>て、<ruby>海上<rt>かいじょう</rt></ruby><ruby>保安部<rt>ほあんぶ</rt></ruby>の<span class=\"vw\" data-ja=\"巡視船\" data-reading=\"じゅんしせん\" data-en=\"patrol ship\"><ruby>巡視<rt>じゅんし</rt></ruby><ruby>船<rt>ふね</rt></ruby></span>も、<ruby>近く<rt>ちかく</rt></ruby>で<ruby>見守っ<rt>みまもっ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "guide",
+      "text": "ただ、なぜ火が出たのかは、まだ分かっていません。",
+      "zh": "不过，起火原因目前还不清楚。",
+      "en": "But why the fire started is still unknown.",
+      "ruby": "ただ、なぜ<ruby>火<rt>ひ</rt></ruby>が<ruby>出た<rt>でた</rt></ruby>のかは、まだ<ruby>分か<rt>わか</rt></ruby>っていません。"
+    },
+    {
+      "speaker": "guide",
+      "text": "楽しみにしていた旅が、こんな夜になるとは、乗っていた人たちも思っていなかったでしょう。",
+      "zh": "船上的人们恐怕也没想到，期待已久的旅行会变成这样的一夜。",
+      "en": "The people on board probably never imagined the trip they had looked forward to would turn into a night like this.",
+      "ruby": "<ruby>楽しみ<rt>たのしみ</rt></ruby>にしていた<ruby>旅<rt>たび</rt></ruby>が、こんな<ruby>夜<rt>よる</rt></ruby>になるとは、<ruby>乗って<rt>のって</rt></ruby>いた<ruby>人<rt>ひと</rt></ruby>たちも<ruby>思って<rt>おもって</rt></ruby>いなかったでしょう。"
+    },
+    {
+      "speaker": "guide",
+      "text": "原因がはっきりすれば、ほかの船の安全にも役に立つはずです。",
+      "zh": "如果查明原因，应该也能为其他船只的安全提供帮助。",
+      "en": "Once the cause is clear, it should help make other ships safer too.",
+      "ruby": "<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause\"><ruby>原因<rt>げんいん</rt></ruby></span>がはっきりすれば、ほかの<ruby>船<rt>ふね</rt></ruby>の<ruby>安全<rt>あんぜん</rt></ruby>にも<ruby>役に立つ<rt>やくにたつ</rt></ruby>はずです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "それでは、もう一度、ニュースを聞いてみましょう。今度は、さっきより分かるはずです。",
+      "zh": "那么，我们再听一遍新闻吧。这次应该比刚才更容易听懂。",
+      "en": "Now let's listen to the news once more. This time it should be easier to follow.",
+      "break": true,
+      "ruby": "それでは、もう<ruby>一度<rt>いちど</rt></ruby>、ニュースを<ruby>聞い<rt>きい</rt></ruby>てみましょう。<ruby>今度<rt>こんど</rt></ruby>は、さっきより<ruby>分か<rt>わか</rt></ruby>るはずです。"
+    },
+    {
+      "speaker": "news",
+      "text": "横浜港を出たクルーズ船「飛鳥II」が、12日の夜、神奈川県の相模湾で、一時、自分の力で進めなくなりました。",
+      "zh": "从横滨港出发的邮轮“飞鸟II”，12日夜间在神奈川县的相模湾一度无法依靠自身动力航行。",
+      "en": "The cruise ship Asuka II, which left Yokohama Port, was for a time unable to move under its own power in Sagami Bay, Kanagawa Prefecture, on the night of the 12th.",
+      "tts": "横浜港を出たクルーズ船「あすかツー」が、じゅうににちの夜、神奈川県のさがみわんで、一時、自分の力で進めなくなりました。",
+      "ruby": "<ruby>横浜港<rt>よこはまこう</rt></ruby>を<ruby>出た<rt>でた</rt></ruby>クルーズ<ruby>船<rt>ふね</rt></ruby>「<ruby>飛鳥<rt>あすか</rt></ruby>II」が、12<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>神奈川県<rt>かながわけん</rt></ruby>の<ruby>相模湾<rt>さがみわん</rt></ruby>で、<ruby>一時<rt>いちじ</rt></ruby>、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>で<ruby>進め<rt>すすめ</rt></ruby>なくなりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "飛鳥IIは、11日の午後5時に横浜港を出て、13日の午前9時に戻る予定でした。",
+      "zh": "飞鸟II于11日下午5点从横滨港出发，原定13日上午9点返回。",
+      "en": "Asuka II left Yokohama Port at 5 p.m. on the 11th and was due back at 9 a.m. on the 13th.",
+      "tts": "あすかツーは、じゅういちにちの午後ごじに横浜港を出て、じゅうさんにちの午前くじに戻る予定でした。",
+      "ruby": "<ruby>飛鳥<rt>あすか</rt></ruby>IIは、11<ruby>日<rt>にち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>5<ruby>時に<rt>じに</rt></ruby><ruby>横浜港<rt>よこはまこう</rt></ruby>を<ruby>出て<rt>でて</rt></ruby>、13<ruby>日<rt>にち</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>9<ruby>時に<rt>じに</rt></ruby><ruby>戻る<rt>もどる</rt></ruby><ruby>予定<rt>よてい</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "12日の午後9時40分ごろ、船から海上保安部に、「エンジンが使えず、漂流している」と連絡がありました。",
+      "zh": "12日晚上9点40分左右，船方向海上保安部报告称“引擎无法使用，正在漂流”。",
+      "en": "At around 9:40 p.m. on the 12th, the ship told the coast guard, \"Our engines can't be used and we are drifting.\"",
+      "tts": "じゅうににちの午後くじよんじゅっぷんごろ、船から海上保安部に、「エンジンが使えず、漂流している」と連絡がありました。",
+      "ruby": "12<ruby>日<rt>にち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>9<ruby>時<rt>じ</rt></ruby>40<ruby>分<rt>ふん</rt></ruby>ごろ、<ruby>船<rt>ふね</rt></ruby>から<ruby>海上<rt>かいじょう</rt></ruby><ruby>保安部<rt>ほあんぶ</rt></ruby>に、「エンジンが<ruby>使え<rt>つかえ</rt></ruby>ず、<span class=\"vw\" data-ja=\"漂流\" data-reading=\"ひょうりゅう\" data-en=\"drifting\"><ruby>漂流<rt>ひょうりゅう</rt></ruby></span>している」と<ruby>連絡<rt>れんらく</rt></ruby>がありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "場所は、江の島から南西におよそ24キロの海の上です。",
+      "zh": "地点位于江之岛西南方向约24公里的海面上。",
+      "en": "The location was at sea about 24 kilometers southwest of Enoshima.",
+      "tts": "場所は、えのしまから南西におよそ、にじゅうよんキロの海の上です。",
+      "ruby": "<ruby>場所<rt>ばしょ</rt></ruby>は、<ruby>江の島<rt>えのしま</rt></ruby>から<ruby>南西<rt>なんせい</rt></ruby>におよそ24キロの<ruby>海<rt>うみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "船を運航する郵船クルーズによりますと、同じころ、主発電機のある部屋から火が出ました。",
+      "zh": "据运营该船的邮船邮轮公司介绍，大约同一时间，主发电机所在的舱室起火。",
+      "en": "According to the operator, Yusen Cruise, a fire broke out at around the same time in the room housing the main generators.",
+      "tts": "船を運航するゆうせんクルーズによりますと、同じころ、しゅはつでんきのある部屋から火が出ました。",
+      "ruby": "<ruby>船<rt>ふね</rt></ruby>を<span class=\"vw\" data-ja=\"運航\" data-reading=\"うんこう\" data-en=\"operation (of ships or planes)\"><ruby>運航<rt>うんこう</rt></ruby></span>する<ruby>郵船<rt>ゆうせん</rt></ruby>クルーズによりますと、<ruby>同じ<rt>おなじ</rt></ruby>ころ、<ruby>主<rt>しゅ</rt></ruby><span class=\"vw\" data-ja=\"発電機\" data-reading=\"はつでんき\" data-en=\"generator\"><ruby>発電機<rt>はつでんき</rt></ruby></span>のある<ruby>部屋<rt>へや</rt></ruby>から<ruby>火<rt>ひ</rt></ruby>が<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "このため、船の電気の一部が使えなくなったということです。",
+      "zh": "因此，船上部分电力无法使用。",
+      "en": "Because of this, part of the ship's power could not be used.",
+      "ruby": "このため、<ruby>船<rt>ふね</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>が<ruby>使え<rt>つかえ</rt></ruby>なくなったということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "火は、乗組員が消して、もう消えています。",
+      "zh": "火已由船员扑灭。",
+      "en": "The crew put out the fire, and it is now out.",
+      "ruby": "<ruby>火<rt>ひ</rt></ruby>は、<span class=\"vw\" data-ja=\"乗組員\" data-reading=\"のりくみいん\" data-en=\"crew member\"><ruby>乗組員<rt>のりくみいん</rt></ruby></span>が<ruby>消し<rt>けし</rt></ruby>て、もう<ruby>消え<rt>きえ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "船には、乗客832人と乗組員509人の、合わせて1341人が乗っていました。",
+      "zh": "船上共有1341人，其中乘客832人、船员509人。",
+      "en": "There were 1,341 people on board: 832 passengers and 509 crew members.",
+      "tts": "船には、乗客はっぴゃくさんじゅうににんと乗組員ごひゃくきゅうにんの、合わせてせんさんびゃくよんじゅういちにんが乗っていました。",
+      "ruby": "<ruby>船<rt>ふね</rt></ruby>には、<ruby>乗客<rt>じょうきゃく</rt></ruby>832<ruby>人<rt>にん</rt></ruby>と<span class=\"vw\" data-ja=\"乗組員\" data-reading=\"のりくみいん\" data-en=\"crew member\"><ruby>乗組員<rt>のりくみいん</rt></ruby></span>509<ruby>人<rt>にん</rt></ruby>の、<ruby>合わ<rt>あわ</rt></ruby>せて1341<ruby>人<rt>ひと</rt></ruby>が<ruby>乗って<rt>のって</rt></ruby>いました。"
+    },
+    {
+      "speaker": "news",
+      "text": "けがをした人はいませんでした。",
+      "zh": "没有人受伤。",
+      "en": "No one was injured.",
+      "ruby": "けがをした<ruby>人<rt>ひと</rt></ruby>はいませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "海に油が流れ出ることもありませんでした。",
+      "zh": "也没有燃油流入海中。",
+      "en": "No oil leaked into the sea either.",
+      "ruby": "<ruby>海<rt>うみ</rt></ruby>に<ruby>油<rt>あぶら</rt></ruby>が<ruby>流れ<rt>ながれ</rt></ruby><ruby>出る<rt>でる</rt></ruby>こともありませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "現場には、海上保安部の巡視船が向かい、警戒にあたりました。",
+      "zh": "海上保安部的巡逻船赶赴现场进行警戒。",
+      "en": "A coast guard patrol ship went to the scene to keep watch.",
+      "ruby": "<ruby>現場<rt>げんば</rt></ruby>には、<ruby>海上<rt>かいじょう</rt></ruby><ruby>保安部<rt>ほあんぶ</rt></ruby>の<span class=\"vw\" data-ja=\"巡視船\" data-reading=\"じゅんしせん\" data-en=\"patrol ship\"><ruby>巡視<rt>じゅんし</rt></ruby><ruby>船<rt>ふね</rt></ruby></span>が<ruby>向かい<rt>むかい</rt></ruby>、<span class=\"vw\" data-ja=\"警戒\" data-reading=\"けいかい\" data-en=\"watch, vigilance\"><ruby>警戒<rt>けいかい</rt></ruby></span>にあたりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "エンジンは13日の午前5時ごろに直り、船は、また自分の力で進めるようになりました。",
+      "zh": "引擎于13日上午5点左右修复，船再次能够依靠自身动力航行。",
+      "en": "The engines were fixed at around 5 a.m. on the 13th, and the ship could move under its own power again.",
+      "tts": "エンジンはじゅうさんにちの午前ごじごろに直り、船は、また自分の力で進めるようになりました。",
+      "ruby": "エンジンは13<ruby>日<rt>にち</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>5<ruby>時<rt>じ</rt></ruby>ごろに<ruby>直り<rt>なおり</rt></ruby>、<ruby>船<rt>ふね</rt></ruby>は、また<ruby>自分<rt>じぶん</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>で<ruby>進め<rt>すすめ</rt></ruby>るようになりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "船は今、横浜港に着くための準備を進めているということです。",
+      "zh": "据悉，该船目前正在为停靠横滨港做准备。",
+      "en": "The ship is now preparing to dock at Yokohama Port.",
+      "ruby": "<ruby>船<rt>ふね</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>横浜港<rt>よこはまこう</rt></ruby>に<ruby>着く<rt>つく</rt></ruby>ための<ruby>準備<rt>じゅんび</rt></ruby>を<ruby>進め<rt>すすめ</rt></ruby>ているということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "火が出た原因は、海上保安部と会社が調べています。",
+      "zh": "起火原因正在由海上保安部和公司进行调查。",
+      "en": "The coast guard and the company are investigating the cause of the fire.",
+      "ruby": "<ruby>火<rt>ひ</rt></ruby>が<ruby>出た<rt>でた</rt></ruby><span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause\"><ruby>原因<rt>げんいん</rt></ruby></span>は、<ruby>海上<rt>かいじょう</rt></ruby><ruby>保安部<rt>ほあんぶ</rt></ruby>と<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>調べ<rt>しらべ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は、「ご心配とご迷惑をおかけしていることを、おわび申し上げます」とコメントしています。",
+      "zh": "公司发表评论称：“对于给大家带来的担心和不便，我们深表歉意。”",
+      "en": "The company said in a comment, \"We apologize for the worry and inconvenience we have caused.\"",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、「ご<ruby>心配<rt>しんぱい</rt></ruby>とご<ruby>迷惑<rt>めいわく</rt></ruby>をおかけしていることを、おわび<ruby>申し上げ<rt>もうしあげ</rt></ruby>ます」とコメントしています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "あなたは、クルーズ船で旅をしてみたいと思いますか。今日のニュースを聞いて、気持ちは変わりましたか。今日も聞いてくださって、ありがとうございました。また明日。",
+      "zh": "你想乘邮轮去旅行吗？听了今天的新闻，你的想法有变化吗？感谢你今天的收听，明天见。",
+      "en": "Would you like to travel on a cruise ship? Did today's news change how you feel? Thank you for listening today. See you tomorrow.",
+      "tts": "あなたは、クルーズ船で旅をしてみたいと思いますか。きょうのニュースを聞いて、気持ちは変わりましたか。きょうも聞いてくださって、ありがとうございました。また明日。",
+      "ruby": "あなたは、クルーズ<ruby>船<rt>ふね</rt></ruby>で<ruby>旅<rt>たび</rt></ruby>をしてみたいと<ruby>思い<rt>おもい</rt></ruby>ますか。<ruby>今日<rt>きょう</rt></ruby>のニュースを<ruby>聞い<rt>きい</rt></ruby>て、<ruby>気持ち<rt>きもち</rt></ruby>は<ruby>変わり<rt>かわり</rt></ruby>ましたか。<ruby>今日<rt>きょう</rt></ruby>も<ruby>聞い<rt>きい</rt></ruby>てくださって、ありがとうございました。また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
