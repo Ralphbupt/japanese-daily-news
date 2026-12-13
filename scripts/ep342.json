@@ -1,0 +1,634 @@
+{
+  "episode": 342,
+  "title": "北斎の「神奈川沖浪裏」、パリで4億7000万円　版画で世界最高額",
+  "titleZh": "北斋《神奈川冲浪里》巴黎拍出约4.7亿日元，创版画纪录",
+  "titleEn": "Hokusai's Great Wave print sells for a record ¥470 million in Paris",
+  "date": "2026-12-13",
+  "source": "時事通信、nippon.com、KSB瀬戸内海放送、日本経済新聞",
+  "level": "N4-N3",
+  "contentVersion": "2026121301",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "波",
+      "reading": "なみ",
+      "en": "wave",
+      "zh": "波浪"
+    },
+    {
+      "ja": "知られる",
+      "reading": "しられる",
+      "en": "to be known",
+      "zh": "被人知道；闻名"
+    },
+    {
+      "ja": "個人",
+      "reading": "こじん",
+      "en": "individual; private (person)",
+      "zh": "个人；私人"
+    },
+    {
+      "ja": "予想",
+      "reading": "よそう",
+      "en": "expectation; estimate",
+      "zh": "预想；预计"
+    },
+    {
+      "ja": "実際",
+      "reading": "じっさい",
+      "en": "actual; in reality",
+      "zh": "实际"
+    },
+    {
+      "ja": "影響",
+      "reading": "えいきょう",
+      "en": "influence; effect",
+      "zh": "影响"
+    },
+    {
+      "ja": "裏",
+      "reading": "うら",
+      "en": "the back; reverse side",
+      "zh": "背面；反面"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜と呼ばれる",
+      "meaning": "to be called ~",
+      "meaningZh": "被称为……",
+      "formation": "Noun + と呼ばれる",
+      "example": "英語では「グレート・ウェーブ」と呼ばれ、世界中で知られています。",
+      "translation": "In English it is called \"The Great Wave,\" and it is known all over the world.",
+      "note": "Passive of 呼ぶ; gives the name people use for something.",
+      "noteZh": "「呼ぶ」的被动形式，用来介绍别人对某物的称呼。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜にすると",
+      "meaning": "if converted to ~; in terms of ~",
+      "meaningZh": "换算成……的话",
+      "formation": "Noun + にすると",
+      "example": "日本円にすると、およそ4億7000万円です。",
+      "translation": "In Japanese yen, that is about 470 million yen.",
+      "note": "Restates an amount in another unit or currency.",
+      "noteZh": "把数量换成另一种单位或货币来说明。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜としては",
+      "meaning": "as ~; for a ~",
+      "meaningZh": "作为……来说",
+      "formation": "Noun + としては",
+      "example": "日本の版画がオークションで売れた値段としては、世界で一番高くなりました。",
+      "translation": "As a price for a Japanese print sold at auction, it became the highest in the world.",
+      "note": "Sets the category in which the comparison or judgment holds.",
+      "noteZh": "限定比较或判断的范围。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜と予想されていました",
+      "meaning": "it was expected that ~",
+      "meaningZh": "（之前）预计……",
+      "formation": "Plain form + と予想されていました",
+      "example": "50万ユーロから60万ユーロぐらいで売れると予想されていました。",
+      "translation": "It was expected to sell for about 500,000 to 600,000 euros.",
+      "note": "Passive of 予想する; reports what people expected before the result.",
+      "noteZh": "「予想する」的被动形式，表示结果出来之前大家的预计。",
+      "level": "N3"
+    },
+    {
+      "pattern": "疑問詞 + 〜のかは",
+      "meaning": "(as for) who / what / whether ~",
+      "meaningZh": "……是谁／什么（这件事）",
+      "formation": "Question word + plain form + のかは",
+      "example": "だれが買ったのかは、発表されていません。",
+      "translation": "Who bought it has not been announced.",
+      "note": "Turns a question into a noun phrase that becomes the topic.",
+      "noteZh": "把疑问句变成名词性短语，作为话题。",
+      "level": "N3"
+    }
+  ],
+  "practiceZh": [
+    "江戸時代の画家、葛飾北斎の有名な版画が、フランスのパリでオークションに出されました。\n江户时代画家葛饰北斋的一幅著名版画，在法国巴黎被拿去拍卖。",
+    "絵の名前は「富嶽三十六景　神奈川沖浪裏」です。\n画的名字是《富岳三十六景·神奈川冲浪里》。",
+    "大きな波の向こうに、小さな富士山が見える絵です。\n这幅画描绘了巨大的海浪，远处可以看到小小的富士山。\n波 = wave",
+    "英語では「グレート・ウェーブ」と呼ばれ、世界中で知られています。\n它在英语里被称为“The Great Wave”，闻名世界。\n知られる = to be known",
+    "この版画は、1830年代の初めに作られたものです。\n这幅版画制作于19世纪30年代初。",
+    "フランスの個人のコレクターが、何十年も大切に持っていました。\n法国的一位私人收藏家把它珍藏了几十年。\n個人 = individual; private (person)",
+    "オークションは11日に行われ、絵は274万ユーロあまりで売れました。\n拍卖于11日举行，这幅画以274万多欧元成交。",
+    "日本円にすると、およそ4億7000万円です。\n换算成日元，约为4亿7000万日元。",
+    "日本の版画がオークションで売れた値段としては、世界で一番高くなりました。\n作为日本版画的拍卖成交价，这是世界最高纪录。",
+    "オークションの前は、50万ユーロから60万ユーロぐらいで売れると予想されていました。\n拍卖前，人们预计它会以50万到60万欧元左右成交。\n予想 = expectation; estimate",
+    "実際の値段は、予想の4倍以上でした。\n实际成交价是预估价的4倍以上。\n実際 = actual; in reality",
+    "だれが買ったのかは、発表されていません。\n买家是谁，目前还没有公布。",
+    "北斎の絵は、ゴッホやモネなど、ヨーロッパの画家たちにも大きな影響を与えました。\n北斋的画对梵高、莫奈等欧洲画家也产生了很大影响。\n影響 = influence; effect",
+    "新しい千円札の裏にも、この絵が使われています。\n新版1000日元纸币的背面也用了这幅画。\n裏 = the back; reverse side"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December thirteenth: one of the most famous pictures in the world just sold for a record price. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "江戸時代の画家、葛飾北斎の有名な版画が、フランスのパリでオークションに出されました。",
+      "zh": "江户时代画家葛饰北斋的一幅著名版画，在法国巴黎被拿去拍卖。",
+      "en": "A famous woodblock print by Katsushika Hokusai, an artist of the Edo period, was put up for auction in Paris, France.",
+      "tts": "江戸時代の画家、かつしかほくさいの有名な版画が、フランスのパリでオークションに出されました。",
+      "ruby": "<ruby>江戸時代<rt>えどじだい</rt></ruby>の<ruby>画家<rt>がか</rt></ruby>、<ruby>葛飾<rt>かつしか</rt></ruby><ruby>北斎<rt>ほくさい</rt></ruby>の<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>版画<rt>はんが</rt></ruby>が、フランスのパリでオークションに<ruby>出さ<rt>ださ</rt></ruby>れました。"
+    },
+    {
+      "speaker": "news",
+      "text": "絵の名前は「富嶽三十六景　神奈川沖浪裏」です。",
+      "zh": "画的名字是《富岳三十六景·神奈川冲浪里》。",
+      "en": "The picture is called \"Thirty-six Views of Mount Fuji: The Great Wave off Kanagawa.\"",
+      "tts": "絵の名前は、ふがくさんじゅうろっけい、かながわおきなみうら、です。",
+      "ruby": "<ruby>絵<rt>え</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は「<ruby>富嶽<rt>ふがく</rt></ruby><ruby>三十<rt>さんじゅう</rt></ruby><ruby>六<rt>ろっ</rt></ruby><ruby>景<rt>けい</rt></ruby>　<ruby>神奈川<rt>かながわ</rt></ruby><ruby>沖<rt>おき</rt></ruby><ruby>浪裏<rt>なみうら</rt></ruby>」です。"
+    },
+    {
+      "speaker": "news",
+      "text": "大きな波の向こうに、小さな富士山が見える絵です。",
+      "zh": "这幅画描绘了巨大的海浪，远处可以看到小小的富士山。",
+      "en": "It is a picture of a huge wave, with a small Mount Fuji seen beyond it.",
+      "ruby": "<ruby>大き<rt>おおき</rt></ruby>な<span class=\"vw\" data-ja=\"波\" data-reading=\"なみ\" data-en=\"wave\"><ruby>波<rt>なみ</rt></ruby></span>の<ruby>向こう<rt>むこう</rt></ruby>に、<ruby>小さ<rt>ちいさ</rt></ruby>な<ruby>富士山<rt>ふじさん</rt></ruby>が<ruby>見え<rt>みえ</rt></ruby>る<ruby>絵<rt>え</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "英語では「グレート・ウェーブ」と呼ばれ、世界中で知られています。",
+      "zh": "它在英语里被称为“The Great Wave”，闻名世界。",
+      "en": "In English it is called \"The Great Wave,\" and it is known all over the world.",
+      "ruby": "<ruby>英語<rt>えいご</rt></ruby>では「グレート・ウェーブ」と<ruby>呼ば<rt>よば</rt></ruby>れ、<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>知ら<rt>しら</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "この版画は、1830年代の初めに作られたものです。",
+      "zh": "这幅版画制作于19世纪30年代初。",
+      "en": "This print was made in the early 1830s.",
+      "tts": "この版画は、せんはっぴゃくさんじゅうねんだいの初めに作られたものです。",
+      "ruby": "この<ruby>版画<rt>はんが</rt></ruby>は、1830<ruby>年代<rt>ねんだい</rt></ruby>の<ruby>初め<rt>はじめ</rt></ruby>に<ruby>作ら<rt>つくら</rt></ruby>れたものです。"
+    },
+    {
+      "speaker": "news",
+      "text": "フランスの個人のコレクターが、何十年も大切に持っていました。",
+      "zh": "法国的一位私人收藏家把它珍藏了几十年。",
+      "en": "A private collector in France had kept it carefully for decades.",
+      "tts": "フランスの個人のコレクターが、なんじゅうねんも大切に持っていました。",
+      "ruby": "フランスの<span class=\"vw\" data-ja=\"個人\" data-reading=\"こじん\" data-en=\"individual; private (person)\"><ruby>個人<rt>こじん</rt></ruby></span>のコレクターが、<ruby>何十年<rt>なんじゅうねん</rt></ruby>も<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>持っ<rt>もっ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "オークションは11日に行われ、絵は274万ユーロあまりで売れました。",
+      "zh": "拍卖于11日举行，这幅画以274万多欧元成交。",
+      "en": "The auction was held on the 11th, and the picture sold for a little over 2.74 million euros.",
+      "tts": "オークションはじゅういちにちに行われ、絵はにひゃくななじゅうよんまんユーロあまりで売れました。",
+      "ruby": "オークションは11<ruby>日<rt>にち</rt></ruby>に<ruby>行わ<rt>おこなわ</rt></ruby>れ、<ruby>絵<rt>え</rt></ruby>は274<ruby>万<rt>まん</rt></ruby>ユーロあまりで<ruby>売れ<rt>うれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "日本円にすると、およそ4億7000万円です。",
+      "zh": "换算成日元，约为4亿7000万日元。",
+      "en": "In Japanese yen, that is about 470 million yen.",
+      "tts": "日本円にすると、およそよんおくななせんまんえんです。",
+      "ruby": "<ruby>日本円<rt>にほんえん</rt></ruby>にすると、およそ4<ruby>億<rt>おく</rt></ruby>7000<ruby>万円<rt>まんえん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "日本の版画がオークションで売れた値段としては、世界で一番高くなりました。",
+      "zh": "作为日本版画的拍卖成交价，这是世界最高纪录。",
+      "en": "It became the highest price in the world ever paid at auction for a Japanese print.",
+      "ruby": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>版画<rt>はんが</rt></ruby>がオークションで<ruby>売れ<rt>うれ</rt></ruby>た<ruby>値段<rt>ねだん</rt></ruby>としては、<ruby>世界<rt>せかい</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>高く<rt>たかく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "オークションの前は、50万ユーロから60万ユーロぐらいで売れると予想されていました。",
+      "zh": "拍卖前，人们预计它会以50万到60万欧元左右成交。",
+      "en": "Before the auction, it was expected to sell for about 500,000 to 600,000 euros.",
+      "tts": "オークションの前は、ごじゅうまんユーロからろくじゅうまんユーロぐらいで売れると予想されていました。",
+      "ruby": "オークションの<ruby>前<rt>まえ</rt></ruby>は、50<ruby>万<rt>まん</rt></ruby>ユーロから60<ruby>万<rt>まん</rt></ruby>ユーロぐらいで<ruby>売れ<rt>うれ</rt></ruby>ると<span class=\"vw\" data-ja=\"予想\" data-reading=\"よそう\" data-en=\"expectation; estimate\"><ruby>予想<rt>よそう</rt></ruby></span>されていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "実際の値段は、予想の4倍以上でした。",
+      "zh": "实际成交价是预估价的4倍以上。",
+      "en": "The actual price was more than 4 times the estimate.",
+      "tts": "実際の値段は、予想のよんばい以上でした。",
+      "ruby": "<span class=\"vw\" data-ja=\"実際\" data-reading=\"じっさい\" data-en=\"actual; in reality\"><ruby>実際<rt>じっさい</rt></ruby></span>の<ruby>値段<rt>ねだん</rt></ruby>は、<span class=\"vw\" data-ja=\"予想\" data-reading=\"よそう\" data-en=\"expectation; estimate\"><ruby>予想<rt>よそう</rt></ruby></span>の4<ruby>倍以上<rt>ばいいじょう</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "だれが買ったのかは、発表されていません。",
+      "zh": "买家是谁，目前还没有公布。",
+      "en": "Who bought it has not been announced.",
+      "ruby": "だれが<ruby>買っ<rt>かっ</rt></ruby>たのかは、<ruby>発表<rt>はっぴょう</rt></ruby>されていません。"
+    },
+    {
+      "speaker": "news",
+      "text": "北斎の絵は、ゴッホやモネなど、ヨーロッパの画家たちにも大きな影響を与えました。",
+      "zh": "北斋的画对梵高、莫奈等欧洲画家也产生了很大影响。",
+      "en": "Hokusai's pictures had a big influence on European painters such as Van Gogh and Monet too.",
+      "tts": "ほくさいの絵は、ゴッホやモネなど、ヨーロッパの画家たちにも大きな影響を与えました。",
+      "ruby": "<ruby>北斎<rt>ほくさい</rt></ruby>の<ruby>絵<rt>え</rt></ruby>は、ゴッホやモネなど、ヨーロッパの<ruby>画家<rt>がか</rt></ruby>たちにも<ruby>大き<rt>おおき</rt></ruby>な<span class=\"vw\" data-ja=\"影響\" data-reading=\"えいきょう\" data-en=\"influence; effect\"><ruby>影響<rt>えいきょう</rt></ruby></span>を<ruby>与え<rt>あたえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "新しい千円札の裏にも、この絵が使われています。",
+      "zh": "新版1000日元纸币的背面也用了这幅画。",
+      "en": "This picture is also used on the back of the new 1,000-yen bill.",
+      "tts": "新しいせんえんさつの裏にも、この絵が使われています。",
+      "ruby": "<ruby>新しい<rt>あたらしい</rt></ruby><ruby>千円札<rt>せんえんさつ</rt></ruby>の<span class=\"vw\" data-ja=\"裏\" data-reading=\"うら\" data-en=\"the back; reverse side\"><ruby>裏<rt>うら</rt></ruby></span>にも、この<ruby>絵<rt>え</rt></ruby>が<ruby>使わ<rt>つかわ</rt></ruby>れています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "江戸時代の画家、葛飾北斎の有名な版画が、フランスのパリでオークションに出されました。",
+      "tts": "江戸時代の画家、かつしかほくさいの有名な版画が、フランスのパリでオークションに出されました。",
+      "ruby": "<ruby>江戸時代<rt>えどじだい</rt></ruby>の<ruby>画家<rt>がか</rt></ruby>、<ruby>葛飾<rt>かつしか</rt></ruby><ruby>北斎<rt>ほくさい</rt></ruby>の<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>版画<rt>はんが</rt></ruby>が、フランスのパリでオークションに<ruby>出さ<rt>ださ</rt></ruby>れました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A famous print by the Edo-period artist Katsushika Hokusai was put up for auction in Paris."
+    },
+    {
+      "speaker": "slow",
+      "text": "絵の名前は「富嶽三十六景　神奈川沖浪裏」です。",
+      "tts": "絵の名前は、ふがくさんじゅうろっけい、かながわおきなみうら、です。",
+      "ruby": "<ruby>絵<rt>え</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は「<ruby>富嶽<rt>ふがく</rt></ruby><ruby>三十<rt>さんじゅう</rt></ruby><ruby>六<rt>ろっ</rt></ruby><ruby>景<rt>けい</rt></ruby>　<ruby>神奈川<rt>かながわ</rt></ruby><ruby>沖<rt>おき</rt></ruby><ruby>浪裏<rt>なみうら</rt></ruby>」です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The picture is called The Great Wave off Kanagawa, from the series Thirty-six Views of Mount Fuji."
+    },
+    {
+      "speaker": "slow",
+      "text": "大きな波の向こうに、小さな富士山が見える絵です。",
+      "ruby": "<ruby>大き<rt>おおき</rt></ruby>な<span class=\"vw\" data-ja=\"波\" data-reading=\"なみ\" data-en=\"wave\"><ruby>波<rt>なみ</rt></ruby></span>の<ruby>向こう<rt>むこう</rt></ruby>に、<ruby>小さ<rt>ちいさ</rt></ruby>な<ruby>富士山<rt>ふじさん</rt></ruby>が<ruby>見え<rt>みえ</rt></ruby>る<ruby>絵<rt>え</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "It shows a huge wave, with a small Mount Fuji beyond it."
+    },
+    {
+      "speaker": "vocab",
+      "text": "波",
+      "ruby": "<span class=\"vw\" data-ja=\"波\" data-reading=\"なみ\" data-en=\"wave\"><ruby>波<rt>なみ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a wave."
+    },
+    {
+      "speaker": "slow",
+      "text": "英語では「グレート・ウェーブ」と呼ばれ、世界中で知られています。",
+      "ruby": "<ruby>英語<rt>えいご</rt></ruby>では「グレート・ウェーブ」と<ruby>呼ば<rt>よば</rt></ruby>れ、<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>知ら<rt>しら</rt></ruby>れています。"
+    },
+    {
+      "speaker": "host",
+      "text": "In English it's called The Great Wave, and it's known all over the world."
+    },
+    {
+      "speaker": "vocab",
+      "text": "知られる",
+      "ruby": "<span class=\"vw\" data-ja=\"知られる\" data-reading=\"しられる\" data-en=\"to be known\"><ruby>知ら<rt>しら</rt></ruby>れる</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to be known."
+    },
+    {
+      "speaker": "slow",
+      "text": "この版画は、1830年代の初めに作られたものです。",
+      "tts": "この版画は、せんはっぴゃくさんじゅうねんだいの初めに作られたものです。",
+      "ruby": "この<ruby>版画<rt>はんが</rt></ruby>は、1830<ruby>年代<rt>ねんだい</rt></ruby>の<ruby>初め<rt>はじめ</rt></ruby>に<ruby>作ら<rt>つくら</rt></ruby>れたものです。"
+    },
+    {
+      "speaker": "host",
+      "text": "This print was made in the early eighteen-thirties."
+    },
+    {
+      "speaker": "slow",
+      "text": "フランスの個人のコレクターが、何十年も大切に持っていました。",
+      "tts": "フランスの個人のコレクターが、なんじゅうねんも大切に持っていました。",
+      "ruby": "フランスの<span class=\"vw\" data-ja=\"個人\" data-reading=\"こじん\" data-en=\"individual; private (person)\"><ruby>個人<rt>こじん</rt></ruby></span>のコレクターが、<ruby>何十年<rt>なんじゅうねん</rt></ruby>も<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>持っ<rt>もっ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A private collector in France kept it carefully for decades."
+    },
+    {
+      "speaker": "vocab",
+      "text": "個人",
+      "ruby": "<span class=\"vw\" data-ja=\"個人\" data-reading=\"こじん\" data-en=\"individual; private (person)\"><ruby>個人<rt>こじん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means an individual, a private person."
+    },
+    {
+      "speaker": "slow",
+      "text": "オークションは11日に行われ、絵は274万ユーロあまりで売れました。",
+      "tts": "オークションはじゅういちにちに行われ、絵はにひゃくななじゅうよんまんユーロあまりで売れました。",
+      "ruby": "オークションは11<ruby>日<rt>にち</rt></ruby>に<ruby>行わ<rt>おこなわ</rt></ruby>れ、<ruby>絵<rt>え</rt></ruby>は274<ruby>万<rt>まん</rt></ruby>ユーロあまりで<ruby>売れ<rt>うれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The auction was held on the eleventh, and the picture sold for a little over two point seven four million euros."
+    },
+    {
+      "speaker": "slow",
+      "text": "日本円にすると、およそ4億7000万円です。",
+      "tts": "日本円にすると、およそよんおくななせんまんえんです。",
+      "ruby": "<ruby>日本円<rt>にほんえん</rt></ruby>にすると、およそ4<ruby>億<rt>おく</rt></ruby>7000<ruby>万円<rt>まんえん</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "In yen, that's about four hundred seventy million."
+    },
+    {
+      "speaker": "slow",
+      "text": "日本の版画がオークションで売れた値段としては、世界で一番高くなりました。",
+      "ruby": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>版画<rt>はんが</rt></ruby>がオークションで<ruby>売れ<rt>うれ</rt></ruby>た<ruby>値段<rt>ねだん</rt></ruby>としては、<ruby>世界<rt>せかい</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>高く<rt>たかく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "It's the highest price in the world ever paid at auction for a Japanese print."
+    },
+    {
+      "speaker": "slow",
+      "text": "オークションの前は、50万ユーロから60万ユーロぐらいで売れると予想されていました。",
+      "tts": "オークションの前は、ごじゅうまんユーロからろくじゅうまんユーロぐらいで売れると予想されていました。",
+      "ruby": "オークションの<ruby>前<rt>まえ</rt></ruby>は、50<ruby>万<rt>まん</rt></ruby>ユーロから60<ruby>万<rt>まん</rt></ruby>ユーロぐらいで<ruby>売れ<rt>うれ</rt></ruby>ると<span class=\"vw\" data-ja=\"予想\" data-reading=\"よそう\" data-en=\"expectation; estimate\"><ruby>予想<rt>よそう</rt></ruby></span>されていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Before the auction, it was expected to sell for about five to six hundred thousand euros."
+    },
+    {
+      "speaker": "vocab",
+      "text": "予想",
+      "ruby": "<span class=\"vw\" data-ja=\"予想\" data-reading=\"よそう\" data-en=\"expectation; estimate\"><ruby>予想<rt>よそう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means an expectation or a guess about what will happen."
+    },
+    {
+      "speaker": "slow",
+      "text": "実際の値段は、予想の4倍以上でした。",
+      "tts": "実際の値段は、予想のよんばい以上でした。",
+      "ruby": "<span class=\"vw\" data-ja=\"実際\" data-reading=\"じっさい\" data-en=\"actual; in reality\"><ruby>実際<rt>じっさい</rt></ruby></span>の<ruby>値段<rt>ねだん</rt></ruby>は、<span class=\"vw\" data-ja=\"予想\" data-reading=\"よそう\" data-en=\"expectation; estimate\"><ruby>予想<rt>よそう</rt></ruby></span>の4<ruby>倍以上<rt>ばいいじょう</rt></ruby>でした。"
+    },
+    {
+      "speaker": "host",
+      "text": "The actual price was more than four times the estimate."
+    },
+    {
+      "speaker": "vocab",
+      "text": "実際",
+      "ruby": "<span class=\"vw\" data-ja=\"実際\" data-reading=\"じっさい\" data-en=\"actual; in reality\"><ruby>実際<rt>じっさい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means actual, what really happened."
+    },
+    {
+      "speaker": "slow",
+      "text": "だれが買ったのかは、発表されていません。",
+      "ruby": "だれが<ruby>買っ<rt>かっ</rt></ruby>たのかは、<ruby>発表<rt>はっぴょう</rt></ruby>されていません。"
+    },
+    {
+      "speaker": "host",
+      "text": "Who bought it hasn't been announced."
+    },
+    {
+      "speaker": "slow",
+      "text": "北斎の絵は、ゴッホやモネなど、ヨーロッパの画家たちにも大きな影響を与えました。",
+      "tts": "ほくさいの絵は、ゴッホやモネなど、ヨーロッパの画家たちにも大きな影響を与えました。",
+      "ruby": "<ruby>北斎<rt>ほくさい</rt></ruby>の<ruby>絵<rt>え</rt></ruby>は、ゴッホやモネなど、ヨーロッパの<ruby>画家<rt>がか</rt></ruby>たちにも<ruby>大き<rt>おおき</rt></ruby>な<span class=\"vw\" data-ja=\"影響\" data-reading=\"えいきょう\" data-en=\"influence; effect\"><ruby>影響<rt>えいきょう</rt></ruby></span>を<ruby>与え<rt>あたえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Hokusai's work had a big influence on European painters like Van Gogh and Monet."
+    },
+    {
+      "speaker": "vocab",
+      "text": "影響",
+      "ruby": "<span class=\"vw\" data-ja=\"影響\" data-reading=\"えいきょう\" data-en=\"influence; effect\"><ruby>影響<rt>えいきょう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means influence. With the verb after it, to have an influence on."
+    },
+    {
+      "speaker": "slow",
+      "text": "新しい千円札の裏にも、この絵が使われています。",
+      "tts": "新しいせんえんさつの裏にも、この絵が使われています。",
+      "ruby": "<ruby>新しい<rt>あたらしい</rt></ruby><ruby>千円札<rt>せんえんさつ</rt></ruby>の<span class=\"vw\" data-ja=\"裏\" data-reading=\"うら\" data-en=\"the back; reverse side\"><ruby>裏<rt>うら</rt></ruby></span>にも、この<ruby>絵<rt>え</rt></ruby>が<ruby>使わ<rt>つかわ</rt></ruby>れています。"
+    },
+    {
+      "speaker": "host",
+      "text": "This picture is also on the back of the new thousand-yen bill."
+    },
+    {
+      "speaker": "vocab",
+      "text": "裏",
+      "ruby": "<span class=\"vw\" data-ja=\"裏\" data-reading=\"うら\" data-en=\"the back; reverse side\"><ruby>裏<rt>うら</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means the back side of something."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "江戸時代の画家、葛飾北斎の有名な版画が、フランスのパリでオークションに出されました。",
+      "zh": "江户时代画家葛饰北斋的一幅著名版画，在法国巴黎被拿去拍卖。",
+      "en": "A famous woodblock print by Katsushika Hokusai, an artist of the Edo period, was put up for auction in Paris, France.",
+      "tts": "江戸時代の画家、かつしかほくさいの有名な版画が、フランスのパリでオークションに出されました。",
+      "ruby": "<ruby>江戸時代<rt>えどじだい</rt></ruby>の<ruby>画家<rt>がか</rt></ruby>、<ruby>葛飾<rt>かつしか</rt></ruby><ruby>北斎<rt>ほくさい</rt></ruby>の<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>版画<rt>はんが</rt></ruby>が、フランスのパリでオークションに<ruby>出さ<rt>ださ</rt></ruby>れました。"
+    },
+    {
+      "speaker": "news",
+      "text": "絵の名前は「富嶽三十六景　神奈川沖浪裏」です。",
+      "zh": "画的名字是《富岳三十六景·神奈川冲浪里》。",
+      "en": "The picture is called \"Thirty-six Views of Mount Fuji: The Great Wave off Kanagawa.\"",
+      "tts": "絵の名前は、ふがくさんじゅうろっけい、かながわおきなみうら、です。",
+      "ruby": "<ruby>絵<rt>え</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は「<ruby>富嶽<rt>ふがく</rt></ruby><ruby>三十<rt>さんじゅう</rt></ruby><ruby>六<rt>ろっ</rt></ruby><ruby>景<rt>けい</rt></ruby>　<ruby>神奈川<rt>かながわ</rt></ruby><ruby>沖<rt>おき</rt></ruby><ruby>浪裏<rt>なみうら</rt></ruby>」です。"
+    },
+    {
+      "speaker": "news",
+      "text": "大きな波の向こうに、小さな富士山が見える絵です。",
+      "zh": "这幅画描绘了巨大的海浪，远处可以看到小小的富士山。",
+      "en": "It is a picture of a huge wave, with a small Mount Fuji seen beyond it.",
+      "ruby": "<ruby>大き<rt>おおき</rt></ruby>な<span class=\"vw\" data-ja=\"波\" data-reading=\"なみ\" data-en=\"wave\"><ruby>波<rt>なみ</rt></ruby></span>の<ruby>向こう<rt>むこう</rt></ruby>に、<ruby>小さ<rt>ちいさ</rt></ruby>な<ruby>富士山<rt>ふじさん</rt></ruby>が<ruby>見え<rt>みえ</rt></ruby>る<ruby>絵<rt>え</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "英語では「グレート・ウェーブ」と呼ばれ、世界中で知られています。",
+      "zh": "它在英语里被称为“The Great Wave”，闻名世界。",
+      "en": "In English it is called \"The Great Wave,\" and it is known all over the world.",
+      "ruby": "<ruby>英語<rt>えいご</rt></ruby>では「グレート・ウェーブ」と<ruby>呼ば<rt>よば</rt></ruby>れ、<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>知ら<rt>しら</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "この版画は、1830年代の初めに作られたものです。",
+      "zh": "这幅版画制作于19世纪30年代初。",
+      "en": "This print was made in the early 1830s.",
+      "tts": "この版画は、せんはっぴゃくさんじゅうねんだいの初めに作られたものです。",
+      "ruby": "この<ruby>版画<rt>はんが</rt></ruby>は、1830<ruby>年代<rt>ねんだい</rt></ruby>の<ruby>初め<rt>はじめ</rt></ruby>に<ruby>作ら<rt>つくら</rt></ruby>れたものです。"
+    },
+    {
+      "speaker": "news",
+      "text": "フランスの個人のコレクターが、何十年も大切に持っていました。",
+      "zh": "法国的一位私人收藏家把它珍藏了几十年。",
+      "en": "A private collector in France had kept it carefully for decades.",
+      "tts": "フランスの個人のコレクターが、なんじゅうねんも大切に持っていました。",
+      "ruby": "フランスの<span class=\"vw\" data-ja=\"個人\" data-reading=\"こじん\" data-en=\"individual; private (person)\"><ruby>個人<rt>こじん</rt></ruby></span>のコレクターが、<ruby>何十年<rt>なんじゅうねん</rt></ruby>も<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>持っ<rt>もっ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "オークションは11日に行われ、絵は274万ユーロあまりで売れました。",
+      "zh": "拍卖于11日举行，这幅画以274万多欧元成交。",
+      "en": "The auction was held on the 11th, and the picture sold for a little over 2.74 million euros.",
+      "tts": "オークションはじゅういちにちに行われ、絵はにひゃくななじゅうよんまんユーロあまりで売れました。",
+      "ruby": "オークションは11<ruby>日<rt>にち</rt></ruby>に<ruby>行わ<rt>おこなわ</rt></ruby>れ、<ruby>絵<rt>え</rt></ruby>は274<ruby>万<rt>まん</rt></ruby>ユーロあまりで<ruby>売れ<rt>うれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "日本円にすると、およそ4億7000万円です。",
+      "zh": "换算成日元，约为4亿7000万日元。",
+      "en": "In Japanese yen, that is about 470 million yen.",
+      "tts": "日本円にすると、およそよんおくななせんまんえんです。",
+      "ruby": "<ruby>日本円<rt>にほんえん</rt></ruby>にすると、およそ4<ruby>億<rt>おく</rt></ruby>7000<ruby>万円<rt>まんえん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "日本の版画がオークションで売れた値段としては、世界で一番高くなりました。",
+      "zh": "作为日本版画的拍卖成交价，这是世界最高纪录。",
+      "en": "It became the highest price in the world ever paid at auction for a Japanese print.",
+      "ruby": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>版画<rt>はんが</rt></ruby>がオークションで<ruby>売れ<rt>うれ</rt></ruby>た<ruby>値段<rt>ねだん</rt></ruby>としては、<ruby>世界<rt>せかい</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>高く<rt>たかく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "オークションの前は、50万ユーロから60万ユーロぐらいで売れると予想されていました。",
+      "zh": "拍卖前，人们预计它会以50万到60万欧元左右成交。",
+      "en": "Before the auction, it was expected to sell for about 500,000 to 600,000 euros.",
+      "tts": "オークションの前は、ごじゅうまんユーロからろくじゅうまんユーロぐらいで売れると予想されていました。",
+      "ruby": "オークションの<ruby>前<rt>まえ</rt></ruby>は、50<ruby>万<rt>まん</rt></ruby>ユーロから60<ruby>万<rt>まん</rt></ruby>ユーロぐらいで<ruby>売れ<rt>うれ</rt></ruby>ると<span class=\"vw\" data-ja=\"予想\" data-reading=\"よそう\" data-en=\"expectation; estimate\"><ruby>予想<rt>よそう</rt></ruby></span>されていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "実際の値段は、予想の4倍以上でした。",
+      "zh": "实际成交价是预估价的4倍以上。",
+      "en": "The actual price was more than 4 times the estimate.",
+      "tts": "実際の値段は、予想のよんばい以上でした。",
+      "ruby": "<span class=\"vw\" data-ja=\"実際\" data-reading=\"じっさい\" data-en=\"actual; in reality\"><ruby>実際<rt>じっさい</rt></ruby></span>の<ruby>値段<rt>ねだん</rt></ruby>は、<span class=\"vw\" data-ja=\"予想\" data-reading=\"よそう\" data-en=\"expectation; estimate\"><ruby>予想<rt>よそう</rt></ruby></span>の4<ruby>倍以上<rt>ばいいじょう</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "だれが買ったのかは、発表されていません。",
+      "zh": "买家是谁，目前还没有公布。",
+      "en": "Who bought it has not been announced.",
+      "ruby": "だれが<ruby>買っ<rt>かっ</rt></ruby>たのかは、<ruby>発表<rt>はっぴょう</rt></ruby>されていません。"
+    },
+    {
+      "speaker": "news",
+      "text": "北斎の絵は、ゴッホやモネなど、ヨーロッパの画家たちにも大きな影響を与えました。",
+      "zh": "北斋的画对梵高、莫奈等欧洲画家也产生了很大影响。",
+      "en": "Hokusai's pictures had a big influence on European painters such as Van Gogh and Monet too.",
+      "tts": "ほくさいの絵は、ゴッホやモネなど、ヨーロッパの画家たちにも大きな影響を与えました。",
+      "ruby": "<ruby>北斎<rt>ほくさい</rt></ruby>の<ruby>絵<rt>え</rt></ruby>は、ゴッホやモネなど、ヨーロッパの<ruby>画家<rt>がか</rt></ruby>たちにも<ruby>大き<rt>おおき</rt></ruby>な<span class=\"vw\" data-ja=\"影響\" data-reading=\"えいきょう\" data-en=\"influence; effect\"><ruby>影響<rt>えいきょう</rt></ruby></span>を<ruby>与え<rt>あたえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "新しい千円札の裏にも、この絵が使われています。",
+      "zh": "新版1000日元纸币的背面也用了这幅画。",
+      "en": "This picture is also used on the back of the new 1,000-yen bill.",
+      "tts": "新しいせんえんさつの裏にも、この絵が使われています。",
+      "ruby": "<ruby>新しい<rt>あたらしい</rt></ruby><ruby>千円札<rt>せんえんさつ</rt></ruby>の<span class=\"vw\" data-ja=\"裏\" data-reading=\"うら\" data-en=\"the back; reverse side\"><ruby>裏<rt>うら</rt></ruby></span>にも、この<ruby>絵<rt>え</rt></ruby>が<ruby>使わ<rt>つかわ</rt></ruby>れています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "北斎の版画は、どこのオークションで売れましたか。",
+      "tts": "ほくさいの版画は、どこのオークションで売れましたか。",
+      "ruby": "<ruby>北斎<rt>ほくさい</rt></ruby>の<ruby>版画<rt>はんが</rt></ruby>は、どこのオークションで<ruby>売れ<rt>うれ</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "In Paris, France."
+    },
+    {
+      "speaker": "slow",
+      "text": "日本円にすると、いくらぐらいで売れましたか。",
+      "ruby": "<ruby>日本円<rt>にほんえん</rt></ruby>にすると、いくらぐらいで<ruby>売れ<rt>うれ</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About four hundred seventy million yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "実際の値段は、予想の何倍以上でしたか。",
+      "tts": "実際の値段は、予想のなんばい以上でしたか。",
+      "ruby": "<span class=\"vw\" data-ja=\"実際\" data-reading=\"じっさい\" data-en=\"actual; in reality\"><ruby>実際<rt>じっさい</rt></ruby></span>の<ruby>値段<rt>ねだん</rt></ruby>は、<span class=\"vw\" data-ja=\"予想\" data-reading=\"よそう\" data-en=\"expectation; estimate\"><ruby>予想<rt>よそう</rt></ruby></span>の<ruby>何倍<rt>なんばい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>でしたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "More than four times."
+    },
+    {
+      "speaker": "slow",
+      "text": "この絵は、何の裏にも使われていますか。",
+      "tts": "この絵は、なんの裏にも使われていますか。",
+      "ruby": "この<ruby>絵<rt>え</rt></ruby>は、<ruby>何の<rt>なんの</rt></ruby><span class=\"vw\" data-ja=\"裏\" data-reading=\"うら\" data-en=\"the back; reverse side\"><ruby>裏<rt>うら</rt></ruby></span>にも<ruby>使わ<rt>つかわ</rt></ruby>れていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "The new thousand-yen bill."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
