@@ -1,0 +1,649 @@
+{
+  "episode": 344,
+  "title": "ANAに不正アクセスの試み、マイルなど会員サービスが止まる",
+  "titleZh": "全日空遭非法访问企图，里程等会员服务暂停",
+  "titleEn": "ANA halts mileage and member services after attempted hacking",
+  "date": "2026-12-14",
+  "source": "ITmedia / ケータイ Watch",
+  "level": "N4-N3",
+  "contentVersion": "2026121401",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December fourteenth: one of Japan's biggest airlines has shut down its member services after finding attempts to break into its systems. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "航空会社の全日空は、マイレージクラブの会員向けのサービスを、一時的に止めています。",
+      "tts": "航空会社のぜんにっくうは、マイレージクラブの会員向けのサービスを、一時的に止めています。",
+      "zh": "航空公司全日空（ANA）目前暂时停止了面向里程俱乐部会员的服务。",
+      "en": "The airline ANA has temporarily stopped its services for Mileage Club members.",
+      "ruby": "<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>の<ruby>全日空<rt>ぜんにっくう</rt></ruby>は、マイレージクラブの<ruby>会員<rt>かいいん</rt></ruby><ruby>向け<rt>むけ</rt></ruby>のサービスを、<span class=\"vw\" data-ja=\"一時的\" data-reading=\"いちじてき\" data-en=\"temporary; temporarily (一時的に)\"><ruby>一時的<rt>いちじてき</rt></ruby></span>に<ruby>止め<rt>とめ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "サービスは、12日から使えなくなっていました。",
+      "zh": "这些服务从12日起就无法使用了。",
+      "en": "The services had been unavailable since the 12th.",
+      "ruby": "サービスは、12<ruby>日<rt>にち</rt></ruby>から<ruby>使え<rt>つかえ</rt></ruby>なくなっていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社が原因を調べたところ、一部のシステムで、不正アクセスの試みが見つかりました。",
+      "zh": "公司调查原因后，发现部分系统遭到了非法访问的企图。",
+      "en": "When the company looked into the cause, it found attempts at unauthorized access on some of its systems.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>が<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause\"><ruby>原因<rt>げんいん</rt></ruby></span>を<ruby>調べ<rt>しらべ</rt></ruby>たところ、<ruby>一部<rt>いちぶ</rt></ruby>のシステムで、<ruby>不正<rt>ふせい</rt></ruby>アクセスの<ruby>試み<rt>こころみ</rt></ruby>が<ruby>見つ<rt>みつ</rt></ruby>かりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "全日空は、13日にこのことを発表しました。",
+      "tts": "ぜんにっくうは、13日にこのことを発表しました。",
+      "zh": "全日空于13日公布了这一情况。",
+      "en": "ANA announced this on the 13th.",
+      "ruby": "<ruby>全日空<rt>ぜんにっくう</rt></ruby>は、13<ruby>日<rt>にち</rt></ruby>にこのことを<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は、お客さんの情報を守るために、サービスを止めたと説明しています。",
+      "zh": "公司解释说，停止服务是为了保护顾客的信息。",
+      "en": "The company explains that it stopped the services to protect customers' information.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>守る<rt>まもる</rt></ruby>ために、サービスを<ruby>止め<rt>とめ</rt></ruby>たと<ruby>説明し<rt>せつめいし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "今のところ、個人情報が漏れたとは発表していません。",
+      "zh": "目前，公司并没有宣布个人信息已经泄露。",
+      "en": "So far, it has not announced that any personal information was leaked.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>のところ、<ruby>個人情報<rt>こじんじょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たとは<ruby>発表<rt>はっぴょう</rt></ruby>していません。"
+    },
+    {
+      "speaker": "news",
+      "text": "止まっているのは、マイルを使って航空券を予約したり、席のクラスを上げたりするサービスなどです。",
+      "zh": "停止的服务包括用里程预订机票、升级座位舱等。",
+      "en": "What has stopped includes services for booking tickets with miles and upgrading seats.",
+      "ruby": "<ruby>止ま<rt>とま</rt></ruby>っているのは、マイルを<ruby>使って<rt>つかって</rt></ruby><ruby>航空券<rt>こうくうけん</rt></ruby>を<ruby>予約<rt>よやく</rt></ruby>したり、<ruby>席<rt>せき</rt></ruby>のクラスを<ruby>上げ<rt>あげ</rt></ruby>たりするサービスなどです。"
+    },
+    {
+      "speaker": "news",
+      "text": "飛行機に乗っても、今はマイルをためることができません。",
+      "zh": "现在即使乘坐飞机，也无法积累里程。",
+      "en": "Even if you fly now, you can't earn miles.",
+      "ruby": "<ruby>飛行機<rt>ひこうき</rt></ruby>に<ruby>乗って<rt>のって</rt></ruby>も、<ruby>今<rt>いま</rt></ruby>はマイルをためることができません。"
+    },
+    {
+      "speaker": "news",
+      "text": "スマートフォンで払う「ANA Pay」も、お金をチャージすることができなくなっています。",
+      "zh": "用智能手机付款的“ANA Pay”也无法充值了。",
+      "en": "With ANA Pay, which you pay with on a smartphone, you also can no longer add money.",
+      "ruby": "スマートフォンで<ruby>払う<rt>はらう</rt></ruby>「ANA Pay」も、お<ruby>金<rt>かね</rt></ruby>をチャージすることができなくなっています。"
+    },
+    {
+      "speaker": "news",
+      "text": "ただ、飛行機はいつもどおり飛んでいて、予約やチェックインはできます。",
+      "zh": "不过，航班照常运行，可以订票和办理登机手续。",
+      "en": "However, flights are operating as usual, and booking and check-in are possible.",
+      "ruby": "ただ、<ruby>飛行機<rt>ひこうき</rt></ruby>はいつもどおり<ruby>飛ん<rt>とん</rt></ruby>でいて、<ruby>予約<rt>よやく</rt></ruby>やチェックインはできます。"
+    },
+    {
+      "speaker": "news",
+      "text": "ログインしないで、予約番号と名前を入れれば、オンラインでチェックインできます。",
+      "zh": "不用登录，只要输入预订号和姓名，就可以在网上办理登机手续。",
+      "en": "Without logging in, you can check in online by entering your reservation number and name.",
+      "ruby": "ログインしないで、<ruby>予約番号<rt>よやくばんごう</rt></ruby>と<ruby>名前<rt>なまえ</rt></ruby>を<ruby>入れ<rt>いれ</rt></ruby>れば、オンラインでチェックインできます。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は、空港が混むおそれがあるので、早めに来てほしいと呼びかけています。",
+      "zh": "公司提醒说，机场可能会拥挤，希望乘客提早到达。",
+      "en": "The company is asking people to come early, as the airport may be crowded.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>空港<rt>くうこう</rt></ruby>が<span class=\"vw\" data-ja=\"混む\" data-reading=\"こむ\" data-en=\"to be crowded\"><ruby>混む<rt>こむ</rt></ruby></span>おそれがあるので、<ruby>早め<rt>はやめ</rt></ruby>に<ruby>来て<rt>きて</rt></ruby>ほしいと<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "news",
+      "text": "今ためられないマイルは、あとで登録することができます。",
+      "zh": "现在无法积累的里程，之后可以补登。",
+      "en": "Miles that can't be earned now can be registered later.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>ためられないマイルは、あとで<ruby>登録<rt>とうろく</rt></ruby>することができます。"
+    },
+    {
+      "speaker": "news",
+      "text": "また、国内の貨物の受け付けも、すべての空港で止めています。",
+      "zh": "此外，所有机场也都停止了国内货物的受理。",
+      "en": "It has also stopped accepting domestic cargo at all airports.",
+      "ruby": "また、<ruby>国内<rt>こくない</rt></ruby>の<ruby>貨物<rt>かもつ</rt></ruby>の<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"acceptance; reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>も、すべての<ruby>空港<rt>くうこう</rt></ruby>で<ruby>止め<rt>とめ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "14日になっても、サービスはまだ再開していません。",
+      "tts": "じゅうよっかになっても、サービスはまだ再開していません。",
+      "zh": "到了14日，服务仍未恢复。",
+      "en": "Even on the 14th, the services had still not restarted.",
+      "ruby": "<ruby>14日<rt>じゅうよっか</rt></ruby>になっても、サービスはまだ<span class=\"vw\" data-ja=\"再開\" data-reading=\"さいかい\" data-en=\"restart; resumption\"><ruby>再開<rt>さいかい</rt></ruby></span>していません。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "航空会社の全日空は、マイレージクラブの会員向けのサービスを、一時的に止めています。",
+      "tts": "航空会社のぜんにっくうは、マイレージクラブの会員向けのサービスを、一時的に止めています。",
+      "ruby": "<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>の<ruby>全日空<rt>ぜんにっくう</rt></ruby>は、マイレージクラブの<ruby>会員<rt>かいいん</rt></ruby><ruby>向け<rt>むけ</rt></ruby>のサービスを、<span class=\"vw\" data-ja=\"一時的\" data-reading=\"いちじてき\" data-en=\"temporary; temporarily (一時的に)\"><ruby>一時的<rt>いちじてき</rt></ruby></span>に<ruby>止め<rt>とめ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The airline ANA has temporarily stopped services for its Mileage Club members."
+    },
+    {
+      "speaker": "vocab",
+      "text": "一時的",
+      "ruby": "<span class=\"vw\" data-ja=\"一時的\" data-reading=\"いちじてき\" data-en=\"temporary; temporarily (一時的に)\"><ruby>一時的<rt>いちじてき</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means temporary. With the ending after it, temporarily."
+    },
+    {
+      "speaker": "slow",
+      "text": "サービスは、12日から使えなくなっていました。",
+      "ruby": "サービスは、12<ruby>日<rt>にち</rt></ruby>から<ruby>使え<rt>つかえ</rt></ruby>なくなっていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The services had been unavailable since the twelfth."
+    },
+    {
+      "speaker": "slow",
+      "text": "会社が原因を調べたところ、一部のシステムで、不正アクセスの試みが見つかりました。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>が<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause\"><ruby>原因<rt>げんいん</rt></ruby></span>を<ruby>調べ<rt>しらべ</rt></ruby>たところ、<ruby>一部<rt>いちぶ</rt></ruby>のシステムで、<ruby>不正<rt>ふせい</rt></ruby>アクセスの<ruby>試み<rt>こころみ</rt></ruby>が<ruby>見つ<rt>みつ</rt></ruby>かりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The company looked into the cause and found attempts at unauthorized access on some systems."
+    },
+    {
+      "speaker": "vocab",
+      "text": "原因",
+      "ruby": "<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause\"><ruby>原因<rt>げんいん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a cause, the reason something happened."
+    },
+    {
+      "speaker": "slow",
+      "text": "全日空は、13日にこのことを発表しました。",
+      "tts": "ぜんにっくうは、13日にこのことを発表しました。",
+      "ruby": "<ruby>全日空<rt>ぜんにっくう</rt></ruby>は、13<ruby>日<rt>にち</rt></ruby>にこのことを<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "ANA announced this on the thirteenth."
+    },
+    {
+      "speaker": "slow",
+      "text": "会社は、お客さんの情報を守るために、サービスを止めたと説明しています。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>守る<rt>まもる</rt></ruby>ために、サービスを<ruby>止め<rt>とめ</rt></ruby>たと<ruby>説明し<rt>せつめいし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The company says it stopped the services to protect customers' information."
+    },
+    {
+      "speaker": "slow",
+      "text": "今のところ、個人情報が漏れたとは発表していません。",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>のところ、<ruby>個人情報<rt>こじんじょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たとは<ruby>発表<rt>はっぴょう</rt></ruby>していません。"
+    },
+    {
+      "speaker": "host",
+      "text": "So far, it hasn't said that any personal information was leaked."
+    },
+    {
+      "speaker": "vocab",
+      "text": "漏れる",
+      "ruby": "<span class=\"vw\" data-ja=\"漏れる\" data-reading=\"もれる\" data-en=\"to leak (out)\"><ruby>漏れ<rt>もれ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to leak out, like water or information."
+    },
+    {
+      "speaker": "slow",
+      "text": "止まっているのは、マイルを使って航空券を予約したり、席のクラスを上げたりするサービスなどです。",
+      "ruby": "<ruby>止ま<rt>とま</rt></ruby>っているのは、マイルを<ruby>使って<rt>つかって</rt></ruby><ruby>航空券<rt>こうくうけん</rt></ruby>を<ruby>予約<rt>よやく</rt></ruby>したり、<ruby>席<rt>せき</rt></ruby>のクラスを<ruby>上げ<rt>あげ</rt></ruby>たりするサービスなどです。"
+    },
+    {
+      "speaker": "host",
+      "text": "What has stopped includes booking tickets with miles and upgrading seats."
+    },
+    {
+      "speaker": "slow",
+      "text": "飛行機に乗っても、今はマイルをためることができません。",
+      "ruby": "<ruby>飛行機<rt>ひこうき</rt></ruby>に<ruby>乗って<rt>のって</rt></ruby>も、<ruby>今<rt>いま</rt></ruby>はマイルをためることができません。"
+    },
+    {
+      "speaker": "host",
+      "text": "Even if you fly now, you can't earn miles."
+    },
+    {
+      "speaker": "vocab",
+      "text": "ためる",
+      "ruby": "<span class=\"vw\" data-ja=\"ためる\" data-reading=\"ためる\" data-en=\"to save up; to collect (points, money)\">ためる</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to save up or collect, like money or points."
+    },
+    {
+      "speaker": "slow",
+      "text": "スマートフォンで払う「ANA Pay」も、お金をチャージすることができなくなっています。",
+      "ruby": "スマートフォンで<ruby>払う<rt>はらう</rt></ruby>「ANA Pay」も、お<ruby>金<rt>かね</rt></ruby>をチャージすることができなくなっています。"
+    },
+    {
+      "speaker": "host",
+      "text": "ANA Pay, the smartphone payment service, also can't be topped up."
+    },
+    {
+      "speaker": "slow",
+      "text": "ただ、飛行機はいつもどおり飛んでいて、予約やチェックインはできます。",
+      "ruby": "ただ、<ruby>飛行機<rt>ひこうき</rt></ruby>はいつもどおり<ruby>飛ん<rt>とん</rt></ruby>でいて、<ruby>予約<rt>よやく</rt></ruby>やチェックインはできます。"
+    },
+    {
+      "speaker": "host",
+      "text": "But flights are running as usual, and booking and check-in still work."
+    },
+    {
+      "speaker": "slow",
+      "text": "ログインしないで、予約番号と名前を入れれば、オンラインでチェックインできます。",
+      "ruby": "ログインしないで、<ruby>予約番号<rt>よやくばんごう</rt></ruby>と<ruby>名前<rt>なまえ</rt></ruby>を<ruby>入れ<rt>いれ</rt></ruby>れば、オンラインでチェックインできます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Without logging in, you can check in online with your reservation number and name."
+    },
+    {
+      "speaker": "slow",
+      "text": "会社は、空港が混むおそれがあるので、早めに来てほしいと呼びかけています。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>空港<rt>くうこう</rt></ruby>が<span class=\"vw\" data-ja=\"混む\" data-reading=\"こむ\" data-en=\"to be crowded\"><ruby>混む<rt>こむ</rt></ruby></span>おそれがあるので、<ruby>早め<rt>はやめ</rt></ruby>に<ruby>来て<rt>きて</rt></ruby>ほしいと<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The company is asking people to come early, as the airport may be crowded."
+    },
+    {
+      "speaker": "vocab",
+      "text": "混む",
+      "ruby": "<span class=\"vw\" data-ja=\"混む\" data-reading=\"こむ\" data-en=\"to be crowded\"><ruby>混む<rt>こむ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to be crowded."
+    },
+    {
+      "speaker": "vocab",
+      "text": "呼びかける",
+      "ruby": "<span class=\"vw\" data-ja=\"呼びかける\" data-reading=\"よびかける\" data-en=\"to call on; to appeal to\"><ruby>呼び<rt>よび</rt></ruby>かける</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to call on people to do something, to appeal."
+    },
+    {
+      "speaker": "slow",
+      "text": "今ためられないマイルは、あとで登録することができます。",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>ためられないマイルは、あとで<ruby>登録<rt>とうろく</rt></ruby>することができます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Miles you can't earn now can be registered later."
+    },
+    {
+      "speaker": "slow",
+      "text": "また、国内の貨物の受け付けも、すべての空港で止めています。",
+      "ruby": "また、<ruby>国内<rt>こくない</rt></ruby>の<ruby>貨物<rt>かもつ</rt></ruby>の<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"acceptance; reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>も、すべての<ruby>空港<rt>くうこう</rt></ruby>で<ruby>止め<rt>とめ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "It has also stopped accepting domestic cargo at all airports."
+    },
+    {
+      "speaker": "vocab",
+      "text": "受け付け",
+      "ruby": "<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"acceptance; reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means accepting or receiving, and also a reception desk."
+    },
+    {
+      "speaker": "slow",
+      "text": "14日になっても、サービスはまだ再開していません。",
+      "tts": "じゅうよっかになっても、サービスはまだ再開していません。",
+      "ruby": "<ruby>14日<rt>じゅうよっか</rt></ruby>になっても、サービスはまだ<span class=\"vw\" data-ja=\"再開\" data-reading=\"さいかい\" data-en=\"restart; resumption\"><ruby>再開<rt>さいかい</rt></ruby></span>していません。"
+    },
+    {
+      "speaker": "host",
+      "text": "Even on the fourteenth, the services had not restarted."
+    },
+    {
+      "speaker": "vocab",
+      "text": "再開",
+      "ruby": "<span class=\"vw\" data-ja=\"再開\" data-reading=\"さいかい\" data-en=\"restart; resumption\"><ruby>再開<rt>さいかい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to restart or resume."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "航空会社の全日空は、マイレージクラブの会員向けのサービスを、一時的に止めています。",
+      "tts": "航空会社のぜんにっくうは、マイレージクラブの会員向けのサービスを、一時的に止めています。",
+      "zh": "航空公司全日空（ANA）目前暂时停止了面向里程俱乐部会员的服务。",
+      "en": "The airline ANA has temporarily stopped its services for Mileage Club members.",
+      "ruby": "<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>の<ruby>全日空<rt>ぜんにっくう</rt></ruby>は、マイレージクラブの<ruby>会員<rt>かいいん</rt></ruby><ruby>向け<rt>むけ</rt></ruby>のサービスを、<span class=\"vw\" data-ja=\"一時的\" data-reading=\"いちじてき\" data-en=\"temporary; temporarily (一時的に)\"><ruby>一時的<rt>いちじてき</rt></ruby></span>に<ruby>止め<rt>とめ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "サービスは、12日から使えなくなっていました。",
+      "zh": "这些服务从12日起就无法使用了。",
+      "en": "The services had been unavailable since the 12th.",
+      "ruby": "サービスは、12<ruby>日<rt>にち</rt></ruby>から<ruby>使え<rt>つかえ</rt></ruby>なくなっていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社が原因を調べたところ、一部のシステムで、不正アクセスの試みが見つかりました。",
+      "zh": "公司调查原因后，发现部分系统遭到了非法访问的企图。",
+      "en": "When the company looked into the cause, it found attempts at unauthorized access on some of its systems.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>が<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause\"><ruby>原因<rt>げんいん</rt></ruby></span>を<ruby>調べ<rt>しらべ</rt></ruby>たところ、<ruby>一部<rt>いちぶ</rt></ruby>のシステムで、<ruby>不正<rt>ふせい</rt></ruby>アクセスの<ruby>試み<rt>こころみ</rt></ruby>が<ruby>見つ<rt>みつ</rt></ruby>かりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "全日空は、13日にこのことを発表しました。",
+      "tts": "ぜんにっくうは、13日にこのことを発表しました。",
+      "zh": "全日空于13日公布了这一情况。",
+      "en": "ANA announced this on the 13th.",
+      "ruby": "<ruby>全日空<rt>ぜんにっくう</rt></ruby>は、13<ruby>日<rt>にち</rt></ruby>にこのことを<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は、お客さんの情報を守るために、サービスを止めたと説明しています。",
+      "zh": "公司解释说，停止服务是为了保护顾客的信息。",
+      "en": "The company explains that it stopped the services to protect customers' information.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>守る<rt>まもる</rt></ruby>ために、サービスを<ruby>止め<rt>とめ</rt></ruby>たと<ruby>説明し<rt>せつめいし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "今のところ、個人情報が漏れたとは発表していません。",
+      "zh": "目前，公司并没有宣布个人信息已经泄露。",
+      "en": "So far, it has not announced that any personal information was leaked.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>のところ、<ruby>個人情報<rt>こじんじょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たとは<ruby>発表<rt>はっぴょう</rt></ruby>していません。"
+    },
+    {
+      "speaker": "news",
+      "text": "止まっているのは、マイルを使って航空券を予約したり、席のクラスを上げたりするサービスなどです。",
+      "zh": "停止的服务包括用里程预订机票、升级座位舱等。",
+      "en": "What has stopped includes services for booking tickets with miles and upgrading seats.",
+      "ruby": "<ruby>止ま<rt>とま</rt></ruby>っているのは、マイルを<ruby>使って<rt>つかって</rt></ruby><ruby>航空券<rt>こうくうけん</rt></ruby>を<ruby>予約<rt>よやく</rt></ruby>したり、<ruby>席<rt>せき</rt></ruby>のクラスを<ruby>上げ<rt>あげ</rt></ruby>たりするサービスなどです。"
+    },
+    {
+      "speaker": "news",
+      "text": "飛行機に乗っても、今はマイルをためることができません。",
+      "zh": "现在即使乘坐飞机，也无法积累里程。",
+      "en": "Even if you fly now, you can't earn miles.",
+      "ruby": "<ruby>飛行機<rt>ひこうき</rt></ruby>に<ruby>乗って<rt>のって</rt></ruby>も、<ruby>今<rt>いま</rt></ruby>はマイルをためることができません。"
+    },
+    {
+      "speaker": "news",
+      "text": "スマートフォンで払う「ANA Pay」も、お金をチャージすることができなくなっています。",
+      "zh": "用智能手机付款的“ANA Pay”也无法充值了。",
+      "en": "With ANA Pay, which you pay with on a smartphone, you also can no longer add money.",
+      "ruby": "スマートフォンで<ruby>払う<rt>はらう</rt></ruby>「ANA Pay」も、お<ruby>金<rt>かね</rt></ruby>をチャージすることができなくなっています。"
+    },
+    {
+      "speaker": "news",
+      "text": "ただ、飛行機はいつもどおり飛んでいて、予約やチェックインはできます。",
+      "zh": "不过，航班照常运行，可以订票和办理登机手续。",
+      "en": "However, flights are operating as usual, and booking and check-in are possible.",
+      "ruby": "ただ、<ruby>飛行機<rt>ひこうき</rt></ruby>はいつもどおり<ruby>飛ん<rt>とん</rt></ruby>でいて、<ruby>予約<rt>よやく</rt></ruby>やチェックインはできます。"
+    },
+    {
+      "speaker": "news",
+      "text": "ログインしないで、予約番号と名前を入れれば、オンラインでチェックインできます。",
+      "zh": "不用登录，只要输入预订号和姓名，就可以在网上办理登机手续。",
+      "en": "Without logging in, you can check in online by entering your reservation number and name.",
+      "ruby": "ログインしないで、<ruby>予約番号<rt>よやくばんごう</rt></ruby>と<ruby>名前<rt>なまえ</rt></ruby>を<ruby>入れ<rt>いれ</rt></ruby>れば、オンラインでチェックインできます。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は、空港が混むおそれがあるので、早めに来てほしいと呼びかけています。",
+      "zh": "公司提醒说，机场可能会拥挤，希望乘客提早到达。",
+      "en": "The company is asking people to come early, as the airport may be crowded.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>空港<rt>くうこう</rt></ruby>が<span class=\"vw\" data-ja=\"混む\" data-reading=\"こむ\" data-en=\"to be crowded\"><ruby>混む<rt>こむ</rt></ruby></span>おそれがあるので、<ruby>早め<rt>はやめ</rt></ruby>に<ruby>来て<rt>きて</rt></ruby>ほしいと<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "news",
+      "text": "今ためられないマイルは、あとで登録することができます。",
+      "zh": "现在无法积累的里程，之后可以补登。",
+      "en": "Miles that can't be earned now can be registered later.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>ためられないマイルは、あとで<ruby>登録<rt>とうろく</rt></ruby>することができます。"
+    },
+    {
+      "speaker": "news",
+      "text": "また、国内の貨物の受け付けも、すべての空港で止めています。",
+      "zh": "此外，所有机场也都停止了国内货物的受理。",
+      "en": "It has also stopped accepting domestic cargo at all airports.",
+      "ruby": "また、<ruby>国内<rt>こくない</rt></ruby>の<ruby>貨物<rt>かもつ</rt></ruby>の<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"acceptance; reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>も、すべての<ruby>空港<rt>くうこう</rt></ruby>で<ruby>止め<rt>とめ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "14日になっても、サービスはまだ再開していません。",
+      "tts": "じゅうよっかになっても、サービスはまだ再開していません。",
+      "zh": "到了14日，服务仍未恢复。",
+      "en": "Even on the 14th, the services had still not restarted.",
+      "ruby": "<ruby>14日<rt>じゅうよっか</rt></ruby>になっても、サービスはまだ<span class=\"vw\" data-ja=\"再開\" data-reading=\"さいかい\" data-en=\"restart; resumption\"><ruby>再開<rt>さいかい</rt></ruby></span>していません。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "サービスは、何日から使えなくなりましたか。",
+      "ruby": "サービスは、<ruby>何日<rt>なんにち</rt></ruby>から<ruby>使え<rt>つかえ</rt></ruby>なくなりましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "From the twelfth."
+    },
+    {
+      "speaker": "slow",
+      "text": "ログインしないでチェックインするときは、何を入れますか。",
+      "ruby": "ログインしないでチェックインするときは、<ruby>何を<rt>なにを</rt></ruby><ruby>入れ<rt>いれ</rt></ruby>ますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Your reservation number and your name."
+    },
+    {
+      "speaker": "slow",
+      "text": "会社は、空港に来るお客さんに、何を呼びかけていますか。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>空港<rt>くうこう</rt></ruby>に<ruby>来る<rt>くる</rt></ruby>お<ruby>客<rt>きゃく</rt></ruby>さんに、<ruby>何を<rt>なにを</rt></ruby><ruby>呼び<rt>よび</rt></ruby>かけていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "To come to the airport early."
+    },
+    {
+      "speaker": "slow",
+      "text": "今ためられないマイルは、どうすることができますか。",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>ためられないマイルは、どうすることができますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "They can be registered later."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "一時的",
+      "reading": "いちじてき",
+      "en": "temporary; temporarily (一時的に)",
+      "zh": "暂时的；一时的"
+    },
+    {
+      "ja": "原因",
+      "reading": "げんいん",
+      "en": "cause",
+      "zh": "原因"
+    },
+    {
+      "ja": "漏れる",
+      "reading": "もれる",
+      "en": "to leak (out)",
+      "zh": "泄漏；泄露"
+    },
+    {
+      "ja": "ためる",
+      "reading": "ためる",
+      "en": "to save up; to collect (points, money)",
+      "zh": "积攒；积累"
+    },
+    {
+      "ja": "呼びかける",
+      "reading": "よびかける",
+      "en": "to call on; to appeal to",
+      "zh": "呼吁；号召"
+    },
+    {
+      "ja": "混む",
+      "reading": "こむ",
+      "en": "to be crowded",
+      "zh": "拥挤"
+    },
+    {
+      "ja": "受け付け",
+      "reading": "うけつけ",
+      "en": "acceptance; reception",
+      "zh": "受理；接待处"
+    },
+    {
+      "ja": "再開",
+      "reading": "さいかい",
+      "en": "restart; resumption",
+      "zh": "重新开始；恢复"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜たところ",
+      "meaning": "when I/they did ~ (and found)",
+      "meaningZh": "……之后（发现）",
+      "formation": "Verb た-form + ところ",
+      "example": "会社が原因を調べたところ、一部のシステムで、不正アクセスの試みが見つかりました。",
+      "translation": "When the company looked into the cause, it found attempts at unauthorized access on some of its systems.",
+      "note": "Shows that doing something led to a discovery or result.",
+      "noteZh": "表示做了某事之后，发现了某种结果。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜ために",
+      "meaning": "in order to ~",
+      "meaningZh": "为了……",
+      "formation": "Verb dictionary form / Noun の + ために",
+      "example": "会社は、お客さんの情報を守るために、サービスを止めたと説明しています。",
+      "translation": "The company explains that it stopped the services to protect customers' information.",
+      "note": "Gives the purpose of an action.",
+      "noteZh": "表示行为的目的。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜たり〜たりする",
+      "meaning": "do things like ~ and ~",
+      "meaningZh": "又……又……；……啦……啦",
+      "formation": "Verb た-form + り, Verb た-form + り + する",
+      "example": "止まっているのは、マイルを使って航空券を予約したり、席のクラスを上げたりするサービスなどです。",
+      "translation": "What has stopped includes services for booking tickets with miles and upgrading seats.",
+      "note": "Lists a few examples of actions, not all of them.",
+      "noteZh": "列举几个动作作为例子，不是全部。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ないで",
+      "meaning": "without ~ing",
+      "meaningZh": "不……就……；没有……而……",
+      "formation": "Verb ない-form + で",
+      "example": "ログインしないで、予約番号と名前を入れれば、オンラインでチェックインできます。",
+      "translation": "Without logging in, you can check in online by entering your reservation number and name.",
+      "note": "Says an action is done without doing another one.",
+      "noteZh": "表示在不做某事的状态下做另一件事。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜てほしい",
+      "meaning": "want (someone) to ~",
+      "meaningZh": "希望（别人）……",
+      "formation": "Verb て-form + ほしい",
+      "example": "会社は、空港が混むおそれがあるので、早めに来てほしいと呼びかけています。",
+      "translation": "The company is asking people to come early, as the airport may be crowded.",
+      "note": "Expresses what the speaker wants another person to do.",
+      "noteZh": "表示说话人希望别人做某事。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "航空会社の全日空は、マイレージクラブの会員向けのサービスを、一時的に止めています。\n航空公司全日空（ANA）目前暂时停止了面向里程俱乐部会员的服务。\n一時的 = temporary; temporarily (一時的に)",
+    "サービスは、12日から使えなくなっていました。\n这些服务从12日起就无法使用了。",
+    "会社が原因を調べたところ、一部のシステムで、不正アクセスの試みが見つかりました。\n公司调查原因后，发现部分系统遭到了非法访问的企图。\n原因 = cause",
+    "全日空は、13日にこのことを発表しました。\n全日空于13日公布了这一情况。",
+    "会社は、お客さんの情報を守るために、サービスを止めたと説明しています。\n公司解释说，停止服务是为了保护顾客的信息。",
+    "今のところ、個人情報が漏れたとは発表していません。\n目前，公司并没有宣布个人信息已经泄露。\n漏れる = to leak (out)",
+    "止まっているのは、マイルを使って航空券を予約したり、席のクラスを上げたりするサービスなどです。\n停止的服务包括用里程预订机票、升级座位舱等。",
+    "飛行機に乗っても、今はマイルをためることができません。\n现在即使乘坐飞机，也无法积累里程。\nためる = to save up; to collect (points, money)",
+    "スマートフォンで払う「ANA Pay」も、お金をチャージすることができなくなっています。\n用智能手机付款的“ANA Pay”也无法充值了。",
+    "ただ、飛行機はいつもどおり飛んでいて、予約やチェックインはできます。\n不过，航班照常运行，可以订票和办理登机手续。",
+    "ログインしないで、予約番号と名前を入れれば、オンラインでチェックインできます。\n不用登录，只要输入预订号和姓名，就可以在网上办理登机手续。",
+    "会社は、空港が混むおそれがあるので、早めに来てほしいと呼びかけています。\n公司提醒说，机场可能会拥挤，希望乘客提早到达。\n呼びかける = to call on; to appeal to\n混む = to be crowded",
+    "今ためられないマイルは、あとで登録することができます。\n现在无法积累的里程，之后可以补登。",
+    "また、国内の貨物の受け付けも、すべての空港で止めています。\n此外，所有机场也都停止了国内货物的受理。\n受け付け = acceptance; reception",
+    "14日になっても、サービスはまだ再開していません。\n到了14日，服务仍未恢复。\n再開 = restart; resumption"
+  ]
+}
