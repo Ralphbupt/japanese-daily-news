@@ -1,0 +1,547 @@
+{
+  "episode": 349,
+  "title": "宇都宮で初雪、関東でこの冬初めて",
+  "titleZh": "宇都宫迎来初雪，关东今冬首次降雪",
+  "titleEn": "Utsunomiya sees Kanto's first snow of the winter",
+  "date": "2026-12-17",
+  "source": "NHK / ウェザーニュース / tenki.jp / 下野新聞",
+  "level": "N5-N4",
+  "contentVersion": "2026121701",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December seventeenth: the first snow of the winter has fallen in the Kanto region, north of Tokyo. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "16日の朝早く、栃木県の宇都宮市で、この冬初めての雪が降りました。",
+      "tts": "じゅうろくにちの朝早く、栃木県の宇都宮市で、この冬初めての雪が降りました。",
+      "zh": "16日清晨，栃木县宇都宫市下了今冬的第一场雪。",
+      "en": "Early on the morning of the 16th, the first snow of this winter fell in Utsunomiya, Tochigi Prefecture.",
+      "ruby": "16<ruby>日<rt>にち</rt></ruby>の<ruby>朝早く<rt>あさはやく</rt></ruby>、<ruby>栃木県<rt>とちぎけん</rt></ruby>の<ruby>宇都宮市<rt>うつのみやし</rt></ruby>で、この<ruby>冬<rt>ふゆ</rt></ruby><ruby>初めて<rt>はじめて</rt></ruby>の<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降り<rt>ふり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "冬に初めて降る雪を、「初雪」と言います。",
+      "zh": "冬天下的第一场雪叫作“初雪”。",
+      "en": "The first snow that falls in winter is called hatsuyuki, or \"first snow.\"",
+      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>に<ruby>初めて<rt>はじめて</rt></ruby><ruby>降る<rt>ふる</rt></ruby><ruby>雪<rt>ゆき</rt></ruby>を、「<span class=\"vw\" data-ja=\"初雪\" data-reading=\"はつゆき\" data-en=\"first snow of the season\"><ruby>初雪<rt>はつゆき</rt></ruby></span>」と<ruby>言い<rt>いい</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "関東地方で初雪が降ったのは、この冬、宇都宮が初めてです。",
+      "zh": "今年冬天，宇都宫是关东地区第一个下初雪的地方。",
+      "en": "Utsunomiya is the first place in the Kanto region to get its first snow this winter.",
+      "ruby": "<ruby>関東地方<rt>かんとうちほう</rt></ruby>で<span class=\"vw\" data-ja=\"初雪\" data-reading=\"はつゆき\" data-en=\"first snow of the season\"><ruby>初雪<rt>はつゆき</rt></ruby></span>が<ruby>降っ<rt>ふっ</rt></ruby>たのは、この<ruby>冬<rt>ふゆ</rt></ruby>、<ruby>宇都宮<rt>うつのみや</rt></ruby>が<ruby>初めて<rt>はじめて</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "宇都宮の初雪は、いつもの年と同じ日で、去年より12日遅くなりました。",
+      "tts": "宇都宮の初雪は、いつもの年と同じ日で、去年よりじゅうににち遅くなりました。",
+      "zh": "宇都宫的初雪与往年同一天，比去年晚了12天。",
+      "en": "Utsunomiya's first snow came on the same day as in a usual year, 12 days later than last year.",
+      "ruby": "<ruby>宇都宮<rt>うつのみや</rt></ruby>の<span class=\"vw\" data-ja=\"初雪\" data-reading=\"はつゆき\" data-en=\"first snow of the season\"><ruby>初雪<rt>はつゆき</rt></ruby></span>は、<span class=\"vw\" data-ja=\"いつもの年\" data-reading=\"いつものとし\" data-en=\"a usual year; an average year\">いつもの<ruby>年<rt>とし</rt></ruby></span>と<ruby>同じ<rt>おなじ</rt></ruby><ruby>日<rt>ひ</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より12<ruby>日<rt>にち</rt></ruby><ruby>遅く<rt>おそく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "栃木県では、夜中から朝にかけて、気温が4度ぐらいまで下がりました。",
+      "tts": "栃木県では、夜中から朝にかけて、気温がよんどぐらいまで下がりました。",
+      "zh": "栃木县从半夜到早上，气温降到了4度左右。",
+      "en": "In Tochigi Prefecture, the temperature fell to about 4 degrees from the middle of the night to the morning.",
+      "ruby": "<ruby>栃木県<rt>とちぎけん</rt></ruby>では、<ruby>夜中<rt>よなか</rt></ruby>から<ruby>朝<rt>あさ</rt></ruby>にかけて、<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>が4<ruby>度<rt>ど</rt></ruby>ぐらいまで<ruby>下が<rt>さが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "少し降った雨に雪がまじって、みぞれになったかもしれません。",
+      "zh": "少量的雨里可能夹杂着雪，变成了雨夹雪。",
+      "en": "Snow may have mixed with the light rain and turned it into sleet.",
+      "ruby": "<ruby>少し<rt>すこし</rt></ruby><ruby>降っ<rt>ふっ</rt></ruby>た<ruby>雨<rt>あめ</rt></ruby>に<ruby>雪<rt>ゆき</rt></ruby>がまじって、<span class=\"vw\" data-ja=\"みぞれ\" data-reading=\"みぞれ\" data-en=\"sleet\">みぞれになったかもしれません</span>。"
+    },
+    {
+      "speaker": "news",
+      "text": "16日の関東地方は、真冬のような寒さになりました。",
+      "tts": "じゅうろくにちの関東地方は、真冬のような寒さになりました。",
+      "zh": "16日的关东地区像隆冬一样寒冷。",
+      "en": "On the 16th, the Kanto region was as cold as midwinter.",
+      "ruby": "16<ruby>日<rt>にち</rt></ruby>の<ruby>関東地方<rt>かんとうちほう</rt></ruby>は、<span class=\"vw\" data-ja=\"真冬\" data-reading=\"まふゆ\" data-en=\"midwinter\"><ruby>真冬<rt>まふゆ</rt></ruby></span>のような<ruby>寒さ<rt>さむさ</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "東京の都心では、お昼の気温が7.6度で、一番寒い1月ごろと同じぐらいでした。",
+      "tts": "東京の都心では、お昼の気温がななてんろくどで、一番寒いいちがつごろと同じぐらいでした。",
+      "zh": "东京市中心中午的气温是7.6度，和最冷的1月前后差不多。",
+      "en": "In central Tokyo, the temperature at noon was 7.6 degrees, about the same as in January, the coldest time of year.",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>では、お<ruby>昼<rt>ひる</rt></ruby>の<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>が7.6<ruby>度<rt>ど</rt></ruby>で、<ruby>一番<rt>いちばん</rt></ruby><ruby>寒い<rt>さむい</rt></ruby>1<ruby>月<rt>がつ</rt></ruby>ごろと<ruby>同じ<rt>おなじ</rt></ruby>ぐらいでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "天気予報では、20日の日曜日に、関東の山の近くで雪が降る見込みです。",
+      "tts": "天気予報では、はつかの日曜日に、関東の山の近くで雪が降る見込みです。",
+      "zh": "据天气预报，20日星期日，关东靠近山区的地方预计会下雪。",
+      "en": "The weather forecast says snow is expected near the mountains in Kanto on Sunday the 20th.",
+      "ruby": "<ruby>天気予報<rt>てんきよほう</rt></ruby>では、<ruby>20日<rt>はつか</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>に、<ruby>関東<rt>かんとう</rt></ruby>の<ruby>山<rt>やま</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>で<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby><span class=\"vw\" data-ja=\"見込み\" data-reading=\"みこみ\" data-en=\"expectation; forecast\"><ruby>見込み<rt>みこみ</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "車を運転する人は、早めに冬用のタイヤに替えるなど、気をつけてください。",
+      "zh": "开车的人请提前换上冬季轮胎等，多加注意。",
+      "en": "People who drive should take care, for example by changing to winter tires early.",
+      "ruby": "<ruby>車<rt>くるま</rt></ruby>を<ruby>運転<rt>うんてん</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>は、<ruby>早め<rt>はやめ</rt></ruby>に<ruby>冬用<rt>ふゆよう</rt></ruby>のタイヤに<span class=\"vw\" data-ja=\"替える\" data-reading=\"かえる\" data-en=\"to change; to replace\"><ruby>替え<rt>かえ</rt></ruby>るなど</span>、<ruby>気を<rt>きを</rt></ruby>つけてください。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "16日の朝早く、栃木県の宇都宮市で、この冬初めての雪が降りました。",
+      "tts": "じゅうろくにちの朝早く、栃木県の宇都宮市で、この冬初めての雪が降りました。",
+      "ruby": "16<ruby>日<rt>にち</rt></ruby>の<ruby>朝早く<rt>あさはやく</rt></ruby>、<ruby>栃木県<rt>とちぎけん</rt></ruby>の<ruby>宇都宮市<rt>うつのみやし</rt></ruby>で、この<ruby>冬<rt>ふゆ</rt></ruby><ruby>初めて<rt>はじめて</rt></ruby>の<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降り<rt>ふり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Early on the morning of the sixteenth, the first snow of this winter fell in Utsunomiya, north of Tokyo."
+    },
+    {
+      "speaker": "slow",
+      "text": "冬に初めて降る雪を、「初雪」と言います。",
+      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>に<ruby>初めて<rt>はじめて</rt></ruby><ruby>降る<rt>ふる</rt></ruby><ruby>雪<rt>ゆき</rt></ruby>を、「<span class=\"vw\" data-ja=\"初雪\" data-reading=\"はつゆき\" data-en=\"first snow of the season\"><ruby>初雪<rt>はつゆき</rt></ruby></span>」と<ruby>言い<rt>いい</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "The first snow of the winter has its own special word."
+    },
+    {
+      "speaker": "vocab",
+      "text": "初雪",
+      "tts": "はつゆき",
+      "ruby": "<span class=\"vw\" data-ja=\"初雪\" data-reading=\"はつゆき\" data-en=\"first snow of the season\"><ruby>初雪<rt>はつゆき</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means the first snow of the season."
+    },
+    {
+      "speaker": "slow",
+      "text": "関東地方で初雪が降ったのは、この冬、宇都宮が初めてです。",
+      "ruby": "<ruby>関東地方<rt>かんとうちほう</rt></ruby>で<span class=\"vw\" data-ja=\"初雪\" data-reading=\"はつゆき\" data-en=\"first snow of the season\"><ruby>初雪<rt>はつゆき</rt></ruby></span>が<ruby>降っ<rt>ふっ</rt></ruby>たのは、この<ruby>冬<rt>ふゆ</rt></ruby>、<ruby>宇都宮<rt>うつのみや</rt></ruby>が<ruby>初めて<rt>はじめて</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Utsunomiya is the first place in the Kanto region to see snow this winter."
+    },
+    {
+      "speaker": "slow",
+      "text": "宇都宮の初雪は、いつもの年と同じ日で、去年より12日遅くなりました。",
+      "tts": "宇都宮の初雪は、いつもの年と同じ日で、去年よりじゅうににち遅くなりました。",
+      "ruby": "<ruby>宇都宮<rt>うつのみや</rt></ruby>の<span class=\"vw\" data-ja=\"初雪\" data-reading=\"はつゆき\" data-en=\"first snow of the season\"><ruby>初雪<rt>はつゆき</rt></ruby></span>は、<span class=\"vw\" data-ja=\"いつもの年\" data-reading=\"いつものとし\" data-en=\"a usual year; an average year\">いつもの<ruby>年<rt>とし</rt></ruby></span>と<ruby>同じ<rt>おなじ</rt></ruby><ruby>日<rt>ひ</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より12<ruby>日<rt>にち</rt></ruby><ruby>遅く<rt>おそく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The snow came on the same day as in a normal year, but twelve days later than last year."
+    },
+    {
+      "speaker": "vocab",
+      "text": "いつもの年",
+      "ruby": "<span class=\"vw\" data-ja=\"いつもの年\" data-reading=\"いつものとし\" data-en=\"a usual year; an average year\">いつもの<ruby>年<rt>とし</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a usual year, or an average year."
+    },
+    {
+      "speaker": "slow",
+      "text": "栃木県では、夜中から朝にかけて、気温が4度ぐらいまで下がりました。",
+      "tts": "栃木県では、夜中から朝にかけて、気温がよんどぐらいまで下がりました。",
+      "ruby": "<ruby>栃木県<rt>とちぎけん</rt></ruby>では、<ruby>夜中<rt>よなか</rt></ruby>から<ruby>朝<rt>あさ</rt></ruby>にかけて、<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>が4<ruby>度<rt>ど</rt></ruby>ぐらいまで<ruby>下が<rt>さが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "host",
+      "text": "In Tochigi, the temperature dropped to about four degrees during the night."
+    },
+    {
+      "speaker": "vocab",
+      "text": "気温",
+      "tts": "きおん",
+      "ruby": "<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means the air temperature."
+    },
+    {
+      "speaker": "vocab",
+      "text": "下がる",
+      "ruby": "<span class=\"vw\" data-ja=\"下がる\" data-reading=\"さがる\" data-en=\"to go down; to drop\"><ruby>下が<rt>さが</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to go down or to drop."
+    },
+    {
+      "speaker": "slow",
+      "text": "少し降った雨に雪がまじって、みぞれになったかもしれません。",
+      "ruby": "<ruby>少し<rt>すこし</rt></ruby><ruby>降っ<rt>ふっ</rt></ruby>た<ruby>雨<rt>あめ</rt></ruby>に<ruby>雪<rt>ゆき</rt></ruby>がまじって、<span class=\"vw\" data-ja=\"みぞれ\" data-reading=\"みぞれ\" data-en=\"sleet\">みぞれになったかもしれません</span>。"
+    },
+    {
+      "speaker": "host",
+      "text": "Snow may have mixed with light rain and turned into sleet."
+    },
+    {
+      "speaker": "vocab",
+      "text": "みぞれ",
+      "ruby": "<span class=\"vw\" data-ja=\"みぞれ\" data-reading=\"みぞれ\" data-en=\"sleet\">みぞれ</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means sleet, a mix of rain and snow."
+    },
+    {
+      "speaker": "slow",
+      "text": "16日の関東地方は、真冬のような寒さになりました。",
+      "tts": "じゅうろくにちの関東地方は、真冬のような寒さになりました。",
+      "ruby": "16<ruby>日<rt>にち</rt></ruby>の<ruby>関東地方<rt>かんとうちほう</rt></ruby>は、<span class=\"vw\" data-ja=\"真冬\" data-reading=\"まふゆ\" data-en=\"midwinter\"><ruby>真冬<rt>まふゆ</rt></ruby></span>のような<ruby>寒さ<rt>さむさ</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the sixteenth, the Kanto region was as cold as the middle of winter."
+    },
+    {
+      "speaker": "vocab",
+      "text": "真冬",
+      "tts": "まふゆ",
+      "ruby": "<span class=\"vw\" data-ja=\"真冬\" data-reading=\"まふゆ\" data-en=\"midwinter\"><ruby>真冬<rt>まふゆ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means midwinter, the coldest part of winter."
+    },
+    {
+      "speaker": "slow",
+      "text": "東京の都心では、お昼の気温が7.6度で、一番寒い1月ごろと同じぐらいでした。",
+      "tts": "東京の都心では、お昼の気温がななてんろくどで、一番寒いいちがつごろと同じぐらいでした。",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>では、お<ruby>昼<rt>ひる</rt></ruby>の<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>が7.6<ruby>度<rt>ど</rt></ruby>で、<ruby>一番<rt>いちばん</rt></ruby><ruby>寒い<rt>さむい</rt></ruby>1<ruby>月<rt>がつ</rt></ruby>ごろと<ruby>同じ<rt>おなじ</rt></ruby>ぐらいでした。"
+    },
+    {
+      "speaker": "host",
+      "text": "In central Tokyo, it was seven point six degrees at noon, as cold as January."
+    },
+    {
+      "speaker": "slow",
+      "text": "天気予報では、20日の日曜日に、関東の山の近くで雪が降る見込みです。",
+      "tts": "天気予報では、はつかの日曜日に、関東の山の近くで雪が降る見込みです。",
+      "ruby": "<ruby>天気予報<rt>てんきよほう</rt></ruby>では、<ruby>20日<rt>はつか</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>に、<ruby>関東<rt>かんとう</rt></ruby>の<ruby>山<rt>やま</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>で<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby><span class=\"vw\" data-ja=\"見込み\" data-reading=\"みこみ\" data-en=\"expectation; forecast\"><ruby>見込み<rt>みこみ</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The forecast says snow is expected near the mountains on Sunday."
+    },
+    {
+      "speaker": "vocab",
+      "text": "見込み",
+      "tts": "みこみ",
+      "ruby": "<span class=\"vw\" data-ja=\"見込み\" data-reading=\"みこみ\" data-en=\"expectation; forecast\"><ruby>見込み<rt>みこみ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means an expectation or a forecast of what will likely happen."
+    },
+    {
+      "speaker": "slow",
+      "text": "車を運転する人は、早めに冬用のタイヤに替えるなど、気をつけてください。",
+      "ruby": "<ruby>車<rt>くるま</rt></ruby>を<ruby>運転<rt>うんてん</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>は、<ruby>早め<rt>はやめ</rt></ruby>に<ruby>冬用<rt>ふゆよう</rt></ruby>のタイヤに<span class=\"vw\" data-ja=\"替える\" data-reading=\"かえる\" data-en=\"to change; to replace\"><ruby>替え<rt>かえ</rt></ruby>るなど</span>、<ruby>気を<rt>きを</rt></ruby>つけてください。"
+    },
+    {
+      "speaker": "host",
+      "text": "Drivers should be careful, for example by changing to winter tires early."
+    },
+    {
+      "speaker": "vocab",
+      "text": "替える",
+      "tts": "かえる",
+      "ruby": "<span class=\"vw\" data-ja=\"替える\" data-reading=\"かえる\" data-en=\"to change; to replace\"><ruby>替え<rt>かえ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to change or to replace one thing with another."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the full story again."
+    },
+    {
+      "speaker": "news",
+      "text": "16日の朝早く、栃木県の宇都宮市で、この冬初めての雪が降りました。",
+      "tts": "じゅうろくにちの朝早く、栃木県の宇都宮市で、この冬初めての雪が降りました。",
+      "zh": "16日清晨，栃木县宇都宫市下了今冬的第一场雪。",
+      "en": "Early on the morning of the 16th, the first snow of this winter fell in Utsunomiya, Tochigi Prefecture.",
+      "ruby": "16<ruby>日<rt>にち</rt></ruby>の<ruby>朝早く<rt>あさはやく</rt></ruby>、<ruby>栃木県<rt>とちぎけん</rt></ruby>の<ruby>宇都宮市<rt>うつのみやし</rt></ruby>で、この<ruby>冬<rt>ふゆ</rt></ruby><ruby>初めて<rt>はじめて</rt></ruby>の<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降り<rt>ふり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "冬に初めて降る雪を、「初雪」と言います。",
+      "zh": "冬天下的第一场雪叫作“初雪”。",
+      "en": "The first snow that falls in winter is called hatsuyuki, or \"first snow.\"",
+      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>に<ruby>初めて<rt>はじめて</rt></ruby><ruby>降る<rt>ふる</rt></ruby><ruby>雪<rt>ゆき</rt></ruby>を、「<span class=\"vw\" data-ja=\"初雪\" data-reading=\"はつゆき\" data-en=\"first snow of the season\"><ruby>初雪<rt>はつゆき</rt></ruby></span>」と<ruby>言い<rt>いい</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "関東地方で初雪が降ったのは、この冬、宇都宮が初めてです。",
+      "zh": "今年冬天，宇都宫是关东地区第一个下初雪的地方。",
+      "en": "Utsunomiya is the first place in the Kanto region to get its first snow this winter.",
+      "ruby": "<ruby>関東地方<rt>かんとうちほう</rt></ruby>で<span class=\"vw\" data-ja=\"初雪\" data-reading=\"はつゆき\" data-en=\"first snow of the season\"><ruby>初雪<rt>はつゆき</rt></ruby></span>が<ruby>降っ<rt>ふっ</rt></ruby>たのは、この<ruby>冬<rt>ふゆ</rt></ruby>、<ruby>宇都宮<rt>うつのみや</rt></ruby>が<ruby>初めて<rt>はじめて</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "宇都宮の初雪は、いつもの年と同じ日で、去年より12日遅くなりました。",
+      "tts": "宇都宮の初雪は、いつもの年と同じ日で、去年よりじゅうににち遅くなりました。",
+      "zh": "宇都宫的初雪与往年同一天，比去年晚了12天。",
+      "en": "Utsunomiya's first snow came on the same day as in a usual year, 12 days later than last year.",
+      "ruby": "<ruby>宇都宮<rt>うつのみや</rt></ruby>の<span class=\"vw\" data-ja=\"初雪\" data-reading=\"はつゆき\" data-en=\"first snow of the season\"><ruby>初雪<rt>はつゆき</rt></ruby></span>は、<span class=\"vw\" data-ja=\"いつもの年\" data-reading=\"いつものとし\" data-en=\"a usual year; an average year\">いつもの<ruby>年<rt>とし</rt></ruby></span>と<ruby>同じ<rt>おなじ</rt></ruby><ruby>日<rt>ひ</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より12<ruby>日<rt>にち</rt></ruby><ruby>遅く<rt>おそく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "栃木県では、夜中から朝にかけて、気温が4度ぐらいまで下がりました。",
+      "tts": "栃木県では、夜中から朝にかけて、気温がよんどぐらいまで下がりました。",
+      "zh": "栃木县从半夜到早上，气温降到了4度左右。",
+      "en": "In Tochigi Prefecture, the temperature fell to about 4 degrees from the middle of the night to the morning.",
+      "ruby": "<ruby>栃木県<rt>とちぎけん</rt></ruby>では、<ruby>夜中<rt>よなか</rt></ruby>から<ruby>朝<rt>あさ</rt></ruby>にかけて、<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>が4<ruby>度<rt>ど</rt></ruby>ぐらいまで<ruby>下が<rt>さが</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "少し降った雨に雪がまじって、みぞれになったかもしれません。",
+      "zh": "少量的雨里可能夹杂着雪，变成了雨夹雪。",
+      "en": "Snow may have mixed with the light rain and turned it into sleet.",
+      "ruby": "<ruby>少し<rt>すこし</rt></ruby><ruby>降っ<rt>ふっ</rt></ruby>た<ruby>雨<rt>あめ</rt></ruby>に<ruby>雪<rt>ゆき</rt></ruby>がまじって、<span class=\"vw\" data-ja=\"みぞれ\" data-reading=\"みぞれ\" data-en=\"sleet\">みぞれになったかもしれません</span>。"
+    },
+    {
+      "speaker": "news",
+      "text": "16日の関東地方は、真冬のような寒さになりました。",
+      "tts": "じゅうろくにちの関東地方は、真冬のような寒さになりました。",
+      "zh": "16日的关东地区像隆冬一样寒冷。",
+      "en": "On the 16th, the Kanto region was as cold as midwinter.",
+      "ruby": "16<ruby>日<rt>にち</rt></ruby>の<ruby>関東地方<rt>かんとうちほう</rt></ruby>は、<span class=\"vw\" data-ja=\"真冬\" data-reading=\"まふゆ\" data-en=\"midwinter\"><ruby>真冬<rt>まふゆ</rt></ruby></span>のような<ruby>寒さ<rt>さむさ</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "東京の都心では、お昼の気温が7.6度で、一番寒い1月ごろと同じぐらいでした。",
+      "tts": "東京の都心では、お昼の気温がななてんろくどで、一番寒いいちがつごろと同じぐらいでした。",
+      "zh": "东京市中心中午的气温是7.6度，和最冷的1月前后差不多。",
+      "en": "In central Tokyo, the temperature at noon was 7.6 degrees, about the same as in January, the coldest time of year.",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>では、お<ruby>昼<rt>ひる</rt></ruby>の<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>が7.6<ruby>度<rt>ど</rt></ruby>で、<ruby>一番<rt>いちばん</rt></ruby><ruby>寒い<rt>さむい</rt></ruby>1<ruby>月<rt>がつ</rt></ruby>ごろと<ruby>同じ<rt>おなじ</rt></ruby>ぐらいでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "天気予報では、20日の日曜日に、関東の山の近くで雪が降る見込みです。",
+      "tts": "天気予報では、はつかの日曜日に、関東の山の近くで雪が降る見込みです。",
+      "zh": "据天气预报，20日星期日，关东靠近山区的地方预计会下雪。",
+      "en": "The weather forecast says snow is expected near the mountains in Kanto on Sunday the 20th.",
+      "ruby": "<ruby>天気予報<rt>てんきよほう</rt></ruby>では、<ruby>20日<rt>はつか</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>に、<ruby>関東<rt>かんとう</rt></ruby>の<ruby>山<rt>やま</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>で<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby><span class=\"vw\" data-ja=\"見込み\" data-reading=\"みこみ\" data-en=\"expectation; forecast\"><ruby>見込み<rt>みこみ</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "車を運転する人は、早めに冬用のタイヤに替えるなど、気をつけてください。",
+      "zh": "开车的人请提前换上冬季轮胎等，多加注意。",
+      "en": "People who drive should take care, for example by changing to winter tires early.",
+      "ruby": "<ruby>車<rt>くるま</rt></ruby>を<ruby>運転<rt>うんてん</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>は、<ruby>早め<rt>はやめ</rt></ruby>に<ruby>冬用<rt>ふゆよう</rt></ruby>のタイヤに<span class=\"vw\" data-ja=\"替える\" data-reading=\"かえる\" data-en=\"to change; to replace\"><ruby>替え<rt>かえ</rt></ruby>るなど</span>、<ruby>気を<rt>きを</rt></ruby>つけてください。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen and answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "宇都宮の初雪は、去年より何日遅かったですか。",
+      "tts": "宇都宮の初雪は、去年よりなんにち遅かったですか。",
+      "ruby": "<ruby>宇都宮<rt>うつのみや</rt></ruby>の<span class=\"vw\" data-ja=\"初雪\" data-reading=\"はつゆき\" data-en=\"first snow of the season\"><ruby>初雪<rt>はつゆき</rt></ruby></span>は、<ruby>去年<rt>きょねん</rt></ruby>より<ruby>何日<rt>なんにち</rt></ruby><ruby>遅か<rt>おそか</rt></ruby>ったですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Twelve days."
+    },
+    {
+      "speaker": "slow",
+      "text": "東京の都心の、お昼の気温は何度でしたか。",
+      "tts": "東京の都心の、お昼の気温はなんどでしたか。",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>の、お<ruby>昼<rt>ひる</rt></ruby>の<span class=\"vw\" data-ja=\"気温\" data-reading=\"きおん\" data-en=\"air temperature\"><ruby>気温<rt>きおん</rt></ruby></span>は<ruby>何度<rt>なんど</rt></ruby>でしたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Seven point six degrees."
+    },
+    {
+      "speaker": "slow",
+      "text": "20日の日曜日には、どこで雪が降る見込みですか。",
+      "tts": "はつかの日曜日には、どこで雪が降る見込みですか。",
+      "ruby": "<ruby>20日<rt>はつか</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>には、どこで<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby><span class=\"vw\" data-ja=\"見込み\" data-reading=\"みこみ\" data-en=\"expectation; forecast\"><ruby>見込み<rt>みこみ</rt></ruby></span>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Near the mountains in the Kanto region."
+    },
+    {
+      "speaker": "slow",
+      "text": "車を運転する人は、何に替えたほうがいいですか。",
+      "tts": "車を運転する人は、なにに替えたほうがいいですか。",
+      "ruby": "<ruby>車<rt>くるま</rt></ruby>を<ruby>運転<rt>うんてん</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>は、<ruby>何<rt>なに</rt></ruby>に<ruby>替え<rt>かえ</rt></ruby>たほうがいいですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Winter tires."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "初雪",
+      "reading": "はつゆき",
+      "en": "first snow of the season",
+      "zh": "初雪；一个冬天的第一场雪"
+    },
+    {
+      "ja": "いつもの年",
+      "reading": "いつものとし",
+      "en": "a usual year; an average year",
+      "zh": "往年；平常的年份"
+    },
+    {
+      "ja": "気温",
+      "reading": "きおん",
+      "en": "air temperature",
+      "zh": "气温"
+    },
+    {
+      "ja": "下がる",
+      "reading": "さがる",
+      "en": "to go down; to drop",
+      "zh": "下降；降低"
+    },
+    {
+      "ja": "みぞれ",
+      "reading": "みぞれ",
+      "en": "sleet",
+      "zh": "雨夹雪"
+    },
+    {
+      "ja": "真冬",
+      "reading": "まふゆ",
+      "en": "midwinter",
+      "zh": "隆冬；严冬"
+    },
+    {
+      "ja": "見込み",
+      "reading": "みこみ",
+      "en": "expectation; forecast",
+      "zh": "预计；预期"
+    },
+    {
+      "ja": "替える",
+      "reading": "かえる",
+      "en": "to change; to replace",
+      "zh": "更换；替换"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜を〜と言います",
+      "meaning": "~ is called ~",
+      "meaningZh": "……叫作……",
+      "formation": "Noun + を + Name + と言います",
+      "example": "冬に初めて降る雪を、「初雪」と言います。",
+      "translation": "The first snow that falls in winter is called hatsuyuki, or \"first snow.\"",
+      "note": "Used to give the name of something or to explain a word.",
+      "noteZh": "用来说明某个东西的名称或解释一个词。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜から〜にかけて",
+      "meaning": "from ~ to ~ (over a period)",
+      "meaningZh": "从……到……（这段时间）",
+      "formation": "Time A + から + Time B + にかけて",
+      "example": "栃木県では、夜中から朝にかけて、気温が4度ぐらいまで下がりました。",
+      "translation": "In Tochigi Prefecture, the temperature fell to about 4 degrees from the middle of the night to the morning.",
+      "note": "Shows a stretch of time or area, a bit looser than から〜まで.",
+      "noteZh": "表示一段时间或范围，比から〜まで更笼统。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜かもしれません",
+      "meaning": "may ~; might ~",
+      "meaningZh": "可能……；也许……",
+      "formation": "Plain form + かもしれません",
+      "example": "少し降った雨に雪がまじって、みぞれになったかもしれません。",
+      "translation": "Snow may have mixed with the light rain and turned it into sleet.",
+      "note": "Shows something is possible but not certain.",
+      "noteZh": "表示有可能，但不确定。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜のような",
+      "meaning": "like ~; such as ~",
+      "meaningZh": "像……一样的",
+      "formation": "Noun + のような + Noun",
+      "example": "16日の関東地方は、真冬のような寒さになりました。",
+      "translation": "On the 16th, the Kanto region was as cold as midwinter.",
+      "note": "Compares one thing to another.",
+      "noteZh": "用来把一种事物比作另一种事物。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜など",
+      "meaning": "such as ~; for example ~",
+      "meaningZh": "……等",
+      "formation": "Noun / Verb dictionary form + など",
+      "example": "車を運転する人は、早めに冬用のタイヤに替えるなど、気をつけてください。",
+      "translation": "People who drive should take care, for example by changing to winter tires early.",
+      "note": "Gives one example and suggests there are others.",
+      "noteZh": "举出一个例子，暗示还有其他。",
+      "level": "N5"
+    }
+  ],
+  "practiceZh": [
+    "16日の朝早く、栃木県の宇都宮市で、この冬初めての雪が降りました。\n16日清晨，栃木县宇都宫市下了今冬的第一场雪。",
+    "冬に初めて降る雪を、「初雪」と言います。\n冬天下的第一场雪叫作“初雪”。\n初雪 = first snow of the season",
+    "関東地方で初雪が降ったのは、この冬、宇都宮が初めてです。\n今年冬天，宇都宫是关东地区第一个下初雪的地方。",
+    "宇都宮の初雪は、いつもの年と同じ日で、去年より12日遅くなりました。\n宇都宫的初雪与往年同一天，比去年晚了12天。\nいつもの年 = a usual year; an average year",
+    "栃木県では、夜中から朝にかけて、気温が4度ぐらいまで下がりました。\n栃木县从半夜到早上，气温降到了4度左右。\n気温 = air temperature\n下がる = to go down; to drop",
+    "少し降った雨に雪がまじって、みぞれになったかもしれません。\n少量的雨里可能夹杂着雪，变成了雨夹雪。\nみぞれ = sleet",
+    "16日の関東地方は、真冬のような寒さになりました。\n16日的关东地区像隆冬一样寒冷。\n真冬 = midwinter",
+    "東京の都心では、お昼の気温が7.6度で、一番寒い1月ごろと同じぐらいでした。\n东京市中心中午的气温是7.6度，和最冷的1月前后差不多。",
+    "天気予報では、20日の日曜日に、関東の山の近くで雪が降る見込みです。\n据天气预报，20日星期日，关东靠近山区的地方预计会下雪。\n見込み = expectation; forecast",
+    "車を運転する人は、早めに冬用のタイヤに替えるなど、気をつけてください。\n开车的人请提前换上冬季轮胎等，多加注意。\n替える = to change; to replace"
+  ]
+}
