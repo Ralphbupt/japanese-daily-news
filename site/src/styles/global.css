@@ -1987,6 +1987,9 @@ ruby rt {
 .channel-tab strong { color: var(--text); font-size: 1rem; }
 .channel-tab:hover { border-color: var(--accent); }
 .channel-tab.active { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.news-read { margin: 1rem 0; font-size: 0.875rem; line-height: 1.7; color: var(--text-muted, inherit); }
+.episodes-section .news-read a { white-space: nowrap; }
+.news-read a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .channel-promo {
   display: flex;
   flex-direction: column;

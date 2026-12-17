@@ -111,3 +111,8 @@ export function withUtm(url: string, medium: string): string {
   const [base, hash] = url.split('#');
   return `${base}?utm_source=podcast&utm_medium=${medium}${hash ? '#' + hash : ''}`;
 }
+
+/** The news stories of one level as text (furigana, translations) on jpnotes.dev. */
+export function newsUrl(level: string, lang: string): string {
+  return withUtm(`${SITE}${lang === 'zh' ? '/zh' : ''}/${level.toLowerCase()}-news/`, 'news');
+}

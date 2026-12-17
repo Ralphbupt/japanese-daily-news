@@ -2,7 +2,7 @@
 import Layout from '../../../layouts/Layout.astro';
 import { getAllEpisodes } from '../../../lib/episodes';
 import type { ProcessedEpisode } from '../../../lib/episodes';
-import { withUtm } from '../../../lib/jpnotes';
+import { withUtm, newsUrl } from '../../../lib/jpnotes';
 import { audioUrl } from '../../../lib/audio';
 import { CHANNEL_PARAMS, langOf, channelOf, chp, altPaths, RSS_PATH, SHOW_NAME } from '../../../lib/i18n';
 
@@ -354,6 +354,12 @@ const segmentsForClient = segs.map(s => ({
         )}
       </a>
     )}
+
+    <!-- The level's stories as text on jpnotes.dev -->
+    <p class="news-read">
+      <span class="i18n-en">More to read: </span><span class="i18n-zh">接着读：</span>
+      <a href={newsUrl(isNihongo ? 'N3' : episode.level === 'N4-N3' ? 'N4' : 'N5', lang)}><span class="i18n-en">Japanese news for {isNihongo ? 'N3' : episode.level === 'N4-N3' ? 'N4' : 'N5'}, with furigana and translations</span><span class="i18n-zh">{isNihongo ? 'N3' : episode.level === 'N4-N3' ? 'N4' : 'N5'} 日语新闻，带假名和逐句翻译</span></a>
+    </p>
 
     <!-- Comments: jpnotes.dev's comment box in a frame (filled by the script below) -->
     <section class="ep-comments" id="comments" aria-label={lang === 'zh' ? '评论' : 'Comments'}></section>

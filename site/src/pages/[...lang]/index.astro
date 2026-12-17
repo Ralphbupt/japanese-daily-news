@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { getAllEpisodes } from '../../lib/episodes';
+import { newsUrl } from '../../lib/jpnotes';
 import { CHANNEL_PARAMS, langOf, channelOf, lp, chp, altPaths, RSS_PATH, SHOW_NAME, COVER, APPLE_URL, SPOTIFY_URL } from '../../lib/i18n';
 
 export function getStaticPaths() {
@@ -160,6 +161,12 @@ const websiteJsonLd = {
         <button type="button" class="ep-search-clear" id="ep-search-clear" aria-label="Clear" hidden>&times;</button>
       </label>
     </div>
+
+    <!-- The same stories as text on jpnotes.dev (N5 = N5-N4 episodes, N4 = N4-N3, N3 = the all-Japanese show) -->
+    <p class="news-read">
+      <span class="i18n-en">Rather read? With furigana and translations: </span><span class="i18n-zh">想读文字版？带假名和逐句翻译：</span>
+      {(isNihongo ? ['N3'] : ['N5', 'N4']).map((lv, i) => <>{i > 0 && ' · '}<a href={newsUrl(lv, lang)}><span class="i18n-en">Japanese news for {lv}</span><span class="i18n-zh">{lv} 日语新闻</span></a></>)}
+    </p>
 
     <div class="episode-list" id="episode-list">
     {episodes.map((ep, i) => (

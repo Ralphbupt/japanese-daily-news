@@ -189,7 +189,7 @@ const ogImageUrl = new URL(ogImage, SITE).href;
       if (!a) return;
       var href = a.getAttribute('href') || '';
       if (href.indexOf('jpnotes.dev') >= 0 && href.indexOf('podcast.jpnotes.dev') < 0) {
-        window.jdnEvent('cross_link_click', { destination: 'jpnotes.dev' }); return;
+        window.jdnEvent('cross_link_click', { destination: /-news\//.test(href) ? 'jpnotes.dev news' : 'jpnotes.dev' }); return;
       }
       var blob = href + ' ' + (a.id || '');
       var isPlatform = a.classList.contains('platform-link') || /^footer-/.test(a.id || '') || href === '/rss.xml';
