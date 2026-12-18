@@ -1,0 +1,623 @@
+{
+  "episode": 352,
+  "title": "関東の平地でも雪のおそれ、東京23区で3センチ予想",
+  "titleZh": "关东平地也可能积雪，东京23区预计降雪3厘米",
+  "titleEn": "Snow may settle on the Kanto plains, 3 cm forecast for Tokyo",
+  "date": "2026-12-18",
+  "source": "NHK / 日本気象協会 tenki.jp / ウェザーマップ",
+  "level": "N4-N3",
+  "contentVersion": "2026121801",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December eighteenth: snow may pile up in Tokyo early next week. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "気象庁によりますと、20日の日曜日から21日の月曜日にかけて、関東甲信地方で雪が降る見込みです。",
+      "tts": "気象庁によりますと、20日の日曜日から21日の月曜日にかけて、かんとうこうしん地方で雪が降る見込みです。",
+      "zh": "据日本气象厅消息，20日（周日）到21日（周一），关东甲信地区预计将会下雪。",
+      "en": "According to the Japan Meteorological Agency, snow is expected in the Kanto-Koshin region from Sunday the 20th to Monday the 21st.",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>によりますと、<ruby>20日<rt>はつか</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>から21<ruby>日<rt>にち</rt></ruby>の<ruby>月曜日<rt>げつようび</rt></ruby>にかけて、<ruby>関東<rt>かんとう</rt></ruby><ruby>甲信地方<rt>こうしんちほう</rt></ruby>で<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby><ruby>見込み<rt>みこみ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "本州の南の海を、2つの低気圧が続けて通るためです。",
+      "zh": "这是因为两个低气压将接连经过本州以南的海面。",
+      "en": "This is because two low-pressure systems will pass one after another over the sea south of Honshu.",
+      "ruby": "<ruby>本州<rt>ほんしゅう</rt></ruby>の<ruby>南<rt>みなみ</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>を、2つの<span class=\"vw\" data-ja=\"低気圧\" data-reading=\"ていきあつ\" data-en=\"low-pressure system\"><ruby>低気圧<rt>ていきあつ</rt></ruby></span>が<ruby>続け<rt>つづけ</rt></ruby>て<ruby>通る<rt>とおる</rt></ruby>ためです。"
+    },
+    {
+      "speaker": "news",
+      "text": "18日の関東は晴れて、気温が上がっていますが、日曜日からは天気が大きく変わります。",
+      "zh": "18日关东天气晴朗，气温上升，但从周日起天气将发生很大变化。",
+      "en": "Kanto is sunny and warming up on the 18th, but the weather will change sharply from Sunday.",
+      "ruby": "18<ruby>日<rt>にち</rt></ruby>の<ruby>関東<rt>かんとう</rt></ruby>は<ruby>晴れ<rt>はれ</rt></ruby>て、<ruby>気温<rt>きおん</rt></ruby>が<ruby>上が<rt>あが</rt></ruby>っていますが、<ruby>日曜日<rt>にちようび</rt></ruby>からは<ruby>天気<rt>てんき</rt></ruby>が<ruby>大きく<rt>おおきく</rt></ruby><ruby>変わり<rt>かわり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "山の近くでは大雪になり、平地でも雪が積もるおそれがあります。",
+      "zh": "山区附近将有大雪，平地也可能积雪。",
+      "en": "Areas near the mountains will get heavy snow, and snow may pile up on the plains too.",
+      "ruby": "<ruby>山<rt>やま</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>では<ruby>大雪<rt>おおゆき</rt></ruby>になり、<span class=\"vw\" data-ja=\"平地\" data-reading=\"へいち\" data-en=\"flat land; plains\"><ruby>平地<rt>へいち</rt></ruby></span>でも<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積も<rt>つも</rt></ruby>るおそれがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "東京23区を含む関東南部の平地でも、積もるかもしれません。",
+      "zh": "包括东京23区在内的关东南部平地也可能积雪。",
+      "en": "Snow may settle even on the plains of southern Kanto, including Tokyo's 23 wards.",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>23<ruby>区<rt>く</rt></ruby>を<span class=\"vw\" data-ja=\"含む\" data-reading=\"ふくむ\" data-en=\"to include\"><ruby>含む<rt>ふくむ</rt></ruby></span><ruby>関東<rt>かんとう</rt></ruby><ruby>南部<rt>なんぶ</rt></ruby>の<span class=\"vw\" data-ja=\"平地\" data-reading=\"へいち\" data-en=\"flat land; plains\"><ruby>平地<rt>へいち</rt></ruby></span>でも、<ruby>積も<rt>つも</rt></ruby>るかもしれません。"
+    },
+    {
+      "speaker": "news",
+      "text": "雪がいちばん強く降るのは、20日の夜から21日の朝にかけてです。",
+      "zh": "雪下得最大的时候是20日夜间到21日早上。",
+      "en": "The heaviest snow will fall from the night of the 20th to the morning of the 21st.",
+      "ruby": "<ruby>雪<rt>ゆき</rt></ruby>がいちばん<ruby>強く<rt>つよく</rt></ruby><ruby>降る<rt>ふる</rt></ruby>のは、<ruby>20日<rt>はつか</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>から21<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>にかけてです。"
+    },
+    {
+      "speaker": "news",
+      "text": "雪や雨は、21日の午後には止む見込みです。",
+      "zh": "雪和雨预计将在21日下午停止。",
+      "en": "The snow and rain are expected to stop on the afternoon of the 21st.",
+      "ruby": "<ruby>雪<rt>ゆき</rt></ruby>や<ruby>雨<rt>あめ</rt></ruby>は、21<ruby>日<rt>にち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>には<span class=\"vw\" data-ja=\"止む\" data-reading=\"やむ\" data-en=\"to stop (rain, snow)\"><ruby>止む<rt>やむ</rt></ruby></span><ruby>見込み<rt>みこみ</rt></ruby>です。",
+      "tts": "雪や雨は、21日の午後にはやむ見込みです。"
+    },
+    {
+      "speaker": "news",
+      "text": "20日の昼から21日の昼までに降る雪の量は、多い所で、関東北部の山で30センチ、平地で10センチと予想されています。",
+      "zh": "预计从20日中午到21日中午的降雪量，多的地方关东北部山区为30厘米，平地为10厘米。",
+      "en": "Snowfall from noon on the 20th to noon on the 21st is forecast to reach 30 centimeters in the mountains of northern Kanto and 10 centimeters on its plains.",
+      "ruby": "<ruby>20日<rt>はつか</rt></ruby>の<ruby>昼<rt>ひる</rt></ruby>から21<ruby>日<rt>にち</rt></ruby>の<ruby>昼<rt>ひる</rt></ruby>までに<ruby>降る<rt>ふる</rt></ruby><ruby>雪<rt>ゆき</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>は、<ruby>多い<rt>おおい</rt></ruby><ruby>所<rt>ところ</rt></ruby>で、<ruby>関東<rt>かんとう</rt></ruby><ruby>北部<rt>ほくぶ</rt></ruby>の<ruby>山<rt>やま</rt></ruby>で30センチ、<span class=\"vw\" data-ja=\"平地\" data-reading=\"へいち\" data-en=\"flat land; plains\"><ruby>平地<rt>へいち</rt></ruby></span>で10センチと<ruby>予想<rt>よそう</rt></ruby>されています。"
+    },
+    {
+      "speaker": "news",
+      "text": "関東南部の平地は5センチ、東京23区は3センチの予想です。",
+      "zh": "关东南部平地预计5厘米，东京23区预计3厘米。",
+      "en": "The forecast is 5 centimeters for the plains of southern Kanto and 3 centimeters for Tokyo's 23 wards.",
+      "ruby": "<ruby>関東<rt>かんとう</rt></ruby><ruby>南部<rt>なんぶ</rt></ruby>の<span class=\"vw\" data-ja=\"平地\" data-reading=\"へいち\" data-en=\"flat land; plains\"><ruby>平地<rt>へいち</rt></ruby></span>は5センチ、<ruby>東京<rt>とうきょう</rt></ruby>23<ruby>区<rt>く</rt></ruby>は3センチの<ruby>予想<rt>よそう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "東京の都心で12月に雪が積もれば、2004年以来、22年ぶりになるということです。",
+      "zh": "如果东京市中心在12月积雪，将是自2004年以来时隔22年。",
+      "en": "If snow settles in central Tokyo in December, it will be the first time in 22 years, since 2004.",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>で12<ruby>月<rt>がつ</rt></ruby>に<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積も<rt>つも</rt></ruby>れば、2004<ruby>年<rt>ねん</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、22<ruby>年<rt>ねん</rt></ruby>ぶりになるということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "特に注意が必要なのは、21日の月曜日の朝です。",
+      "zh": "特别需要注意的是21日周一的早上。",
+      "en": "Special care is needed on the morning of Monday the 21st.",
+      "ruby": "<ruby>特に<rt>とくに</rt></ruby><ruby>注意<rt>ちゅうい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>なのは、21<ruby>日<rt>にち</rt></ruby>の<ruby>月曜日<rt>げつようび</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "通勤や通学の時間に、電車やバスが遅れたり、止まったりするおそれがあります。",
+      "zh": "上班上学的时段，电车和公交车可能会晚点或停运。",
+      "en": "During the commute to work and school, trains and buses may be delayed or stopped.",
+      "ruby": "<span class=\"vw\" data-ja=\"通勤\" data-reading=\"つうきん\" data-en=\"commuting to work\"><ruby>通勤<rt>つうきん</rt></ruby></span>や<ruby>通学<rt>つうがく</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>に、<ruby>電車<rt>でんしゃ</rt></ruby>やバスが<ruby>遅れ<rt>おくれ</rt></ruby>たり、<ruby>止ま<rt>とま</rt></ruby>ったりするおそれがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "気象庁は、雪が積もった道や凍った道による交通への影響に、十分注意するよう呼びかけています。",
+      "zh": "气象厅呼吁大家充分注意积雪和结冰路面对交通的影响。",
+      "en": "The Meteorological Agency is urging people to be very careful about the effects of snowy and icy roads on traffic.",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積も<rt>つも</rt></ruby>った<ruby>道<rt>みち</rt></ruby>や<ruby>凍っ<rt>こおっ</rt></ruby>た<ruby>道<rt>みち</rt></ruby>による<ruby>交通<rt>こうつう</rt></ruby>への<ruby>影響<rt>えいきょう</rt></ruby>に、<ruby>十分注意<rt>じゅうぶんちゅうい</rt></ruby>するよう<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "news",
+      "text": "また、電線や木に雪がつくことや、なだれにも注意するよう求めています。",
+      "zh": "此外，还要求大家注意电线和树木积雪以及雪崩。",
+      "en": "It also asks people to watch out for snow sticking to power lines and trees, and for avalanches.",
+      "ruby": "また、<ruby>電線<rt>でんせん</rt></ruby>や<ruby>木<rt>き</rt></ruby>に<ruby>雪<rt>ゆき</rt></ruby>がつくことや、<span class=\"vw\" data-ja=\"なだれ\" data-reading=\"なだれ\" data-en=\"avalanche\">なだれにも</span><ruby>注意<rt>ちゅうい</rt></ruby>するよう<ruby>求め<rt>もとめ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "気象予報士は、雪かきの道具や暖かい服などを、前もって準備しておくよう話しています。",
+      "zh": "气象预报员建议大家提前准备好铲雪工具和保暖衣物等。",
+      "en": "Weather forecasters advise getting snow shovels, warm clothes and other things ready in advance.",
+      "ruby": "<ruby>気象<rt>きしょう</rt></ruby><ruby>予報<rt>よほう</rt></ruby><ruby>士<rt>し</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>かきの<ruby>道具<rt>どうぐ</rt></ruby>や<ruby>暖かい<rt>あたたかい</rt></ruby><ruby>服<rt>ふく</rt></ruby>などを、<ruby>前<rt>まえ</rt></ruby>もって<ruby>準備<rt>じゅんび</rt></ruby>しておくよう<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "気象庁によりますと、20日の日曜日から21日の月曜日にかけて、関東甲信地方で雪が降る見込みです。",
+      "tts": "気象庁によりますと、20日の日曜日から21日の月曜日にかけて、かんとうこうしん地方で雪が降る見込みです。",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>によりますと、<ruby>20日<rt>はつか</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>から21<ruby>日<rt>にち</rt></ruby>の<ruby>月曜日<rt>げつようび</rt></ruby>にかけて、<ruby>関東<rt>かんとう</rt></ruby><ruby>甲信地方<rt>こうしんちほう</rt></ruby>で<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby><ruby>見込み<rt>みこみ</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "According to the weather agency, snow is expected around Tokyo from Sunday to Monday."
+    },
+    {
+      "speaker": "slow",
+      "text": "本州の南の海を、2つの低気圧が続けて通るためです。",
+      "ruby": "<ruby>本州<rt>ほんしゅう</rt></ruby>の<ruby>南<rt>みなみ</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>を、2つの<span class=\"vw\" data-ja=\"低気圧\" data-reading=\"ていきあつ\" data-en=\"low-pressure system\"><ruby>低気圧<rt>ていきあつ</rt></ruby></span>が<ruby>続け<rt>つづけ</rt></ruby>て<ruby>通る<rt>とおる</rt></ruby>ためです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Two low-pressure systems will pass south of Japan's main island, one after another."
+    },
+    {
+      "speaker": "vocab",
+      "text": "低気圧",
+      "ruby": "<span class=\"vw\" data-ja=\"低気圧\" data-reading=\"ていきあつ\" data-en=\"low-pressure system\"><ruby>低気圧<rt>ていきあつ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a low-pressure system."
+    },
+    {
+      "speaker": "slow",
+      "text": "18日の関東は晴れて、気温が上がっていますが、日曜日からは天気が大きく変わります。",
+      "ruby": "18<ruby>日<rt>にち</rt></ruby>の<ruby>関東<rt>かんとう</rt></ruby>は<ruby>晴れ<rt>はれ</rt></ruby>て、<ruby>気温<rt>きおん</rt></ruby>が<ruby>上が<rt>あが</rt></ruby>っていますが、<ruby>日曜日<rt>にちようび</rt></ruby>からは<ruby>天気<rt>てんき</rt></ruby>が<ruby>大きく<rt>おおきく</rt></ruby><ruby>変わり<rt>かわり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Today Kanto is sunny and warm, but the weather changes a lot from Sunday."
+    },
+    {
+      "speaker": "slow",
+      "text": "山の近くでは大雪になり、平地でも雪が積もるおそれがあります。",
+      "ruby": "<ruby>山<rt>やま</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>では<ruby>大雪<rt>おおゆき</rt></ruby>になり、<span class=\"vw\" data-ja=\"平地\" data-reading=\"へいち\" data-en=\"flat land; plains\"><ruby>平地<rt>へいち</rt></ruby></span>でも<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積も<rt>つも</rt></ruby>るおそれがあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Heavy snow near the mountains, and snow may pile up on flat land too."
+    },
+    {
+      "speaker": "vocab",
+      "text": "平地",
+      "ruby": "<span class=\"vw\" data-ja=\"平地\" data-reading=\"へいち\" data-en=\"flat land; plains\"><ruby>平地<rt>へいち</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means flat, low land."
+    },
+    {
+      "speaker": "slow",
+      "text": "東京23区を含む関東南部の平地でも、積もるかもしれません。",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>23<ruby>区<rt>く</rt></ruby>を<span class=\"vw\" data-ja=\"含む\" data-reading=\"ふくむ\" data-en=\"to include\"><ruby>含む<rt>ふくむ</rt></ruby></span><ruby>関東<rt>かんとう</rt></ruby><ruby>南部<rt>なんぶ</rt></ruby>の<span class=\"vw\" data-ja=\"平地\" data-reading=\"へいち\" data-en=\"flat land; plains\"><ruby>平地<rt>へいち</rt></ruby></span>でも、<ruby>積も<rt>つも</rt></ruby>るかもしれません。"
+    },
+    {
+      "speaker": "host",
+      "text": "It may even settle in southern Kanto, including central Tokyo."
+    },
+    {
+      "speaker": "vocab",
+      "text": "含む",
+      "ruby": "<span class=\"vw\" data-ja=\"含む\" data-reading=\"ふくむ\" data-en=\"to include\"><ruby>含む<rt>ふくむ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to include."
+    },
+    {
+      "speaker": "slow",
+      "text": "雪がいちばん強く降るのは、20日の夜から21日の朝にかけてです。",
+      "ruby": "<ruby>雪<rt>ゆき</rt></ruby>がいちばん<ruby>強く<rt>つよく</rt></ruby><ruby>降る<rt>ふる</rt></ruby>のは、<ruby>20日<rt>はつか</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>から21<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>にかけてです。"
+    },
+    {
+      "speaker": "host",
+      "text": "The heaviest snow comes Sunday night to Monday morning."
+    },
+    {
+      "speaker": "slow",
+      "text": "雪や雨は、21日の午後には止む見込みです。",
+      "ruby": "<ruby>雪<rt>ゆき</rt></ruby>や<ruby>雨<rt>あめ</rt></ruby>は、21<ruby>日<rt>にち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>には<span class=\"vw\" data-ja=\"止む\" data-reading=\"やむ\" data-en=\"to stop (rain, snow)\"><ruby>止む<rt>やむ</rt></ruby></span><ruby>見込み<rt>みこみ</rt></ruby>です。",
+      "tts": "雪や雨は、21日の午後にはやむ見込みです。"
+    },
+    {
+      "speaker": "host",
+      "text": "The snow and rain should stop on Monday afternoon."
+    },
+    {
+      "speaker": "vocab",
+      "text": "止む",
+      "ruby": "<span class=\"vw\" data-ja=\"止む\" data-reading=\"やむ\" data-en=\"to stop (rain, snow)\"><ruby>止む<rt>やむ</rt></ruby></span>",
+      "tts": "やむ"
+    },
+    {
+      "speaker": "host",
+      "text": "It means rain or snow stops."
+    },
+    {
+      "speaker": "slow",
+      "text": "20日の昼から21日の昼までに降る雪の量は、多い所で、関東北部の山で30センチ、平地で10センチと予想されています。",
+      "ruby": "<ruby>20日<rt>はつか</rt></ruby>の<ruby>昼<rt>ひる</rt></ruby>から21<ruby>日<rt>にち</rt></ruby>の<ruby>昼<rt>ひる</rt></ruby>までに<ruby>降る<rt>ふる</rt></ruby><ruby>雪<rt>ゆき</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>は、<ruby>多い<rt>おおい</rt></ruby><ruby>所<rt>ところ</rt></ruby>で、<ruby>関東<rt>かんとう</rt></ruby><ruby>北部<rt>ほくぶ</rt></ruby>の<ruby>山<rt>やま</rt></ruby>で30センチ、<span class=\"vw\" data-ja=\"平地\" data-reading=\"へいち\" data-en=\"flat land; plains\"><ruby>平地<rt>へいち</rt></ruby></span>で10センチと<ruby>予想<rt>よそう</rt></ruby>されています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Up to thirty centimeters in the northern mountains, and ten on the northern plains."
+    },
+    {
+      "speaker": "slow",
+      "text": "関東南部の平地は5センチ、東京23区は3センチの予想です。",
+      "ruby": "<ruby>関東<rt>かんとう</rt></ruby><ruby>南部<rt>なんぶ</rt></ruby>の<span class=\"vw\" data-ja=\"平地\" data-reading=\"へいち\" data-en=\"flat land; plains\"><ruby>平地<rt>へいち</rt></ruby></span>は5センチ、<ruby>東京<rt>とうきょう</rt></ruby>23<ruby>区<rt>く</rt></ruby>は3センチの<ruby>予想<rt>よそう</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Five centimeters on the southern plains, and three in central Tokyo."
+    },
+    {
+      "speaker": "slow",
+      "text": "東京の都心で12月に雪が積もれば、2004年以来、22年ぶりになるということです。",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>で12<ruby>月<rt>がつ</rt></ruby>に<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積も<rt>つも</rt></ruby>れば、2004<ruby>年<rt>ねん</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、22<ruby>年<rt>ねん</rt></ruby>ぶりになるということです。"
+    },
+    {
+      "speaker": "host",
+      "text": "December snow settling in central Tokyo would be the first in twenty-two years."
+    },
+    {
+      "speaker": "slow",
+      "text": "特に注意が必要なのは、21日の月曜日の朝です。",
+      "ruby": "<ruby>特に<rt>とくに</rt></ruby><ruby>注意<rt>ちゅうい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>なのは、21<ruby>日<rt>にち</rt></ruby>の<ruby>月曜日<rt>げつようび</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Monday morning needs special care."
+    },
+    {
+      "speaker": "slow",
+      "text": "通勤や通学の時間に、電車やバスが遅れたり、止まったりするおそれがあります。",
+      "ruby": "<span class=\"vw\" data-ja=\"通勤\" data-reading=\"つうきん\" data-en=\"commuting to work\"><ruby>通勤<rt>つうきん</rt></ruby></span>や<ruby>通学<rt>つうがく</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>に、<ruby>電車<rt>でんしゃ</rt></ruby>やバスが<ruby>遅れ<rt>おくれ</rt></ruby>たり、<ruby>止ま<rt>とま</rt></ruby>ったりするおそれがあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Trains and buses may be late or stop during the morning commute."
+    },
+    {
+      "speaker": "vocab",
+      "text": "通勤",
+      "ruby": "<span class=\"vw\" data-ja=\"通勤\" data-reading=\"つうきん\" data-en=\"commuting to work\"><ruby>通勤<rt>つうきん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means commuting to work."
+    },
+    {
+      "speaker": "slow",
+      "text": "気象庁は、雪が積もった道や凍った道による交通への影響に、十分注意するよう呼びかけています。",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積も<rt>つも</rt></ruby>った<ruby>道<rt>みち</rt></ruby>や<ruby>凍っ<rt>こおっ</rt></ruby>た<ruby>道<rt>みち</rt></ruby>による<ruby>交通<rt>こうつう</rt></ruby>への<ruby>影響<rt>えいきょう</rt></ruby>に、<ruby>十分注意<rt>じゅうぶんちゅうい</rt></ruby>するよう<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The agency urges care on snowy and icy roads."
+    },
+    {
+      "speaker": "vocab",
+      "text": "呼びかける",
+      "ruby": "<span class=\"vw\" data-ja=\"呼びかける\" data-reading=\"よびかける\" data-en=\"to call on; to urge\"><ruby>呼び<rt>よび</rt></ruby>かける</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to call on people to do something."
+    },
+    {
+      "speaker": "slow",
+      "text": "また、電線や木に雪がつくことや、なだれにも注意するよう求めています。",
+      "ruby": "また、<ruby>電線<rt>でんせん</rt></ruby>や<ruby>木<rt>き</rt></ruby>に<ruby>雪<rt>ゆき</rt></ruby>がつくことや、<span class=\"vw\" data-ja=\"なだれ\" data-reading=\"なだれ\" data-en=\"avalanche\">なだれにも</span><ruby>注意<rt>ちゅうい</rt></ruby>するよう<ruby>求め<rt>もとめ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Also watch for snow on power lines and trees, and avalanches."
+    },
+    {
+      "speaker": "vocab",
+      "text": "なだれ",
+      "ruby": "<span class=\"vw\" data-ja=\"なだれ\" data-reading=\"なだれ\" data-en=\"avalanche\">なだれ</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means an avalanche."
+    },
+    {
+      "speaker": "slow",
+      "text": "気象予報士は、雪かきの道具や暖かい服などを、前もって準備しておくよう話しています。",
+      "ruby": "<ruby>気象<rt>きしょう</rt></ruby><ruby>予報<rt>よほう</rt></ruby><ruby>士<rt>し</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>かきの<ruby>道具<rt>どうぐ</rt></ruby>や<ruby>暖かい<rt>あたたかい</rt></ruby><ruby>服<rt>ふく</rt></ruby>などを、<ruby>前<rt>まえ</rt></ruby>もって<ruby>準備<rt>じゅんび</rt></ruby>しておくよう<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Forecasters say get snow shovels and warm clothes ready ahead of time."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "気象庁によりますと、20日の日曜日から21日の月曜日にかけて、関東甲信地方で雪が降る見込みです。",
+      "tts": "気象庁によりますと、20日の日曜日から21日の月曜日にかけて、かんとうこうしん地方で雪が降る見込みです。",
+      "zh": "据日本气象厅消息，20日（周日）到21日（周一），关东甲信地区预计将会下雪。",
+      "en": "According to the Japan Meteorological Agency, snow is expected in the Kanto-Koshin region from Sunday the 20th to Monday the 21st.",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>によりますと、<ruby>20日<rt>はつか</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>から21<ruby>日<rt>にち</rt></ruby>の<ruby>月曜日<rt>げつようび</rt></ruby>にかけて、<ruby>関東<rt>かんとう</rt></ruby><ruby>甲信地方<rt>こうしんちほう</rt></ruby>で<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby><ruby>見込み<rt>みこみ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "本州の南の海を、2つの低気圧が続けて通るためです。",
+      "zh": "这是因为两个低气压将接连经过本州以南的海面。",
+      "en": "This is because two low-pressure systems will pass one after another over the sea south of Honshu.",
+      "ruby": "<ruby>本州<rt>ほんしゅう</rt></ruby>の<ruby>南<rt>みなみ</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>を、2つの<span class=\"vw\" data-ja=\"低気圧\" data-reading=\"ていきあつ\" data-en=\"low-pressure system\"><ruby>低気圧<rt>ていきあつ</rt></ruby></span>が<ruby>続け<rt>つづけ</rt></ruby>て<ruby>通る<rt>とおる</rt></ruby>ためです。"
+    },
+    {
+      "speaker": "news",
+      "text": "18日の関東は晴れて、気温が上がっていますが、日曜日からは天気が大きく変わります。",
+      "zh": "18日关东天气晴朗，气温上升，但从周日起天气将发生很大变化。",
+      "en": "Kanto is sunny and warming up on the 18th, but the weather will change sharply from Sunday.",
+      "ruby": "18<ruby>日<rt>にち</rt></ruby>の<ruby>関東<rt>かんとう</rt></ruby>は<ruby>晴れ<rt>はれ</rt></ruby>て、<ruby>気温<rt>きおん</rt></ruby>が<ruby>上が<rt>あが</rt></ruby>っていますが、<ruby>日曜日<rt>にちようび</rt></ruby>からは<ruby>天気<rt>てんき</rt></ruby>が<ruby>大きく<rt>おおきく</rt></ruby><ruby>変わり<rt>かわり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "山の近くでは大雪になり、平地でも雪が積もるおそれがあります。",
+      "zh": "山区附近将有大雪，平地也可能积雪。",
+      "en": "Areas near the mountains will get heavy snow, and snow may pile up on the plains too.",
+      "ruby": "<ruby>山<rt>やま</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>では<ruby>大雪<rt>おおゆき</rt></ruby>になり、<span class=\"vw\" data-ja=\"平地\" data-reading=\"へいち\" data-en=\"flat land; plains\"><ruby>平地<rt>へいち</rt></ruby></span>でも<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積も<rt>つも</rt></ruby>るおそれがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "東京23区を含む関東南部の平地でも、積もるかもしれません。",
+      "zh": "包括东京23区在内的关东南部平地也可能积雪。",
+      "en": "Snow may settle even on the plains of southern Kanto, including Tokyo's 23 wards.",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>23<ruby>区<rt>く</rt></ruby>を<span class=\"vw\" data-ja=\"含む\" data-reading=\"ふくむ\" data-en=\"to include\"><ruby>含む<rt>ふくむ</rt></ruby></span><ruby>関東<rt>かんとう</rt></ruby><ruby>南部<rt>なんぶ</rt></ruby>の<span class=\"vw\" data-ja=\"平地\" data-reading=\"へいち\" data-en=\"flat land; plains\"><ruby>平地<rt>へいち</rt></ruby></span>でも、<ruby>積も<rt>つも</rt></ruby>るかもしれません。"
+    },
+    {
+      "speaker": "news",
+      "text": "雪がいちばん強く降るのは、20日の夜から21日の朝にかけてです。",
+      "zh": "雪下得最大的时候是20日夜间到21日早上。",
+      "en": "The heaviest snow will fall from the night of the 20th to the morning of the 21st.",
+      "ruby": "<ruby>雪<rt>ゆき</rt></ruby>がいちばん<ruby>強く<rt>つよく</rt></ruby><ruby>降る<rt>ふる</rt></ruby>のは、<ruby>20日<rt>はつか</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>から21<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>にかけてです。"
+    },
+    {
+      "speaker": "news",
+      "text": "雪や雨は、21日の午後には止む見込みです。",
+      "zh": "雪和雨预计将在21日下午停止。",
+      "en": "The snow and rain are expected to stop on the afternoon of the 21st.",
+      "ruby": "<ruby>雪<rt>ゆき</rt></ruby>や<ruby>雨<rt>あめ</rt></ruby>は、21<ruby>日<rt>にち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>には<span class=\"vw\" data-ja=\"止む\" data-reading=\"やむ\" data-en=\"to stop (rain, snow)\"><ruby>止む<rt>やむ</rt></ruby></span><ruby>見込み<rt>みこみ</rt></ruby>です。",
+      "tts": "雪や雨は、21日の午後にはやむ見込みです。"
+    },
+    {
+      "speaker": "news",
+      "text": "20日の昼から21日の昼までに降る雪の量は、多い所で、関東北部の山で30センチ、平地で10センチと予想されています。",
+      "zh": "预计从20日中午到21日中午的降雪量，多的地方关东北部山区为30厘米，平地为10厘米。",
+      "en": "Snowfall from noon on the 20th to noon on the 21st is forecast to reach 30 centimeters in the mountains of northern Kanto and 10 centimeters on its plains.",
+      "ruby": "<ruby>20日<rt>はつか</rt></ruby>の<ruby>昼<rt>ひる</rt></ruby>から21<ruby>日<rt>にち</rt></ruby>の<ruby>昼<rt>ひる</rt></ruby>までに<ruby>降る<rt>ふる</rt></ruby><ruby>雪<rt>ゆき</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>は、<ruby>多い<rt>おおい</rt></ruby><ruby>所<rt>ところ</rt></ruby>で、<ruby>関東<rt>かんとう</rt></ruby><ruby>北部<rt>ほくぶ</rt></ruby>の<ruby>山<rt>やま</rt></ruby>で30センチ、<span class=\"vw\" data-ja=\"平地\" data-reading=\"へいち\" data-en=\"flat land; plains\"><ruby>平地<rt>へいち</rt></ruby></span>で10センチと<ruby>予想<rt>よそう</rt></ruby>されています。"
+    },
+    {
+      "speaker": "news",
+      "text": "関東南部の平地は5センチ、東京23区は3センチの予想です。",
+      "zh": "关东南部平地预计5厘米，东京23区预计3厘米。",
+      "en": "The forecast is 5 centimeters for the plains of southern Kanto and 3 centimeters for Tokyo's 23 wards.",
+      "ruby": "<ruby>関東<rt>かんとう</rt></ruby><ruby>南部<rt>なんぶ</rt></ruby>の<span class=\"vw\" data-ja=\"平地\" data-reading=\"へいち\" data-en=\"flat land; plains\"><ruby>平地<rt>へいち</rt></ruby></span>は5センチ、<ruby>東京<rt>とうきょう</rt></ruby>23<ruby>区<rt>く</rt></ruby>は3センチの<ruby>予想<rt>よそう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "東京の都心で12月に雪が積もれば、2004年以来、22年ぶりになるということです。",
+      "zh": "如果东京市中心在12月积雪，将是自2004年以来时隔22年。",
+      "en": "If snow settles in central Tokyo in December, it will be the first time in 22 years, since 2004.",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>で12<ruby>月<rt>がつ</rt></ruby>に<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積も<rt>つも</rt></ruby>れば、2004<ruby>年<rt>ねん</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、22<ruby>年<rt>ねん</rt></ruby>ぶりになるということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "特に注意が必要なのは、21日の月曜日の朝です。",
+      "zh": "特别需要注意的是21日周一的早上。",
+      "en": "Special care is needed on the morning of Monday the 21st.",
+      "ruby": "<ruby>特に<rt>とくに</rt></ruby><ruby>注意<rt>ちゅうい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>なのは、21<ruby>日<rt>にち</rt></ruby>の<ruby>月曜日<rt>げつようび</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "通勤や通学の時間に、電車やバスが遅れたり、止まったりするおそれがあります。",
+      "zh": "上班上学的时段，电车和公交车可能会晚点或停运。",
+      "en": "During the commute to work and school, trains and buses may be delayed or stopped.",
+      "ruby": "<span class=\"vw\" data-ja=\"通勤\" data-reading=\"つうきん\" data-en=\"commuting to work\"><ruby>通勤<rt>つうきん</rt></ruby></span>や<ruby>通学<rt>つうがく</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>に、<ruby>電車<rt>でんしゃ</rt></ruby>やバスが<ruby>遅れ<rt>おくれ</rt></ruby>たり、<ruby>止ま<rt>とま</rt></ruby>ったりするおそれがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "気象庁は、雪が積もった道や凍った道による交通への影響に、十分注意するよう呼びかけています。",
+      "zh": "气象厅呼吁大家充分注意积雪和结冰路面对交通的影响。",
+      "en": "The Meteorological Agency is urging people to be very careful about the effects of snowy and icy roads on traffic.",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積も<rt>つも</rt></ruby>った<ruby>道<rt>みち</rt></ruby>や<ruby>凍っ<rt>こおっ</rt></ruby>た<ruby>道<rt>みち</rt></ruby>による<ruby>交通<rt>こうつう</rt></ruby>への<ruby>影響<rt>えいきょう</rt></ruby>に、<ruby>十分注意<rt>じゅうぶんちゅうい</rt></ruby>するよう<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "news",
+      "text": "また、電線や木に雪がつくことや、なだれにも注意するよう求めています。",
+      "zh": "此外，还要求大家注意电线和树木积雪以及雪崩。",
+      "en": "It also asks people to watch out for snow sticking to power lines and trees, and for avalanches.",
+      "ruby": "また、<ruby>電線<rt>でんせん</rt></ruby>や<ruby>木<rt>き</rt></ruby>に<ruby>雪<rt>ゆき</rt></ruby>がつくことや、<span class=\"vw\" data-ja=\"なだれ\" data-reading=\"なだれ\" data-en=\"avalanche\">なだれにも</span><ruby>注意<rt>ちゅうい</rt></ruby>するよう<ruby>求め<rt>もとめ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "気象予報士は、雪かきの道具や暖かい服などを、前もって準備しておくよう話しています。",
+      "zh": "气象预报员建议大家提前准备好铲雪工具和保暖衣物等。",
+      "en": "Weather forecasters advise getting snow shovels, warm clothes and other things ready in advance.",
+      "ruby": "<ruby>気象<rt>きしょう</rt></ruby><ruby>予報<rt>よほう</rt></ruby><ruby>士<rt>し</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>かきの<ruby>道具<rt>どうぐ</rt></ruby>や<ruby>暖かい<rt>あたたかい</rt></ruby><ruby>服<rt>ふく</rt></ruby>などを、<ruby>前<rt>まえ</rt></ruby>もって<ruby>準備<rt>じゅんび</rt></ruby>しておくよう<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now, a quick quiz."
+    },
+    {
+      "speaker": "slow",
+      "text": "東京23区では、雪が何センチ降ると予想されていますか。",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>23<ruby>区<rt>く</rt></ruby>では、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>何<rt>なに</rt></ruby>センチ<ruby>降る<rt>ふる</rt></ruby>と<ruby>予想<rt>よそう</rt></ruby>されていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Three centimeters."
+    },
+    {
+      "speaker": "slow",
+      "text": "雪がいちばん強く降るのは、いつですか。",
+      "ruby": "<ruby>雪<rt>ゆき</rt></ruby>がいちばん<ruby>強く<rt>つよく</rt></ruby><ruby>降る<rt>ふる</rt></ruby>のは、いつですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "From Sunday night to Monday morning."
+    },
+    {
+      "speaker": "slow",
+      "text": "東京の都心で12月に雪が積もれば、何年ぶりですか。",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>で12<ruby>月<rt>がつ</rt></ruby>に<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積も<rt>つも</rt></ruby>れば、<ruby>何年<rt>なんねん</rt></ruby>ぶりですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Twenty-two years."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "低気圧",
+      "reading": "ていきあつ",
+      "en": "low-pressure system",
+      "zh": "低气压"
+    },
+    {
+      "ja": "平地",
+      "reading": "へいち",
+      "en": "flat land; plains",
+      "zh": "平地"
+    },
+    {
+      "ja": "含む",
+      "reading": "ふくむ",
+      "en": "to include",
+      "zh": "包括；包含"
+    },
+    {
+      "ja": "止む",
+      "reading": "やむ",
+      "en": "to stop (rain, snow)",
+      "zh": "（雨、雪）停"
+    },
+    {
+      "ja": "通勤",
+      "reading": "つうきん",
+      "en": "commuting to work",
+      "zh": "通勤；上班"
+    },
+    {
+      "ja": "呼びかける",
+      "reading": "よびかける",
+      "en": "to call on; to urge",
+      "zh": "呼吁；号召"
+    },
+    {
+      "ja": "なだれ",
+      "reading": "なだれ",
+      "en": "avalanche",
+      "zh": "雪崩"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜おそれがある",
+      "meaning": "there is a risk that ~",
+      "meaningZh": "有……的危险；可能会……",
+      "formation": "Verb dictionary form + おそれがある",
+      "example": "山の近くでは大雪になり、平地でも雪が積もるおそれがあります。",
+      "translation": "Areas near the mountains will get heavy snow, and snow may pile up on the plains too.",
+      "note": "Used in news and warnings for something bad that may happen.",
+      "noteZh": "用于新闻和警报，表示可能发生不好的事情。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜から〜にかけて",
+      "meaning": "from ~ through ~",
+      "meaningZh": "从……到……（一段时间/范围）",
+      "formation": "Noun + から + Noun + にかけて",
+      "example": "雪がいちばん強く降るのは、20日の夜から21日の朝にかけてです。",
+      "translation": "The heaviest snow will fall from the night of the 20th to the morning of the 21st.",
+      "note": "Shows a span of time or area without exact edges; common in weather news.",
+      "noteZh": "表示大致的时间或范围，天气预报中很常用。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜ぶり",
+      "meaning": "for the first time in (a period)",
+      "meaningZh": "时隔……",
+      "formation": "Time period + ぶり",
+      "example": "東京の都心で12月に雪が積もれば、2004年以来、22年ぶりになるということです。",
+      "translation": "If snow settles in central Tokyo in December, it will be the first time in 22 years.",
+      "note": "Shows how long it has been since something last happened.",
+      "noteZh": "表示距上次发生已经过了多长时间。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜たり〜たりする",
+      "meaning": "do things like ~ and ~",
+      "meaningZh": "又……又……；有时……有时……",
+      "formation": "Verb た-form + り + Verb た-form + り + する",
+      "example": "通勤や通学の時間に、電車やバスが遅れたり、止まったりするおそれがあります。",
+      "translation": "During the commute, trains and buses may be delayed or stopped.",
+      "note": "Lists example actions or states.",
+      "noteZh": "列举几个动作或状态作为例子。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ておく",
+      "meaning": "do ~ in advance",
+      "meaningZh": "事先做好……",
+      "formation": "Verb て-form + おく",
+      "example": "気象予報士は、雪かきの道具や暖かい服などを、前もって準備しておくよう話しています。",
+      "translation": "Forecasters advise getting snow shovels and warm clothes ready in advance.",
+      "note": "Doing something now to be ready for later.",
+      "noteZh": "为以后做准备而提前做某事。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "気象庁によりますと、20日の日曜日から21日の月曜日にかけて、関東甲信地方で雪が降る見込みです。\n据日本气象厅消息，20日（周日）到21日（周一），关东甲信地区预计将会下雪。",
+    "本州の南の海を、2つの低気圧が続けて通るためです。\n这是因为两个低气压将接连经过本州以南的海面。\n低気圧 = low-pressure system",
+    "18日の関東は晴れて、気温が上がっていますが、日曜日からは天気が大きく変わります。\n18日关东天气晴朗，气温上升，但从周日起天气将发生很大变化。",
+    "山の近くでは大雪になり、平地でも雪が積もるおそれがあります。\n山区附近将有大雪，平地也可能积雪。\n平地 = flat land; plains",
+    "東京23区を含む関東南部の平地でも、積もるかもしれません。\n包括东京23区在内的关东南部平地也可能积雪。\n含む = to include",
+    "雪がいちばん強く降るのは、20日の夜から21日の朝にかけてです。\n雪下得最大的时候是20日夜间到21日早上。",
+    "雪や雨は、21日の午後には止む見込みです。\n雪和雨预计将在21日下午停止。\n止む = to stop (rain, snow)",
+    "20日の昼から21日の昼までに降る雪の量は、多い所で、関東北部の山で30センチ、平地で10センチと予想されています。\n预计从20日中午到21日中午的降雪量，多的地方关东北部山区为30厘米，平地为10厘米。",
+    "関東南部の平地は5センチ、東京23区は3センチの予想です。\n关东南部平地预计5厘米，东京23区预计3厘米。",
+    "東京の都心で12月に雪が積もれば、2004年以来、22年ぶりになるということです。\n如果东京市中心在12月积雪，将是自2004年以来时隔22年。",
+    "特に注意が必要なのは、21日の月曜日の朝です。\n特别需要注意的是21日周一的早上。",
+    "通勤や通学の時間に、電車やバスが遅れたり、止まったりするおそれがあります。\n上班上学的时段，电车和公交车可能会晚点或停运。\n通勤 = commuting to work",
+    "気象庁は、雪が積もった道や凍った道による交通への影響に、十分注意するよう呼びかけています。\n气象厅呼吁大家充分注意积雪和结冰路面对交通的影响。\n呼びかける = to call on; to urge",
+    "また、電線や木に雪がつくことや、なだれにも注意するよう求めています。\n此外，还要求大家注意电线和树木积雪以及雪崩。\nなだれ = avalanche",
+    "気象予報士は、雪かきの道具や暖かい服などを、前もって準備しておくよう話しています。\n气象预报员建议大家提前准备好铲雪工具和保暖衣物等。"
+  ]
+}
