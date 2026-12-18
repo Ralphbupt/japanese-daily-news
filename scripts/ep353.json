@@ -1,0 +1,533 @@
+{
+  "episode": 353,
+  "title": "伊豆の動物園でカピバラの「ゆず湯」、今年で30年",
+  "titleZh": "伊豆动物园水豚泡柚子浴，今年迎来第30年",
+  "titleEn": "Izu zoo's capybara yuzu baths turn 30 this winter",
+  "date": "2026-12-19",
+  "source": "伊豆シャボテン動物公園 / PR TIMES / Yahoo!ニュース",
+  "level": "N5-N4",
+  "contentVersion": "2026121901",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "風邪をひく",
+      "reading": "かぜをひく",
+      "en": "to catch a cold",
+      "zh": "感冒"
+    },
+    {
+      "ja": "飼育員",
+      "reading": "しいくいん",
+      "en": "zookeeper; animal keeper",
+      "zh": "饲养员"
+    },
+    {
+      "ja": "掃除",
+      "reading": "そうじ",
+      "en": "cleaning",
+      "zh": "打扫；清扫"
+    },
+    {
+      "ja": "気持ちいい",
+      "reading": "きもちいい",
+      "en": "feeling good; comfortable",
+      "zh": "舒服"
+    },
+    {
+      "ja": "代わりに",
+      "reading": "かわりに",
+      "en": "instead",
+      "zh": "代替；作为替代"
+    },
+    {
+      "ja": "体調",
+      "reading": "たいちょう",
+      "en": "physical condition; health",
+      "zh": "身体状况"
+    },
+    {
+      "ja": "中止",
+      "reading": "ちゅうし",
+      "en": "cancellation; calling off",
+      "zh": "中止；取消"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜と言われています",
+      "meaning": "it is said that ~",
+      "meaningZh": "据说……；人们说……",
+      "formation": "Plain form + と言われています",
+      "example": "日本では、冬至の日にゆず湯に入ると、風邪をひかないと言われています。",
+      "translation": "In Japan, it is said that if you take a yuzu bath on the winter solstice, you won't catch a cold.",
+      "note": "Used for things people generally say or believe.",
+      "noteZh": "用于表达一般的说法或传统观念。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜そう",
+      "meaning": "looks ~; seems ~",
+      "meaningZh": "看起来……",
+      "formation": "い-adjective stem + そう (いい → よさそう)",
+      "example": "飼育員がお湯で掃除をしていたとき、カピバラが、たまったお湯に入って、気持ちよさそうにしていました。",
+      "translation": "While a keeper was cleaning with hot water, the capybaras got into the puddles of hot water and looked very comfortable.",
+      "note": "Describes how something looks from the outside. Note いい becomes よさそう.",
+      "noteZh": "表示从外表看起来的样子。注意「いい」变成「よさそう」。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜とき",
+      "meaning": "when ~; while ~",
+      "meaningZh": "……的时候",
+      "formation": "Verb plain form + とき",
+      "example": "飼育員がお湯で掃除をしていたとき、カピバラが、たまったお湯に入って、気持ちよさそうにしていました。",
+      "translation": "While a keeper was cleaning with hot water, the capybaras got into the puddles of hot water and looked very comfortable.",
+      "note": "With 〜ていた, it means something happened while an action was going on.",
+      "noteZh": "与「〜ていた」连用，表示某个动作进行时发生了另一件事。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜の代わりに",
+      "meaning": "instead of ~",
+      "meaningZh": "代替……；不用……而用……",
+      "formation": "Noun + の代わりに",
+      "example": "1月7日は、ゆずの代わりに、「七草の湯」になります。",
+      "translation": "On January 7, instead of yuzu, it becomes a \"seven herbs bath.\"",
+      "note": "Shows that one thing replaces another.",
+      "noteZh": "表示用一样东西替换另一样。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜によって",
+      "meaning": "depending on ~",
+      "meaningZh": "根据……；因……而不同",
+      "formation": "Noun + によって",
+      "example": "カピバラの体調や天気によって、中止になることもあります。",
+      "translation": "It may be cancelled depending on the capybaras' health or the weather.",
+      "note": "Shows that the result changes with the condition.",
+      "noteZh": "表示结果随条件而变化。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "静岡県伊東市の「伊豆シャボテン動物公園」で、今月22日から、「カピバラのゆず湯」が始まります。\n静冈县伊东市的“伊豆仙人掌动物公园”将从本月22日开始举办“水豚柚子浴”。",
+    "22日は、一年で一番夜が長い「冬至」の日です。\n22日是冬至，一年中夜晚最长的一天。",
+    "日本では、冬至の日にゆず湯に入ると、風邪をひかないと言われています。\n在日本，人们说冬至这天泡柚子浴就不会感冒。\n風邪をひく = to catch a cold",
+    "この動物園では、1996年から毎年、カピバラもゆず湯に入っています。\n这家动物园从1996年开始，每年都让水豚也泡柚子浴。",
+    "今年の冬で、ちょうど30年になります。\n到今年冬天，正好是第30年。",
+    "カピバラのお風呂の始まりは、1982年の冬でした。\n水豚泡澡的起源是在1982年冬天。",
+    "飼育員がお湯で掃除をしていたとき、カピバラが、たまったお湯に入って、気持ちよさそうにしていました。\n饲养员用热水打扫时，发现水豚泡在积起来的热水里，看起来很舒服。\n飼育員 = zookeeper; animal keeper\n掃除 = cleaning\n気持ちいい = feeling good; comfortable",
+    "ゆず湯は1月11日まで、毎日、午前と午後に1回ずつ見ることができます。\n柚子浴持续到1月11日，每天上午和下午各可以看到一次。",
+    "1月7日は、ゆずの代わりに、「七草の湯」になります。\n1月7日不用柚子，而是换成“七草浴”。\n代わりに = instead",
+    "カピバラの体調や天気によって、中止になることもあります。\n根据水豚的身体状况和天气，有时也会取消。\n体調 = physical condition; health\n中止 = cancellation; calling off"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December nineteenth: at a zoo near Tokyo, capybaras are getting ready for a warm winter bath with a sweet-smelling citrus fruit. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "静岡県伊東市の「伊豆シャボテン動物公園」で、今月22日から、「カピバラのゆず湯」が始まります。",
+      "tts": "静岡県いとうしの「いずシャボテンどうぶつこうえん」で、今月にじゅうににちから、「カピバラのゆずゆ」が始まります。",
+      "zh": "静冈县伊东市的“伊豆仙人掌动物公园”将从本月22日开始举办“水豚柚子浴”。",
+      "en": "At Izu Shaboten Zoo in Ito, Shizuoka Prefecture, the \"capybara yuzu bath\" starts on the 22nd of this month.",
+      "ruby": "<ruby>静岡県<rt>しずおかけん</rt></ruby><ruby>伊東<rt>いとう</rt></ruby><ruby>市<rt>し</rt></ruby>の「<ruby>伊豆<rt>いず</rt></ruby>シャボテン<ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>」で、<ruby>今月<rt>こんげつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>から、「カピバラのゆず<ruby>湯<rt>ゆ</rt></ruby>」が<ruby>始まり<rt>はじまり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "22日は、一年で一番夜が長い「冬至」の日です。",
+      "tts": "にじゅうににちは、一年で一番夜が長い「とうじ」の日です。",
+      "zh": "22日是冬至，一年中夜晚最长的一天。",
+      "en": "The 22nd is the winter solstice, the day with the longest night of the year.",
+      "ruby": "22<ruby>日<rt>にち</rt></ruby>は、<ruby>一年<rt>いちねん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>夜<rt>よる</rt></ruby>が<ruby>長い<rt>ながい</rt></ruby>「<ruby>冬至<rt>とうじ</rt></ruby>」の<ruby>日<rt>ひ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "日本では、冬至の日にゆず湯に入ると、風邪をひかないと言われています。",
+      "tts": "日本では、とうじの日にゆずゆに入ると、風邪をひかないと言われています。",
+      "zh": "在日本，人们说冬至这天泡柚子浴就不会感冒。",
+      "en": "In Japan, it is said that if you take a yuzu bath on the winter solstice, you won't catch a cold.",
+      "ruby": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>冬至<rt>とうじ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>にゆず<ruby>湯<rt>ゆ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ると、<ruby>風邪<rt>かぜ</rt></ruby>をひかないと<ruby>言わ<rt>いわ</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "この動物園では、1996年から毎年、カピバラもゆず湯に入っています。",
+      "tts": "この動物園では、せんきゅうひゃくきゅうじゅうろくねんから毎年、カピバラもゆずゆに入っています。",
+      "zh": "这家动物园从1996年开始，每年都让水豚也泡柚子浴。",
+      "en": "At this zoo, the capybaras have also taken yuzu baths every year since 1996.",
+      "ruby": "この<ruby>動物園<rt>どうぶつえん</rt></ruby>では、1996<ruby>年<rt>ねん</rt></ruby>から<ruby>毎年<rt>まいとし</rt></ruby>、カピバラもゆず<ruby>湯<rt>ゆ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年の冬で、ちょうど30年になります。",
+      "tts": "今年の冬で、ちょうどさんじゅうねんになります。",
+      "zh": "到今年冬天，正好是第30年。",
+      "en": "This winter marks exactly 30 years.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>で、ちょうど30<ruby>年<rt>ねん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "カピバラのお風呂の始まりは、1982年の冬でした。",
+      "tts": "カピバラのお風呂の始まりは、せんきゅうひゃくはちじゅうにねんの冬でした。",
+      "zh": "水豚泡澡的起源是在1982年冬天。",
+      "en": "The capybara baths began in the winter of 1982.",
+      "ruby": "カピバラのお<ruby>風呂<rt>ふろ</rt></ruby>の<ruby>始まり<rt>はじまり</rt></ruby>は、1982<ruby>年<rt>ねん</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "飼育員がお湯で掃除をしていたとき、カピバラが、たまったお湯に入って、気持ちよさそうにしていました。",
+      "zh": "饲养员用热水打扫时，发现水豚泡在积起来的热水里，看起来很舒服。",
+      "en": "While a keeper was cleaning with hot water, the capybaras got into the puddles of hot water and looked very comfortable.",
+      "ruby": "<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"zookeeper; animal keeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>がお<ruby>湯<rt>ゆ</rt></ruby>で<span class=\"vw\" data-ja=\"掃除\" data-reading=\"そうじ\" data-en=\"cleaning\"><ruby>掃除<rt>そうじ</rt></ruby></span>をしていたとき、カピバラが、たまったお<ruby>湯<rt>ゆ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>って、<ruby>気持ち<rt>きもち</rt></ruby>よさそうにしていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ゆず湯は1月11日まで、毎日、午前と午後に1回ずつ見ることができます。",
+      "tts": "ゆずゆはいちがつじゅういちにちまで、毎日、午前と午後にいっかいずつ見ることができます。",
+      "zh": "柚子浴持续到1月11日，每天上午和下午各可以看到一次。",
+      "en": "The yuzu bath can be seen until January 11, once in the morning and once in the afternoon every day.",
+      "ruby": "ゆず<ruby>湯<rt>ゆ</rt></ruby>は1<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>まで、<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>午前<rt>ごぜん</rt></ruby>と<ruby>午後<rt>ごご</rt></ruby>に1<ruby>回<rt>かい</rt></ruby>ずつ<ruby>見る<rt>みる</rt></ruby>ことができます。"
+    },
+    {
+      "speaker": "news",
+      "text": "1月7日は、ゆずの代わりに、「七草の湯」になります。",
+      "tts": "いちがつなのかは、ゆずの代わりに、「ななくさのゆ」になります。",
+      "zh": "1月7日不用柚子，而是换成“七草浴”。",
+      "en": "On January 7, instead of yuzu, it becomes a \"seven herbs bath.\"",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>は、ゆずの<span class=\"vw\" data-ja=\"代わりに\" data-reading=\"かわりに\" data-en=\"instead\"><ruby>代わり<rt>かわり</rt></ruby>に</span>、「<ruby>七草<rt>ななくさ</rt></ruby>の<ruby>湯<rt>ゆ</rt></ruby>」になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "カピバラの体調や天気によって、中止になることもあります。",
+      "zh": "根据水豚的身体状况和天气，有时也会取消。",
+      "en": "It may be cancelled depending on the capybaras' health or the weather.",
+      "ruby": "カピバラの<span class=\"vw\" data-ja=\"体調\" data-reading=\"たいちょう\" data-en=\"physical condition; health\"><ruby>体調<rt>たいちょう</rt></ruby></span>や<ruby>天気<rt>てんき</rt></ruby>によって、<span class=\"vw\" data-ja=\"中止\" data-reading=\"ちゅうし\" data-en=\"cancellation; calling off\"><ruby>中止<rt>ちゅうし</rt></ruby></span>になることもあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "静岡県伊東市の「伊豆シャボテン動物公園」で、今月22日から、「カピバラのゆず湯」が始まります。",
+      "tts": "静岡県いとうしの「いずシャボテンどうぶつこうえん」で、今月にじゅうににちから、「カピバラのゆずゆ」が始まります。",
+      "ruby": "<ruby>静岡県<rt>しずおかけん</rt></ruby><ruby>伊東<rt>いとう</rt></ruby><ruby>市<rt>し</rt></ruby>の「<ruby>伊豆<rt>いず</rt></ruby>シャボテン<ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>」で、<ruby>今月<rt>こんげつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>から、「カピバラのゆず<ruby>湯<rt>ゆ</rt></ruby>」が<ruby>始まり<rt>はじまり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "At Izu Shaboten Zoo in Ito, Shizuoka Prefecture, the capybara citrus bath starts on the twenty-second of this month. The fruit is a small, sour Japanese citrus."
+    },
+    {
+      "speaker": "slow",
+      "text": "22日は、一年で一番夜が長い「冬至」の日です。",
+      "tts": "にじゅうににちは、一年で一番夜が長い「とうじ」の日です。",
+      "ruby": "22<ruby>日<rt>にち</rt></ruby>は、<ruby>一年<rt>いちねん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>夜<rt>よる</rt></ruby>が<ruby>長い<rt>ながい</rt></ruby>「<ruby>冬至<rt>とうじ</rt></ruby>」の<ruby>日<rt>ひ</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The twenty-second is the winter solstice, the day with the longest night of the year."
+    },
+    {
+      "speaker": "slow",
+      "text": "日本では、冬至の日にゆず湯に入ると、風邪をひかないと言われています。",
+      "tts": "日本では、とうじの日にゆずゆに入ると、風邪をひかないと言われています。",
+      "ruby": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>冬至<rt>とうじ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>にゆず<ruby>湯<rt>ゆ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ると、<ruby>風邪<rt>かぜ</rt></ruby>をひかないと<ruby>言わ<rt>いわ</rt></ruby>れています。"
+    },
+    {
+      "speaker": "host",
+      "text": "In Japan, people say that if you take this citrus bath on the winter solstice, you won't catch a cold."
+    },
+    {
+      "speaker": "vocab",
+      "text": "風邪をひく",
+      "ruby": "<span class=\"vw\" data-ja=\"風邪をひく\" data-reading=\"かぜをひく\" data-en=\"to catch a cold\"><ruby>風邪<rt>かぜ</rt></ruby>をひく</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to catch a cold."
+    },
+    {
+      "speaker": "slow",
+      "text": "この動物園では、1996年から毎年、カピバラもゆず湯に入っています。",
+      "tts": "この動物園では、せんきゅうひゃくきゅうじゅうろくねんから毎年、カピバラもゆずゆに入っています。",
+      "ruby": "この<ruby>動物園<rt>どうぶつえん</rt></ruby>では、1996<ruby>年<rt>ねん</rt></ruby>から<ruby>毎年<rt>まいとし</rt></ruby>、カピバラもゆず<ruby>湯<rt>ゆ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>っています。"
+    },
+    {
+      "speaker": "host",
+      "text": "At this zoo, the capybaras have also taken these baths every year since nineteen ninety-six."
+    },
+    {
+      "speaker": "slow",
+      "text": "今年の冬で、ちょうど30年になります。",
+      "tts": "今年の冬で、ちょうどさんじゅうねんになります。",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>で、ちょうど30<ruby>年<rt>ねん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "host",
+      "text": "This winter makes exactly thirty years."
+    },
+    {
+      "speaker": "slow",
+      "text": "カピバラのお風呂の始まりは、1982年の冬でした。",
+      "tts": "カピバラのお風呂の始まりは、せんきゅうひゃくはちじゅうにねんの冬でした。",
+      "ruby": "カピバラのお<ruby>風呂<rt>ふろ</rt></ruby>の<ruby>始まり<rt>はじまり</rt></ruby>は、1982<ruby>年<rt>ねん</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>でした。"
+    },
+    {
+      "speaker": "host",
+      "text": "The capybara baths first began in the winter of nineteen eighty-two."
+    },
+    {
+      "speaker": "slow",
+      "text": "飼育員がお湯で掃除をしていたとき、カピバラが、たまったお湯に入って、気持ちよさそうにしていました。",
+      "ruby": "<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"zookeeper; animal keeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>がお<ruby>湯<rt>ゆ</rt></ruby>で<span class=\"vw\" data-ja=\"掃除\" data-reading=\"そうじ\" data-en=\"cleaning\"><ruby>掃除<rt>そうじ</rt></ruby></span>をしていたとき、カピバラが、たまったお<ruby>湯<rt>ゆ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>って、<ruby>気持ち<rt>きもち</rt></ruby>よさそうにしていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "While a keeper was cleaning with hot water, the capybaras sat in the warm puddles and looked very comfortable."
+    },
+    {
+      "speaker": "vocab",
+      "text": "飼育員",
+      "ruby": "<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"zookeeper; animal keeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a zookeeper, the person who looks after the animals."
+    },
+    {
+      "speaker": "vocab",
+      "text": "掃除",
+      "ruby": "<span class=\"vw\" data-ja=\"掃除\" data-reading=\"そうじ\" data-en=\"cleaning\"><ruby>掃除<rt>そうじ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means cleaning."
+    },
+    {
+      "speaker": "vocab",
+      "text": "気持ちいい",
+      "ruby": "<span class=\"vw\" data-ja=\"気持ちいい\" data-reading=\"きもちいい\" data-en=\"feeling good; comfortable\"><ruby>気持ちい<rt>きもちい</rt></ruby>い</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means feeling good or comfortable. In the sentence, it means they looked comfortable."
+    },
+    {
+      "speaker": "slow",
+      "text": "ゆず湯は1月11日まで、毎日、午前と午後に1回ずつ見ることができます。",
+      "tts": "ゆずゆはいちがつじゅういちにちまで、毎日、午前と午後にいっかいずつ見ることができます。",
+      "ruby": "ゆず<ruby>湯<rt>ゆ</rt></ruby>は1<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>まで、<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>午前<rt>ごぜん</rt></ruby>と<ruby>午後<rt>ごご</rt></ruby>に1<ruby>回<rt>かい</rt></ruby>ずつ<ruby>見る<rt>みる</rt></ruby>ことができます。"
+    },
+    {
+      "speaker": "host",
+      "text": "You can see the bath until January eleventh, once in the morning and once in the afternoon, every day."
+    },
+    {
+      "speaker": "slow",
+      "text": "1月7日は、ゆずの代わりに、「七草の湯」になります。",
+      "tts": "いちがつなのかは、ゆずの代わりに、「ななくさのゆ」になります。",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>は、ゆずの<span class=\"vw\" data-ja=\"代わりに\" data-reading=\"かわりに\" data-en=\"instead\"><ruby>代わり<rt>かわり</rt></ruby>に</span>、「<ruby>七草<rt>ななくさ</rt></ruby>の<ruby>湯<rt>ゆ</rt></ruby>」になります。"
+    },
+    {
+      "speaker": "host",
+      "text": "On January seventh, instead of the citrus fruit, it becomes a seven herbs bath, an old New Year custom."
+    },
+    {
+      "speaker": "vocab",
+      "text": "代わりに",
+      "ruby": "<span class=\"vw\" data-ja=\"代わりに\" data-reading=\"かわりに\" data-en=\"instead\"><ruby>代わり<rt>かわり</rt></ruby>に</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means instead."
+    },
+    {
+      "speaker": "slow",
+      "text": "カピバラの体調や天気によって、中止になることもあります。",
+      "ruby": "カピバラの<span class=\"vw\" data-ja=\"体調\" data-reading=\"たいちょう\" data-en=\"physical condition; health\"><ruby>体調<rt>たいちょう</rt></ruby></span>や<ruby>天気<rt>てんき</rt></ruby>によって、<span class=\"vw\" data-ja=\"中止\" data-reading=\"ちゅうし\" data-en=\"cancellation; calling off\"><ruby>中止<rt>ちゅうし</rt></ruby></span>になることもあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "It may be cancelled, depending on the capybaras' health or the weather."
+    },
+    {
+      "speaker": "vocab",
+      "text": "体調",
+      "ruby": "<span class=\"vw\" data-ja=\"体調\" data-reading=\"たいちょう\" data-en=\"physical condition; health\"><ruby>体調<rt>たいちょう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means physical condition, how your body feels."
+    },
+    {
+      "speaker": "vocab",
+      "text": "中止",
+      "ruby": "<span class=\"vw\" data-ja=\"中止\" data-reading=\"ちゅうし\" data-en=\"cancellation; calling off\"><ruby>中止<rt>ちゅうし</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means cancellation, when a plan is stopped."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "静岡県伊東市の「伊豆シャボテン動物公園」で、今月22日から、「カピバラのゆず湯」が始まります。",
+      "tts": "静岡県いとうしの「いずシャボテンどうぶつこうえん」で、今月にじゅうににちから、「カピバラのゆずゆ」が始まります。",
+      "zh": "静冈县伊东市的“伊豆仙人掌动物公园”将从本月22日开始举办“水豚柚子浴”。",
+      "en": "At Izu Shaboten Zoo in Ito, Shizuoka Prefecture, the \"capybara yuzu bath\" starts on the 22nd of this month.",
+      "ruby": "<ruby>静岡県<rt>しずおかけん</rt></ruby><ruby>伊東<rt>いとう</rt></ruby><ruby>市<rt>し</rt></ruby>の「<ruby>伊豆<rt>いず</rt></ruby>シャボテン<ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>」で、<ruby>今月<rt>こんげつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>から、「カピバラのゆず<ruby>湯<rt>ゆ</rt></ruby>」が<ruby>始まり<rt>はじまり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "22日は、一年で一番夜が長い「冬至」の日です。",
+      "tts": "にじゅうににちは、一年で一番夜が長い「とうじ」の日です。",
+      "zh": "22日是冬至，一年中夜晚最长的一天。",
+      "en": "The 22nd is the winter solstice, the day with the longest night of the year.",
+      "ruby": "22<ruby>日<rt>にち</rt></ruby>は、<ruby>一年<rt>いちねん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>夜<rt>よる</rt></ruby>が<ruby>長い<rt>ながい</rt></ruby>「<ruby>冬至<rt>とうじ</rt></ruby>」の<ruby>日<rt>ひ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "日本では、冬至の日にゆず湯に入ると、風邪をひかないと言われています。",
+      "tts": "日本では、とうじの日にゆずゆに入ると、風邪をひかないと言われています。",
+      "zh": "在日本，人们说冬至这天泡柚子浴就不会感冒。",
+      "en": "In Japan, it is said that if you take a yuzu bath on the winter solstice, you won't catch a cold.",
+      "ruby": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>冬至<rt>とうじ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>にゆず<ruby>湯<rt>ゆ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ると、<ruby>風邪<rt>かぜ</rt></ruby>をひかないと<ruby>言わ<rt>いわ</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "この動物園では、1996年から毎年、カピバラもゆず湯に入っています。",
+      "tts": "この動物園では、せんきゅうひゃくきゅうじゅうろくねんから毎年、カピバラもゆずゆに入っています。",
+      "zh": "这家动物园从1996年开始，每年都让水豚也泡柚子浴。",
+      "en": "At this zoo, the capybaras have also taken yuzu baths every year since 1996.",
+      "ruby": "この<ruby>動物園<rt>どうぶつえん</rt></ruby>では、1996<ruby>年<rt>ねん</rt></ruby>から<ruby>毎年<rt>まいとし</rt></ruby>、カピバラもゆず<ruby>湯<rt>ゆ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年の冬で、ちょうど30年になります。",
+      "tts": "今年の冬で、ちょうどさんじゅうねんになります。",
+      "zh": "到今年冬天，正好是第30年。",
+      "en": "This winter marks exactly 30 years.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>で、ちょうど30<ruby>年<rt>ねん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "カピバラのお風呂の始まりは、1982年の冬でした。",
+      "tts": "カピバラのお風呂の始まりは、せんきゅうひゃくはちじゅうにねんの冬でした。",
+      "zh": "水豚泡澡的起源是在1982年冬天。",
+      "en": "The capybara baths began in the winter of 1982.",
+      "ruby": "カピバラのお<ruby>風呂<rt>ふろ</rt></ruby>の<ruby>始まり<rt>はじまり</rt></ruby>は、1982<ruby>年<rt>ねん</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "飼育員がお湯で掃除をしていたとき、カピバラが、たまったお湯に入って、気持ちよさそうにしていました。",
+      "zh": "饲养员用热水打扫时，发现水豚泡在积起来的热水里，看起来很舒服。",
+      "en": "While a keeper was cleaning with hot water, the capybaras got into the puddles of hot water and looked very comfortable.",
+      "ruby": "<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"zookeeper; animal keeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>がお<ruby>湯<rt>ゆ</rt></ruby>で<span class=\"vw\" data-ja=\"掃除\" data-reading=\"そうじ\" data-en=\"cleaning\"><ruby>掃除<rt>そうじ</rt></ruby></span>をしていたとき、カピバラが、たまったお<ruby>湯<rt>ゆ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>って、<ruby>気持ち<rt>きもち</rt></ruby>よさそうにしていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ゆず湯は1月11日まで、毎日、午前と午後に1回ずつ見ることができます。",
+      "tts": "ゆずゆはいちがつじゅういちにちまで、毎日、午前と午後にいっかいずつ見ることができます。",
+      "zh": "柚子浴持续到1月11日，每天上午和下午各可以看到一次。",
+      "en": "The yuzu bath can be seen until January 11, once in the morning and once in the afternoon every day.",
+      "ruby": "ゆず<ruby>湯<rt>ゆ</rt></ruby>は1<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>まで、<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>午前<rt>ごぜん</rt></ruby>と<ruby>午後<rt>ごご</rt></ruby>に1<ruby>回<rt>かい</rt></ruby>ずつ<ruby>見る<rt>みる</rt></ruby>ことができます。"
+    },
+    {
+      "speaker": "news",
+      "text": "1月7日は、ゆずの代わりに、「七草の湯」になります。",
+      "tts": "いちがつなのかは、ゆずの代わりに、「ななくさのゆ」になります。",
+      "zh": "1月7日不用柚子，而是换成“七草浴”。",
+      "en": "On January 7, instead of yuzu, it becomes a \"seven herbs bath.\"",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>は、ゆずの<span class=\"vw\" data-ja=\"代わりに\" data-reading=\"かわりに\" data-en=\"instead\"><ruby>代わり<rt>かわり</rt></ruby>に</span>、「<ruby>七草<rt>ななくさ</rt></ruby>の<ruby>湯<rt>ゆ</rt></ruby>」になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "カピバラの体調や天気によって、中止になることもあります。",
+      "zh": "根据水豚的身体状况和天气，有时也会取消。",
+      "en": "It may be cancelled depending on the capybaras' health or the weather.",
+      "ruby": "カピバラの<span class=\"vw\" data-ja=\"体調\" data-reading=\"たいちょう\" data-en=\"physical condition; health\"><ruby>体調<rt>たいちょう</rt></ruby></span>や<ruby>天気<rt>てんき</rt></ruby>によって、<span class=\"vw\" data-ja=\"中止\" data-reading=\"ちゅうし\" data-en=\"cancellation; calling off\"><ruby>中止<rt>ちゅうし</rt></ruby></span>になることもあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen to each question and try to answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "カピバラのゆず湯は、何日から始まりますか。",
+      "tts": "カピバラのゆずゆは、なんにちから始まりますか。",
+      "ruby": "カピバラのゆず<ruby>湯<rt>ゆ</rt></ruby>は、<ruby>何日<rt>なんにち</rt></ruby>から<ruby>始まり<rt>はじまり</rt></ruby>ますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "From the twenty-second."
+    },
+    {
+      "speaker": "slow",
+      "text": "冬至の日にゆず湯に入ると、どうなると言われていますか。",
+      "tts": "とうじの日にゆずゆに入ると、どうなると言われていますか。",
+      "ruby": "<ruby>冬至<rt>とうじ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>にゆず<ruby>湯<rt>ゆ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ると、どうなると<ruby>言わ<rt>いわ</rt></ruby>れていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "You won't catch a cold."
+    },
+    {
+      "speaker": "slow",
+      "text": "カピバラは、何年から毎年ゆず湯に入っていますか。",
+      "tts": "カピバラは、なんねんから毎年ゆずゆに入っていますか。",
+      "ruby": "カピバラは、<ruby>何年<rt>なんねん</rt></ruby>から<ruby>毎年<rt>まいとし</rt></ruby>ゆず<ruby>湯<rt>ゆ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>っていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Since nineteen ninety-six."
+    },
+    {
+      "speaker": "slow",
+      "text": "1月7日は、何の湯になりますか。",
+      "tts": "いちがつなのかは、なんのゆになりますか。",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>は、<ruby>何の<rt>なんの</rt></ruby><ruby>湯<rt>ゆ</rt></ruby>になりますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "A seven herbs bath."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
