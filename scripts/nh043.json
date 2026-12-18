@@ -1,0 +1,524 @@
+{
+  "episode": 43,
+  "title": "コナミの通販サイト、最大224万件流出か　23年分の住所や購入履歴",
+  "titleZh": "科乐美购物网站或泄露224万条信息 涉23年住址和购买记录",
+  "titleEn": "Konami online shop may have leaked 2.24 million customer records from 23 years",
+  "date": "2026-12-18",
+  "source": "コナミデジタルエンタテインメント（公式発表） / ITmedia NEWS / ビジネス＋IT（Yahoo!ニュース）",
+  "level": "N3-N2",
+  "contentVersion": "2026121801",
+  "grammar": [
+    {
+      "pattern": "〜おそれがある",
+      "meaning": "there is a risk that ~",
+      "meaningZh": "有……的危险，恐怕会……",
+      "formation": "Verb dictionary / た-form + おそれがある; Noun + のおそれがある",
+      "example": "流れたおそれがあるのは、最大でおよそ224万件の会員の情報です。",
+      "translation": "What may have leaked is member information, up to about 2.24 million records.",
+      "note": "News uses it for a bad possibility that cannot be ruled out.",
+      "noteZh": "新闻中用于表示不能排除的不好的可能性。",
+      "level": "N2"
+    },
+    {
+      "pattern": "〜にあたる",
+      "meaning": "to be equivalent to ~",
+      "meaningZh": "相当于……",
+      "formation": "Noun + にあたる",
+      "example": "2003年7月から今月16日までに登録された情報で、23年分にあたります。",
+      "translation": "It is information registered from July 2003 to the 16th, covering 23 years.",
+      "note": "Says what something corresponds to.",
+      "noteZh": "说明某事物相当于什么。",
+      "level": "N2"
+    },
+    {
+      "pattern": "〜としている",
+      "meaning": "(the company) says / takes the position that ~",
+      "meaningZh": "（某方）表示……",
+      "formation": "Plain form + としている",
+      "example": "パスワードとクレジットカードの情報は、流れていないとしています。",
+      "translation": "The company says passwords and card information did not leak.",
+      "note": "Reports someone's stated position without the reporter vouching for it.",
+      "noteZh": "转述某方的说法或立场，报道者本身不作保证。",
+      "level": "N2"
+    },
+    {
+      "pattern": "〜ということだ",
+      "meaning": "it is said that ~",
+      "meaningZh": "据说……",
+      "formation": "Plain form + ということだ / ということです",
+      "example": "デジタルコードの一部も、流れたおそれがあるということです。",
+      "translation": "Some digital codes may also have leaked, it is said.",
+      "note": "Passes on information heard from a source.",
+      "noteZh": "转述从信息来源得到的消息。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜よう（に）呼びかける",
+      "meaning": "to call on people to ~",
+      "meaningZh": "呼吁（大家）……",
+      "formation": "Verb dictionary / ない-form + よう（に）呼びかける",
+      "example": "怪しい電話やメールに注意するよう呼びかけています。",
+      "translation": "It is urging people to watch out for suspicious calls and emails.",
+      "note": "Common in news for warnings and requests to the public.",
+      "noteZh": "新闻中常用于向公众发出提醒或请求。",
+      "level": "N3"
+    }
+  ],
+  "practiceZh": [
+    "流れたおそれがあるのは、最大でおよそ224万件の会員の情報です。\n可能外泄的是最多约224万条会员信息。\n「〜おそれがある」：恐怕会……；「最大で」：最多",
+    "何を、いつ、いくらで買ったかという購入履歴や、ログインIDも対象です。\n买了什么、什么时候买、花了多少钱的购买记录，以及登录ID也在其中。\n「購入履歴」：购买记录；「対象」：对象，范围",
+    "さらに、商品の届け先の情報も、延べ最大およそ600万件が流れた可能性があります。\n此外，商品收货地址信息累计最多约600万条也可能外泄。\n「届け先」：收货地址；「延べ」：累计",
+    "一方で、パスワードとクレジットカードの情報は、流れていないとしています。\n另一方面，公司表示密码和信用卡信息没有外泄。\n「一方で」：另一方面；「〜としている」：（某方）表示",
+    "コナミは、会社の名前をかたった怪しい電話やメール、ショートメッセージに注意するよう呼びかけています。\n科乐美呼吁大家警惕冒用公司名义的可疑电话、邮件和短信。\n「かたる」：冒用（名义）；「〜よう呼びかける」：呼吁……",
+    "心当たりのないメッセージのリンクは開かず、個人情報も伝えないでほしいとしています。\n公司希望大家不要打开莫名其妙的信息中的链接，也不要透露个人信息。\n「心当たり」：头绪，线索；「〜ず」：不……（书面）"
+  ],
+  "characters": {
+    "guide": {
+      "voice": "Charon",
+      "role": "日本語の案内役",
+      "lang": "ja",
+      "rate": "+0%"
+    },
+    "news": {
+      "voice": "Leda",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "+0%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "不正アクセス",
+      "reading": "ふせいアクセス",
+      "en": "unauthorized access",
+      "zh": "非法访问"
+    },
+    {
+      "ja": "購入履歴",
+      "reading": "こうにゅうりれき",
+      "en": "purchase history",
+      "zh": "购买记录"
+    },
+    {
+      "ja": "届け先",
+      "reading": "とどけさき",
+      "en": "delivery address, recipient",
+      "zh": "收货地址，收件人"
+    },
+    {
+      "ja": "延べ",
+      "reading": "のべ",
+      "en": "in total (counting repeats)",
+      "zh": "累计，总计"
+    },
+    {
+      "ja": "かたる",
+      "reading": "かたる",
+      "en": "to falsely use (a name), to impersonate",
+      "zh": "冒用（名义），冒充"
+    },
+    {
+      "ja": "心当たり",
+      "reading": "こころあたり",
+      "en": "an idea of what it is, recollection",
+      "zh": "头绪，线索"
+    },
+    {
+      "ja": "呼びかける",
+      "reading": "よびかける",
+      "en": "to call on, to appeal to",
+      "zh": "呼吁"
+    },
+    {
+      "ja": "見直す",
+      "reading": "みなおす",
+      "en": "to review, to reconsider",
+      "zh": "重新审视，重新检查"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "情報が流れた可能性があるのは、いつからいつまでに登録されたお客さんですか。",
+      "a": "2003年7月から、今月16日までです。23年分にあたります。"
+    },
+    {
+      "q": "流れていないとされている情報は、何ですか。",
+      "a": "パスワードとクレジットカードの情報です。"
+    },
+    {
+      "q": "コナミは、お客さんに何に注意するよう呼びかけていますか。",
+      "a": "会社の名前をかたった怪しい電話やメール、ショートメッセージです。"
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "guide",
+      "text": "こんにちは。日本語で聞くニュースです。今日は12月18日、金曜日です。",
+      "zh": "你好，这里是“用日语听新闻”。今天是12月18日，星期五。",
+      "en": "Hello, this is Japanese News to Listen To. Today is Friday, December 18th.",
+      "tts": "こんにちは。日本語で聞くニュースです。きょうは、じゅうにがつ、じゅうはちにち、きんようびです。",
+      "ruby": "こんにちは。<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>聞く<rt>きく</rt></ruby>ニュースです。<ruby>今日は<rt>こんにちは</rt></ruby>12<ruby>月<rt>がつ</rt></ruby>18<ruby>日<rt>にち</rt></ruby>、<ruby>金曜日<rt>きんようび</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "20年以上前に一度買い物をしただけでも、あなたの住所が流れたかもしれません。",
+      "zh": "哪怕只是20多年前买过一次东西，你的住址也可能已经外泄了。",
+      "en": "Even if you shopped just once over 20 years ago, your address may have leaked.",
+      "tts": "にじゅうねん以上前に一度買い物をしただけでも、あなたの住所が流れたかもしれません。",
+      "ruby": "20<ruby>年以上<rt>ねんいじょう</rt></ruby><ruby>前<rt>まえ</rt></ruby>に<ruby>一度<rt>いちど</rt></ruby><ruby>買い物<rt>かいもの</rt></ruby>をしただけでも、あなたの<ruby>住所<rt>じゅうしょ</rt></ruby>が<ruby>流れ<rt>ながれ</rt></ruby>たかもしれません。"
+    },
+    {
+      "speaker": "news",
+      "text": "ゲーム会社のコナミデジタルエンタテインメントは、通販サイト「コナミスタイル」が不正アクセスを受け、お客さんの情報が外に流れた可能性があると、17日に発表しました。",
+      "zh": "游戏公司科乐美数码娱乐于17日宣布，其购物网站“KONAMI STYLE”遭到非法访问，顾客信息可能已经外泄。",
+      "en": "Game company Konami Digital Entertainment announced on the 17th that its online shop \"Konami Style\" was hit by unauthorized access and customer information may have leaked.",
+      "tts": "ゲーム会社のコナミデジタルエンタテインメントは、通販サイト「コナミスタイル」が不正アクセスを受け、お客さんの情報が外に流れた可能性があると、じゅうしちにちに発表しました。",
+      "ruby": "ゲーム<ruby>会社<rt>かいしゃ</rt></ruby>のコナミデジタルエンタテインメントは、<ruby>通販<rt>つうはん</rt></ruby>サイト「コナミスタイル」が<span class=\"vw\" data-ja=\"不正アクセス\" data-reading=\"ふせいアクセス\" data-en=\"unauthorized access\"><ruby>不正<rt>ふせい</rt></ruby>アクセス</span>を<ruby>受け<rt>うけ</rt></ruby>、お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>外<rt>そと</rt></ruby>に<ruby>流れ<rt>ながれ</rt></ruby>た<ruby>可能性<rt>かのうせい</rt></ruby>があると、17<ruby>日<rt>にち</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "流れたおそれがあるのは、最大でおよそ224万件の会員の情報です。",
+      "zh": "可能外泄的是最多约224万条会员信息。",
+      "en": "What may have leaked is member information, up to about 2.24 million records.",
+      "tts": "流れたおそれがあるのは、最大でおよそ、にひゃくにじゅうよんまんけんの会員の情報です。",
+      "ruby": "<ruby>流れ<rt>ながれ</rt></ruby>たおそれがあるのは、<ruby>最大<rt>さいだい</rt></ruby>でおよそ224<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>の<ruby>会員<rt>かいいん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "2003年7月から今月16日までに登録された情報で、23年分にあたります。",
+      "zh": "这些是2003年7月到本月16日登记的信息，相当于23年的量。",
+      "en": "It is information registered from July 2003 to the 16th of this month, covering 23 years.",
+      "tts": "にせんさんねん、しちがつから、今月じゅうろくにちまでに登録された情報で、にじゅうさんねんぶんにあたります。",
+      "ruby": "2003<ruby>年<rt>ねん</rt></ruby>7<ruby>月<rt>がつ</rt></ruby>から<ruby>今月<rt>こんげつ</rt></ruby>16<ruby>日<rt>にち</rt></ruby>までに<ruby>登録<rt>とうろく</rt></ruby>された<ruby>情報<rt>じょうほう</rt></ruby>で、23<ruby>年分<rt>ねんぶん</rt></ruby>にあたります。"
+    },
+    {
+      "speaker": "news",
+      "text": "この中には、名前や生年月日、電話番号、住所、メールアドレスが含まれています。",
+      "zh": "其中包括姓名、出生日期、电话号码、住址和电子邮箱。",
+      "en": "It includes names, dates of birth, phone numbers, addresses and email addresses.",
+      "ruby": "この<ruby>中に<rt>なかに</rt></ruby>は、<ruby>名前<rt>なまえ</rt></ruby>や<ruby>生年月日<rt>せいねんがっぴ</rt></ruby>、<ruby>電話番号<rt>でんわばんごう</rt></ruby>、<ruby>住所<rt>じゅうしょ</rt></ruby>、メールアドレスが<ruby>含ま<rt>ふくま</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "何を、いつ、いくらで買ったかという購入履歴や、ログインIDも対象です。",
+      "zh": "买了什么、什么时候买、花了多少钱的购买记录，以及登录ID也在其中。",
+      "en": "Purchase histories, showing what was bought, when and for how much, and login IDs are also affected.",
+      "ruby": "<ruby>何を<rt>なにを</rt></ruby>、いつ、いくらで<ruby>買っ<rt>かっ</rt></ruby>たかという<span class=\"vw\" data-ja=\"購入履歴\" data-reading=\"こうにゅうりれき\" data-en=\"purchase history\"><ruby>購入<rt>こうにゅう</rt></ruby><ruby>履歴<rt>りれき</rt></ruby></span>や、ログインIDも<ruby>対象<rt>たいしょう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "さらに、商品の届け先の情報も、延べ最大およそ600万件が流れた可能性があります。",
+      "zh": "此外，商品收货地址信息累计最多约600万条也可能外泄。",
+      "en": "In addition, delivery address information, up to about 6 million records in total, may have leaked.",
+      "tts": "さらに、商品の届け先の情報も、のべ最大およそ、ろっぴゃくまんけんが流れた可能性があります。",
+      "ruby": "さらに、<ruby>商品<rt>しょうひん</rt></ruby>の<span class=\"vw\" data-ja=\"届け先\" data-reading=\"とどけさき\" data-en=\"delivery address, recipient\"><ruby>届け<rt>とどけ</rt></ruby><ruby>先の<rt>さきの</rt></ruby></span><ruby>情報<rt>じょうほう</rt></ruby>も、<span class=\"vw\" data-ja=\"延べ\" data-reading=\"のべ\" data-en=\"in total (counting repeats)\"><ruby>延べ<rt>のべ</rt></ruby></span><ruby>最大<rt>さいだい</rt></ruby>およそ600<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>が<ruby>流れ<rt>ながれ</rt></ruby>た<ruby>可能性<rt>かのうせい</rt></ruby>があります。"
+    },
+    {
+      "speaker": "news",
+      "text": "届け先の情報には、名前や電話番号、住所が含まれています。",
+      "zh": "收货地址信息中包括姓名、电话号码和住址。",
+      "en": "The delivery information includes names, phone numbers and addresses.",
+      "ruby": "<span class=\"vw\" data-ja=\"届け先\" data-reading=\"とどけさき\" data-en=\"delivery address, recipient\"><ruby>届け<rt>とどけ</rt></ruby><ruby>先の<rt>さきの</rt></ruby></span><ruby>情報<rt>じょうほう</rt></ruby>には、<ruby>名前<rt>なまえ</rt></ruby>や<ruby>電話番号<rt>でんわばんごう</rt></ruby>、<ruby>住所<rt>じゅうしょ</rt></ruby>が<ruby>含ま<rt>ふくま</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "パソコン用のゲームや追加コンテンツのデジタルコードの一部も、流れたおそれがあるということです。",
+      "zh": "据称，部分电脑游戏和追加内容的数字兑换码也可能外泄。",
+      "en": "Some digital codes for PC games and add-on content may also have leaked, the company says.",
+      "ruby": "パソコン<ruby>用<rt>よう</rt></ruby>のゲームや<ruby>追加<rt>ついか</rt></ruby>コンテンツのデジタルコードの<ruby>一部<rt>いちぶ</rt></ruby>も、<ruby>流れ<rt>ながれ</rt></ruby>たおそれがあるということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "この中には、すでにお客さんに売られたコードも含まれています。",
+      "zh": "其中也包括已经卖给顾客的兑换码。",
+      "en": "These include codes that had already been sold to customers.",
+      "ruby": "この<ruby>中に<rt>なかに</rt></ruby>は、すでにお<ruby>客<rt>きゃく</rt></ruby>さんに<ruby>売ら<rt>うら</rt></ruby>れたコードも<ruby>含ま<rt>ふくま</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "一方で、パスワードとクレジットカードの情報は、流れていないとしています。",
+      "zh": "另一方面，公司表示密码和信用卡信息没有外泄。",
+      "en": "On the other hand, the company says passwords and credit card information did not leak.",
+      "ruby": "<ruby>一方<rt>いっぽう</rt></ruby>で、パスワードとクレジットカードの<ruby>情報<rt>じょうほう</rt></ruby>は、<ruby>流れ<rt>ながれ</rt></ruby>ていないとしています。"
+    },
+    {
+      "speaker": "news",
+      "text": "不正アクセスがあったのは今月16日で、会社はすぐに外からのアクセスを止めて、サイトを停止しました。",
+      "zh": "非法访问发生在本月16日，公司立即切断了外部访问，并停止了网站服务。",
+      "en": "The unauthorized access happened on the 16th, and the company immediately blocked outside access and shut down the site.",
+      "tts": "不正アクセスがあったのは今月じゅうろくにちで、会社はすぐに外からのアクセスを止めて、サイトを停止しました。",
+      "ruby": "<span class=\"vw\" data-ja=\"不正アクセス\" data-reading=\"ふせいアクセス\" data-en=\"unauthorized access\"><ruby>不正<rt>ふせい</rt></ruby>アクセス</span>があったのは<ruby>今月<rt>こんげつ</rt></ruby>16<ruby>日<rt>にち</rt></ruby>で、<ruby>会社<rt>かいしゃ</rt></ruby>はすぐに<ruby>外<rt>そと</rt></ruby>からのアクセスを<ruby>止め<rt>とめ</rt></ruby>て、サイトを<ruby>停止<rt>ていし</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "そして、その日のうちに、国の個人情報保護委員会に報告しました。",
+      "zh": "并且当天就向国家的个人信息保护委员会作了报告。",
+      "en": "It reported the incident to the national Personal Information Protection Commission the same day.",
+      "ruby": "そして、その<ruby>日<rt>ひ</rt></ruby>のうちに、<ruby>国<rt>くに</rt></ruby>の<ruby>個人情報<rt>こじんじょうほう</rt></ruby><ruby>保護<rt>ほご</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>に<ruby>報告<rt>ほうこく</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "対象のお客さんには、登録しているメールアドレスに、一人一人連絡するということです。",
+      "zh": "公司表示，将通过登记的电子邮箱逐一联系相关顾客。",
+      "en": "Affected customers will be contacted individually at their registered email addresses.",
+      "tts": "対象のお客さんには、登録しているメールアドレスに、ひとりひとり連絡するということです。",
+      "ruby": "<ruby>対象<rt>たいしょう</rt></ruby>のお<ruby>客<rt>きゃく</rt></ruby>さんには、<ruby>登録<rt>とうろく</rt></ruby>しているメールアドレスに、<ruby>一人一人<rt>ひとりひとり</rt></ruby><ruby>連絡<rt>れんらく</rt></ruby>するということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "コナミは、会社の名前をかたった怪しい電話やメール、ショートメッセージに注意するよう呼びかけています。",
+      "zh": "科乐美呼吁大家警惕冒用公司名义的可疑电话、邮件和短信。",
+      "en": "Konami is urging people to watch out for suspicious calls, emails and text messages using the company name.",
+      "ruby": "コナミは、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>をかたった<ruby>怪しい<rt>あやしい</rt></ruby><ruby>電話<rt>でんわ</rt></ruby>やメール、ショートメッセージに<ruby>注意<rt>ちゅうい</rt></ruby>するよう<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "news",
+      "text": "心当たりのないメッセージのリンクは開かず、個人情報も伝えないでほしいとしています。",
+      "zh": "公司希望大家不要打开莫名其妙的信息中的链接，也不要透露个人信息。",
+      "en": "It asks people not to open links in messages they did not expect, and not to give out personal information.",
+      "ruby": "<span class=\"vw\" data-ja=\"心当たり\" data-reading=\"こころあたり\" data-en=\"an idea of what it is, recollection\"><ruby>心当た<rt>こころあた</rt></ruby>りのない</span>メッセージのリンクは<ruby>開か<rt>ひらか</rt></ruby>ず、<ruby>個人情報<rt>こじんじょうほう</rt></ruby>も<ruby>伝え<rt>つたえ</rt></ruby>ないでほしいとしています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "コナミスタイルは、コナミのゲームやグッズを買える、公式の通販サイトです。",
+      "zh": "KONAMI STYLE是可以购买科乐美游戏和周边商品的官方购物网站。",
+      "en": "Konami Style is the official online shop where you can buy Konami's games and merchandise.",
+      "ruby": "コナミスタイルは、コナミのゲームやグッズを<ruby>買え<rt>かえ</rt></ruby>る、<ruby>公式<rt>こうしき</rt></ruby>の<ruby>通販<rt>つうはん</rt></ruby>サイトです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "今回驚くのは、2003年からの、23年分の情報が対象になっていることです。",
+      "zh": "这次令人吃惊的是，从2003年起23年的信息都在范围之内。",
+      "en": "What is surprising this time is that 23 years of information, going back to 2003, is affected.",
+      "tts": "今回驚くのは、にせんさんねんからの、にじゅうさんねんぶんの情報が対象になっていることです。",
+      "ruby": "<ruby>今回<rt>こんかい</rt></ruby><ruby>驚く<rt>おどろく</rt></ruby>のは、2003<ruby>年<rt>ねん</rt></ruby>からの、23<ruby>年分<rt>ねんぶん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>対象<rt>たいしょう</rt></ruby>になっていることです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "ずっと前に、一度だけ買い物をした人も、入っているかもしれません。",
+      "zh": "很久以前只买过一次东西的人，也可能在其中。",
+      "en": "Even people who shopped there just once, long ago, might be included.",
+      "ruby": "ずっと<ruby>前<rt>まえ</rt></ruby>に、<ruby>一度<rt>いちど</rt></ruby>だけ<ruby>買い物<rt>かいもの</rt></ruby>をした<ruby>人<rt>ひと</rt></ruby>も、<ruby>入っ<rt>はいっ</rt></ruby>ているかもしれません。"
+    },
+    {
+      "speaker": "guide",
+      "text": "届け先の情報は「延べ」600万件なので、同じ人が何回も数えられていることもあります。",
+      "zh": "收货地址信息是“累计”600万条，所以同一个人也可能被算了好几次。",
+      "en": "The delivery records are 6 million \"in total\", so the same person may be counted several times.",
+      "tts": "届け先の情報は「のべ」ろっぴゃくまんけんなので、同じ人が何回も数えられていることもあります。",
+      "ruby": "<span class=\"vw\" data-ja=\"届け先\" data-reading=\"とどけさき\" data-en=\"delivery address, recipient\"><ruby>届け<rt>とどけ</rt></ruby><ruby>先の<rt>さきの</rt></ruby></span><ruby>情報<rt>じょうほう</rt></ruby>は「<span class=\"vw\" data-ja=\"延べ\" data-reading=\"のべ\" data-en=\"in total (counting repeats)\"><ruby>延べ<rt>のべ</rt></ruby></span>」600<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>なので、<ruby>同じ<rt>おなじ</rt></ruby><ruby>人<rt>ひと</rt></ruby>が<ruby>何回<rt>なんかい</rt></ruby>も<ruby>数え<rt>かぞえ</rt></ruby>られていることもあります。"
+    },
+    {
+      "speaker": "guide",
+      "text": "パスワードやカードの情報は、流れていないということです。",
+      "zh": "据说密码和信用卡信息没有外泄。",
+      "en": "Passwords and card information are said not to have leaked.",
+      "ruby": "パスワードやカードの<ruby>情報<rt>じょうほう</rt></ruby>は、<ruby>流れ<rt>ながれ</rt></ruby>ていないということです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "これは、少し安心できる点です。",
+      "zh": "这一点多少让人安心一些。",
+      "en": "That is one point of some relief.",
+      "ruby": "これは、<ruby>少し<rt>すこし</rt></ruby><ruby>安心<rt>あんしん</rt></ruby>できる<ruby>点<rt>てん</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "それでも、デジタルコードは、ゲームを遊ぶためのお金と同じくらい大切な番号です。",
+      "zh": "即便如此，数字兑换码是玩游戏用的、和钱一样重要的号码。",
+      "en": "Even so, digital codes are numbers as precious as money for playing games.",
+      "ruby": "それでも、デジタルコードは、ゲームを<ruby>遊ぶ<rt>あそぶ</rt></ruby>ためのお<ruby>金<rt>きん</rt></ruby>と<ruby>同じ<rt>おなじ</rt></ruby>くらい<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>番号<rt>ばんごう</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "ただ、名前と住所と電話番号がそろうと、だます人にとっては便利な情報になります。",
+      "zh": "不过，姓名、住址和电话号码凑齐了，对骗子来说就是很好用的信息。",
+      "en": "But when names, addresses and phone numbers come together, they become handy information for scammers.",
+      "ruby": "ただ、<ruby>名前<rt>なまえ</rt></ruby>と<ruby>住所<rt>じゅうしょ</rt></ruby>と<ruby>電話番号<rt>でんわばんごう</rt></ruby>がそろうと、だます<ruby>人<rt>ひと</rt></ruby>にとっては<ruby>便利<rt>べんり</rt></ruby>な<ruby>情報<rt>じょうほう</rt></ruby>になります。"
+    },
+    {
+      "speaker": "guide",
+      "text": "例えば、本物とそっくりの「お知らせ」のメールが届くかもしれません。",
+      "zh": "比如，可能会收到和真的一模一样的“通知”邮件。",
+      "en": "For example, you might get a \"notice\" email that looks just like the real thing.",
+      "ruby": "<ruby>例えば<rt>たとえば</rt></ruby>、<ruby>本物<rt>ほんもの</rt></ruby>とそっくりの「お<ruby>知らせ<rt>しらせ</rt></ruby>」のメールが<ruby>届く<rt>とどく</rt></ruby>かもしれません。"
+    },
+    {
+      "speaker": "guide",
+      "text": "購入履歴まで知られていると、本当に買った物の名前が書かれていることも考えられます。",
+      "zh": "如果连购买记录都被知道了，邮件里甚至可能写着你真正买过的东西。",
+      "en": "If purchase histories are known too, such an email might even name something you really bought.",
+      "ruby": "<span class=\"vw\" data-ja=\"購入履歴\" data-reading=\"こうにゅうりれき\" data-en=\"purchase history\"><ruby>購入<rt>こうにゅう</rt></ruby><ruby>履歴<rt>りれき</rt></ruby></span>まで<ruby>知ら<rt>しら</rt></ruby>れていると、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>買っ<rt>かっ</rt></ruby>た<ruby>物<rt>もの</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>が<ruby>書か<rt>かか</rt></ruby>れていることも<ruby>考え<rt>かんがえ</rt></ruby>られます。"
+    },
+    {
+      "speaker": "guide",
+      "text": "そうなると、偽物だと気づくのは、とても難しくなります。",
+      "zh": "那样的话，就很难发现它是假的了。",
+      "en": "Then it becomes very hard to notice it is fake.",
+      "ruby": "そうなると、<ruby>偽物<rt>にせもの</rt></ruby>だと<ruby>気づ<rt>きづ</rt></ruby>くのは、とても<ruby>難しく<rt>むずかしく</rt></ruby>なります。"
+    },
+    {
+      "speaker": "guide",
+      "text": "コナミも、会社の名前を使った怪しい連絡に、注意してほしいと言っています。",
+      "zh": "科乐美也提醒大家注意使用公司名义的可疑联系。",
+      "en": "Konami, too, is asking people to be careful about suspicious contact using its name.",
+      "ruby": "コナミも、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>を<ruby>使った<rt>つかった</rt></ruby><ruby>怪しい<rt>あやしい</rt></ruby><ruby>連絡<rt>れんらく</rt></ruby>に、<ruby>注意<rt>ちゅうい</rt></ruby>してほしいと<ruby>言って<rt>いって</rt></ruby>います。"
+    },
+    {
+      "speaker": "guide",
+      "text": "メールのリンクは押さずに、自分で公式サイトを開いて確かめると安心です。",
+      "zh": "不要点邮件里的链接，自己打开官方网站确认会比较放心。",
+      "en": "It is safer not to tap links in emails, and to check by opening the official site yourself.",
+      "ruby": "メールのリンクは<ruby>押さ<rt>おさ</rt></ruby>ずに、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>公式<rt>こうしき</rt></ruby>サイトを<ruby>開い<rt>ひらい</rt></ruby>て<ruby>確か<rt>たしか</rt></ruby>めると<ruby>安心<rt>あんしん</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "対象の人には、会社から一人一人にメールが届くということです。",
+      "zh": "据说公司会给相关的人逐一发邮件。",
+      "en": "People who are affected will each get an email from the company.",
+      "tts": "対象の人には、会社から、ひとりひとりにメールが届くということです。",
+      "ruby": "<ruby>対象<rt>たいしょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>には、<ruby>会社<rt>かいしゃ</rt></ruby>から<ruby>一人一人<rt>ひとりひとり</rt></ruby>にメールが<ruby>届く<rt>とどく</rt></ruby>ということです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "もし怪しいと思ったら、すぐに返事をしないで、家族や友だちに相談するのもいいですね。",
+      "zh": "如果觉得可疑，先别急着回复，和家人或朋友商量一下也不错。",
+      "en": "If something seems suspicious, it is a good idea not to reply right away and to talk it over with family or friends.",
+      "ruby": "もし<ruby>怪しい<rt>あやしい</rt></ruby>と<ruby>思った<rt>おもった</rt></ruby>ら、すぐに<ruby>返事<rt>へんじ</rt></ruby>をしないで、<ruby>家族<rt>かぞく</rt></ruby>や<ruby>友<rt>とも</rt></ruby>だちに<ruby>相談<rt>そうだん</rt></ruby>するのもいいですね。"
+    },
+    {
+      "speaker": "guide",
+      "text": "長く使っていないサイトのアカウントは、この機会に見直してみるのもいいかもしれません。",
+      "zh": "长期没用的网站账号，借这个机会重新检查一下或许也不错。",
+      "en": "Accounts on sites you haven't used for a long time might be worth reviewing now.",
+      "ruby": "<ruby>長く<rt>ながく</rt></ruby><ruby>使って<rt>つかって</rt></ruby>いないサイトのアカウントは、この<ruby>機会<rt>きかい</rt></ruby>に<ruby>見直し<rt>みなおし</rt></ruby>てみるのもいいかもしれません。"
+    },
+    {
+      "speaker": "guide",
+      "text": "それでは、もう一度、ニュースを聞いてみましょう。今度は、さっきより分かるはずです。",
+      "zh": "那么，我们再听一遍新闻。这次应该比刚才更容易听懂。",
+      "en": "Now let's listen to the news once more. This time it should be easier to follow.",
+      "break": true,
+      "ruby": "それでは、もう<ruby>一度<rt>いちど</rt></ruby>、ニュースを<ruby>聞い<rt>きい</rt></ruby>てみましょう。<ruby>今度<rt>こんど</rt></ruby>は、さっきより<ruby>分か<rt>わか</rt></ruby>るはずです。"
+    },
+    {
+      "speaker": "news",
+      "text": "ゲーム会社のコナミデジタルエンタテインメントは、通販サイト「コナミスタイル」が不正アクセスを受け、お客さんの情報が外に流れた可能性があると、17日に発表しました。",
+      "zh": "游戏公司科乐美数码娱乐于17日宣布，其购物网站“KONAMI STYLE”遭到非法访问，顾客信息可能已经外泄。",
+      "en": "Game company Konami Digital Entertainment announced on the 17th that its online shop \"Konami Style\" was hit by unauthorized access and customer information may have leaked.",
+      "tts": "ゲーム会社のコナミデジタルエンタテインメントは、通販サイト「コナミスタイル」が不正アクセスを受け、お客さんの情報が外に流れた可能性があると、じゅうしちにちに発表しました。",
+      "ruby": "ゲーム<ruby>会社<rt>かいしゃ</rt></ruby>のコナミデジタルエンタテインメントは、<ruby>通販<rt>つうはん</rt></ruby>サイト「コナミスタイル」が<span class=\"vw\" data-ja=\"不正アクセス\" data-reading=\"ふせいアクセス\" data-en=\"unauthorized access\"><ruby>不正<rt>ふせい</rt></ruby>アクセス</span>を<ruby>受け<rt>うけ</rt></ruby>、お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>外<rt>そと</rt></ruby>に<ruby>流れ<rt>ながれ</rt></ruby>た<ruby>可能性<rt>かのうせい</rt></ruby>があると、17<ruby>日<rt>にち</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "流れたおそれがあるのは、最大でおよそ224万件の会員の情報です。",
+      "zh": "可能外泄的是最多约224万条会员信息。",
+      "en": "What may have leaked is member information, up to about 2.24 million records.",
+      "tts": "流れたおそれがあるのは、最大でおよそ、にひゃくにじゅうよんまんけんの会員の情報です。",
+      "ruby": "<ruby>流れ<rt>ながれ</rt></ruby>たおそれがあるのは、<ruby>最大<rt>さいだい</rt></ruby>でおよそ224<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>の<ruby>会員<rt>かいいん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "2003年7月から今月16日までに登録された情報で、23年分にあたります。",
+      "zh": "这些是2003年7月到本月16日登记的信息，相当于23年的量。",
+      "en": "It is information registered from July 2003 to the 16th of this month, covering 23 years.",
+      "tts": "にせんさんねん、しちがつから、今月じゅうろくにちまでに登録された情報で、にじゅうさんねんぶんにあたります。",
+      "ruby": "2003<ruby>年<rt>ねん</rt></ruby>7<ruby>月<rt>がつ</rt></ruby>から<ruby>今月<rt>こんげつ</rt></ruby>16<ruby>日<rt>にち</rt></ruby>までに<ruby>登録<rt>とうろく</rt></ruby>された<ruby>情報<rt>じょうほう</rt></ruby>で、23<ruby>年分<rt>ねんぶん</rt></ruby>にあたります。"
+    },
+    {
+      "speaker": "news",
+      "text": "この中には、名前や生年月日、電話番号、住所、メールアドレスが含まれています。",
+      "zh": "其中包括姓名、出生日期、电话号码、住址和电子邮箱。",
+      "en": "It includes names, dates of birth, phone numbers, addresses and email addresses.",
+      "ruby": "この<ruby>中に<rt>なかに</rt></ruby>は、<ruby>名前<rt>なまえ</rt></ruby>や<ruby>生年月日<rt>せいねんがっぴ</rt></ruby>、<ruby>電話番号<rt>でんわばんごう</rt></ruby>、<ruby>住所<rt>じゅうしょ</rt></ruby>、メールアドレスが<ruby>含ま<rt>ふくま</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "何を、いつ、いくらで買ったかという購入履歴や、ログインIDも対象です。",
+      "zh": "买了什么、什么时候买、花了多少钱的购买记录，以及登录ID也在其中。",
+      "en": "Purchase histories, showing what was bought, when and for how much, and login IDs are also affected.",
+      "ruby": "<ruby>何を<rt>なにを</rt></ruby>、いつ、いくらで<ruby>買っ<rt>かっ</rt></ruby>たかという<span class=\"vw\" data-ja=\"購入履歴\" data-reading=\"こうにゅうりれき\" data-en=\"purchase history\"><ruby>購入<rt>こうにゅう</rt></ruby><ruby>履歴<rt>りれき</rt></ruby></span>や、ログインIDも<ruby>対象<rt>たいしょう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "さらに、商品の届け先の情報も、延べ最大およそ600万件が流れた可能性があります。",
+      "zh": "此外，商品收货地址信息累计最多约600万条也可能外泄。",
+      "en": "In addition, delivery address information, up to about 6 million records in total, may have leaked.",
+      "tts": "さらに、商品の届け先の情報も、のべ最大およそ、ろっぴゃくまんけんが流れた可能性があります。",
+      "ruby": "さらに、<ruby>商品<rt>しょうひん</rt></ruby>の<span class=\"vw\" data-ja=\"届け先\" data-reading=\"とどけさき\" data-en=\"delivery address, recipient\"><ruby>届け<rt>とどけ</rt></ruby><ruby>先の<rt>さきの</rt></ruby></span><ruby>情報<rt>じょうほう</rt></ruby>も、<span class=\"vw\" data-ja=\"延べ\" data-reading=\"のべ\" data-en=\"in total (counting repeats)\"><ruby>延べ<rt>のべ</rt></ruby></span><ruby>最大<rt>さいだい</rt></ruby>およそ600<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>が<ruby>流れ<rt>ながれ</rt></ruby>た<ruby>可能性<rt>かのうせい</rt></ruby>があります。"
+    },
+    {
+      "speaker": "news",
+      "text": "届け先の情報には、名前や電話番号、住所が含まれています。",
+      "zh": "收货地址信息中包括姓名、电话号码和住址。",
+      "en": "The delivery information includes names, phone numbers and addresses.",
+      "ruby": "<span class=\"vw\" data-ja=\"届け先\" data-reading=\"とどけさき\" data-en=\"delivery address, recipient\"><ruby>届け<rt>とどけ</rt></ruby><ruby>先の<rt>さきの</rt></ruby></span><ruby>情報<rt>じょうほう</rt></ruby>には、<ruby>名前<rt>なまえ</rt></ruby>や<ruby>電話番号<rt>でんわばんごう</rt></ruby>、<ruby>住所<rt>じゅうしょ</rt></ruby>が<ruby>含ま<rt>ふくま</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "パソコン用のゲームや追加コンテンツのデジタルコードの一部も、流れたおそれがあるということです。",
+      "zh": "据称，部分电脑游戏和追加内容的数字兑换码也可能外泄。",
+      "en": "Some digital codes for PC games and add-on content may also have leaked, the company says.",
+      "ruby": "パソコン<ruby>用<rt>よう</rt></ruby>のゲームや<ruby>追加<rt>ついか</rt></ruby>コンテンツのデジタルコードの<ruby>一部<rt>いちぶ</rt></ruby>も、<ruby>流れ<rt>ながれ</rt></ruby>たおそれがあるということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "この中には、すでにお客さんに売られたコードも含まれています。",
+      "zh": "其中也包括已经卖给顾客的兑换码。",
+      "en": "These include codes that had already been sold to customers.",
+      "ruby": "この<ruby>中に<rt>なかに</rt></ruby>は、すでにお<ruby>客<rt>きゃく</rt></ruby>さんに<ruby>売ら<rt>うら</rt></ruby>れたコードも<ruby>含ま<rt>ふくま</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "一方で、パスワードとクレジットカードの情報は、流れていないとしています。",
+      "zh": "另一方面，公司表示密码和信用卡信息没有外泄。",
+      "en": "On the other hand, the company says passwords and credit card information did not leak.",
+      "ruby": "<ruby>一方<rt>いっぽう</rt></ruby>で、パスワードとクレジットカードの<ruby>情報<rt>じょうほう</rt></ruby>は、<ruby>流れ<rt>ながれ</rt></ruby>ていないとしています。"
+    },
+    {
+      "speaker": "news",
+      "text": "不正アクセスがあったのは今月16日で、会社はすぐに外からのアクセスを止めて、サイトを停止しました。",
+      "zh": "非法访问发生在本月16日，公司立即切断了外部访问，并停止了网站服务。",
+      "en": "The unauthorized access happened on the 16th, and the company immediately blocked outside access and shut down the site.",
+      "tts": "不正アクセスがあったのは今月じゅうろくにちで、会社はすぐに外からのアクセスを止めて、サイトを停止しました。",
+      "ruby": "<span class=\"vw\" data-ja=\"不正アクセス\" data-reading=\"ふせいアクセス\" data-en=\"unauthorized access\"><ruby>不正<rt>ふせい</rt></ruby>アクセス</span>があったのは<ruby>今月<rt>こんげつ</rt></ruby>16<ruby>日<rt>にち</rt></ruby>で、<ruby>会社<rt>かいしゃ</rt></ruby>はすぐに<ruby>外<rt>そと</rt></ruby>からのアクセスを<ruby>止め<rt>とめ</rt></ruby>て、サイトを<ruby>停止<rt>ていし</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "そして、その日のうちに、国の個人情報保護委員会に報告しました。",
+      "zh": "并且当天就向国家的个人信息保护委员会作了报告。",
+      "en": "It reported the incident to the national Personal Information Protection Commission the same day.",
+      "ruby": "そして、その<ruby>日<rt>ひ</rt></ruby>のうちに、<ruby>国<rt>くに</rt></ruby>の<ruby>個人情報<rt>こじんじょうほう</rt></ruby><ruby>保護<rt>ほご</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>に<ruby>報告<rt>ほうこく</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "対象のお客さんには、登録しているメールアドレスに、一人一人連絡するということです。",
+      "zh": "公司表示，将通过登记的电子邮箱逐一联系相关顾客。",
+      "en": "Affected customers will be contacted individually at their registered email addresses.",
+      "tts": "対象のお客さんには、登録しているメールアドレスに、ひとりひとり連絡するということです。",
+      "ruby": "<ruby>対象<rt>たいしょう</rt></ruby>のお<ruby>客<rt>きゃく</rt></ruby>さんには、<ruby>登録<rt>とうろく</rt></ruby>しているメールアドレスに、<ruby>一人一人<rt>ひとりひとり</rt></ruby><ruby>連絡<rt>れんらく</rt></ruby>するということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "コナミは、会社の名前をかたった怪しい電話やメール、ショートメッセージに注意するよう呼びかけています。",
+      "zh": "科乐美呼吁大家警惕冒用公司名义的可疑电话、邮件和短信。",
+      "en": "Konami is urging people to watch out for suspicious calls, emails and text messages using the company name.",
+      "ruby": "コナミは、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>をかたった<ruby>怪しい<rt>あやしい</rt></ruby><ruby>電話<rt>でんわ</rt></ruby>やメール、ショートメッセージに<ruby>注意<rt>ちゅうい</rt></ruby>するよう<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "news",
+      "text": "心当たりのないメッセージのリンクは開かず、個人情報も伝えないでほしいとしています。",
+      "zh": "公司希望大家不要打开莫名其妙的信息中的链接，也不要透露个人信息。",
+      "en": "It asks people not to open links in messages they did not expect, and not to give out personal information.",
+      "ruby": "<span class=\"vw\" data-ja=\"心当たり\" data-reading=\"こころあたり\" data-en=\"an idea of what it is, recollection\"><ruby>心当た<rt>こころあた</rt></ruby>りのない</span>メッセージのリンクは<ruby>開か<rt>ひらか</rt></ruby>ず、<ruby>個人情報<rt>こじんじょうほう</rt></ruby>も<ruby>伝え<rt>つたえ</rt></ruby>ないでほしいとしています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "あなたは、何年も使っていない通販サイトのアカウントを、いくつ持っていますか。今日も聞いてくださって、ありがとうございました。また明日。",
+      "zh": "你有多少个好几年没用过的购物网站账号呢？感谢今天的收听，明天见。",
+      "en": "How many accounts do you have on shopping sites you haven't used in years? Thank you for listening today. See you tomorrow.",
+      "tts": "あなたは、何年も使っていない通販サイトのアカウントを、いくつ持っていますか。きょうも聞いてくださって、ありがとうございました。また明日。",
+      "ruby": "あなたは、<ruby>何年<rt>なんねん</rt></ruby>も<ruby>使って<rt>つかって</rt></ruby>いない<ruby>通販<rt>つうはん</rt></ruby>サイトのアカウントを、いくつ<ruby>持っ<rt>もっ</rt></ruby>ていますか。<ruby>今日<rt>きょう</rt></ruby>も<ruby>聞い<rt>きい</rt></ruby>てくださって、ありがとうございました。また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
