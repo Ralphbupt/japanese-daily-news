@@ -1,0 +1,502 @@
+{
+  "episode": 355,
+  "title": "年賀状の受け付け始まる、去年より5日遅く",
+  "titleZh": "日本贺年卡开始受理，比往年晚5天",
+  "titleEn": "Post offices start taking New Year's cards, five days later",
+  "date": "2026-12-20",
+  "source": "NHK / 日本郵便 / LIMO / 熊本日日新聞",
+  "level": "N5-N4",
+  "contentVersion": "2026122001",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "受け付け",
+      "reading": "うけつけ",
+      "en": "accepting; reception",
+      "zh": "受理；接收"
+    },
+    {
+      "ja": "届く",
+      "reading": "とどく",
+      "en": "to arrive; to be delivered",
+      "zh": "送达；寄到"
+    },
+    {
+      "ja": "時期",
+      "reading": "じき",
+      "en": "time; period; season",
+      "zh": "时期；时候"
+    },
+    {
+      "ja": "減る",
+      "reading": "へる",
+      "en": "to decrease; to go down",
+      "zh": "减少"
+    },
+    {
+      "ja": "昔",
+      "reading": "むかし",
+      "en": "long ago; the old days",
+      "zh": "以前；过去"
+    },
+    {
+      "ja": "飾る",
+      "reading": "かざる",
+      "en": "to decorate",
+      "zh": "装饰"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜から(です)",
+      "meaning": "because ~; it's because ~",
+      "meaningZh": "因为……；这是因为……",
+      "formation": "Plain form + からです",
+      "example": "年賀状を出す時期が、前より遅くなっているからです。",
+      "translation": "This is because people are sending their cards later than before.",
+      "note": "Gives the reason for the sentence before.",
+      "noteZh": "说明前一句的理由。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜までに",
+      "meaning": "by ~ (a deadline)",
+      "meaningZh": "在……之前（期限）",
+      "formation": "Time + までに",
+      "example": "12月27日までに出すと、1月1日に届くということです。",
+      "translation": "Cards sent by December 27 will arrive on January 1.",
+      "note": "までに is a deadline; まで alone means until.",
+      "noteZh": "「までに」表示期限，单独的「まで」表示“到……为止”。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜と (condition)",
+      "meaning": "if / when ~, then ~",
+      "meaningZh": "一……就……；如果……就……",
+      "formation": "Verb dictionary form + と",
+      "example": "12月27日までに出すと、1月1日に届くということです。",
+      "translation": "Cards sent by December 27 will arrive on January 1.",
+      "note": "Shows a natural or sure result.",
+      "noteZh": "表示必然或自然会出现的结果。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ように",
+      "meaning": "so that ~",
+      "meaningZh": "为了……；以便……",
+      "formation": "Verb dictionary form + ように",
+      "example": "年賀状は、お正月に届くように送るはがきです。",
+      "translation": "New Year's cards are postcards sent so that they arrive at New Year.",
+      "note": "Shows the goal of an action.",
+      "noteZh": "表示动作的目的。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜られました (passive)",
+      "meaning": "was ~ed",
+      "meaningZh": "被……了",
+      "formation": "Verb passive form (飾る → 飾られる)",
+      "example": "埼玉県の東秩父村では、昔の丸いポストに、お正月の「しめ縄」が飾られました。",
+      "translation": "In Higashichichibu Village, Saitama, a New Year straw rope decoration was put on an old round mailbox.",
+      "note": "Used when who did it is not important.",
+      "noteZh": "用于不需要说明动作执行者的时候。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "来年の年賀状の受け付けが、今日、12月20日から始まります。\n明年贺年卡的受理从今天，12月20日开始。\n受け付け = accepting; reception",
+    "年賀状は、お正月に届くように送るはがきです。\n贺年卡是为了在新年送达而寄出的明信片。\n届く = to arrive; to be delivered",
+    "去年までは、受け付けは12月15日からでしたが、今年は5日遅くなりました。\n到去年为止，受理从12月15日开始，今年晚了5天。",
+    "年賀状を出す時期が、前より遅くなっているからです。\n这是因为人们寄贺年卡的时间比以前晚了。\n時期 = time; period; season",
+    "12月27日までに出すと、1月1日に届くということです。\n据说在12月27日之前寄出，就会在1月1日送到。",
+    "去年までは、12月25日まででした。\n到去年为止，是在12月25日之前。",
+    "年賀はがきは、1枚85円です。\n贺年明信片一张85日元。",
+    "日本郵便は、来年の年賀はがきを、はじめに約5億5600万枚用意しました。\n日本邮政最初为明年准备了约5亿5600万张贺年明信片。",
+    "去年より約26%少なくて、16年続けて減っています。\n比去年少了约26%，已经连续16年减少。\n減る = to decrease; to go down",
+    "埼玉県の東秩父村では、昔の丸いポストに、お正月の「しめ縄」が飾られました。\n在埼玉县东秩父村，老式的圆形邮筒上装饰了新年用的“注连绳”。\n昔 = long ago; the old days\n飾る = to decorate"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December twentieth: in Japan, many people send special postcards for the New Year, and today the post office starts taking them. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "来年の年賀状の受け付けが、今日、12月20日から始まります。",
+      "zh": "明年贺年卡的受理从今天，12月20日开始。",
+      "en": "Post offices start accepting next year's New Year's cards today, December 20.",
+      "ruby": "<ruby>来年<rt>らいねん</rt></ruby>の<ruby>年賀状<rt>ねんがじょう</rt></ruby>の<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"accepting; reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>が、<ruby>今日<rt>きょう</rt></ruby>、12<ruby>月<rt>がつ</rt></ruby>20<ruby>日<rt>にち</rt></ruby>から<ruby>始まり<rt>はじまり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "年賀状は、お正月に届くように送るはがきです。",
+      "zh": "贺年卡是为了在新年送达而寄出的明信片。",
+      "en": "New Year's cards are postcards sent so that they arrive at New Year.",
+      "ruby": "<ruby>年賀状<rt>ねんがじょう</rt></ruby>は、お<ruby>正月<rt>しょうがつ</rt></ruby>に<span class=\"vw\" data-ja=\"届く\" data-reading=\"とどく\" data-en=\"to arrive; to be delivered\"><ruby>届く<rt>とどく</rt></ruby></span>ように<ruby>送る<rt>おくる</rt></ruby>はがきです。"
+    },
+    {
+      "speaker": "news",
+      "text": "去年までは、受け付けは12月15日からでしたが、今年は5日遅くなりました。",
+      "zh": "到去年为止，受理从12月15日开始，今年晚了5天。",
+      "en": "Until last year, acceptance started on December 15, but this year it is 5 days later.",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>までは、<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"accepting; reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>は12<ruby>月<rt>がつ</rt></ruby>15<ruby>日<rt>にち</rt></ruby>からでしたが、<ruby>今年<rt>ことし</rt></ruby>は<ruby>5日<rt>いつか</rt></ruby><ruby>遅く<rt>おそく</rt></ruby>なりました。",
+      "tts": "去年までは、受け付けは12月15日からでしたが、今年はいつか遅くなりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "年賀状を出す時期が、前より遅くなっているからです。",
+      "zh": "这是因为人们寄贺年卡的时间比以前晚了。",
+      "en": "This is because people are sending their cards later than before.",
+      "ruby": "<ruby>年賀状<rt>ねんがじょう</rt></ruby>を<ruby>出す<rt>だす</rt></ruby><span class=\"vw\" data-ja=\"時期\" data-reading=\"じき\" data-en=\"time; period; season\"><ruby>時期<rt>じき</rt></ruby></span>が、<ruby>前<rt>まえ</rt></ruby>より<ruby>遅く<rt>おそく</rt></ruby>なっているからです。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月27日までに出すと、1月1日に届くということです。",
+      "zh": "据说在12月27日之前寄出，就会在1月1日送到。",
+      "en": "Cards sent by December 27 will arrive on January 1.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>までに<ruby>出す<rt>だす</rt></ruby>と、1<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>に<span class=\"vw\" data-ja=\"届く\" data-reading=\"とどく\" data-en=\"to arrive; to be delivered\"><ruby>届く<rt>とどく</rt></ruby></span>ということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "去年までは、12月25日まででした。",
+      "zh": "到去年为止，是在12月25日之前。",
+      "en": "Until last year, the deadline was December 25.",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>までは、12<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>まででした。"
+    },
+    {
+      "speaker": "news",
+      "text": "年賀はがきは、1枚85円です。",
+      "zh": "贺年明信片一张85日元。",
+      "en": "A New Year's postcard costs 85 yen.",
+      "ruby": "<ruby>年賀<rt>ねんが</rt></ruby>はがきは、1<ruby>枚<rt>まい</rt></ruby>85<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "日本郵便は、来年の年賀はがきを、はじめに約5億5600万枚用意しました。",
+      "tts": "日本郵便は、来年の年賀はがきを、はじめにやくごおくごせんろっぴゃくまんまい用意しました。",
+      "zh": "日本邮政最初为明年准备了约5亿5600万张贺年明信片。",
+      "en": "Japan Post first prepared about 556 million New Year's postcards for next year.",
+      "ruby": "<ruby>日本<rt>にっぽん</rt></ruby><ruby>郵便<rt>ゆうびん</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の<ruby>年賀<rt>ねんが</rt></ruby>はがきを、はじめに<ruby>約<rt>やく</rt></ruby>5<ruby>億<rt>おく</rt></ruby>5600<ruby>万枚<rt>まんまい</rt></ruby><ruby>用意し<rt>よういし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "去年より約26%少なくて、16年続けて減っています。",
+      "tts": "去年より約にじゅうろくパーセント少なくて、じゅうろくねん続けて減っています。",
+      "zh": "比去年少了约26%，已经连续16年减少。",
+      "en": "That is about 26% fewer than last year, the 16th year in a row of decline.",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>より<ruby>約<rt>やく</rt></ruby>26%<ruby>少なく<rt>すくなく</rt></ruby>て、16<ruby>年<rt>ねん</rt></ruby><ruby>続け<rt>つづけ</rt></ruby>て<ruby>減っ<rt>へっ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "埼玉県の東秩父村では、昔の丸いポストに、お正月の「しめ縄」が飾られました。",
+      "tts": "埼玉県のひがしちちぶむらでは、昔の丸いポストに、お正月の「しめなわ」が飾られました。",
+      "zh": "在埼玉县东秩父村，老式的圆形邮筒上装饰了新年用的“注连绳”。",
+      "en": "In Higashichichibu Village, Saitama, a New Year straw rope decoration was put on an old round mailbox.",
+      "ruby": "<ruby>埼玉県<rt>さいたまけん</rt></ruby>の<ruby>東秩父<rt>ひがしちちぶ</rt></ruby><ruby>村<rt>むら</rt></ruby>では、<span class=\"vw\" data-ja=\"昔\" data-reading=\"むかし\" data-en=\"long ago; the old days\"><ruby>昔<rt>むかし</rt></ruby></span>の<ruby>丸い<rt>まるい</rt></ruby>ポストに、お<ruby>正月<rt>しょうがつ</rt></ruby>の「しめ<ruby>縄<rt>なわ</rt></ruby>」が<ruby>飾ら<rt>かざら</rt></ruby>れました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "来年の年賀状の受け付けが、今日、12月20日から始まります。",
+      "ruby": "<ruby>来年<rt>らいねん</rt></ruby>の<ruby>年賀状<rt>ねんがじょう</rt></ruby>の<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"accepting; reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>が、<ruby>今日<rt>きょう</rt></ruby>、12<ruby>月<rt>がつ</rt></ruby>20<ruby>日<rt>にち</rt></ruby>から<ruby>始まり<rt>はじまり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Post offices start accepting next year's New Year's cards today, December twentieth."
+    },
+    {
+      "speaker": "vocab",
+      "text": "受け付け",
+      "ruby": "<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"accepting; reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means accepting, or a reception desk. Here, the post office taking the cards."
+    },
+    {
+      "speaker": "slow",
+      "text": "年賀状は、お正月に届くように送るはがきです。",
+      "ruby": "<ruby>年賀状<rt>ねんがじょう</rt></ruby>は、お<ruby>正月<rt>しょうがつ</rt></ruby>に<span class=\"vw\" data-ja=\"届く\" data-reading=\"とどく\" data-en=\"to arrive; to be delivered\"><ruby>届く<rt>とどく</rt></ruby></span>ように<ruby>送る<rt>おくる</rt></ruby>はがきです。"
+    },
+    {
+      "speaker": "host",
+      "text": "New Year's cards are postcards you send so they arrive at New Year."
+    },
+    {
+      "speaker": "vocab",
+      "text": "届く",
+      "ruby": "<span class=\"vw\" data-ja=\"届く\" data-reading=\"とどく\" data-en=\"to arrive; to be delivered\"><ruby>届く<rt>とどく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to arrive, or to be delivered."
+    },
+    {
+      "speaker": "slow",
+      "text": "去年までは、受け付けは12月15日からでしたが、今年は5日遅くなりました。",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>までは、<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"accepting; reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>は12<ruby>月<rt>がつ</rt></ruby>15<ruby>日<rt>にち</rt></ruby>からでしたが、<ruby>今年<rt>ことし</rt></ruby>は<ruby>5日<rt>いつか</rt></ruby><ruby>遅く<rt>おそく</rt></ruby>なりました。",
+      "tts": "去年までは、受け付けは12月15日からでしたが、今年はいつか遅くなりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Until last year, they started taking the cards on December fifteenth, but this year it's five days later."
+    },
+    {
+      "speaker": "slow",
+      "text": "年賀状を出す時期が、前より遅くなっているからです。",
+      "ruby": "<ruby>年賀状<rt>ねんがじょう</rt></ruby>を<ruby>出す<rt>だす</rt></ruby><span class=\"vw\" data-ja=\"時期\" data-reading=\"じき\" data-en=\"time; period; season\"><ruby>時期<rt>じき</rt></ruby></span>が、<ruby>前<rt>まえ</rt></ruby>より<ruby>遅く<rt>おそく</rt></ruby>なっているからです。"
+    },
+    {
+      "speaker": "host",
+      "text": "That's because people are sending their cards later than before."
+    },
+    {
+      "speaker": "vocab",
+      "text": "時期",
+      "ruby": "<span class=\"vw\" data-ja=\"時期\" data-reading=\"じき\" data-en=\"time; period; season\"><ruby>時期<rt>じき</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a time or period, like a season for doing something."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月27日までに出すと、1月1日に届くということです。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>までに<ruby>出す<rt>だす</rt></ruby>と、1<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>に<span class=\"vw\" data-ja=\"届く\" data-reading=\"とどく\" data-en=\"to arrive; to be delivered\"><ruby>届く<rt>とどく</rt></ruby></span>ということです。"
+    },
+    {
+      "speaker": "host",
+      "text": "If you send your card by December twenty-seventh, it will arrive on January first."
+    },
+    {
+      "speaker": "slow",
+      "text": "去年までは、12月25日まででした。",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>までは、12<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>まででした。"
+    },
+    {
+      "speaker": "host",
+      "text": "Until last year, the deadline was December twenty-fifth."
+    },
+    {
+      "speaker": "slow",
+      "text": "年賀はがきは、1枚85円です。",
+      "ruby": "<ruby>年賀<rt>ねんが</rt></ruby>はがきは、1<ruby>枚<rt>まい</rt></ruby>85<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "One New Year's postcard costs eighty-five yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "日本郵便は、来年の年賀はがきを、はじめに約5億5600万枚用意しました。",
+      "tts": "日本郵便は、来年の年賀はがきを、はじめにやくごおくごせんろっぴゃくまんまい用意しました。",
+      "ruby": "<ruby>日本<rt>にっぽん</rt></ruby><ruby>郵便<rt>ゆうびん</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の<ruby>年賀<rt>ねんが</rt></ruby>はがきを、はじめに<ruby>約<rt>やく</rt></ruby>5<ruby>億<rt>おく</rt></ruby>5600<ruby>万枚<rt>まんまい</rt></ruby><ruby>用意し<rt>よういし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Japan Post first prepared about five hundred fifty-six million New Year's postcards for next year."
+    },
+    {
+      "speaker": "slow",
+      "text": "去年より約26%少なくて、16年続けて減っています。",
+      "tts": "去年より約にじゅうろくパーセント少なくて、じゅうろくねん続けて減っています。",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>より<ruby>約<rt>やく</rt></ruby>26%<ruby>少なく<rt>すくなく</rt></ruby>て、16<ruby>年<rt>ねん</rt></ruby><ruby>続け<rt>つづけ</rt></ruby>て<ruby>減っ<rt>へっ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "That's about twenty-six percent fewer than last year, and the number has gone down for sixteen years in a row."
+    },
+    {
+      "speaker": "vocab",
+      "text": "減る",
+      "ruby": "<span class=\"vw\" data-ja=\"減る\" data-reading=\"へる\" data-en=\"to decrease; to go down\"><ruby>減る<rt>へる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to decrease, or to go down."
+    },
+    {
+      "speaker": "slow",
+      "text": "埼玉県の東秩父村では、昔の丸いポストに、お正月の「しめ縄」が飾られました。",
+      "tts": "埼玉県のひがしちちぶむらでは、昔の丸いポストに、お正月の「しめなわ」が飾られました。",
+      "ruby": "<ruby>埼玉県<rt>さいたまけん</rt></ruby>の<ruby>東秩父<rt>ひがしちちぶ</rt></ruby><ruby>村<rt>むら</rt></ruby>では、<span class=\"vw\" data-ja=\"昔\" data-reading=\"むかし\" data-en=\"long ago; the old days\"><ruby>昔<rt>むかし</rt></ruby></span>の<ruby>丸い<rt>まるい</rt></ruby>ポストに、お<ruby>正月<rt>しょうがつ</rt></ruby>の「しめ<ruby>縄<rt>なわ</rt></ruby>」が<ruby>飾ら<rt>かざら</rt></ruby>れました。"
+    },
+    {
+      "speaker": "host",
+      "text": "In a village in Saitama, near Tokyo, an old round mailbox was decorated with a New Year straw rope."
+    },
+    {
+      "speaker": "vocab",
+      "text": "昔",
+      "ruby": "<span class=\"vw\" data-ja=\"昔\" data-reading=\"むかし\" data-en=\"long ago; the old days\"><ruby>昔<rt>むかし</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means long ago, or the old days."
+    },
+    {
+      "speaker": "vocab",
+      "text": "飾る",
+      "ruby": "<span class=\"vw\" data-ja=\"飾る\" data-reading=\"かざる\" data-en=\"to decorate\"><ruby>飾る<rt>かざる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to decorate."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "来年の年賀状の受け付けが、今日、12月20日から始まります。",
+      "zh": "明年贺年卡的受理从今天，12月20日开始。",
+      "en": "Post offices start accepting next year's New Year's cards today, December 20.",
+      "ruby": "<ruby>来年<rt>らいねん</rt></ruby>の<ruby>年賀状<rt>ねんがじょう</rt></ruby>の<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"accepting; reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>が、<ruby>今日<rt>きょう</rt></ruby>、12<ruby>月<rt>がつ</rt></ruby>20<ruby>日<rt>にち</rt></ruby>から<ruby>始まり<rt>はじまり</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "年賀状は、お正月に届くように送るはがきです。",
+      "zh": "贺年卡是为了在新年送达而寄出的明信片。",
+      "en": "New Year's cards are postcards sent so that they arrive at New Year.",
+      "ruby": "<ruby>年賀状<rt>ねんがじょう</rt></ruby>は、お<ruby>正月<rt>しょうがつ</rt></ruby>に<span class=\"vw\" data-ja=\"届く\" data-reading=\"とどく\" data-en=\"to arrive; to be delivered\"><ruby>届く<rt>とどく</rt></ruby></span>ように<ruby>送る<rt>おくる</rt></ruby>はがきです。"
+    },
+    {
+      "speaker": "news",
+      "text": "去年までは、受け付けは12月15日からでしたが、今年は5日遅くなりました。",
+      "zh": "到去年为止，受理从12月15日开始，今年晚了5天。",
+      "en": "Until last year, acceptance started on December 15, but this year it is 5 days later.",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>までは、<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"accepting; reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>は12<ruby>月<rt>がつ</rt></ruby>15<ruby>日<rt>にち</rt></ruby>からでしたが、<ruby>今年<rt>ことし</rt></ruby>は<ruby>5日<rt>いつか</rt></ruby><ruby>遅く<rt>おそく</rt></ruby>なりました。",
+      "tts": "去年までは、受け付けは12月15日からでしたが、今年はいつか遅くなりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "年賀状を出す時期が、前より遅くなっているからです。",
+      "zh": "这是因为人们寄贺年卡的时间比以前晚了。",
+      "en": "This is because people are sending their cards later than before.",
+      "ruby": "<ruby>年賀状<rt>ねんがじょう</rt></ruby>を<ruby>出す<rt>だす</rt></ruby><span class=\"vw\" data-ja=\"時期\" data-reading=\"じき\" data-en=\"time; period; season\"><ruby>時期<rt>じき</rt></ruby></span>が、<ruby>前<rt>まえ</rt></ruby>より<ruby>遅く<rt>おそく</rt></ruby>なっているからです。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月27日までに出すと、1月1日に届くということです。",
+      "zh": "据说在12月27日之前寄出，就会在1月1日送到。",
+      "en": "Cards sent by December 27 will arrive on January 1.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>までに<ruby>出す<rt>だす</rt></ruby>と、1<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>に<span class=\"vw\" data-ja=\"届く\" data-reading=\"とどく\" data-en=\"to arrive; to be delivered\"><ruby>届く<rt>とどく</rt></ruby></span>ということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "去年までは、12月25日まででした。",
+      "zh": "到去年为止，是在12月25日之前。",
+      "en": "Until last year, the deadline was December 25.",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>までは、12<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>まででした。"
+    },
+    {
+      "speaker": "news",
+      "text": "年賀はがきは、1枚85円です。",
+      "zh": "贺年明信片一张85日元。",
+      "en": "A New Year's postcard costs 85 yen.",
+      "ruby": "<ruby>年賀<rt>ねんが</rt></ruby>はがきは、1<ruby>枚<rt>まい</rt></ruby>85<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "日本郵便は、来年の年賀はがきを、はじめに約5億5600万枚用意しました。",
+      "tts": "日本郵便は、来年の年賀はがきを、はじめにやくごおくごせんろっぴゃくまんまい用意しました。",
+      "zh": "日本邮政最初为明年准备了约5亿5600万张贺年明信片。",
+      "en": "Japan Post first prepared about 556 million New Year's postcards for next year.",
+      "ruby": "<ruby>日本<rt>にっぽん</rt></ruby><ruby>郵便<rt>ゆうびん</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の<ruby>年賀<rt>ねんが</rt></ruby>はがきを、はじめに<ruby>約<rt>やく</rt></ruby>5<ruby>億<rt>おく</rt></ruby>5600<ruby>万枚<rt>まんまい</rt></ruby><ruby>用意し<rt>よういし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "去年より約26%少なくて、16年続けて減っています。",
+      "tts": "去年より約にじゅうろくパーセント少なくて、じゅうろくねん続けて減っています。",
+      "zh": "比去年少了约26%，已经连续16年减少。",
+      "en": "That is about 26% fewer than last year, the 16th year in a row of decline.",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>より<ruby>約<rt>やく</rt></ruby>26%<ruby>少なく<rt>すくなく</rt></ruby>て、16<ruby>年<rt>ねん</rt></ruby><ruby>続け<rt>つづけ</rt></ruby>て<ruby>減っ<rt>へっ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "埼玉県の東秩父村では、昔の丸いポストに、お正月の「しめ縄」が飾られました。",
+      "tts": "埼玉県のひがしちちぶむらでは、昔の丸いポストに、お正月の「しめなわ」が飾られました。",
+      "zh": "在埼玉县东秩父村，老式的圆形邮筒上装饰了新年用的“注连绳”。",
+      "en": "In Higashichichibu Village, Saitama, a New Year straw rope decoration was put on an old round mailbox.",
+      "ruby": "<ruby>埼玉県<rt>さいたまけん</rt></ruby>の<ruby>東秩父<rt>ひがしちちぶ</rt></ruby><ruby>村<rt>むら</rt></ruby>では、<span class=\"vw\" data-ja=\"昔\" data-reading=\"むかし\" data-en=\"long ago; the old days\"><ruby>昔<rt>むかし</rt></ruby></span>の<ruby>丸い<rt>まるい</rt></ruby>ポストに、お<ruby>正月<rt>しょうがつ</rt></ruby>の「しめ<ruby>縄<rt>なわ</rt></ruby>」が<ruby>飾ら<rt>かざら</rt></ruby>れました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen to each question and try to answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "年賀状の受け付けは、何日から始まりますか。",
+      "ruby": "<ruby>年賀状<rt>ねんがじょう</rt></ruby>の<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"accepting; reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>は、<ruby>何日<rt>なんにち</rt></ruby>から<ruby>始まり<rt>はじまり</rt></ruby>ますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "From December twentieth, today."
+    },
+    {
+      "speaker": "slow",
+      "text": "去年までは、受け付けは何日からでしたか。",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>までは、<span class=\"vw\" data-ja=\"受け付け\" data-reading=\"うけつけ\" data-en=\"accepting; reception\"><ruby>受け付け<rt>うけつけ</rt></ruby></span>は<ruby>何日<rt>なんにち</rt></ruby>からでしたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "From December fifteenth."
+    },
+    {
+      "speaker": "slow",
+      "text": "何日までに出すと、1月1日に届きますか。",
+      "ruby": "<ruby>何日<rt>なんにち</rt></ruby>までに<ruby>出す<rt>だす</rt></ruby>と、1<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>に<ruby>届き<rt>とどき</rt></ruby>ますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "By December twenty-seventh."
+    },
+    {
+      "speaker": "slow",
+      "text": "年賀はがきは、1枚いくらですか。",
+      "ruby": "<ruby>年賀<rt>ねんが</rt></ruby>はがきは、1<ruby>枚<rt>まい</rt></ruby>いくらですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Eighty-five yen."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
