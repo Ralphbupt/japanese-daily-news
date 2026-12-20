@@ -1,0 +1,497 @@
+{
+  "episode": 357,
+  "title": "旭山動物園で冬の「ペンギンの散歩」始まる",
+  "titleZh": "旭山动物园冬季“企鹅散步”开始",
+  "titleEn": "Asahiyama Zoo's winter penguin walk begins",
+  "date": "2026-12-21",
+  "source": "旭山動物園 / デイリースポーツ（共同通信）/ HBC",
+  "level": "N5-N4",
+  "contentVersion": "2026122101",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "運動不足",
+      "reading": "うんどうぶそく",
+      "en": "lack of exercise",
+      "zh": "运动不足"
+    },
+    {
+      "ja": "野生",
+      "reading": "やせい",
+      "en": "wild (animal)",
+      "zh": "野生"
+    },
+    {
+      "ja": "群れ",
+      "reading": "むれ",
+      "en": "group; flock",
+      "zh": "群；群体"
+    },
+    {
+      "ja": "練習",
+      "reading": "れんしゅう",
+      "en": "practice",
+      "zh": "练习"
+    },
+    {
+      "ja": "ついて行く",
+      "reading": "ついていく",
+      "en": "to follow; to go along with",
+      "zh": "跟着走；跟随"
+    },
+    {
+      "ja": "続く",
+      "reading": "つづく",
+      "en": "to continue",
+      "zh": "持续；继续"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜やすい",
+      "meaning": "easy to ~; tend to ~",
+      "meaningZh": "容易……",
+      "formation": "Verb stem + やすい (なる → なりやすい)",
+      "example": "冬は運動不足になりやすいので、毎年この散歩をしています。",
+      "translation": "Penguins tend not to get enough exercise in winter, so the zoo holds this walk every year.",
+      "note": "With things like illness or problems, it means something happens easily.",
+      "noteZh": "用于生病、问题等时，表示“容易发生”。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜てはいけません",
+      "meaning": "must not ~",
+      "meaningZh": "不可以……；不准……",
+      "formation": "Verb te-form + はいけません",
+      "example": "写真を撮るとき、フラッシュを使ってはいけません。",
+      "translation": "When taking photos, you must not use a flash.",
+      "note": "A clear rule saying something is not allowed.",
+      "noteZh": "明确表示禁止。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜ことができる",
+      "meaning": "can ~; be able to ~",
+      "meaningZh": "能……；可以……",
+      "formation": "Verb dictionary form + ことができる",
+      "example": "見に来た大学生は、「毎年来ていますが、初めて見ることができました。うれしいです」と話していました。",
+      "translation": "A university student who came to watch said, \"I come every year, but this is the first time I could see it. I'm happy.\"",
+      "note": "A slightly more formal way to say you can do something.",
+      "noteZh": "表示能力或可能，语气比可能形稍正式。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜予定です",
+      "meaning": "be planned to ~; be scheduled to ~",
+      "meaningZh": "预定……；计划……",
+      "formation": "Verb dictionary form + 予定です",
+      "example": "散歩は、雪がなくなる3月の中ごろまで続く予定です。",
+      "translation": "The walks are planned to continue until around mid-March, when the snow is gone.",
+      "note": "Used for plans and schedules that are already decided.",
+      "noteZh": "用于已经定好的计划或日程。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜て、〜 (sequence)",
+      "meaning": "do ~ and then ~",
+      "meaningZh": "……然后……",
+      "formation": "Verb te-form + next verb",
+      "example": "19日の練習では、ジェンツーペンギン2羽が前を歩いて、キングペンギン10羽がついて行きました。",
+      "translation": "In a practice walk on the 19th, 2 gentoo penguins walked in front, and 10 king penguins followed them.",
+      "note": "Links two actions in order.",
+      "noteZh": "按顺序连接两个动作。",
+      "level": "N5"
+    }
+  ],
+  "practiceZh": [
+    "北海道旭川市の旭山動物園で、20日から冬の「ペンギンの散歩」が始まりました。\n北海道旭川市的旭山动物园从20日开始了冬季的“企鹅散步”。",
+    "ペンギンたちが、雪の道を歩いて、動物園の中を散歩します。\n企鹅们走在雪路上，在动物园里散步。",
+    "冬は運動不足になりやすいので、毎年この散歩をしています。\n冬天企鹅容易运动不足，所以每年都会举行这个散步活动。\n運動不足 = lack of exercise",
+    "野生のキングペンギンは、群れになって歩いて、海へ行きます。\n野生的王企鹅会成群结队地走向大海。\n野生 = wild (animal)\n群れ = group; flock",
+    "19日の練習では、ジェンツーペンギン2羽が前を歩いて、キングペンギン10羽がついて行きました。\n在19日的练习中，2只巴布亚企鹅走在前面，10只王企鹅跟在后面。\n練習 = practice\nついて行く = to follow; to go along with",
+    "ペンギンたちは、約500メートルのコースを、ゆっくり歩きました。\n企鹅们慢慢地走完了约500米的路线。",
+    "見に来た大学生は、「毎年来ていますが、初めて見ることができました。うれしいです」と話していました。\n来参观的一名大学生说：“我每年都来，这是第一次看到，很开心。”",
+    "散歩は、毎日、午前11時と午後2時半の2回です。\n散步每天两次，分别在上午11点和下午2点半。",
+    "写真を撮るとき、フラッシュを使ってはいけません。\n拍照时不能使用闪光灯。",
+    "散歩は、雪がなくなる3月の中ごろまで続く予定です。\n散步活动预计会持续到积雪消失的3月中旬左右。\n続く = to continue"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December twenty-first: a zoo in snowy northern Japan has started its famous winter event, penguins out for a walk. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "北海道旭川市の旭山動物園で、20日から冬の「ペンギンの散歩」が始まりました。",
+      "zh": "北海道旭川市的旭山动物园从20日开始了冬季的“企鹅散步”。",
+      "en": "Asahiyama Zoo in Asahikawa, Hokkaido, started its winter \"penguin walk\" on the 20th.",
+      "tts": "北海道あさひかわしのあさひやまどうぶつえんで、はつかから冬の「ペンギンの散歩」が始まりました。",
+      "ruby": "<ruby>北海道<rt>ほっかいどう</rt></ruby><ruby>旭川市<rt>あさひかわし</rt></ruby>の<ruby>旭山<rt>あさひやま</rt></ruby><ruby>動物園<rt>どうぶつえん</rt></ruby>で、<ruby>20日<rt>はつか</rt></ruby>から<ruby>冬<rt>ふゆ</rt></ruby>の「ペンギンの<ruby>散歩<rt>さんぽ</rt></ruby>」が<ruby>始まり<rt>はじまり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ペンギンたちが、雪の道を歩いて、動物園の中を散歩します。",
+      "zh": "企鹅们走在雪路上，在动物园里散步。",
+      "en": "The penguins walk along snowy paths around the zoo.",
+      "ruby": "ペンギンたちが、<ruby>雪<rt>ゆき</rt></ruby>の<ruby>道<rt>みち</rt></ruby>を<ruby>歩い<rt>あるい</rt></ruby>て、<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>を<ruby>散歩<rt>さんぽ</rt></ruby>します。"
+    },
+    {
+      "speaker": "news",
+      "text": "冬は運動不足になりやすいので、毎年この散歩をしています。",
+      "zh": "冬天企鹅容易运动不足，所以每年都会举行这个散步活动。",
+      "en": "Penguins tend not to get enough exercise in winter, so the zoo holds this walk every year.",
+      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>は<span class=\"vw\" data-ja=\"運動不足\" data-reading=\"うんどうぶそく\" data-en=\"lack of exercise\"><ruby>運動不足<rt>うんどうぶそく</rt></ruby></span>になりやすいので、<ruby>毎年<rt>まいとし</rt></ruby>この<ruby>散歩<rt>さんぽ</rt></ruby>をしています。"
+    },
+    {
+      "speaker": "news",
+      "text": "野生のキングペンギンは、群れになって歩いて、海へ行きます。",
+      "zh": "野生的王企鹅会成群结队地走向大海。",
+      "en": "Wild king penguins walk together in groups to the sea.",
+      "ruby": "<span class=\"vw\" data-ja=\"野生\" data-reading=\"やせい\" data-en=\"wild (animal)\"><ruby>野生<rt>やせい</rt></ruby></span>のキングペンギンは、<span class=\"vw\" data-ja=\"群れ\" data-reading=\"むれ\" data-en=\"group; flock\"><ruby>群れ<rt>むれ</rt></ruby></span>になって<ruby>歩い<rt>あるい</rt></ruby>て、<ruby>海<rt>うみ</rt></ruby>へ<ruby>行き<rt>いき</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "19日の練習では、ジェンツーペンギン2羽が前を歩いて、キングペンギン10羽がついて行きました。",
+      "zh": "在19日的练习中，2只巴布亚企鹅走在前面，10只王企鹅跟在后面。",
+      "en": "In a practice walk on the 19th, 2 gentoo penguins walked in front, and 10 king penguins followed them.",
+      "tts": "19日の練習では、ジェンツーペンギンにわが前を歩いて、キングペンギンじゅうわがついて行きました。",
+      "ruby": "19<ruby>日<rt>にち</rt></ruby>の<span class=\"vw\" data-ja=\"練習\" data-reading=\"れんしゅう\" data-en=\"practice\"><ruby>練習<rt>れんしゅう</rt></ruby></span>では、ジェンツーペンギン2<ruby>羽<rt>わ</rt></ruby>が<ruby>前<rt>まえ</rt></ruby>を<ruby>歩い<rt>あるい</rt></ruby>て、キングペンギン10<ruby>羽<rt>わ</rt></ruby>が<span class=\"vw\" data-ja=\"ついて行く\" data-reading=\"ついていく\" data-en=\"to follow; to go along with\">ついて<ruby>行き<rt>いき</rt></ruby></span>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ペンギンたちは、約500メートルのコースを、ゆっくり歩きました。",
+      "zh": "企鹅们慢慢地走完了约500米的路线。",
+      "en": "The penguins slowly walked a course of about 500 meters.",
+      "ruby": "ペンギンたちは、<ruby>約<rt>やく</rt></ruby>500メートルのコースを、ゆっくり<ruby>歩き<rt>あるき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "見に来た大学生は、「毎年来ていますが、初めて見ることができました。うれしいです」と話していました。",
+      "zh": "来参观的一名大学生说：“我每年都来，这是第一次看到，很开心。”",
+      "en": "A university student who came to watch said, \"I come every year, but this is the first time I could see it. I'm happy.\"",
+      "ruby": "<ruby>見に<rt>みに</rt></ruby><ruby>来た<rt>きた</rt></ruby><ruby>大学生<rt>だいがくせい</rt></ruby>は、「<ruby>毎年<rt>まいとし</rt></ruby><ruby>来て<rt>きて</rt></ruby>いますが、<ruby>初めて<rt>はじめて</rt></ruby><ruby>見る<rt>みる</rt></ruby>ことができました。うれしいです」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "散歩は、毎日、午前11時と午後2時半の2回です。",
+      "zh": "散步每天两次，分别在上午11点和下午2点半。",
+      "en": "The walk takes place twice a day, at 11 a.m. and 2:30 p.m.",
+      "ruby": "<ruby>散歩<rt>さんぽ</rt></ruby>は、<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>午前<rt>ごぜん</rt></ruby>11<ruby>時<rt>じ</rt></ruby>と<ruby>午後<rt>ごご</rt></ruby>2<ruby>時半<rt>じはん</rt></ruby>の2<ruby>回<rt>かい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "写真を撮るとき、フラッシュを使ってはいけません。",
+      "zh": "拍照时不能使用闪光灯。",
+      "en": "When taking photos, you must not use a flash.",
+      "ruby": "<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮る<rt>とる</rt></ruby>とき、フラッシュを<ruby>使って<rt>つかって</rt></ruby>はいけません。"
+    },
+    {
+      "speaker": "news",
+      "text": "散歩は、雪がなくなる3月の中ごろまで続く予定です。",
+      "zh": "散步活动预计会持续到积雪消失的3月中旬左右。",
+      "en": "The walks are planned to continue until around mid-March, when the snow is gone.",
+      "ruby": "<ruby>散歩<rt>さんぽ</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>がなくなる3<ruby>月<rt>がつ</rt></ruby>の<ruby>中ごろ<rt>なかごろ</rt></ruby>まで<span class=\"vw\" data-ja=\"続く\" data-reading=\"つづく\" data-en=\"to continue\"><ruby>続く<rt>つづく</rt></ruby></span><ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "北海道旭川市の旭山動物園で、20日から冬の「ペンギンの散歩」が始まりました。",
+      "tts": "北海道あさひかわしのあさひやまどうぶつえんで、はつかから冬の「ペンギンの散歩」が始まりました。",
+      "ruby": "<ruby>北海道<rt>ほっかいどう</rt></ruby><ruby>旭川市<rt>あさひかわし</rt></ruby>の<ruby>旭山<rt>あさひやま</rt></ruby><ruby>動物園<rt>どうぶつえん</rt></ruby>で、<ruby>20日<rt>はつか</rt></ruby>から<ruby>冬<rt>ふゆ</rt></ruby>の「ペンギンの<ruby>散歩<rt>さんぽ</rt></ruby>」が<ruby>始まり<rt>はじまり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Asahiyama Zoo in the city of Asahikawa, Hokkaido, started its winter penguin walk on the twentieth."
+    },
+    {
+      "speaker": "slow",
+      "text": "ペンギンたちが、雪の道を歩いて、動物園の中を散歩します。",
+      "ruby": "ペンギンたちが、<ruby>雪<rt>ゆき</rt></ruby>の<ruby>道<rt>みち</rt></ruby>を<ruby>歩い<rt>あるい</rt></ruby>て、<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>を<ruby>散歩<rt>さんぽ</rt></ruby>します。"
+    },
+    {
+      "speaker": "host",
+      "text": "The penguins walk along snowy paths around the zoo."
+    },
+    {
+      "speaker": "slow",
+      "text": "冬は運動不足になりやすいので、毎年この散歩をしています。",
+      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>は<span class=\"vw\" data-ja=\"運動不足\" data-reading=\"うんどうぶそく\" data-en=\"lack of exercise\"><ruby>運動不足<rt>うんどうぶそく</rt></ruby></span>になりやすいので、<ruby>毎年<rt>まいとし</rt></ruby>この<ruby>散歩<rt>さんぽ</rt></ruby>をしています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Penguins tend not to get enough exercise in winter, so the zoo holds this walk every year."
+    },
+    {
+      "speaker": "vocab",
+      "text": "運動不足",
+      "ruby": "<span class=\"vw\" data-ja=\"運動不足\" data-reading=\"うんどうぶそく\" data-en=\"lack of exercise\"><ruby>運動不足<rt>うんどうぶそく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a lack of exercise."
+    },
+    {
+      "speaker": "slow",
+      "text": "野生のキングペンギンは、群れになって歩いて、海へ行きます。",
+      "ruby": "<span class=\"vw\" data-ja=\"野生\" data-reading=\"やせい\" data-en=\"wild (animal)\"><ruby>野生<rt>やせい</rt></ruby></span>のキングペンギンは、<span class=\"vw\" data-ja=\"群れ\" data-reading=\"むれ\" data-en=\"group; flock\"><ruby>群れ<rt>むれ</rt></ruby></span>になって<ruby>歩い<rt>あるい</rt></ruby>て、<ruby>海<rt>うみ</rt></ruby>へ<ruby>行き<rt>いき</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Wild king penguins walk together in groups to the sea."
+    },
+    {
+      "speaker": "vocab",
+      "text": "野生",
+      "ruby": "<span class=\"vw\" data-ja=\"野生\" data-reading=\"やせい\" data-en=\"wild (animal)\"><ruby>野生<rt>やせい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means wild, for animals living in nature."
+    },
+    {
+      "speaker": "vocab",
+      "text": "群れ",
+      "ruby": "<span class=\"vw\" data-ja=\"群れ\" data-reading=\"むれ\" data-en=\"group; flock\"><ruby>群れ<rt>むれ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a group of animals, like a flock."
+    },
+    {
+      "speaker": "slow",
+      "text": "19日の練習では、ジェンツーペンギン2羽が前を歩いて、キングペンギン10羽がついて行きました。",
+      "tts": "19日の練習では、ジェンツーペンギンにわが前を歩いて、キングペンギンじゅうわがついて行きました。",
+      "ruby": "19<ruby>日<rt>にち</rt></ruby>の<span class=\"vw\" data-ja=\"練習\" data-reading=\"れんしゅう\" data-en=\"practice\"><ruby>練習<rt>れんしゅう</rt></ruby></span>では、ジェンツーペンギン2<ruby>羽<rt>わ</rt></ruby>が<ruby>前<rt>まえ</rt></ruby>を<ruby>歩い<rt>あるい</rt></ruby>て、キングペンギン10<ruby>羽<rt>わ</rt></ruby>が<span class=\"vw\" data-ja=\"ついて行く\" data-reading=\"ついていく\" data-en=\"to follow; to go along with\">ついて<ruby>行き<rt>いき</rt></ruby></span>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "In a practice walk on the nineteenth, two gentoo penguins walked in front, and ten king penguins followed them."
+    },
+    {
+      "speaker": "vocab",
+      "text": "練習",
+      "ruby": "<span class=\"vw\" data-ja=\"練習\" data-reading=\"れんしゅう\" data-en=\"practice\"><ruby>練習<rt>れんしゅう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means practice."
+    },
+    {
+      "speaker": "vocab",
+      "text": "ついて行く",
+      "ruby": "<span class=\"vw\" data-ja=\"ついて行く\" data-reading=\"ついていく\" data-en=\"to follow; to go along with\">ついて<ruby>行く<rt>いく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to follow someone, or go along behind them."
+    },
+    {
+      "speaker": "slow",
+      "text": "ペンギンたちは、約500メートルのコースを、ゆっくり歩きました。",
+      "ruby": "ペンギンたちは、<ruby>約<rt>やく</rt></ruby>500メートルのコースを、ゆっくり<ruby>歩き<rt>あるき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The penguins slowly walked a course of about five hundred meters."
+    },
+    {
+      "speaker": "slow",
+      "text": "見に来た大学生は、「毎年来ていますが、初めて見ることができました。うれしいです」と話していました。",
+      "ruby": "<ruby>見に<rt>みに</rt></ruby><ruby>来た<rt>きた</rt></ruby><ruby>大学生<rt>だいがくせい</rt></ruby>は、「<ruby>毎年<rt>まいとし</rt></ruby><ruby>来て<rt>きて</rt></ruby>いますが、<ruby>初めて<rt>はじめて</rt></ruby><ruby>見る<rt>みる</rt></ruby>ことができました。うれしいです」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A university student who came to watch said, \"I come every year, but this is the first time I could see it. I'm happy.\""
+    },
+    {
+      "speaker": "slow",
+      "text": "散歩は、毎日、午前11時と午後2時半の2回です。",
+      "ruby": "<ruby>散歩<rt>さんぽ</rt></ruby>は、<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>午前<rt>ごぜん</rt></ruby>11<ruby>時<rt>じ</rt></ruby>と<ruby>午後<rt>ごご</rt></ruby>2<ruby>時半<rt>じはん</rt></ruby>の2<ruby>回<rt>かい</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The walk happens twice a day, at eleven in the morning and two thirty in the afternoon."
+    },
+    {
+      "speaker": "slow",
+      "text": "写真を撮るとき、フラッシュを使ってはいけません。",
+      "ruby": "<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮る<rt>とる</rt></ruby>とき、フラッシュを<ruby>使って<rt>つかって</rt></ruby>はいけません。"
+    },
+    {
+      "speaker": "host",
+      "text": "When you take photos, you must not use a flash."
+    },
+    {
+      "speaker": "slow",
+      "text": "散歩は、雪がなくなる3月の中ごろまで続く予定です。",
+      "ruby": "<ruby>散歩<rt>さんぽ</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>がなくなる3<ruby>月<rt>がつ</rt></ruby>の<ruby>中ごろ<rt>なかごろ</rt></ruby>まで<span class=\"vw\" data-ja=\"続く\" data-reading=\"つづく\" data-en=\"to continue\"><ruby>続く<rt>つづく</rt></ruby></span><ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The walks are planned to continue until around the middle of March, when the snow is gone."
+    },
+    {
+      "speaker": "vocab",
+      "text": "続く",
+      "ruby": "<span class=\"vw\" data-ja=\"続く\" data-reading=\"つづく\" data-en=\"to continue\"><ruby>続く<rt>つづく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to continue."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "北海道旭川市の旭山動物園で、20日から冬の「ペンギンの散歩」が始まりました。",
+      "zh": "北海道旭川市的旭山动物园从20日开始了冬季的“企鹅散步”。",
+      "en": "Asahiyama Zoo in Asahikawa, Hokkaido, started its winter \"penguin walk\" on the 20th.",
+      "tts": "北海道あさひかわしのあさひやまどうぶつえんで、はつかから冬の「ペンギンの散歩」が始まりました。",
+      "ruby": "<ruby>北海道<rt>ほっかいどう</rt></ruby><ruby>旭川市<rt>あさひかわし</rt></ruby>の<ruby>旭山<rt>あさひやま</rt></ruby><ruby>動物園<rt>どうぶつえん</rt></ruby>で、<ruby>20日<rt>はつか</rt></ruby>から<ruby>冬<rt>ふゆ</rt></ruby>の「ペンギンの<ruby>散歩<rt>さんぽ</rt></ruby>」が<ruby>始まり<rt>はじまり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ペンギンたちが、雪の道を歩いて、動物園の中を散歩します。",
+      "zh": "企鹅们走在雪路上，在动物园里散步。",
+      "en": "The penguins walk along snowy paths around the zoo.",
+      "ruby": "ペンギンたちが、<ruby>雪<rt>ゆき</rt></ruby>の<ruby>道<rt>みち</rt></ruby>を<ruby>歩い<rt>あるい</rt></ruby>て、<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>を<ruby>散歩<rt>さんぽ</rt></ruby>します。"
+    },
+    {
+      "speaker": "news",
+      "text": "冬は運動不足になりやすいので、毎年この散歩をしています。",
+      "zh": "冬天企鹅容易运动不足，所以每年都会举行这个散步活动。",
+      "en": "Penguins tend not to get enough exercise in winter, so the zoo holds this walk every year.",
+      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>は<span class=\"vw\" data-ja=\"運動不足\" data-reading=\"うんどうぶそく\" data-en=\"lack of exercise\"><ruby>運動不足<rt>うんどうぶそく</rt></ruby></span>になりやすいので、<ruby>毎年<rt>まいとし</rt></ruby>この<ruby>散歩<rt>さんぽ</rt></ruby>をしています。"
+    },
+    {
+      "speaker": "news",
+      "text": "野生のキングペンギンは、群れになって歩いて、海へ行きます。",
+      "zh": "野生的王企鹅会成群结队地走向大海。",
+      "en": "Wild king penguins walk together in groups to the sea.",
+      "ruby": "<span class=\"vw\" data-ja=\"野生\" data-reading=\"やせい\" data-en=\"wild (animal)\"><ruby>野生<rt>やせい</rt></ruby></span>のキングペンギンは、<span class=\"vw\" data-ja=\"群れ\" data-reading=\"むれ\" data-en=\"group; flock\"><ruby>群れ<rt>むれ</rt></ruby></span>になって<ruby>歩い<rt>あるい</rt></ruby>て、<ruby>海<rt>うみ</rt></ruby>へ<ruby>行き<rt>いき</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "19日の練習では、ジェンツーペンギン2羽が前を歩いて、キングペンギン10羽がついて行きました。",
+      "zh": "在19日的练习中，2只巴布亚企鹅走在前面，10只王企鹅跟在后面。",
+      "en": "In a practice walk on the 19th, 2 gentoo penguins walked in front, and 10 king penguins followed them.",
+      "tts": "19日の練習では、ジェンツーペンギンにわが前を歩いて、キングペンギンじゅうわがついて行きました。",
+      "ruby": "19<ruby>日<rt>にち</rt></ruby>の<span class=\"vw\" data-ja=\"練習\" data-reading=\"れんしゅう\" data-en=\"practice\"><ruby>練習<rt>れんしゅう</rt></ruby></span>では、ジェンツーペンギン2<ruby>羽<rt>わ</rt></ruby>が<ruby>前<rt>まえ</rt></ruby>を<ruby>歩い<rt>あるい</rt></ruby>て、キングペンギン10<ruby>羽<rt>わ</rt></ruby>が<span class=\"vw\" data-ja=\"ついて行く\" data-reading=\"ついていく\" data-en=\"to follow; to go along with\">ついて<ruby>行き<rt>いき</rt></ruby></span>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ペンギンたちは、約500メートルのコースを、ゆっくり歩きました。",
+      "zh": "企鹅们慢慢地走完了约500米的路线。",
+      "en": "The penguins slowly walked a course of about 500 meters.",
+      "ruby": "ペンギンたちは、<ruby>約<rt>やく</rt></ruby>500メートルのコースを、ゆっくり<ruby>歩き<rt>あるき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "見に来た大学生は、「毎年来ていますが、初めて見ることができました。うれしいです」と話していました。",
+      "zh": "来参观的一名大学生说：“我每年都来，这是第一次看到，很开心。”",
+      "en": "A university student who came to watch said, \"I come every year, but this is the first time I could see it. I'm happy.\"",
+      "ruby": "<ruby>見に<rt>みに</rt></ruby><ruby>来た<rt>きた</rt></ruby><ruby>大学生<rt>だいがくせい</rt></ruby>は、「<ruby>毎年<rt>まいとし</rt></ruby><ruby>来て<rt>きて</rt></ruby>いますが、<ruby>初めて<rt>はじめて</rt></ruby><ruby>見る<rt>みる</rt></ruby>ことができました。うれしいです」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "散歩は、毎日、午前11時と午後2時半の2回です。",
+      "zh": "散步每天两次，分别在上午11点和下午2点半。",
+      "en": "The walk takes place twice a day, at 11 a.m. and 2:30 p.m.",
+      "ruby": "<ruby>散歩<rt>さんぽ</rt></ruby>は、<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>午前<rt>ごぜん</rt></ruby>11<ruby>時<rt>じ</rt></ruby>と<ruby>午後<rt>ごご</rt></ruby>2<ruby>時半<rt>じはん</rt></ruby>の2<ruby>回<rt>かい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "写真を撮るとき、フラッシュを使ってはいけません。",
+      "zh": "拍照时不能使用闪光灯。",
+      "en": "When taking photos, you must not use a flash.",
+      "ruby": "<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮る<rt>とる</rt></ruby>とき、フラッシュを<ruby>使って<rt>つかって</rt></ruby>はいけません。"
+    },
+    {
+      "speaker": "news",
+      "text": "散歩は、雪がなくなる3月の中ごろまで続く予定です。",
+      "zh": "散步活动预计会持续到积雪消失的3月中旬左右。",
+      "en": "The walks are planned to continue until around mid-March, when the snow is gone.",
+      "ruby": "<ruby>散歩<rt>さんぽ</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>がなくなる3<ruby>月<rt>がつ</rt></ruby>の<ruby>中ごろ<rt>なかごろ</rt></ruby>まで<span class=\"vw\" data-ja=\"続く\" data-reading=\"つづく\" data-en=\"to continue\"><ruby>続く<rt>つづく</rt></ruby></span><ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen to each question and try to answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "ペンギンの散歩は、何日から始まりましたか。",
+      "ruby": "ペンギンの<ruby>散歩<rt>さんぽ</rt></ruby>は、<ruby>何日<rt>なんにち</rt></ruby>から<ruby>始まり<rt>はじまり</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "From December twentieth."
+    },
+    {
+      "speaker": "slow",
+      "text": "19日の練習で、キングペンギンは何羽歩きましたか。",
+      "tts": "19日の練習で、キングペンギンはなんわ歩きましたか。",
+      "ruby": "19<ruby>日<rt>にち</rt></ruby>の<span class=\"vw\" data-ja=\"練習\" data-reading=\"れんしゅう\" data-en=\"practice\"><ruby>練習<rt>れんしゅう</rt></ruby></span>で、キングペンギンは<ruby>何羽<rt>なんわ</rt></ruby><ruby>歩き<rt>あるき</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Ten king penguins."
+    },
+    {
+      "speaker": "slow",
+      "text": "コースは、何メートルですか。",
+      "ruby": "コースは、<ruby>何<rt>なに</rt></ruby>メートルですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About five hundred meters."
+    },
+    {
+      "speaker": "slow",
+      "text": "散歩は、1日に何回ありますか。",
+      "ruby": "<ruby>散歩<rt>さんぽ</rt></ruby>は、<ruby>1日<rt>いちにち</rt></ruby>に<ruby>何回<rt>なんかい</rt></ruby>ありますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Twice a day, at eleven in the morning and two thirty in the afternoon."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
