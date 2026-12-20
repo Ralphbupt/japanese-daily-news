@@ -1,0 +1,530 @@
+{
+  "episode": 45,
+  "title": "冷蔵庫2230万台、製氷機の部品に基準超えの化学物質　自主回収へ",
+  "titleZh": "2230万台冰箱制冰机零件化学物质超标 将自主召回",
+  "titleEn": "Ice-maker parts in 22.3 million fridges exceed chemical limits; recall filed",
+  "date": "2026-12-20",
+  "source": "TBS NEWS DIG / 日テレNEWS NNN / 毎日新聞（Yahoo!ニュース）",
+  "level": "N3-N2",
+  "contentVersion": "2026122001",
+  "grammar": [
+    {
+      "pattern": "〜にのぼる",
+      "meaning": "to reach (a large number)",
+      "meaningZh": "多达……，达到……",
+      "formation": "Number + にのぼる",
+      "example": "この部品が使われている冷蔵庫は、およそ2230万台にのぼります。",
+      "translation": "The part is used in about 22.3 million refrigerators.",
+      "note": "Stresses that a number is large.",
+      "noteZh": "强调数量之多。",
+      "level": "N2"
+    },
+    {
+      "pattern": "〜かどうか",
+      "meaning": "whether or not ~",
+      "meaningZh": "是否……",
+      "formation": "Plain form (な-adj / noun without だ) + かどうか",
+      "example": "水に溶け出すかどうかを調べる試験では、検出されませんでした。",
+      "translation": "It was not detected in a test that checks whether it dissolves into water.",
+      "note": "Embeds a yes/no question inside a sentence.",
+      "noteZh": "把“是不是”的疑问嵌入句子中。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜ないまま",
+      "meaning": "without doing ~, while still not ~",
+      "meaningZh": "没有……就（一直）……",
+      "formation": "Verb ない-form + まま",
+      "example": "きちんと報告しないまま、別の材料に切り替えていたということです。",
+      "translation": "It switched to a different material without properly reporting it.",
+      "note": "Something that should have happened did not, and things went on in that state.",
+      "noteZh": "表示本该做的事没做，就在这种状态下继续了。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜によっては",
+      "meaning": "depending on ~, some ~",
+      "meaningZh": "根据……的不同，有的……",
+      "formation": "Noun + によっては",
+      "example": "メーカーによっては、部品の交換に応じるということです。",
+      "translation": "Some makers will replace the part.",
+      "note": "Says that this applies to some cases, not all.",
+      "noteZh": "表示视情况而定，只适用于其中一部分。",
+      "level": "N2"
+    },
+    {
+      "pattern": "〜ことになる",
+      "meaning": "it means that ~, it turns out that ~",
+      "meaningZh": "也就是说……，等于……",
+      "formation": "Plain form + ことになる",
+      "example": "指摘を受けてから発表まで、7年以上かかったことになります。",
+      "translation": "That means it took more than seven years from the warning to the announcement.",
+      "note": "Draws a conclusion from the facts.",
+      "noteZh": "根据事实得出结论。",
+      "level": "N3"
+    }
+  ],
+  "practiceZh": [
+    "この部品が使われている冷蔵庫は、およそ2230万台にのぼります。\n使用这种零件的冰箱多达约2230万台。\n「〜にのぼる」：多达",
+    "6社は、部品の自主回収を国に届け出ました。\n这6家公司已向国家申报自主召回该零件。\n「自主回収」：自主召回；「届け出る」：申报",
+    "問題があったのは、氷を作るための水をくみ上げるポンプの中にある、プラスチックの歯車です。\n出问题的是抽取制冰用水的水泵里的塑料齿轮。\n「くみ上げる」：抽上来；「歯車」：齿轮",
+    "ただ、水に溶け出すかどうかを調べる試験では、検出されませんでした。\n不过，在检测是否会溶入水中的试验中，并未检出。\n「溶け出す」：溶出；「〜かどうか」：是否",
+    "会社は2019年に、一部の取引先から指摘を受けていましたが、きちんと報告しないまま、別の材料に切り替えていたということです。\n据称，该公司2019年就曾被部分客户指出问题，却没有妥善报告，就悄悄换成了别的材料。\n「指摘」：指出；「〜ないまま」：没有……就",
+    "メーカーによっては、部品の交換に応じるということです。\n据称，部分厂商将提供零件更换。\n「〜によっては」：有的；「応じる」：答应，响应",
+    "厚生労働省は、自動製氷機を使わずに、自分で氷を作ることも考えてほしいと呼びかけています。\n厚生劳动省呼吁，也请考虑不使用自动制冰机，自己动手制冰。\n「呼びかける」：呼吁"
+  ],
+  "characters": {
+    "guide": {
+      "voice": "Charon",
+      "role": "日本語の案内役",
+      "lang": "ja",
+      "rate": "+0%"
+    },
+    "news": {
+      "voice": "Leda",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "+0%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "自主回収",
+      "reading": "じしゅかいしゅう",
+      "en": "voluntary recall",
+      "zh": "自主召回"
+    },
+    {
+      "ja": "基準",
+      "reading": "きじゅん",
+      "en": "standard, limit",
+      "zh": "标准，基准"
+    },
+    {
+      "ja": "くみ上げる",
+      "reading": "くみあげる",
+      "en": "to draw up (water)",
+      "zh": "抽上来，汲取"
+    },
+    {
+      "ja": "歯車",
+      "reading": "はぐるま",
+      "en": "gear, cogwheel",
+      "zh": "齿轮"
+    },
+    {
+      "ja": "溶け出す",
+      "reading": "とけだす",
+      "en": "to dissolve out, to leach",
+      "zh": "溶出"
+    },
+    {
+      "ja": "指摘",
+      "reading": "してき",
+      "en": "pointing out, warning",
+      "zh": "指出"
+    },
+    {
+      "ja": "切り替える",
+      "reading": "きりかえる",
+      "en": "to switch (to)",
+      "zh": "切换，换成"
+    },
+    {
+      "ja": "呼びかける",
+      "reading": "よびかける",
+      "en": "to call on, to appeal",
+      "zh": "呼吁"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "問題の部品は、およそ何台の冷蔵庫に使われていますか。",
+      "a": "およそ2230万台です。"
+    },
+    {
+      "q": "化学物質は、冷蔵庫のどこから見つかりましたか。",
+      "a": "自動製氷機の、水をくみ上げるポンプの中にあるプラスチックの歯車です。"
+    },
+    {
+      "q": "厚生労働省は、どんなことを呼びかけていますか。",
+      "a": "自動製氷機を使わずに、自分で氷を作ることも考えてほしいと呼びかけています。"
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "guide",
+      "text": "こんにちは。日本語で聞くニュースです。今日は12月20日、日曜日です。",
+      "zh": "你好，这里是“用日语听新闻”。今天是12月20日，星期日。",
+      "en": "Hello, this is Japanese News to Listen To. Today is Sunday, December 20th.",
+      "tts": "こんにちは。日本語で聞くニュースです。きょうは、じゅうにがつ、はつか、にちようびです。",
+      "ruby": "こんにちは。<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>聞く<rt>きく</rt></ruby>ニュースです。<ruby>今日は<rt>こんにちは</rt></ruby>12<ruby>月<rt>がつ</rt></ruby>20<ruby>日<rt>にち</rt></ruby>、<ruby>日曜日<rt>にちようび</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "冷蔵庫が自動で作ってくれる氷。その部品に、基準を超える化学物質が入っていました。対象は、およそ2230万台です。",
+      "zh": "冰箱自动做好的冰块。制冰的零件里，竟含有超标的化学物质。涉及约2230万台冰箱。",
+      "en": "Ice your fridge makes for you. A part that makes it contained a chemical above the legal limit, in about 22.3 million fridges.",
+      "tts": "冷蔵庫が自動で作ってくれる氷。その部品に、基準を超える化学物質が入っていました。対象は、およそ、にせんにひゃくさんじゅうまんだいです。",
+      "ruby": "<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>が<ruby>自動<rt>じどう</rt></ruby>で<ruby>作っ<rt>つくっ</rt></ruby>てくれる<ruby>氷<rt>こおり</rt></ruby>。その<ruby>部品<rt>ぶひん</rt></ruby>に、<span class=\"vw\" data-ja=\"基準\" data-reading=\"きじゅん\" data-en=\"standard, limit\"><ruby>基準<rt>きじゅん</rt></ruby></span>を<ruby>超え<rt>こえ</rt></ruby>る<ruby>化学物質<rt>かがくぶっしつ</rt></ruby>が<ruby>入っ<rt>はいっ</rt></ruby>ていました。<ruby>対象<rt>たいしょう</rt></ruby>は、およそ2230<ruby>万<rt>まん</rt></ruby><ruby>台<rt>だい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "家庭用の冷蔵庫についている自動製氷機の部品に、基準を超える化学物質が含まれていたことが分かりました。",
+      "zh": "家用冰箱自动制冰机的零件中，被发现含有超标的化学物质。",
+      "en": "It has emerged that parts in the automatic ice makers of household refrigerators contained a chemical above the legal limit.",
+      "ruby": "<ruby>家庭用<rt>かていよう</rt></ruby>の<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>についている<ruby>自動<rt>じどう</rt></ruby><ruby>製氷<rt>せいひょう</rt></ruby><ruby>機の<rt>きの</rt></ruby><ruby>部品<rt>ぶひん</rt></ruby>に、<span class=\"vw\" data-ja=\"基準\" data-reading=\"きじゅん\" data-en=\"standard, limit\"><ruby>基準<rt>きじゅん</rt></ruby></span>を<ruby>超え<rt>こえ</rt></ruby>る<ruby>化学物質<rt>かがくぶっしつ</rt></ruby>が<ruby>含ま<rt>ふくま</rt></ruby>れていたことが<ruby>分か<rt>わか</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "厚生労働省が18日に発表しました。",
+      "zh": "厚生劳动省于18日发布了这一消息。",
+      "en": "The health ministry announced it on the 18th.",
+      "tts": "厚生労働省が、じゅうはちにちに発表しました。",
+      "ruby": "<ruby>厚生<rt>こうせい</rt></ruby><ruby>労働省<rt>ろうどうしょう</rt></ruby>が18<ruby>日<rt>にち</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "この部品が使われている冷蔵庫は、およそ2230万台にのぼります。",
+      "zh": "使用这种零件的冰箱多达约2230万台。",
+      "en": "The part is used in about 22.3 million refrigerators.",
+      "tts": "この部品が使われている冷蔵庫は、およそ、にせんにひゃくさんじゅうまんだいにのぼります。",
+      "ruby": "この<ruby>部品<rt>ぶひん</rt></ruby>が<ruby>使わ<rt>つかわ</rt></ruby>れている<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>は、およそ2230<ruby>万<rt>まん</rt></ruby><ruby>台<rt>だい</rt></ruby>にのぼります。"
+    },
+    {
+      "speaker": "news",
+      "text": "対象は、パナソニックやシャープなど、6つの会社の冷蔵庫です。",
+      "zh": "涉及松下、夏普等6家公司的冰箱。",
+      "en": "They are refrigerators from six companies, including Panasonic and Sharp.",
+      "tts": "対象は、パナソニックやシャープなど、むっつの会社の冷蔵庫です。",
+      "ruby": "<ruby>対象<rt>たいしょう</rt></ruby>は、パナソニックやシャープなど、6つの<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "6社は、部品の自主回収を国に届け出ました。",
+      "zh": "这6家公司已向国家申报自主召回该零件。",
+      "en": "The six companies have notified the government of a voluntary recall of the part.",
+      "tts": "ろくしゃは、部品の自主回収を国に届け出ました。",
+      "ruby": "6<ruby>社<rt>しゃ</rt></ruby>は、<ruby>部品<rt>ぶひん</rt></ruby>の<span class=\"vw\" data-ja=\"自主回収\" data-reading=\"じしゅかいしゅう\" data-en=\"voluntary recall\"><ruby>自主<rt>じしゅ</rt></ruby><ruby>回収<rt>かいしゅう</rt></ruby></span>を<ruby>国<rt>くに</rt></ruby>に<ruby>届け出<rt>とどけで</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "問題があったのは、氷を作るための水をくみ上げるポンプの中にある、プラスチックの歯車です。",
+      "zh": "出问题的是抽取制冰用水的水泵里的塑料齿轮。",
+      "en": "The problem part is a plastic gear inside the pump that draws up the water used to make ice.",
+      "ruby": "<ruby>問題<rt>もんだい</rt></ruby>があったのは、<ruby>氷<rt>こおり</rt></ruby>を<ruby>作る<rt>つくる</rt></ruby>ための<ruby>水<rt>みず</rt></ruby>をくみ<ruby>上げ<rt>あげ</rt></ruby>るポンプの<ruby>中に<rt>なかに</rt></ruby>ある、プラスチックの<span class=\"vw\" data-ja=\"歯車\" data-reading=\"はぐるま\" data-en=\"gear, cogwheel\"><ruby>歯車<rt>はぐるま</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "この歯車から、「ビスフェノールA類」という化学物質が、食品衛生法の基準を超えて見つかりました。",
+      "zh": "在这个齿轮中检测出了超过《食品卫生法》标准的化学物质“双酚A类”。",
+      "en": "A chemical called bisphenol A was found in the gear above the limit set by the Food Sanitation Act.",
+      "tts": "この歯車から、「ビスフェノールエーるい」という化学物質が、食品衛生法の基準を超えて見つかりました。",
+      "ruby": "この<span class=\"vw\" data-ja=\"歯車\" data-reading=\"はぐるま\" data-en=\"gear, cogwheel\"><ruby>歯車<rt>はぐるま</rt></ruby></span>から、「ビスフェノールA<ruby>類<rt>るい</rt></ruby>」という<ruby>化学物質<rt>かがくぶっしつ</rt></ruby>が、<ruby>食品<rt>しょくひん</rt></ruby><ruby>衛生<rt>えいせい</rt></ruby><ruby>法<rt>ほう</rt></ruby>の<span class=\"vw\" data-ja=\"基準\" data-reading=\"きじゅん\" data-en=\"standard, limit\"><ruby>基準<rt>きじゅん</rt></ruby></span>を<ruby>超え<rt>こえ</rt></ruby>て<ruby>見つ<rt>みつ</rt></ruby>かりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "基準は1グラムあたり500マイクログラム以下ですが、最も多いもので830マイクログラムでした。",
+      "zh": "标准是每克500微克以下，但最多的达到了830微克。",
+      "en": "The limit is 500 micrograms per gram or less, but the highest reading was 830 micrograms.",
+      "tts": "基準は、いちグラムあたり、ごひゃくマイクログラム以下ですが、最も多いもので、はっぴゃくさんじゅうマイクログラムでした。",
+      "ruby": "<span class=\"vw\" data-ja=\"基準\" data-reading=\"きじゅん\" data-en=\"standard, limit\"><ruby>基準<rt>きじゅん</rt></ruby></span>は1グラムあたり500マイクログラム<ruby>以下<rt>いか</rt></ruby>ですが、<ruby>最も<rt>もっとも</rt></ruby><ruby>多い<rt>おおい</rt></ruby>もので830マイクログラムでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "ただ、水に溶け出すかどうかを調べる試験では、検出されませんでした。",
+      "zh": "不过，在检测是否会溶入水中的试验中，并未检出。",
+      "en": "However, it was not detected in a test that checks whether it dissolves into water.",
+      "ruby": "ただ、<ruby>水<rt>みず</rt></ruby>に<span class=\"vw\" data-ja=\"溶け出す\" data-reading=\"とけだす\" data-en=\"to dissolve out, to leach\"><ruby>溶け<rt>とけ</rt></ruby><ruby>出す<rt>だす</rt></ruby></span>かどうかを<ruby>調べ<rt>しらべ</rt></ruby>る<ruby>試験<rt>しけん</rt></ruby>では、<ruby>検出<rt>けんしゅつ</rt></ruby>されませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "今のところ、健康への被害は確認されていないということです。",
+      "zh": "据称，目前尚未确认有健康受损的情况。",
+      "en": "So far, no harm to health has been confirmed.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>のところ、<ruby>健康<rt>けんこう</rt></ruby>への<ruby>被害<rt>ひがい</rt></ruby>は<ruby>確認さ<rt>かくにんさ</rt></ruby>れていないということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "部品を作ったのは、部品メーカーの「ニデックインスツルメンツ」です。",
+      "zh": "制造该零件的是零部件厂商“尼得科仪器”。",
+      "en": "The part was made by the parts maker Nidec Instruments.",
+      "ruby": "<ruby>部品<rt>ぶひん</rt></ruby>を<ruby>作っ<rt>つくっ</rt></ruby>たのは、<ruby>部品<rt>ぶひん</rt></ruby>メーカーの「ニデックインスツルメンツ」です。"
+    },
+    {
+      "speaker": "news",
+      "text": "部品は、1994年から2025年3月までに作られました。",
+      "zh": "这些零件是在1994年至2025年3月期间生产的。",
+      "en": "The parts were made between 1994 and March 2025.",
+      "tts": "部品は、せんきゅうひゃくきゅうじゅうよねんから、にせんにじゅうごねん、さんがつまでに作られました。",
+      "ruby": "<ruby>部品<rt>ぶひん</rt></ruby>は、1994<ruby>年<rt>ねん</rt></ruby>から2025<ruby>年<rt>ねん</rt></ruby>3<ruby>月<rt>がつ</rt></ruby>までに<ruby>作ら<rt>つくら</rt></ruby>れました。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は2019年に、一部の取引先から指摘を受けていましたが、きちんと報告しないまま、別の材料に切り替えていたということです。",
+      "zh": "据称，该公司2019年就曾被部分客户指出问题，却没有妥善报告，就悄悄换成了别的材料。",
+      "en": "The company was told of the issue by some customers in 2019, but switched to a different material without properly reporting it.",
+      "tts": "会社は、にせんじゅうきゅうねんに、一部の取引先から指摘を受けていましたが、きちんと報告しないまま、別の材料に切り替えていたということです。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は2019<ruby>年<rt>ねん</rt></ruby>に、<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>取引先<rt>とりひきさき</rt></ruby>から<span class=\"vw\" data-ja=\"指摘\" data-reading=\"してき\" data-en=\"pointing out, warning\"><ruby>指摘<rt>してき</rt></ruby></span>を<ruby>受け<rt>うけ</rt></ruby>ていましたが、きちんと<ruby>報告<rt>ほうこく</rt></ruby>しないまま、<ruby>別の<rt>べつの</rt></ruby><ruby>材料<rt>ざいりょう</rt></ruby>に<ruby>切り替え<rt>きりかえ</rt></ruby>ていたということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "冷蔵庫は、自動製氷機のほかの機能には影響がないため、使い続けても問題はないとしています。",
+      "zh": "由于自动制冰机以外的功能不受影响，冰箱可以继续使用。",
+      "en": "Other functions of the refrigerators are not affected, so they can still be used.",
+      "ruby": "<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>は、<ruby>自動<rt>じどう</rt></ruby><ruby>製氷<rt>せいひょう</rt></ruby><ruby>機の<rt>きの</rt></ruby>ほかの<ruby>機能<rt>きのう</rt></ruby>には<ruby>影響<rt>えいきょう</rt></ruby>がないため、<ruby>使い<rt>つかい</rt></ruby><ruby>続け<rt>つづけ</rt></ruby>ても<ruby>問題<rt>もんだい</rt></ruby>はないとしています。"
+    },
+    {
+      "speaker": "news",
+      "text": "メーカーによっては、部品の交換に応じるということです。",
+      "zh": "据称，部分厂商将提供零件更换。",
+      "en": "Some makers will replace the part.",
+      "ruby": "メーカーによっては、<ruby>部品<rt>ぶひん</rt></ruby>の<ruby>交換<rt>こうかん</rt></ruby>に<ruby>応じ<rt>おうじ</rt></ruby>るということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "厚生労働省は、自動製氷機を使わずに、自分で氷を作ることも考えてほしいと呼びかけています。",
+      "zh": "厚生劳动省呼吁，也请考虑不使用自动制冰机，自己动手制冰。",
+      "en": "The ministry is asking people to also consider making ice by hand instead of using the automatic ice maker.",
+      "ruby": "<ruby>厚生<rt>こうせい</rt></ruby><ruby>労働省<rt>ろうどうしょう</rt></ruby>は、<ruby>自動<rt>じどう</rt></ruby><ruby>製氷<rt>せいひょう</rt></ruby><ruby>機<rt>き</rt></ruby>を<ruby>使わ<rt>つかわ</rt></ruby>ずに、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>氷<rt>こおり</rt></ruby>を<ruby>作る<rt>つくる</rt></ruby>ことも<ruby>考え<rt>かんがえ</rt></ruby>てほしいと<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "冷蔵庫に、自動で氷を作る機能がついている家は、多いと思います。",
+      "zh": "我想，很多家庭的冰箱都有自动制冰的功能。",
+      "en": "I think many homes have a fridge that makes ice automatically.",
+      "ruby": "<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>に、<ruby>自動<rt>じどう</rt></ruby>で<ruby>氷<rt>こおり</rt></ruby>を<ruby>作る<rt>つくる</rt></ruby><ruby>機能<rt>きのう</rt></ruby>がついている<ruby>家<rt>いえ</rt></ruby>は、<ruby>多い<rt>おおい</rt></ruby>と<ruby>思い<rt>おもい</rt></ruby>ます。"
+    },
+    {
+      "speaker": "guide",
+      "text": "水を入れておくだけで、いつの間にか氷ができている、便利な機能です。",
+      "zh": "只要加好水，不知不觉冰就做好了，是很方便的功能。",
+      "en": "You just fill it with water and ice appears before you know it. It's a handy feature.",
+      "ruby": "<ruby>水<rt>みず</rt></ruby>を<ruby>入れ<rt>いれ</rt></ruby>ておくだけで、いつの<ruby>間に<rt>まに</rt></ruby>か<ruby>氷<rt>こおり</rt></ruby>ができている、<ruby>便利<rt>べんり</rt></ruby>な<ruby>機能<rt>きのう</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "今回問題になったのは、その水を運ぶポンプの、小さな歯車です。",
+      "zh": "这次出问题的，是输送这些水的水泵里一个小小的齿轮。",
+      "en": "What became a problem this time is a small gear in the pump that moves that water.",
+      "ruby": "<ruby>今回<rt>こんかい</rt></ruby><ruby>問題<rt>もんだい</rt></ruby>になったのは、その<ruby>水<rt>みず</rt></ruby>を<ruby>運ぶ<rt>はこぶ</rt></ruby>ポンプの、<ruby>小さ<rt>ちいさ</rt></ruby>な<span class=\"vw\" data-ja=\"歯車\" data-reading=\"はぐるま\" data-en=\"gear, cogwheel\"><ruby>歯車<rt>はぐるま</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "部品は30年以上作られていたので、数がこんなに大きくなりました。",
+      "zh": "这种零件生产了30多年，所以数量才会这么大。",
+      "en": "The part was made for over 30 years, which is why the number is so large.",
+      "tts": "部品は、さんじゅうねん以上作られていたので、数がこんなに大きくなりました。",
+      "ruby": "<ruby>部品<rt>ぶひん</rt></ruby>は30<ruby>年以上<rt>ねんいじょう</rt></ruby><ruby>作ら<rt>つくら</rt></ruby>れていたので、<ruby>数<rt>かず</rt></ruby>がこんなに<ruby>大きく<rt>おおきく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "guide",
+      "text": "自主回収というのは、会社が自分から、問題のある製品や部品を集めることです。",
+      "zh": "所谓自主召回，是指企业主动收回有问题的产品或零件。",
+      "en": "A voluntary recall means a company itself collects products or parts that have a problem.",
+      "ruby": "<span class=\"vw\" data-ja=\"自主回収\" data-reading=\"じしゅかいしゅう\" data-en=\"voluntary recall\"><ruby>自主<rt>じしゅ</rt></ruby><ruby>回収<rt>かいしゅう</rt></ruby></span>というのは、<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>自分<rt>じぶん</rt></ruby>から、<ruby>問題<rt>もんだい</rt></ruby>のある<ruby>製品<rt>せいひん</rt></ruby>や<ruby>部品<rt>ぶひん</rt></ruby>を<ruby>集め<rt>あつめ</rt></ruby>ることです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "ビスフェノールA類は、プラスチックの原料などに使われる物質です。動物の実験では、おなかの中の赤ちゃんや子どもへの影響が心配されています。",
+      "zh": "双酚A类是用作塑料原料等的物质。在动物实验中，人们担心它会影响胎儿和儿童。",
+      "en": "Bisphenol A is a substance used as a raw material for plastics and other things. In animal studies, there are concerns about its effects on unborn babies and children.",
+      "tts": "ビスフェノールエーるいは、プラスチックの原料などに使われる物質です。動物の実験では、おなかの中の赤ちゃんや子どもへの影響が心配されています。",
+      "ruby": "ビスフェノールA<ruby>類<rt>るい</rt></ruby>は、プラスチックの<ruby>原料<rt>げんりょう</rt></ruby>などに<ruby>使わ<rt>つかわ</rt></ruby>れる<ruby>物質<rt>ぶっしつ</rt></ruby>です。<ruby>動物<rt>どうぶつ</rt></ruby>の<ruby>実験<rt>じっけん</rt></ruby>では、おなかの<ruby>中の<rt>なかの</rt></ruby><ruby>赤ちゃん<rt>あかちゃん</rt></ruby>や<ruby>子ども<rt>こども</rt></ruby>への<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>心配<rt>しんぱい</rt></ruby>されています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "ただ、大事なのは、水に溶け出したことは確認されていない、という点です。",
+      "zh": "不过重要的一点是，并没有确认它溶入了水中。",
+      "en": "But the important point is that it has not been confirmed to have dissolved into the water.",
+      "ruby": "ただ、<ruby>大事<rt>だいじ</rt></ruby>なのは、<ruby>水<rt>みず</rt></ruby>に<ruby>溶け<rt>とけ</rt></ruby><ruby>出し<rt>だし</rt></ruby>たことは<ruby>確認さ<rt>かくにんさ</rt></ruby>れていない、という<ruby>点<rt>てん</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "6つの会社のうち5つは、このまま使っても、健康の問題はないと説明しています。",
+      "zh": "6家公司中有5家表示，继续这样使用也没有健康问题。",
+      "en": "Five of the six companies say there is no health problem in continuing to use it.",
+      "tts": "むっつの会社のうち、いつつは、このまま使っても、健康の問題はないと説明しています。",
+      "ruby": "6つの<ruby>会社<rt>かいしゃ</rt></ruby>のうち5つは、このまま<ruby>使って<rt>つかって</rt></ruby>も、<ruby>健康<rt>けんこう</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>はないと<ruby>説明し<rt>せつめいし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "日立の冷蔵庫を作っている会社は、希望する人には、無料で部品を取り替えるそうです。",
+      "zh": "据说生产日立冰箱的公司，会为有需要的人免费更换零件。",
+      "en": "The company that makes Hitachi fridges says it will replace the part free of charge for anyone who wants it.",
+      "ruby": "<ruby>日立<rt>ひたち</rt></ruby>の<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>を<ruby>作っ<rt>つくっ</rt></ruby>ている<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>希望<rt>きぼう</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>には、<ruby>無料<rt>むりょう</rt></ruby>で<ruby>部品<rt>ぶひん</rt></ruby>を<ruby>取り<rt>とり</rt></ruby><ruby>替え<rt>かえ</rt></ruby>るそうです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "それでも、毎日口に入れる氷のことなので、気になる人もいるでしょう。",
+      "zh": "即便如此，毕竟是每天放进嘴里的冰，也会有人在意吧。",
+      "en": "Still, it's ice that goes into your mouth every day, so some people will be concerned.",
+      "ruby": "それでも、<ruby>毎日<rt>まいにち</rt></ruby><ruby>口<rt>くち</rt></ruby>に<ruby>入れ<rt>いれ</rt></ruby>る<ruby>氷<rt>こおり</rt></ruby>のことなので、<ruby>気に<rt>きに</rt></ruby>なる<ruby>人<rt>ひと</rt></ruby>もいるでしょう。"
+    },
+    {
+      "speaker": "guide",
+      "text": "もう一つの問題は、会社の対応です。2019年に指摘を受けていたのに、きちんと報告していませんでした。",
+      "zh": "另一个问题是公司的应对方式。明明2019年就被指出了问题，却没有好好报告。",
+      "en": "The other problem is how the company handled it. It was told about the problem in 2019, but did not report it properly.",
+      "tts": "もう一つの問題は、会社の対応です。にせんじゅうきゅうねんに指摘を受けていたのに、きちんと報告していませんでした。",
+      "ruby": "もう<ruby>一つ<rt>ひとつ</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>は、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>対応<rt>たいおう</rt></ruby>です。2019<ruby>年<rt>ねん</rt></ruby>に<span class=\"vw\" data-ja=\"指摘\" data-reading=\"してき\" data-en=\"pointing out, warning\"><ruby>指摘<rt>してき</rt></ruby></span>を<ruby>受け<rt>うけ</rt></ruby>ていたのに、きちんと<ruby>報告<rt>ほうこく</rt></ruby>していませんでした。"
+    },
+    {
+      "speaker": "guide",
+      "text": "冷蔵庫のメーカーに知らせ始めたのは、今年の5月からです。指摘を受けてから発表まで、7年以上かかったことになります。",
+      "zh": "它开始通知冰箱厂商，是今年5月以后的事。从被指出问题到公开发布，花了7年多的时间。",
+      "en": "It only began informing the fridge makers from May this year. That means it took more than seven years from the warning to the announcement.",
+      "tts": "冷蔵庫のメーカーに知らせ始めたのは、今年の、ごがつからです。指摘を受けてから発表まで、ななねん以上かかったことになります。",
+      "ruby": "<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>のメーカーに<ruby>知らせ<rt>しらせ</rt></ruby><ruby>始め<rt>はじめ</rt></ruby>たのは、<ruby>今年<rt>ことし</rt></ruby>の5<ruby>月<rt>がつ</rt></ruby>からです。<span class=\"vw\" data-ja=\"指摘\" data-reading=\"してき\" data-en=\"pointing out, warning\"><ruby>指摘<rt>してき</rt></ruby></span>を<ruby>受け<rt>うけ</rt></ruby>てから<ruby>発表<rt>はっぴょう</rt></ruby>まで、7<ruby>年以上<rt>ねんいじょう</rt></ruby>かかったことになります。"
+    },
+    {
+      "speaker": "guide",
+      "text": "毎日使う物だからこそ、もっと早く知らせてほしかった、と思う人もいるでしょう。",
+      "zh": "正因为是每天都用的东西，也会有人觉得希望能早点被告知吧。",
+      "en": "Precisely because it's something we use every day, some people will feel they should have been told sooner.",
+      "ruby": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>使う<rt>つかう</rt></ruby><ruby>物<rt>もの</rt></ruby>だからこそ、もっと<ruby>早く<rt>はやく</rt></ruby><ruby>知らせ<rt>しらせ</rt></ruby>てほしかった、と<ruby>思う<rt>おもう</rt></ruby><ruby>人<rt>ひと</rt></ruby>もいるでしょう。"
+    },
+    {
+      "speaker": "guide",
+      "text": "自分の家の冷蔵庫はどうなのか、一度確かめてみてもいいかもしれません。",
+      "zh": "自己家的冰箱是什么情况，或许可以确认一下。",
+      "en": "It might be worth checking once what the situation is with your own fridge.",
+      "ruby": "<ruby>自分<rt>じぶん</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>の<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>はどうなのか、<ruby>一度<rt>いちど</rt></ruby><ruby>確か<rt>たしか</rt></ruby>めてみてもいいかもしれません。"
+    },
+    {
+      "speaker": "guide",
+      "text": "それでは、もう一度、ニュースを聞いてみましょう。今度は、さっきより分かるはずです。",
+      "zh": "那么，我们再听一遍新闻吧。这次应该比刚才更容易听懂。",
+      "en": "Now let's listen to the news once more. This time it should be easier to follow.",
+      "break": true,
+      "ruby": "それでは、もう<ruby>一度<rt>いちど</rt></ruby>、ニュースを<ruby>聞い<rt>きい</rt></ruby>てみましょう。<ruby>今度<rt>こんど</rt></ruby>は、さっきより<ruby>分か<rt>わか</rt></ruby>るはずです。"
+    },
+    {
+      "speaker": "news",
+      "text": "家庭用の冷蔵庫についている自動製氷機の部品に、基準を超える化学物質が含まれていたことが分かりました。",
+      "zh": "家用冰箱自动制冰机的零件中，被发现含有超标的化学物质。",
+      "en": "It has emerged that parts in the automatic ice makers of household refrigerators contained a chemical above the legal limit.",
+      "ruby": "<ruby>家庭用<rt>かていよう</rt></ruby>の<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>についている<ruby>自動<rt>じどう</rt></ruby><ruby>製氷<rt>せいひょう</rt></ruby><ruby>機の<rt>きの</rt></ruby><ruby>部品<rt>ぶひん</rt></ruby>に、<span class=\"vw\" data-ja=\"基準\" data-reading=\"きじゅん\" data-en=\"standard, limit\"><ruby>基準<rt>きじゅん</rt></ruby></span>を<ruby>超え<rt>こえ</rt></ruby>る<ruby>化学物質<rt>かがくぶっしつ</rt></ruby>が<ruby>含ま<rt>ふくま</rt></ruby>れていたことが<ruby>分か<rt>わか</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "厚生労働省が18日に発表しました。",
+      "zh": "厚生劳动省于18日发布了这一消息。",
+      "en": "The health ministry announced it on the 18th.",
+      "tts": "厚生労働省が、じゅうはちにちに発表しました。",
+      "ruby": "<ruby>厚生<rt>こうせい</rt></ruby><ruby>労働省<rt>ろうどうしょう</rt></ruby>が18<ruby>日<rt>にち</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "この部品が使われている冷蔵庫は、およそ2230万台にのぼります。",
+      "zh": "使用这种零件的冰箱多达约2230万台。",
+      "en": "The part is used in about 22.3 million refrigerators.",
+      "tts": "この部品が使われている冷蔵庫は、およそ、にせんにひゃくさんじゅうまんだいにのぼります。",
+      "ruby": "この<ruby>部品<rt>ぶひん</rt></ruby>が<ruby>使わ<rt>つかわ</rt></ruby>れている<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>は、およそ2230<ruby>万<rt>まん</rt></ruby><ruby>台<rt>だい</rt></ruby>にのぼります。"
+    },
+    {
+      "speaker": "news",
+      "text": "対象は、パナソニックやシャープなど、6つの会社の冷蔵庫です。",
+      "zh": "涉及松下、夏普等6家公司的冰箱。",
+      "en": "They are refrigerators from six companies, including Panasonic and Sharp.",
+      "tts": "対象は、パナソニックやシャープなど、むっつの会社の冷蔵庫です。",
+      "ruby": "<ruby>対象<rt>たいしょう</rt></ruby>は、パナソニックやシャープなど、6つの<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "6社は、部品の自主回収を国に届け出ました。",
+      "zh": "这6家公司已向国家申报自主召回该零件。",
+      "en": "The six companies have notified the government of a voluntary recall of the part.",
+      "tts": "ろくしゃは、部品の自主回収を国に届け出ました。",
+      "ruby": "6<ruby>社<rt>しゃ</rt></ruby>は、<ruby>部品<rt>ぶひん</rt></ruby>の<span class=\"vw\" data-ja=\"自主回収\" data-reading=\"じしゅかいしゅう\" data-en=\"voluntary recall\"><ruby>自主<rt>じしゅ</rt></ruby><ruby>回収<rt>かいしゅう</rt></ruby></span>を<ruby>国<rt>くに</rt></ruby>に<ruby>届け出<rt>とどけで</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "問題があったのは、氷を作るための水をくみ上げるポンプの中にある、プラスチックの歯車です。",
+      "zh": "出问题的是抽取制冰用水的水泵里的塑料齿轮。",
+      "en": "The problem part is a plastic gear inside the pump that draws up the water used to make ice.",
+      "ruby": "<ruby>問題<rt>もんだい</rt></ruby>があったのは、<ruby>氷<rt>こおり</rt></ruby>を<ruby>作る<rt>つくる</rt></ruby>ための<ruby>水<rt>みず</rt></ruby>をくみ<ruby>上げ<rt>あげ</rt></ruby>るポンプの<ruby>中に<rt>なかに</rt></ruby>ある、プラスチックの<span class=\"vw\" data-ja=\"歯車\" data-reading=\"はぐるま\" data-en=\"gear, cogwheel\"><ruby>歯車<rt>はぐるま</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "この歯車から、「ビスフェノールA類」という化学物質が、食品衛生法の基準を超えて見つかりました。",
+      "zh": "在这个齿轮中检测出了超过《食品卫生法》标准的化学物质“双酚A类”。",
+      "en": "A chemical called bisphenol A was found in the gear above the limit set by the Food Sanitation Act.",
+      "tts": "この歯車から、「ビスフェノールエーるい」という化学物質が、食品衛生法の基準を超えて見つかりました。",
+      "ruby": "この<span class=\"vw\" data-ja=\"歯車\" data-reading=\"はぐるま\" data-en=\"gear, cogwheel\"><ruby>歯車<rt>はぐるま</rt></ruby></span>から、「ビスフェノールA<ruby>類<rt>るい</rt></ruby>」という<ruby>化学物質<rt>かがくぶっしつ</rt></ruby>が、<ruby>食品<rt>しょくひん</rt></ruby><ruby>衛生<rt>えいせい</rt></ruby><ruby>法<rt>ほう</rt></ruby>の<span class=\"vw\" data-ja=\"基準\" data-reading=\"きじゅん\" data-en=\"standard, limit\"><ruby>基準<rt>きじゅん</rt></ruby></span>を<ruby>超え<rt>こえ</rt></ruby>て<ruby>見つ<rt>みつ</rt></ruby>かりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "基準は1グラムあたり500マイクログラム以下ですが、最も多いもので830マイクログラムでした。",
+      "zh": "标准是每克500微克以下，但最多的达到了830微克。",
+      "en": "The limit is 500 micrograms per gram or less, but the highest reading was 830 micrograms.",
+      "tts": "基準は、いちグラムあたり、ごひゃくマイクログラム以下ですが、最も多いもので、はっぴゃくさんじゅうマイクログラムでした。",
+      "ruby": "<span class=\"vw\" data-ja=\"基準\" data-reading=\"きじゅん\" data-en=\"standard, limit\"><ruby>基準<rt>きじゅん</rt></ruby></span>は1グラムあたり500マイクログラム<ruby>以下<rt>いか</rt></ruby>ですが、<ruby>最も<rt>もっとも</rt></ruby><ruby>多い<rt>おおい</rt></ruby>もので830マイクログラムでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "ただ、水に溶け出すかどうかを調べる試験では、検出されませんでした。",
+      "zh": "不过，在检测是否会溶入水中的试验中，并未检出。",
+      "en": "However, it was not detected in a test that checks whether it dissolves into water.",
+      "ruby": "ただ、<ruby>水<rt>みず</rt></ruby>に<span class=\"vw\" data-ja=\"溶け出す\" data-reading=\"とけだす\" data-en=\"to dissolve out, to leach\"><ruby>溶け<rt>とけ</rt></ruby><ruby>出す<rt>だす</rt></ruby></span>かどうかを<ruby>調べ<rt>しらべ</rt></ruby>る<ruby>試験<rt>しけん</rt></ruby>では、<ruby>検出<rt>けんしゅつ</rt></ruby>されませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "今のところ、健康への被害は確認されていないということです。",
+      "zh": "据称，目前尚未确认有健康受损的情况。",
+      "en": "So far, no harm to health has been confirmed.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>のところ、<ruby>健康<rt>けんこう</rt></ruby>への<ruby>被害<rt>ひがい</rt></ruby>は<ruby>確認さ<rt>かくにんさ</rt></ruby>れていないということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "部品を作ったのは、部品メーカーの「ニデックインスツルメンツ」です。",
+      "zh": "制造该零件的是零部件厂商“尼得科仪器”。",
+      "en": "The part was made by the parts maker Nidec Instruments.",
+      "ruby": "<ruby>部品<rt>ぶひん</rt></ruby>を<ruby>作っ<rt>つくっ</rt></ruby>たのは、<ruby>部品<rt>ぶひん</rt></ruby>メーカーの「ニデックインスツルメンツ」です。"
+    },
+    {
+      "speaker": "news",
+      "text": "部品は、1994年から2025年3月までに作られました。",
+      "zh": "这些零件是在1994年至2025年3月期间生产的。",
+      "en": "The parts were made between 1994 and March 2025.",
+      "tts": "部品は、せんきゅうひゃくきゅうじゅうよねんから、にせんにじゅうごねん、さんがつまでに作られました。",
+      "ruby": "<ruby>部品<rt>ぶひん</rt></ruby>は、1994<ruby>年<rt>ねん</rt></ruby>から2025<ruby>年<rt>ねん</rt></ruby>3<ruby>月<rt>がつ</rt></ruby>までに<ruby>作ら<rt>つくら</rt></ruby>れました。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は2019年に、一部の取引先から指摘を受けていましたが、きちんと報告しないまま、別の材料に切り替えていたということです。",
+      "zh": "据称，该公司2019年就曾被部分客户指出问题，却没有妥善报告，就悄悄换成了别的材料。",
+      "en": "The company was told of the issue by some customers in 2019, but switched to a different material without properly reporting it.",
+      "tts": "会社は、にせんじゅうきゅうねんに、一部の取引先から指摘を受けていましたが、きちんと報告しないまま、別の材料に切り替えていたということです。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は2019<ruby>年<rt>ねん</rt></ruby>に、<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>取引先<rt>とりひきさき</rt></ruby>から<span class=\"vw\" data-ja=\"指摘\" data-reading=\"してき\" data-en=\"pointing out, warning\"><ruby>指摘<rt>してき</rt></ruby></span>を<ruby>受け<rt>うけ</rt></ruby>ていましたが、きちんと<ruby>報告<rt>ほうこく</rt></ruby>しないまま、<ruby>別の<rt>べつの</rt></ruby><ruby>材料<rt>ざいりょう</rt></ruby>に<ruby>切り替え<rt>きりかえ</rt></ruby>ていたということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "冷蔵庫は、自動製氷機のほかの機能には影響がないため、使い続けても問題はないとしています。",
+      "zh": "由于自动制冰机以外的功能不受影响，冰箱可以继续使用。",
+      "en": "Other functions of the refrigerators are not affected, so they can still be used.",
+      "ruby": "<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>は、<ruby>自動<rt>じどう</rt></ruby><ruby>製氷<rt>せいひょう</rt></ruby><ruby>機の<rt>きの</rt></ruby>ほかの<ruby>機能<rt>きのう</rt></ruby>には<ruby>影響<rt>えいきょう</rt></ruby>がないため、<ruby>使い<rt>つかい</rt></ruby><ruby>続け<rt>つづけ</rt></ruby>ても<ruby>問題<rt>もんだい</rt></ruby>はないとしています。"
+    },
+    {
+      "speaker": "news",
+      "text": "メーカーによっては、部品の交換に応じるということです。",
+      "zh": "据称，部分厂商将提供零件更换。",
+      "en": "Some makers will replace the part.",
+      "ruby": "メーカーによっては、<ruby>部品<rt>ぶひん</rt></ruby>の<ruby>交換<rt>こうかん</rt></ruby>に<ruby>応じ<rt>おうじ</rt></ruby>るということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "厚生労働省は、自動製氷機を使わずに、自分で氷を作ることも考えてほしいと呼びかけています。",
+      "zh": "厚生劳动省呼吁，也请考虑不使用自动制冰机，自己动手制冰。",
+      "en": "The ministry is asking people to also consider making ice by hand instead of using the automatic ice maker.",
+      "ruby": "<ruby>厚生<rt>こうせい</rt></ruby><ruby>労働省<rt>ろうどうしょう</rt></ruby>は、<ruby>自動<rt>じどう</rt></ruby><ruby>製氷<rt>せいひょう</rt></ruby><ruby>機<rt>き</rt></ruby>を<ruby>使わ<rt>つかわ</rt></ruby>ずに、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>氷<rt>こおり</rt></ruby>を<ruby>作る<rt>つくる</rt></ruby>ことも<ruby>考え<rt>かんがえ</rt></ruby>てほしいと<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "あなたの家の冷蔵庫は、自動で氷を作りますか。このニュースを聞いても、その氷を使い続けますか。今日も聞いてくださって、ありがとうございました。また明日。",
+      "zh": "你家的冰箱会自动制冰吗？听了这条新闻，你还会继续用那些冰吗？感谢你今天的收听。明天见。",
+      "en": "Does your fridge make ice automatically? After hearing this news, will you keep using that ice? Thank you for listening today. See you tomorrow.",
+      "ruby": "あなたの<ruby>家<rt>いえ</rt></ruby>の<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>は、<ruby>自動<rt>じどう</rt></ruby>で<ruby>氷<rt>こおり</rt></ruby>を<ruby>作り<rt>つくり</rt></ruby>ますか。このニュースを<ruby>聞い<rt>きい</rt></ruby>ても、その<ruby>氷<rt>こおり</rt></ruby>を<ruby>使い<rt>つかい</rt></ruby><ruby>続け<rt>つづけ</rt></ruby>ますか。<ruby>今日<rt>きょう</rt></ruby>も<ruby>聞い<rt>きい</rt></ruby>てくださって、ありがとうございました。また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
