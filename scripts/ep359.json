@@ -1,0 +1,537 @@
+{
+  "episode": 359,
+  "title": "日光東照宮で年末の「すす払い」、国宝の陽明門も",
+  "titleZh": "日光东照宫举行年末扫尘，国宝阳明门也焕然一新",
+  "titleEn": "Nikko Toshogu shrine sweeps away a year of dust",
+  "date": "2026-12-22",
+  "source": "NHK / テレビ朝日（ANN）/ 下野新聞",
+  "level": "N5-N4",
+  "contentVersion": "2026122201",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "ほこり",
+      "reading": "ほこり",
+      "en": "dust",
+      "zh": "灰尘"
+    },
+    {
+      "ja": "行事",
+      "reading": "ぎょうじ",
+      "en": "event (yearly, traditional)",
+      "zh": "（例行、传统的）活动"
+    },
+    {
+      "ja": "作業",
+      "reading": "さぎょう",
+      "en": "work; task",
+      "zh": "作业；工作"
+    },
+    {
+      "ja": "国宝",
+      "reading": "こくほう",
+      "en": "national treasure",
+      "zh": "国宝"
+    },
+    {
+      "ja": "起こす",
+      "reading": "おこす",
+      "en": "to cause; to raise (wind)",
+      "zh": "引起；扇起（风）"
+    },
+    {
+      "ja": "傷",
+      "reading": "きず",
+      "en": "scratch; damage",
+      "zh": "伤痕；损伤"
+    },
+    {
+      "ja": "ていねいに",
+      "reading": "ていねいに",
+      "en": "carefully",
+      "zh": "仔细地；小心地"
+    },
+    {
+      "ja": "迎える",
+      "reading": "むかえる",
+      "en": "to welcome; to greet",
+      "zh": "迎接"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ないように",
+      "meaning": "so as not to ~; so that ~ doesn't happen",
+      "meaningZh": "为了不……",
+      "formation": "Verb nai-form + ように",
+      "example": "門の上にある色のきれいな飾りに、傷が付かないように、ていねいにほこりを払いました。",
+      "translation": "They carefully brushed off the dust so as not to scratch the colorful decorations at the top of the gate.",
+      "note": "Says what you do to stop something bad from happening.",
+      "noteZh": "表示为了避免不好的结果而采取的做法。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜中で",
+      "meaning": "in the middle of ~; while ~ is going on",
+      "meaningZh": "在……之中",
+      "formation": "Verb dictionary form + 中で",
+      "example": "この日は、雪が降る中で、作業をしました。",
+      "translation": "That day, the work was done while snow was falling.",
+      "note": "Describes the conditions around an action, like weather.",
+      "noteZh": "描述动作发生时的周围状况，如天气。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜を使って",
+      "meaning": "using ~",
+      "meaningZh": "用……；使用……",
+      "formation": "Noun + を使って + verb",
+      "example": "4人は、長さ約5メートルの笹を使って、風を起こしました。",
+      "translation": "The 4 used bamboo branches about 5 meters long to make a wind.",
+      "note": "Shows the tool used to do something.",
+      "noteZh": "表示做某事所用的工具。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜前に",
+      "meaning": "before ~",
+      "meaningZh": "在……之前",
+      "formation": "Noun + の前に / Verb dictionary form + 前に",
+      "example": "すす払いは、毎年、新しい年の前に行う大切な行事です。",
+      "translation": "The soot sweeping is an important event held every year before the new year.",
+      "note": "With a noun, put の before 前に.",
+      "noteZh": "接名词时要加「の」。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜そうに",
+      "meaning": "looking ~; as if ~",
+      "meaningZh": "看起来……地",
+      "formation": "i-adjective stem + そうに (めずらしい → めずらしそうに)",
+      "example": "観光客は、めずらしそうに、スマートフォンで写真や動画を撮っていました。",
+      "translation": "Tourists, finding it unusual, were taking photos and videos with their smartphones.",
+      "note": "Describes how someone looks while doing something.",
+      "noteZh": "描述某人做事时看上去的样子。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "栃木県日光市の日光東照宮で、20日、1年のほこりを落とす「すす払い」がありました。\n栃木県日光市的日光东照宫在20日举行了掸去一年灰尘的“扫尘”活动。\nほこり = dust",
+    "日光東照宮は世界遺産で、今年は約200万人がお参りに来ました。\n日光东照宫是世界遗产，今年约有200万人前来参拜。",
+    "すす払いは、毎年、新しい年の前に行う大切な行事です。\n扫尘是每年在新年之前举行的重要活动。\n行事 = event (yearly, traditional)",
+    "この日は、雪が降る中で、作業をしました。\n这一天，人们在下雪中进行了作业。\n作業 = work; task",
+    "午前10時、神社で働く人たち4人が、国宝の「陽明門」で、ほこりを落としました。\n上午10点，4名在神社工作的人在国宝“阳明门”掸去了灰尘。\n国宝 = national treasure",
+    "陽明門は、高さが約11メートルある門です。\n阳明门是一座高约11米的门。",
+    "4人は、長さ約5メートルの笹を使って、風を起こしました。\n4人用长约5米的竹叶扫帚扇起了风。\n起こす = to cause; to raise (wind)",
+    "門の上にある色のきれいな飾りに、傷が付かないように、ていねいにほこりを払いました。\n为了不损伤门上色彩鲜艳的装饰，他们小心地掸去了灰尘。\n傷 = scratch; damage\nていねいに = carefully",
+    "観光客は、めずらしそうに、スマートフォンで写真や動画を撮っていました。\n游客们觉得很新奇，用智能手机拍下了照片和视频。",
+    "28日には、お正月の飾りを飾って、新しい年を迎える準備ができます。\n28日将摆上新年装饰，迎接新年的准备就绪。\n迎える = to welcome; to greet"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today, December twenty-second: at a famous shrine north of Tokyo, staff gave a national treasure its big year-end cleaning. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "栃木県日光市の日光東照宮で、20日、1年のほこりを落とす「すす払い」がありました。",
+      "zh": "栃木県日光市的日光东照宫在20日举行了掸去一年灰尘的“扫尘”活动。",
+      "en": "At Nikko Toshogu Shrine in Nikko, Tochigi Prefecture, the \"soot sweeping\" to clear away a year's dust was held on the 20th.",
+      "tts": "栃木県にっこうしのにっこうとうしょうぐうで、はつか、1年のほこりを落とす「すす払い」がありました。",
+      "ruby": "<ruby>栃木県<rt>とちぎけん</rt></ruby><ruby>日光<rt>にっこう</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>日光<rt>にっこう</rt></ruby><ruby>東照宮<rt>とうしょうぐう</rt></ruby>で、<ruby>20日<rt>はつか</rt></ruby>、1<ruby>年<rt>ねん</rt></ruby>のほこりを<ruby>落と<rt>おと</rt></ruby>す「すす<ruby>払い<rt>はらい</rt></ruby>」がありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "日光東照宮は世界遺産で、今年は約200万人がお参りに来ました。",
+      "zh": "日光东照宫是世界遗产，今年约有200万人前来参拜。",
+      "en": "Nikko Toshogu is a World Heritage site, and about 2 million people came to visit it this year.",
+      "tts": "にっこうとうしょうぐうは世界遺産で、今年は約200万人がお参りに来ました。",
+      "ruby": "<ruby>日光<rt>にっこう</rt></ruby><ruby>東照宮<rt>とうしょうぐう</rt></ruby>は<ruby>世界<rt>せかい</rt></ruby><ruby>遺産<rt>いさん</rt></ruby>で、<ruby>今年<rt>ことし</rt></ruby>は<ruby>約<rt>やく</rt></ruby>200<ruby>万人<rt>まんにん</rt></ruby>がお<ruby>参り<rt>まいり</rt></ruby>に<ruby>来ま<rt>きま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "すす払いは、毎年、新しい年の前に行う大切な行事です。",
+      "zh": "扫尘是每年在新年之前举行的重要活动。",
+      "en": "The soot sweeping is an important event held every year before the new year.",
+      "ruby": "すす<ruby>払い<rt>はらい</rt></ruby>は、<ruby>毎年<rt>まいとし</rt></ruby>、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>年<rt>とし</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>行う<rt>おこなう</rt></ruby><ruby>大切<rt>たいせつ</rt></ruby>な<span class=\"vw\" data-ja=\"行事\" data-reading=\"ぎょうじ\" data-en=\"event (yearly, traditional)\"><ruby>行事<rt>ぎょうじ</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "この日は、雪が降る中で、作業をしました。",
+      "zh": "这一天，人们在下雪中进行了作业。",
+      "en": "That day, the work was done while snow was falling.",
+      "ruby": "この<ruby>日<rt>ひ</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby><ruby>中<rt>なか</rt></ruby>で、<span class=\"vw\" data-ja=\"作業\" data-reading=\"さぎょう\" data-en=\"work; task\"><ruby>作業<rt>さぎょう</rt></ruby></span>をしました。"
+    },
+    {
+      "speaker": "news",
+      "text": "午前10時、神社で働く人たち4人が、国宝の「陽明門」で、ほこりを落としました。",
+      "zh": "上午10点，4名在神社工作的人在国宝“阳明门”掸去了灰尘。",
+      "en": "At 10 a.m., 4 people who work at the shrine cleared the dust from the Yomeimon, a national treasure.",
+      "tts": "午前10時、神社で働く人たちよにんが、国宝の「ようめいもん」で、ほこりを落としました。",
+      "ruby": "<ruby>午前<rt>ごぜん</rt></ruby>10<ruby>時<rt>じ</rt></ruby>、<ruby>神社<rt>じんじゃ</rt></ruby>で<ruby>働く<rt>はたらく</rt></ruby><ruby>人<rt>ひと</rt></ruby>たち<ruby>4人<rt>よにん</rt></ruby>が、<span class=\"vw\" data-ja=\"国宝\" data-reading=\"こくほう\" data-en=\"national treasure\"><ruby>国宝<rt>こくほう</rt></ruby></span>の「<ruby>陽明<rt>ようめい</rt></ruby><ruby>門<rt>もん</rt></ruby>」で、<span class=\"vw\" data-ja=\"ほこり\" data-reading=\"ほこり\" data-en=\"dust\">ほこりを</span><ruby>落と<rt>おと</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "陽明門は、高さが約11メートルある門です。",
+      "zh": "阳明门是一座高约11米的门。",
+      "en": "The Yomeimon is a gate about 11 meters tall.",
+      "tts": "ようめいもんは、高さが約11メートルある門です。",
+      "ruby": "<ruby>陽明<rt>ようめい</rt></ruby><ruby>門<rt>もん</rt></ruby>は、<ruby>高さ<rt>たかさ</rt></ruby>が<ruby>約<rt>やく</rt></ruby>11メートルある<ruby>門<rt>もん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "4人は、長さ約5メートルの笹を使って、風を起こしました。",
+      "zh": "4人用长约5米的竹叶扫帚扇起了风。",
+      "en": "The 4 used bamboo branches about 5 meters long to make a wind.",
+      "tts": "よにんは、長さ約5メートルのささを使って、風を起こしました。",
+      "ruby": "<ruby>4人<rt>よにん</rt></ruby>は、<ruby>長さ<rt>ながさ</rt></ruby><ruby>約<rt>やく</rt></ruby>5メートルの<ruby>笹<rt>ささ</rt></ruby>を<ruby>使って<rt>つかって</rt></ruby>、<ruby>風<rt>かぜ</rt></ruby>を<ruby>起こ<rt>おこ</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "門の上にある色のきれいな飾りに、傷が付かないように、ていねいにほこりを払いました。",
+      "zh": "为了不损伤门上色彩鲜艳的装饰，他们小心地掸去了灰尘。",
+      "en": "They carefully brushed off the dust so as not to scratch the colorful decorations at the top of the gate.",
+      "ruby": "<ruby>門<rt>もん</rt></ruby>の<ruby>上に<rt>うえに</rt></ruby>ある<ruby>色<rt>いろ</rt></ruby>のきれいな<ruby>飾り<rt>かざり</rt></ruby>に、<span class=\"vw\" data-ja=\"傷\" data-reading=\"きず\" data-en=\"scratch; damage\"><ruby>傷<rt>きず</rt></ruby></span>が<ruby>付か<rt>つか</rt></ruby>ないように、<span class=\"vw\" data-ja=\"ていねいに\" data-reading=\"ていねいに\" data-en=\"carefully\">ていねいにほこりを</span><ruby>払い<rt>はらい</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "観光客は、めずらしそうに、スマートフォンで写真や動画を撮っていました。",
+      "zh": "游客们觉得很新奇，用智能手机拍下了照片和视频。",
+      "en": "Tourists, finding it unusual, were taking photos and videos with their smartphones.",
+      "ruby": "<ruby>観光客<rt>かんこうきゃく</rt></ruby>は、めずらしそうに、スマートフォンで<ruby>写真<rt>しゃしん</rt></ruby>や<ruby>動画<rt>どうが</rt></ruby>を<ruby>撮っ<rt>とっ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "28日には、お正月の飾りを飾って、新しい年を迎える準備ができます。",
+      "zh": "28日将摆上新年装饰，迎接新年的准备就绪。",
+      "en": "On the 28th, New Year decorations will be put up, and preparations to welcome the new year will be complete.",
+      "ruby": "28<ruby>日<rt>にち</rt></ruby>には、お<ruby>正月<rt>しょうがつ</rt></ruby>の<ruby>飾り<rt>かざり</rt></ruby>を<ruby>飾っ<rt>かざっ</rt></ruby>て、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>年<rt>とし</rt></ruby>を<span class=\"vw\" data-ja=\"迎える\" data-reading=\"むかえる\" data-en=\"to welcome; to greet\"><ruby>迎え<rt>むかえ</rt></ruby>る</span><ruby>準備<rt>じゅんび</rt></ruby>ができます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "栃木県日光市の日光東照宮で、20日、1年のほこりを落とす「すす払い」がありました。",
+      "tts": "栃木県にっこうしのにっこうとうしょうぐうで、はつか、1年のほこりを落とす「すす払い」がありました。",
+      "ruby": "<ruby>栃木県<rt>とちぎけん</rt></ruby><ruby>日光<rt>にっこう</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>日光<rt>にっこう</rt></ruby><ruby>東照宮<rt>とうしょうぐう</rt></ruby>で、<ruby>20日<rt>はつか</rt></ruby>、1<ruby>年<rt>ねん</rt></ruby>のほこりを<ruby>落と<rt>おと</rt></ruby>す「すす<ruby>払い<rt>はらい</rt></ruby>」がありました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Nikko Toshogu Shrine in the city of Nikko, Tochigi Prefecture, held its soot sweeping on the twentieth, to clear away a whole year of dust."
+    },
+    {
+      "speaker": "vocab",
+      "text": "ほこり",
+      "ruby": "<span class=\"vw\" data-ja=\"ほこり\" data-reading=\"ほこり\" data-en=\"dust\">ほこり</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means dust."
+    },
+    {
+      "speaker": "slow",
+      "text": "日光東照宮は世界遺産で、今年は約200万人がお参りに来ました。",
+      "tts": "にっこうとうしょうぐうは世界遺産で、今年は約200万人がお参りに来ました。",
+      "ruby": "<ruby>日光<rt>にっこう</rt></ruby><ruby>東照宮<rt>とうしょうぐう</rt></ruby>は<ruby>世界<rt>せかい</rt></ruby><ruby>遺産<rt>いさん</rt></ruby>で、<ruby>今年<rt>ことし</rt></ruby>は<ruby>約<rt>やく</rt></ruby>200<ruby>万人<rt>まんにん</rt></ruby>がお<ruby>参り<rt>まいり</rt></ruby>に<ruby>来ま<rt>きま</rt></ruby>した。"
+    },
+    {
+      "speaker": "host",
+      "text": "Nikko Toshogu is a World Heritage site, and about two million people came to visit it this year."
+    },
+    {
+      "speaker": "slow",
+      "text": "すす払いは、毎年、新しい年の前に行う大切な行事です。",
+      "ruby": "すす<ruby>払い<rt>はらい</rt></ruby>は、<ruby>毎年<rt>まいとし</rt></ruby>、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>年<rt>とし</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>行う<rt>おこなう</rt></ruby><ruby>大切<rt>たいせつ</rt></ruby>な<span class=\"vw\" data-ja=\"行事\" data-reading=\"ぎょうじ\" data-en=\"event (yearly, traditional)\"><ruby>行事<rt>ぎょうじ</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The soot sweeping is an important event held every year before the new year."
+    },
+    {
+      "speaker": "vocab",
+      "text": "行事",
+      "ruby": "<span class=\"vw\" data-ja=\"行事\" data-reading=\"ぎょうじ\" data-en=\"event (yearly, traditional)\"><ruby>行事<rt>ぎょうじ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means an event, especially a yearly or traditional one."
+    },
+    {
+      "speaker": "slow",
+      "text": "この日は、雪が降る中で、作業をしました。",
+      "ruby": "この<ruby>日<rt>ひ</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby><ruby>中<rt>なか</rt></ruby>で、<span class=\"vw\" data-ja=\"作業\" data-reading=\"さぎょう\" data-en=\"work; task\"><ruby>作業<rt>さぎょう</rt></ruby></span>をしました。"
+    },
+    {
+      "speaker": "host",
+      "text": "That day, the work was done while snow was falling."
+    },
+    {
+      "speaker": "vocab",
+      "text": "作業",
+      "ruby": "<span class=\"vw\" data-ja=\"作業\" data-reading=\"さぎょう\" data-en=\"work; task\"><ruby>作業<rt>さぎょう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means work or a task, often done with your hands."
+    },
+    {
+      "speaker": "slow",
+      "text": "午前10時、神社で働く人たち4人が、国宝の「陽明門」で、ほこりを落としました。",
+      "tts": "午前10時、神社で働く人たちよにんが、国宝の「ようめいもん」で、ほこりを落としました。",
+      "ruby": "<ruby>午前<rt>ごぜん</rt></ruby>10<ruby>時<rt>じ</rt></ruby>、<ruby>神社<rt>じんじゃ</rt></ruby>で<ruby>働く<rt>はたらく</rt></ruby><ruby>人<rt>ひと</rt></ruby>たち<ruby>4人<rt>よにん</rt></ruby>が、<span class=\"vw\" data-ja=\"国宝\" data-reading=\"こくほう\" data-en=\"national treasure\"><ruby>国宝<rt>こくほう</rt></ruby></span>の「<ruby>陽明<rt>ようめい</rt></ruby><ruby>門<rt>もん</rt></ruby>」で、<span class=\"vw\" data-ja=\"ほこり\" data-reading=\"ほこり\" data-en=\"dust\">ほこりを</span><ruby>落と<rt>おと</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "At ten in the morning, four people who work at the shrine cleaned the dust off the Yomeimon gate, a national treasure."
+    },
+    {
+      "speaker": "vocab",
+      "text": "国宝",
+      "ruby": "<span class=\"vw\" data-ja=\"国宝\" data-reading=\"こくほう\" data-en=\"national treasure\"><ruby>国宝<rt>こくほう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a national treasure."
+    },
+    {
+      "speaker": "slow",
+      "text": "陽明門は、高さが約11メートルある門です。",
+      "tts": "ようめいもんは、高さが約11メートルある門です。",
+      "ruby": "<ruby>陽明<rt>ようめい</rt></ruby><ruby>門<rt>もん</rt></ruby>は、<ruby>高さ<rt>たかさ</rt></ruby>が<ruby>約<rt>やく</rt></ruby>11メートルある<ruby>門<rt>もん</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The Yomeimon is a gate about eleven meters tall."
+    },
+    {
+      "speaker": "slow",
+      "text": "4人は、長さ約5メートルの笹を使って、風を起こしました。",
+      "tts": "よにんは、長さ約5メートルのささを使って、風を起こしました。",
+      "ruby": "<ruby>4人<rt>よにん</rt></ruby>は、<ruby>長さ<rt>ながさ</rt></ruby><ruby>約<rt>やく</rt></ruby>5メートルの<ruby>笹<rt>ささ</rt></ruby>を<ruby>使って<rt>つかって</rt></ruby>、<ruby>風<rt>かぜ</rt></ruby>を<ruby>起こ<rt>おこ</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The four used bamboo branches about five meters long to make a wind."
+    },
+    {
+      "speaker": "vocab",
+      "text": "起こす",
+      "ruby": "<span class=\"vw\" data-ja=\"起こす\" data-reading=\"おこす\" data-en=\"to cause; to raise (wind)\"><ruby>起こ<rt>おこ</rt></ruby>す</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "Here it means to make or cause something, like a wind."
+    },
+    {
+      "speaker": "slow",
+      "text": "門の上にある色のきれいな飾りに、傷が付かないように、ていねいにほこりを払いました。",
+      "ruby": "<ruby>門<rt>もん</rt></ruby>の<ruby>上に<rt>うえに</rt></ruby>ある<ruby>色<rt>いろ</rt></ruby>のきれいな<ruby>飾り<rt>かざり</rt></ruby>に、<span class=\"vw\" data-ja=\"傷\" data-reading=\"きず\" data-en=\"scratch; damage\"><ruby>傷<rt>きず</rt></ruby></span>が<ruby>付か<rt>つか</rt></ruby>ないように、<span class=\"vw\" data-ja=\"ていねいに\" data-reading=\"ていねいに\" data-en=\"carefully\">ていねいにほこりを</span><ruby>払い<rt>はらい</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "They carefully brushed off the dust so they would not scratch the colorful decorations at the top of the gate."
+    },
+    {
+      "speaker": "vocab",
+      "text": "傷",
+      "ruby": "<span class=\"vw\" data-ja=\"傷\" data-reading=\"きず\" data-en=\"scratch; damage\"><ruby>傷<rt>きず</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a scratch or damage."
+    },
+    {
+      "speaker": "vocab",
+      "text": "ていねいに",
+      "ruby": "<span class=\"vw\" data-ja=\"ていねいに\" data-reading=\"ていねいに\" data-en=\"carefully\">ていねいに</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means carefully, with great care."
+    },
+    {
+      "speaker": "slow",
+      "text": "観光客は、めずらしそうに、スマートフォンで写真や動画を撮っていました。",
+      "ruby": "<ruby>観光客<rt>かんこうきゃく</rt></ruby>は、めずらしそうに、スマートフォンで<ruby>写真<rt>しゃしん</rt></ruby>や<ruby>動画<rt>どうが</rt></ruby>を<ruby>撮っ<rt>とっ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Tourists, finding it unusual, took photos and videos with their smartphones."
+    },
+    {
+      "speaker": "slow",
+      "text": "28日には、お正月の飾りを飾って、新しい年を迎える準備ができます。",
+      "ruby": "28<ruby>日<rt>にち</rt></ruby>には、お<ruby>正月<rt>しょうがつ</rt></ruby>の<ruby>飾り<rt>かざり</rt></ruby>を<ruby>飾っ<rt>かざっ</rt></ruby>て、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>年<rt>とし</rt></ruby>を<span class=\"vw\" data-ja=\"迎える\" data-reading=\"むかえる\" data-en=\"to welcome; to greet\"><ruby>迎え<rt>むかえ</rt></ruby>る</span><ruby>準備<rt>じゅんび</rt></ruby>ができます。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the twenty-eighth, New Year decorations will go up, and the shrine will be ready to welcome the new year."
+    },
+    {
+      "speaker": "vocab",
+      "text": "迎える",
+      "ruby": "<span class=\"vw\" data-ja=\"迎える\" data-reading=\"むかえる\" data-en=\"to welcome; to greet\"><ruby>迎え<rt>むかえ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to welcome, or to greet something coming, like a new year."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "栃木県日光市の日光東照宮で、20日、1年のほこりを落とす「すす払い」がありました。",
+      "zh": "栃木県日光市的日光东照宫在20日举行了掸去一年灰尘的“扫尘”活动。",
+      "en": "At Nikko Toshogu Shrine in Nikko, Tochigi Prefecture, the \"soot sweeping\" to clear away a year's dust was held on the 20th.",
+      "tts": "栃木県にっこうしのにっこうとうしょうぐうで、はつか、1年のほこりを落とす「すす払い」がありました。",
+      "ruby": "<ruby>栃木県<rt>とちぎけん</rt></ruby><ruby>日光<rt>にっこう</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>日光<rt>にっこう</rt></ruby><ruby>東照宮<rt>とうしょうぐう</rt></ruby>で、<ruby>20日<rt>はつか</rt></ruby>、1<ruby>年<rt>ねん</rt></ruby>のほこりを<ruby>落と<rt>おと</rt></ruby>す「すす<ruby>払い<rt>はらい</rt></ruby>」がありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "日光東照宮は世界遺産で、今年は約200万人がお参りに来ました。",
+      "zh": "日光东照宫是世界遗产，今年约有200万人前来参拜。",
+      "en": "Nikko Toshogu is a World Heritage site, and about 2 million people came to visit it this year.",
+      "tts": "にっこうとうしょうぐうは世界遺産で、今年は約200万人がお参りに来ました。",
+      "ruby": "<ruby>日光<rt>にっこう</rt></ruby><ruby>東照宮<rt>とうしょうぐう</rt></ruby>は<ruby>世界<rt>せかい</rt></ruby><ruby>遺産<rt>いさん</rt></ruby>で、<ruby>今年<rt>ことし</rt></ruby>は<ruby>約<rt>やく</rt></ruby>200<ruby>万人<rt>まんにん</rt></ruby>がお<ruby>参り<rt>まいり</rt></ruby>に<ruby>来ま<rt>きま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "すす払いは、毎年、新しい年の前に行う大切な行事です。",
+      "zh": "扫尘是每年在新年之前举行的重要活动。",
+      "en": "The soot sweeping is an important event held every year before the new year.",
+      "ruby": "すす<ruby>払い<rt>はらい</rt></ruby>は、<ruby>毎年<rt>まいとし</rt></ruby>、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>年<rt>とし</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>行う<rt>おこなう</rt></ruby><ruby>大切<rt>たいせつ</rt></ruby>な<span class=\"vw\" data-ja=\"行事\" data-reading=\"ぎょうじ\" data-en=\"event (yearly, traditional)\"><ruby>行事<rt>ぎょうじ</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "この日は、雪が降る中で、作業をしました。",
+      "zh": "这一天，人们在下雪中进行了作业。",
+      "en": "That day, the work was done while snow was falling.",
+      "ruby": "この<ruby>日<rt>ひ</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby><ruby>中<rt>なか</rt></ruby>で、<span class=\"vw\" data-ja=\"作業\" data-reading=\"さぎょう\" data-en=\"work; task\"><ruby>作業<rt>さぎょう</rt></ruby></span>をしました。"
+    },
+    {
+      "speaker": "news",
+      "text": "午前10時、神社で働く人たち4人が、国宝の「陽明門」で、ほこりを落としました。",
+      "zh": "上午10点，4名在神社工作的人在国宝“阳明门”掸去了灰尘。",
+      "en": "At 10 a.m., 4 people who work at the shrine cleared the dust from the Yomeimon, a national treasure.",
+      "tts": "午前10時、神社で働く人たちよにんが、国宝の「ようめいもん」で、ほこりを落としました。",
+      "ruby": "<ruby>午前<rt>ごぜん</rt></ruby>10<ruby>時<rt>じ</rt></ruby>、<ruby>神社<rt>じんじゃ</rt></ruby>で<ruby>働く<rt>はたらく</rt></ruby><ruby>人<rt>ひと</rt></ruby>たち<ruby>4人<rt>よにん</rt></ruby>が、<span class=\"vw\" data-ja=\"国宝\" data-reading=\"こくほう\" data-en=\"national treasure\"><ruby>国宝<rt>こくほう</rt></ruby></span>の「<ruby>陽明<rt>ようめい</rt></ruby><ruby>門<rt>もん</rt></ruby>」で、<span class=\"vw\" data-ja=\"ほこり\" data-reading=\"ほこり\" data-en=\"dust\">ほこりを</span><ruby>落と<rt>おと</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "陽明門は、高さが約11メートルある門です。",
+      "zh": "阳明门是一座高约11米的门。",
+      "en": "The Yomeimon is a gate about 11 meters tall.",
+      "tts": "ようめいもんは、高さが約11メートルある門です。",
+      "ruby": "<ruby>陽明<rt>ようめい</rt></ruby><ruby>門<rt>もん</rt></ruby>は、<ruby>高さ<rt>たかさ</rt></ruby>が<ruby>約<rt>やく</rt></ruby>11メートルある<ruby>門<rt>もん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "4人は、長さ約5メートルの笹を使って、風を起こしました。",
+      "zh": "4人用长约5米的竹叶扫帚扇起了风。",
+      "en": "The 4 used bamboo branches about 5 meters long to make a wind.",
+      "tts": "よにんは、長さ約5メートルのささを使って、風を起こしました。",
+      "ruby": "<ruby>4人<rt>よにん</rt></ruby>は、<ruby>長さ<rt>ながさ</rt></ruby><ruby>約<rt>やく</rt></ruby>5メートルの<ruby>笹<rt>ささ</rt></ruby>を<ruby>使って<rt>つかって</rt></ruby>、<ruby>風<rt>かぜ</rt></ruby>を<ruby>起こ<rt>おこ</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "門の上にある色のきれいな飾りに、傷が付かないように、ていねいにほこりを払いました。",
+      "zh": "为了不损伤门上色彩鲜艳的装饰，他们小心地掸去了灰尘。",
+      "en": "They carefully brushed off the dust so as not to scratch the colorful decorations at the top of the gate.",
+      "ruby": "<ruby>門<rt>もん</rt></ruby>の<ruby>上に<rt>うえに</rt></ruby>ある<ruby>色<rt>いろ</rt></ruby>のきれいな<ruby>飾り<rt>かざり</rt></ruby>に、<span class=\"vw\" data-ja=\"傷\" data-reading=\"きず\" data-en=\"scratch; damage\"><ruby>傷<rt>きず</rt></ruby></span>が<ruby>付か<rt>つか</rt></ruby>ないように、<span class=\"vw\" data-ja=\"ていねいに\" data-reading=\"ていねいに\" data-en=\"carefully\">ていねいにほこりを</span><ruby>払い<rt>はらい</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "観光客は、めずらしそうに、スマートフォンで写真や動画を撮っていました。",
+      "zh": "游客们觉得很新奇，用智能手机拍下了照片和视频。",
+      "en": "Tourists, finding it unusual, were taking photos and videos with their smartphones.",
+      "ruby": "<ruby>観光客<rt>かんこうきゃく</rt></ruby>は、めずらしそうに、スマートフォンで<ruby>写真<rt>しゃしん</rt></ruby>や<ruby>動画<rt>どうが</rt></ruby>を<ruby>撮っ<rt>とっ</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "28日には、お正月の飾りを飾って、新しい年を迎える準備ができます。",
+      "zh": "28日将摆上新年装饰，迎接新年的准备就绪。",
+      "en": "On the 28th, New Year decorations will be put up, and preparations to welcome the new year will be complete.",
+      "ruby": "28<ruby>日<rt>にち</rt></ruby>には、お<ruby>正月<rt>しょうがつ</rt></ruby>の<ruby>飾り<rt>かざり</rt></ruby>を<ruby>飾っ<rt>かざっ</rt></ruby>て、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>年<rt>とし</rt></ruby>を<span class=\"vw\" data-ja=\"迎える\" data-reading=\"むかえる\" data-en=\"to welcome; to greet\"><ruby>迎え<rt>むかえ</rt></ruby>る</span><ruby>準備<rt>じゅんび</rt></ruby>ができます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen to each question and try to answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "日光東照宮には、今年、何人ぐらいの人がお参りに来ましたか。",
+      "tts": "にっこうとうしょうぐうには、今年、何人ぐらいの人がお参りに来ましたか。",
+      "ruby": "<ruby>日光<rt>にっこう</rt></ruby><ruby>東照宮<rt>とうしょうぐう</rt></ruby>には、<ruby>今年<rt>ことし</rt></ruby>、<ruby>何人<rt>なんにん</rt></ruby>ぐらいの<ruby>人<rt>ひと</rt></ruby>がお<ruby>参り<rt>まいり</rt></ruby>に<ruby>来ま<rt>きま</rt></ruby>したか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About two million people."
+    },
+    {
+      "speaker": "slow",
+      "text": "陽明門の高さは、何メートルですか。",
+      "tts": "ようめいもんの高さは、何メートルですか。",
+      "ruby": "<ruby>陽明<rt>ようめい</rt></ruby><ruby>門<rt>もん</rt></ruby>の<ruby>高さ<rt>たかさ</rt></ruby>は、<ruby>何<rt>なん</rt></ruby>メートルですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About eleven meters."
+    },
+    {
+      "speaker": "slow",
+      "text": "何人で、ほこりを落としましたか。",
+      "ruby": "<ruby>何人<rt>なんにん</rt></ruby>で、<span class=\"vw\" data-ja=\"ほこり\" data-reading=\"ほこり\" data-en=\"dust\">ほこりを</span><ruby>落と<rt>おと</rt></ruby>しましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Four people."
+    },
+    {
+      "speaker": "slow",
+      "text": "お正月の飾りは、何日に飾りますか。",
+      "ruby": "お<ruby>正月<rt>しょうがつ</rt></ruby>の<ruby>飾り<rt>かざり</rt></ruby>は、<ruby>何日<rt>なんにち</rt></ruby>に<ruby>飾り<rt>かざり</rt></ruby>ますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the twenty-eighth."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
