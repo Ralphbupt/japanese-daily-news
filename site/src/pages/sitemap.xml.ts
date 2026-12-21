@@ -1,31 +1,16 @@
 import type { APIRoute } from 'astro';
-import { getAllEpisodes } from '../lib/episodes';
 import { lp, HREFLANG, type Lang } from '../lib/i18n';
 
 const SITE = 'https://podcast.jpnotes.dev';
 const LANGS: Lang[] = ['en', 'zh'];
 
 export const GET: APIRoute = async () => {
-  const episodes = getAllEpisodes();
-  const nihongo = getAllEpisodes('nihongo');
-
   // Each page once per language; every copy lists all copies as alternates.
-  const pages = [
+  // Episode pages carry noindex, follow and are intentionally excluded from the sitemap.
+  const pages: { path: string; priority: string; changefreq: string; lastmod?: string }[] = [
     { path: '/', priority: '1.0', changefreq: 'daily' },
     { path: '/about/', priority: '0.5', changefreq: 'monthly' },
     { path: '/nihongo/', priority: '0.9', changefreq: 'daily' },
-    ...episodes.map(ep => ({
-      path: `/ep/${ep.paddedNum}/`,
-      lastmod: ep.date,
-      priority: '0.8',
-      changefreq: 'monthly',
-    })),
-    ...nihongo.map(ep => ({
-      path: `/nihongo/ep/${ep.paddedNum}/`,
-      lastmod: ep.date,
-      priority: '0.8',
-      changefreq: 'monthly',
-    })),
   ];
 
   const alternates = (path: string) => [

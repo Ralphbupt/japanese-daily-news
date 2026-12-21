@@ -12,6 +12,8 @@ interface Props {
   jsonLd?: Record<string, any> | Record<string, any>[];
   /** The show's feed, for pages of a show other than the main one. */
   rss?: { title: string; href: string };
+  /** Keep the page out of search indexes while still allowing crawlers to follow links. */
+  noindex?: boolean;
 }
 
 const SITE = 'https://podcast.jpnotes.dev';
@@ -24,6 +26,7 @@ const {
   jsonLd,
   rss = { title: 'Japanese Daily News', href: '/rss.xml' },
   fullTitle: fullTitleProp,
+  noindex = false,
 } = Astro.props;
 
 const fullTitle = fullTitleProp || (title === 'Japanese Daily News' ? title : `${title} — Japanese Daily News`);
@@ -79,6 +82,7 @@ const ogImageUrl = new URL(ogImage, SITE).href;
   <meta name="theme-color" content="#14141e" media="(prefers-color-scheme: dark)" />
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
+  {noindex && <meta name="robots" content="noindex, follow" />}
   <meta property="og:type" content="website" />
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={description} />
