@@ -1,0 +1,521 @@
+{
+  "episode": 47,
+  "title": "閉山中の富士山でヘリ救助、5分で約1万円　山梨県が有料化へ",
+  "titleZh": "冬季富士山直升机救援将收费，每5分钟约1万日元",
+  "titleEn": "Mt. Fuji off-season helicopter rescues to cost about ¥10,000 per 5 minutes",
+  "date": "2026-12-22",
+  "source": "NHK / 共同通信 / 時事通信 / 朝日新聞 / 埼玉新聞 / 読売新聞",
+  "level": "N3-N2",
+  "contentVersion": "2026122201",
+  "grammar": [
+    {
+      "pattern": "〜なか",
+      "meaning": "amid ~, while ~ is happening",
+      "meaningZh": "在……的情况下",
+      "formation": "Plain form / Noun + の + なか",
+      "example": "冬の富士山で遭難が相次ぐなか、山梨県は手数料を取る方針を固めました。",
+      "translation": "Amid a string of accidents on winter Mt. Fuji, Yamanashi settled on a plan to charge a fee.",
+      "note": "Sets the background situation for a decision. Very common at the start of news stories.",
+      "noteZh": "交代做出某个决定时的背景情况，新闻开头很常用。",
+      "level": "N2"
+    },
+    {
+      "pattern": "〜ごとに",
+      "meaning": "every ~, for each ~",
+      "meaningZh": "每……",
+      "formation": "Noun + ごとに",
+      "example": "手数料は、ヘリが飛んだ時間5分ごとに、およそ1万300円です。",
+      "translation": "The fee is about 10,300 yen for every 5 minutes the helicopter flies.",
+      "note": "Something repeats or is counted for each unit.",
+      "noteZh": "表示按每个单位重复或计算。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜たり〜たりする",
+      "meaning": "do things like ~ and ~; either ~ or ~",
+      "meaningZh": "或……或……；又……又……",
+      "formation": "Verb た-form + り + Verb た-form + り + する",
+      "example": "手数料が減らされたり、免除されたりします。",
+      "translation": "The fee will be reduced or waived.",
+      "note": "Lists possible outcomes without saying which one applies.",
+      "noteZh": "列举几种可能的结果，不指定是哪一种。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜よう（に）",
+      "meaning": "so that ~",
+      "meaningZh": "为了……，以便……",
+      "formation": "Verb dictionary / potential form + よう（に）",
+      "example": "県は、来年9月から制度を始められるよう、条例を作る準備を進めます。",
+      "translation": "The prefecture will prepare an ordinance so that the system can start next September.",
+      "note": "States the goal; often with a potential form. News drops the に.",
+      "noteZh": "表示目的，常接可能形。新闻里常省略に。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜をもとに",
+      "meaning": "based on ~",
+      "meaningZh": "以……为基础，根据……",
+      "formation": "Noun + をもとに",
+      "example": "静岡県は、燃料代などをもとに、この金額を計算しました。",
+      "translation": "Shizuoka worked out the amount based on fuel and other costs.",
+      "note": "Names the material or data something is built from.",
+      "noteZh": "表示某事物所依据的材料或数据。",
+      "level": "N2"
+    }
+  ],
+  "practiceZh": [
+    "冬の富士山で遭難が相次ぐなか、山梨県は、県の防災ヘリコプターで救助された人から、手数料を取る方針を固めました。\n在冬季富士山遇险事故接连发生之际，山梨县确定了向被县防灾直升机救助的人收取手续费的方针。\n「遭難」：遇险；「方針を固める」：确定方针",
+    "手数料は、ヘリが飛んだ時間5分ごとに、およそ1万300円です。\n手续费为直升机每飞行5分钟约1万300日元。\n「ごとに」：每……",
+    "それでも登る人がいて、遭難する人が後を絶ちません。\n尽管如此，还是有人去爬，遇险的人接连不断。\n「後を絶たない」：接连不断",
+    "山梨県は、閉山期に6合目より上に登る人に、登山届の提出を義務づける方針です。\n山梨县的方针是，要求闭山期登上6合目以上的人必须提交登山申报。\n「義務づける」：规定必须",
+    "登山届を出し、安全対策をとっていた人は、手数料が減らされたり、免除されたりします。\n提交了登山申报并采取了安全措施的人，手续费会被减少或免除。\n「免除」：免除",
+    "県は、来年9月から制度を始められるよう、条例を作る準備を進めます。\n县政府将推进制定条例的准备工作，以便从明年9月起实施这一制度。\n「条例」：条例",
+    "有料にする目的は、無理な登山を減らすことです。\n收费的目的是减少鲁莽的登山行为。\n「無理な」：勉强的，鲁莽的"
+  ],
+  "characters": {
+    "guide": {
+      "voice": "Charon",
+      "role": "日本語の案内役",
+      "lang": "ja",
+      "rate": "+0%"
+    },
+    "news": {
+      "voice": "Leda",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "+0%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "遭難",
+      "reading": "そうなん",
+      "en": "getting into trouble in the mountains or at sea",
+      "zh": "遇险，遇难"
+    },
+    {
+      "ja": "手数料",
+      "reading": "てすうりょう",
+      "en": "fee, handling charge",
+      "zh": "手续费"
+    },
+    {
+      "ja": "方針",
+      "reading": "ほうしん",
+      "en": "policy, plan",
+      "zh": "方针"
+    },
+    {
+      "ja": "相次ぐ",
+      "reading": "あいつぐ",
+      "en": "to happen one after another",
+      "zh": "接连发生"
+    },
+    {
+      "ja": "後を絶たない",
+      "reading": "あとをたたない",
+      "en": "there is no end to",
+      "zh": "接连不断，屡禁不止"
+    },
+    {
+      "ja": "義務づける",
+      "reading": "ぎむづける",
+      "en": "to make compulsory",
+      "zh": "规定必须，使成为义务"
+    },
+    {
+      "ja": "免除",
+      "reading": "めんじょ",
+      "en": "exemption, waiver",
+      "zh": "免除"
+    },
+    {
+      "ja": "命がけ",
+      "reading": "いのちがけ",
+      "en": "risking one's life",
+      "zh": "拼命，冒着生命危险"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "山梨県のヘリ救助の手数料は、5分でいくらですか。",
+      "a": "およそ1万300円です。"
+    },
+    {
+      "q": "手数料が減らされたり、免除されたりするのは、どんな人ですか。",
+      "a": "登山届を出し、安全対策をとっていた人です。"
+    },
+    {
+      "q": "埼玉県は、いつからヘリでの救助の手数料を取っていますか。",
+      "a": "2018年からです。"
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "guide",
+      "text": "こんにちは。日本語で聞くニュースです。今日は12月22日、火曜日です。",
+      "tts": "こんにちは。日本語で聞くニュースです。きょうは、じゅうにがつ、にじゅうににち、かようびです。",
+      "zh": "你好，这里是“用日语听新闻”。今天是12月22日，星期二。",
+      "en": "Hello, this is Japanese News to Listen To. Today is Tuesday, December 22nd.",
+      "ruby": "こんにちは。<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>聞く<rt>きく</rt></ruby>ニュースです。<ruby>今日は<rt>こんにちは</rt></ruby>12<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>、<ruby>火曜日<rt>かようび</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "冬の富士山で遭難して、ヘリコプターに助けられたら、いくらかかると思いますか。",
+      "zh": "如果冬天在富士山遇险，被直升机救了，你觉得要花多少钱？",
+      "en": "If you got into trouble on Mt. Fuji in winter and were rescued by helicopter, how much do you think it would cost?",
+      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>富士山<rt>ふじさん</rt></ruby>で<span class=\"vw\" data-ja=\"遭難\" data-reading=\"そうなん\" data-en=\"getting into trouble in the mountains or at sea\"><ruby>遭難<rt>そうなん</rt></ruby></span>して、ヘリコプターに<ruby>助け<rt>たすけ</rt></ruby>られたら、いくらかかると<ruby>思い<rt>おもい</rt></ruby>ますか。"
+    },
+    {
+      "speaker": "news",
+      "text": "冬の富士山で遭難が相次ぐなか、山梨県は、県の防災ヘリコプターで救助された人から、手数料を取る方針を固めました。",
+      "zh": "在冬季富士山遇险事故接连发生之际，山梨县确定了向被县防灾直升机救助的人收取手续费的方针。",
+      "en": "With people getting into trouble on Mt. Fuji in winter one after another, Yamanashi Prefecture has settled on a plan to charge a fee to people rescued by its disaster-response helicopter.",
+      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>富士山<rt>ふじさん</rt></ruby>で<span class=\"vw\" data-ja=\"遭難\" data-reading=\"そうなん\" data-en=\"getting into trouble in the mountains or at sea\"><ruby>遭難<rt>そうなん</rt></ruby></span>が<span class=\"vw\" data-ja=\"相次ぐ\" data-reading=\"あいつぐ\" data-en=\"to happen one after another\"><ruby>相次ぐ<rt>あいつぐ</rt></ruby></span>なか、<ruby>山梨県<rt>やまなしけん</rt></ruby>は、<ruby>県<rt>けん</rt></ruby>の<ruby>防災<rt>ぼうさい</rt></ruby>ヘリコプターで<ruby>救助<rt>きゅうじょ</rt></ruby>された<ruby>人<rt>ひと</rt></ruby>から、<span class=\"vw\" data-ja=\"手数料\" data-reading=\"てすうりょう\" data-en=\"fee, handling charge\"><ruby>手数料<rt>てすうりょう</rt></ruby></span>を<ruby>取る<rt>とる</rt></ruby><span class=\"vw\" data-ja=\"方針\" data-reading=\"ほうしん\" data-en=\"policy, plan\"><ruby>方針<rt>ほうしん</rt></ruby></span>を<ruby>固め<rt>かため</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "手数料は、ヘリが飛んだ時間5分ごとに、およそ1万300円です。",
+      "tts": "手数料は、ヘリが飛んだ時間、ごふんごとに、およそ、いちまんさんびゃくえんです。",
+      "zh": "手续费为直升机每飞行5分钟约1万300日元。",
+      "en": "The fee is about 10,300 yen for every 5 minutes the helicopter flies.",
+      "ruby": "<span class=\"vw\" data-ja=\"手数料\" data-reading=\"てすうりょう\" data-en=\"fee, handling charge\"><ruby>手数料<rt>てすうりょう</rt></ruby></span>は、ヘリが<ruby>飛ん<rt>とん</rt></ruby>だ<ruby>時間<rt>じかん</rt></ruby>5<ruby>分<rt>ふん</rt></ruby>ごとに、およそ1<ruby>万<rt>まん</rt></ruby>300<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "対象になるのは、富士山の登山道が閉じている「閉山期」に遭難した人です。",
+      "zh": "收费对象是在富士山登山道关闭的“闭山期”遇险的人。",
+      "en": "It applies to people who get into trouble during the \"closed season,\" when the trails on Mt. Fuji are closed.",
+      "ruby": "<ruby>対象<rt>たいしょう</rt></ruby>になるのは、<ruby>富士山<rt>ふじさん</rt></ruby>の<ruby>登山道<rt>とざんどう</rt></ruby>が<ruby>閉じ<rt>とじ</rt></ruby>ている「<ruby>閉山<rt>へいざん</rt></ruby><ruby>期<rt>き</rt></ruby>」に<span class=\"vw\" data-ja=\"遭難\" data-reading=\"そうなん\" data-en=\"getting into trouble in the mountains or at sea\"><ruby>遭難<rt>そうなん</rt></ruby></span>した<ruby>人<rt>ひと</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "閉山期は、9月11日から、次の年の7月の初めごろまでです。",
+      "tts": "閉山期は、くがつ、じゅういちにちから、次の年の、しちがつの初めごろまでです。",
+      "zh": "闭山期是从9月11日到第二年7月初左右。",
+      "en": "The closed season runs from September 11th until around the start of July the following year.",
+      "ruby": "<ruby>閉山<rt>へいざん</rt></ruby><ruby>期<rt>き</rt></ruby>は、9<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>から、<ruby>次の<rt>つぎの</rt></ruby><ruby>年<rt>ねん</rt></ruby>の7<ruby>月<rt>がつ</rt></ruby>の<ruby>初め<rt>はじめ</rt></ruby>ごろまでです。"
+    },
+    {
+      "speaker": "news",
+      "text": "この時期の富士山は雪や氷におおわれ、山小屋も閉まっています。",
+      "zh": "这个时期的富士山被冰雪覆盖，山间小屋也关闭了。",
+      "en": "At this time of year Mt. Fuji is covered in snow and ice, and the mountain huts are closed.",
+      "ruby": "この<ruby>時期<rt>じき</rt></ruby>の<ruby>富士山<rt>ふじさん</rt></ruby>は<ruby>雪<rt>ゆき</rt></ruby>や<ruby>氷<rt>こおり</rt></ruby>におおわれ、<ruby>山小屋<rt>やまごや</rt></ruby>も<ruby>閉ま<rt>しま</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "それでも登る人がいて、遭難する人が後を絶ちません。",
+      "zh": "尽管如此，还是有人去爬，遇险的人接连不断。",
+      "en": "Even so, some people still climb, and there is no end to people getting into trouble.",
+      "ruby": "それでも<ruby>登る<rt>のぼる</rt></ruby><ruby>人<rt>ひと</rt></ruby>がいて、<span class=\"vw\" data-ja=\"遭難\" data-reading=\"そうなん\" data-en=\"getting into trouble in the mountains or at sea\"><ruby>遭難<rt>そうなん</rt></ruby></span>する<ruby>人<rt>ひと</rt></ruby>が<ruby>後<rt>あと</rt></ruby>を<ruby>絶ち<rt>たち</rt></ruby>ません。"
+    },
+    {
+      "speaker": "news",
+      "text": "山梨県は、閉山期に6合目より上に登る人に、登山届の提出を義務づける方針です。",
+      "tts": "山梨県は、閉山期に、ろくごうめより上に登る人に、登山届の提出を義務づける方針です。",
+      "zh": "山梨县的方针是，要求闭山期登上6合目以上的人必须提交登山申报。",
+      "en": "Yamanashi plans to require anyone climbing above the 6th station in the closed season to submit a climbing notice.",
+      "ruby": "<ruby>山梨県<rt>やまなしけん</rt></ruby>は、<ruby>閉山<rt>へいざん</rt></ruby><ruby>期<rt>き</rt></ruby>に6<ruby>合目<rt>ごうめ</rt></ruby>より<ruby>上に<rt>うえに</rt></ruby><ruby>登る<rt>のぼる</rt></ruby><ruby>人<rt>ひと</rt></ruby>に、<ruby>登山<rt>とざん</rt></ruby><ruby>届<rt>とどけ</rt></ruby>の<ruby>提出<rt>ていしゅつ</rt></ruby>を<span class=\"vw\" data-ja=\"義務づける\" data-reading=\"ぎむづける\" data-en=\"to make compulsory\"><ruby>義務<rt>ぎむ</rt></ruby>づける</span><span class=\"vw\" data-ja=\"方針\" data-reading=\"ほうしん\" data-en=\"policy, plan\"><ruby>方針<rt>ほうしん</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "登山届を出し、安全対策をとっていた人は、手数料が減らされたり、免除されたりします。",
+      "zh": "提交了登山申报并采取了安全措施的人，手续费会被减少或免除。",
+      "en": "People who submitted a notice and took safety measures will have the fee reduced or waived.",
+      "ruby": "<ruby>登山<rt>とざん</rt></ruby><ruby>届<rt>とどけ</rt></ruby>を<ruby>出し<rt>だし</rt></ruby>、<ruby>安全対策<rt>あんぜんたいさく</rt></ruby>をとっていた<ruby>人<rt>ひと</rt></ruby>は、<span class=\"vw\" data-ja=\"手数料\" data-reading=\"てすうりょう\" data-en=\"fee, handling charge\"><ruby>手数料<rt>てすうりょう</rt></ruby></span>が<ruby>減ら<rt>へら</rt></ruby>されたり、<span class=\"vw\" data-ja=\"免除\" data-reading=\"めんじょ\" data-en=\"exemption, waiver\"><ruby>免除<rt>めんじょ</rt></ruby></span>されたりします。"
+    },
+    {
+      "speaker": "news",
+      "text": "県は、来年9月から制度を始められるよう、条例を作る準備を進めます。",
+      "tts": "県は、らいねん、くがつから制度を始められるよう、条例を作る準備を進めます。",
+      "zh": "县政府将推进制定条例的准备工作，以便从明年9月起实施这一制度。",
+      "en": "The prefecture will prepare an ordinance so that the system can start next September.",
+      "ruby": "<ruby>県<rt>けん</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>9<ruby>月<rt>がつ</rt></ruby>から<ruby>制度<rt>せいど</rt></ruby>を<ruby>始め<rt>はじめ</rt></ruby>られるよう、<ruby>条例<rt>じょうれい</rt></ruby>を<ruby>作る<rt>つくる</rt></ruby><ruby>準備<rt>じゅんび</rt></ruby>を<ruby>進め<rt>すすめ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "静岡県も、閉山期のヘリでの救助について、5分あたり1万1800円を取る方針です。",
+      "tts": "静岡県も、閉山期のヘリでの救助について、ごふんあたり、いちまんせんはっぴゃくえんを取る方針です。",
+      "zh": "静冈县也计划对闭山期的直升机救助按每5分钟1万1800日元收费。",
+      "en": "Shizuoka Prefecture also plans to charge 11,800 yen per 5 minutes for helicopter rescues in the closed season.",
+      "ruby": "<ruby>静岡県<rt>しずおかけん</rt></ruby>も、<ruby>閉山<rt>へいざん</rt></ruby><ruby>期<rt>き</rt></ruby>のヘリでの<ruby>救助<rt>きゅうじょ</rt></ruby>について、5<ruby>分<rt>ふん</rt></ruby>あたり1<ruby>万<rt>まん</rt></ruby>1800<ruby>円<rt>えん</rt></ruby>を<ruby>取る<rt>とる</rt></ruby><span class=\"vw\" data-ja=\"方針\" data-reading=\"ほうしん\" data-en=\"policy, plan\"><ruby>方針<rt>ほうしん</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "静岡県は、燃料代などをもとに、この金額を計算しました。",
+      "zh": "静冈县是根据燃油费等计算出这个金额的。",
+      "en": "Shizuoka worked out the amount based on fuel and other costs.",
+      "ruby": "<ruby>静岡県<rt>しずおかけん</rt></ruby>は、<ruby>燃料代<rt>ねんりょうだい</rt></ruby>などをもとに、この<ruby>金額<rt>きんがく</rt></ruby>を<ruby>計算<rt>けいさん</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "山での救助を有料にしている県は、ほかにもあります。",
+      "zh": "把山地救助改为收费的县，还有其他的。",
+      "en": "There are other prefectures that already charge for mountain rescues.",
+      "ruby": "<ruby>山<rt>やま</rt></ruby>での<ruby>救助<rt>きゅうじょ</rt></ruby>を<ruby>有料<rt>ゆうりょう</rt></ruby>にしている<ruby>県<rt>けん</rt></ruby>は、ほかにもあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "埼玉県は2018年から、山で遭難した人をヘリで救助したときに、手数料を取っています。",
+      "tts": "埼玉県は、にせんじゅうはちねんから、山で遭難した人をヘリで救助したときに、手数料を取っています。",
+      "zh": "埼玉县从2018年起，用直升机救助在山里遇险的人时收取手续费。",
+      "en": "Since 2018, Saitama Prefecture has charged a fee when it rescues people lost in the mountains by helicopter.",
+      "ruby": "<ruby>埼玉県<rt>さいたまけん</rt></ruby>は2018<ruby>年<rt>ねん</rt></ruby>から、<ruby>山<rt>やま</rt></ruby>で<span class=\"vw\" data-ja=\"遭難\" data-reading=\"そうなん\" data-en=\"getting into trouble in the mountains or at sea\"><ruby>遭難<rt>そうなん</rt></ruby></span>した<ruby>人<rt>ひと</rt></ruby>をヘリで<ruby>救助<rt>きゅうじょ</rt></ruby>したときに、<span class=\"vw\" data-ja=\"手数料\" data-reading=\"てすうりょう\" data-en=\"fee, handling charge\"><ruby>手数料<rt>てすうりょう</rt></ruby></span>を<ruby>取っ<rt>とっ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "埼玉県の手数料は、今は5分あたり8000円です。",
+      "tts": "埼玉県の手数料は、今は、ごふんあたり、はっせんえんです。",
+      "zh": "埼玉县的手续费现在是每5分钟8000日元。",
+      "en": "Saitama's fee is now 8,000 yen per 5 minutes.",
+      "ruby": "<ruby>埼玉県<rt>さいたまけん</rt></ruby>の<span class=\"vw\" data-ja=\"手数料\" data-reading=\"てすうりょう\" data-en=\"fee, handling charge\"><ruby>手数料<rt>てすうりょう</rt></ruby></span>は、<ruby>今<rt>いま</rt></ruby>は5<ruby>分<rt>ふん</rt></ruby>あたり8000<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "有料にする目的は、無理な登山を減らすことです。",
+      "zh": "收费的目的是减少鲁莽的登山行为。",
+      "en": "The aim of charging is to cut down on reckless climbing.",
+      "ruby": "<ruby>有料<rt>ゆうりょう</rt></ruby>にする<ruby>目的<rt>もくてき</rt></ruby>は、<ruby>無理<rt>むり</rt></ruby>な<ruby>登山<rt>とざん</rt></ruby>を<ruby>減ら<rt>へら</rt></ruby>すことです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "5分で1万円と聞くと、そんなに高くないと思うかもしれません。",
+      "tts": "ごふんで、いちまんえんと聞くと、そんなに高くないと思うかもしれません。",
+      "zh": "听到5分钟1万日元，你可能会觉得并不算贵。",
+      "en": "Hearing 10,000 yen for 5 minutes, you might think that's not so expensive.",
+      "ruby": "5<ruby>分<rt>ふん</rt></ruby>で1<ruby>万円<rt>まんえん</rt></ruby>と<ruby>聞く<rt>きく</rt></ruby>と、そんなに<ruby>高く<rt>たかく</rt></ruby>ないと<ruby>思う<rt>おもう</rt></ruby>かもしれません。"
+    },
+    {
+      "speaker": "guide",
+      "text": "でも、山での救助は、5分では終わりません。",
+      "tts": "でも、山での救助は、ごふんでは終わりません。",
+      "zh": "但是，山里的救援可不是5分钟就能结束的。",
+      "en": "But a mountain rescue doesn't end in 5 minutes.",
+      "ruby": "でも、<ruby>山<rt>やま</rt></ruby>での<ruby>救助<rt>きゅうじょ</rt></ruby>は、5<ruby>分<rt>ふん</rt></ruby>では<ruby>終わり<rt>おわり</rt></ruby>ません。"
+    },
+    {
+      "speaker": "guide",
+      "text": "埼玉県では、これまでの救助で、ヘリは平均でおよそ75分飛び、手数料は平均11万円あまりでした。",
+      "tts": "埼玉県では、これまでの救助で、ヘリは平均で、およそ、ななじゅうごふん飛び、手数料は平均、じゅういちまんえんあまりでした。",
+      "zh": "在埼玉县，以往的救援中直升机平均飞行约75分钟，手续费平均11万多日元。",
+      "en": "In Saitama, the helicopter has flown about 75 minutes on average per rescue, and the fee has averaged a little over 110,000 yen.",
+      "ruby": "<ruby>埼玉県<rt>さいたまけん</rt></ruby>では、これまでの<ruby>救助<rt>きゅうじょ</rt></ruby>で、ヘリは<ruby>平均<rt>へいきん</rt></ruby>でおよそ75<ruby>分<rt>ふん</rt></ruby><ruby>飛び<rt>とび</rt></ruby>、<span class=\"vw\" data-ja=\"手数料\" data-reading=\"てすうりょう\" data-en=\"fee, handling charge\"><ruby>手数料<rt>てすうりょう</rt></ruby></span>は<ruby>平均<rt>へいきん</rt></ruby>11<ruby>万円<rt>まんえん</rt></ruby>あまりでした。"
+    },
+    {
+      "speaker": "guide",
+      "text": "山梨県の金額で1時間飛ぶと、12万円をこえる計算です。",
+      "tts": "山梨県の金額で、いちじかん飛ぶと、じゅうにまんえんをこえる計算です。",
+      "zh": "按山梨县的金额，飞1个小时就会超过12万日元。",
+      "en": "At Yamanashi's rate, an hour of flying works out to more than 120,000 yen.",
+      "ruby": "<ruby>山梨県<rt>やまなしけん</rt></ruby>の<ruby>金額<rt>きんがく</rt></ruby>で1<ruby>時間<rt>じかん</rt></ruby><ruby>飛ぶ<rt>とぶ</rt></ruby>と、12<ruby>万円<rt>まんえん</rt></ruby>をこえる<ruby>計算<rt>けいさん</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "夏の富士山は、たくさんの人が登る人気の山です。",
+      "zh": "夏天的富士山是很多人攀登的热门山峰。",
+      "en": "In summer, Mt. Fuji is a popular mountain that lots of people climb.",
+      "ruby": "<ruby>夏<rt>なつ</rt></ruby>の<ruby>富士山<rt>ふじさん</rt></ruby>は、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>登る<rt>のぼる</rt></ruby><ruby>人気<rt>にんき</rt></ruby>の<ruby>山<rt>やま</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "でも、冬の富士山は、まったく別の山だと言われます。雪と氷の世界で、強い風も吹きます。",
+      "zh": "但人们说，冬天的富士山完全是另一座山。那是冰雪的世界，还刮着大风。",
+      "en": "But winter Mt. Fuji is said to be a completely different mountain: a world of snow and ice, with strong winds.",
+      "ruby": "でも、<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>富士山<rt>ふじさん</rt></ruby>は、まったく<ruby>別の<rt>べつの</rt></ruby><ruby>山<rt>やま</rt></ruby>だと<ruby>言わ<rt>いわ</rt></ruby>れます。<ruby>雪<rt>ゆき</rt></ruby>と<ruby>氷<rt>こおり</rt></ruby>の<ruby>世界<rt>せかい</rt></ruby>で、<ruby>強い<rt>つよい</rt></ruby><ruby>風<rt>かぜ</rt></ruby>も<ruby>吹き<rt>ふき</rt></ruby>ます。"
+    },
+    {
+      "speaker": "guide",
+      "text": "そこへ助けに行く人たちも、命がけです。",
+      "zh": "前往那里救援的人也是在拼命。",
+      "en": "The people who go there to help are risking their lives too.",
+      "ruby": "そこへ<ruby>助け<rt>たすけ</rt></ruby>に<ruby>行く<rt>いく</rt></ruby><ruby>人<rt>ひと</rt></ruby>たちも、<span class=\"vw\" data-ja=\"命がけ\" data-reading=\"いのちがけ\" data-en=\"risking one's life\"><ruby>命<rt>いのち</rt></ruby>がけです</span>。"
+    },
+    {
+      "speaker": "guide",
+      "text": "静岡県の富士宮市の市長も、救助は「命懸けでやっている」と話しています。",
+      "tts": "静岡県の、ふじのみやしの市長も、救助は「命懸けでやっている」と話しています。",
+      "zh": "静冈县富士宫市的市长也说，救援是“拼着命在做”。",
+      "en": "The mayor of Fujinomiya in Shizuoka has also said rescuers \"are doing it at the risk of their lives.\"",
+      "ruby": "<ruby>静岡県<rt>しずおかけん</rt></ruby>の<ruby>富士宮市<rt>ふじのみやし</rt></ruby>の<ruby>市長<rt>しちょう</rt></ruby>も、<ruby>救助<rt>きゅうじょ</rt></ruby>は「<ruby>命<rt>いのち</rt></ruby><ruby>懸け<rt>かけ</rt></ruby>でやっている」と<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "ただ、お金を取れば無理な登山が減るのかというと、簡単ではないようです。",
+      "zh": "不过，收费能不能减少鲁莽登山，似乎并没有那么简单。",
+      "en": "But whether charging money will really cut reckless climbing doesn't seem so simple.",
+      "ruby": "ただ、お<ruby>金<rt>かね</rt></ruby>を<ruby>取れ<rt>とれ</rt></ruby>ば<ruby>無理<rt>むり</rt></ruby>な<ruby>登山<rt>とざん</rt></ruby>が<ruby>減る<rt>へる</rt></ruby>のかというと、<ruby>簡単<rt>かんたん</rt></ruby>ではないようです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "埼玉県では、有料にしたあとも山の遭難は減らず、2023年には94件で、過去最多になりました。",
+      "tts": "埼玉県では、有料にしたあとも山の遭難は減らず、にせんにじゅうさんねんには、きゅうじゅうよんけんで、過去最多になりました。",
+      "zh": "在埼玉县，改为收费后山地遇险并没有减少，2023年达到94起，创下历史新高。",
+      "en": "In Saitama, mountain accidents didn't go down after the fee was introduced, and in 2023 they hit a record 94.",
+      "ruby": "<ruby>埼玉県<rt>さいたまけん</rt></ruby>では、<ruby>有料<rt>ゆうりょう</rt></ruby>にしたあとも<ruby>山<rt>やま</rt></ruby>の<span class=\"vw\" data-ja=\"遭難\" data-reading=\"そうなん\" data-en=\"getting into trouble in the mountains or at sea\"><ruby>遭難<rt>そうなん</rt></ruby></span>は<ruby>減ら<rt>へら</rt></ruby>ず、2023<ruby>年<rt>ねん</rt></ruby>には94<ruby>件<rt>けん</rt></ruby>で、<ruby>過去<rt>かこ</rt></ruby><ruby>最多<rt>さいた</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "guide",
+      "text": "静岡県の議会でも、「本当に効果があるのか」という声が出ています。",
+      "zh": "在静冈县议会，也有人提出“真的有效果吗”的疑问。",
+      "en": "In the Shizuoka assembly too, some have asked, \"Will it really work?\"",
+      "ruby": "<ruby>静岡県<rt>しずおかけん</rt></ruby>の<ruby>議会<rt>ぎかい</rt></ruby>でも、「<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>効果<rt>こうか</rt></ruby>があるのか」という<ruby>声<rt>こえ</rt></ruby>が<ruby>出て<rt>でて</rt></ruby>います。"
+    },
+    {
+      "speaker": "guide",
+      "text": "だから山梨県は、お金だけでなく、登山届と組み合わせようとしています。",
+      "zh": "所以山梨县打算不只靠收费，而是与登山申报结合起来。",
+      "en": "That's why Yamanashi is trying to combine the fee with climbing notices, not rely on money alone.",
+      "ruby": "だから<ruby>山梨県<rt>やまなしけん</rt></ruby>は、お<ruby>金<rt>かね</rt></ruby>だけでなく、<ruby>登山<rt>とざん</rt></ruby><ruby>届<rt>とどけ</rt></ruby>と<ruby>組み合わせ<rt>くみあわせ</rt></ruby>ようとしています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "手数料が減るかどうかは、登山届を出したかだけでなく、装備や計画、保険に入っているかなども見て決めるそうです。",
+      "zh": "手续费能否减免，据说不仅要看是否提交了登山申报，还要看装备、计划以及是否买了保险等。",
+      "en": "Whether the fee is reduced will apparently depend not only on submitting a notice, but also on equipment, plans and whether you have insurance.",
+      "ruby": "<span class=\"vw\" data-ja=\"手数料\" data-reading=\"てすうりょう\" data-en=\"fee, handling charge\"><ruby>手数料<rt>てすうりょう</rt></ruby></span>が<ruby>減る<rt>へる</rt></ruby>かどうかは、<ruby>登山<rt>とざん</rt></ruby><ruby>届<rt>とどけ</rt></ruby>を<ruby>出し<rt>だし</rt></ruby>たかだけでなく、<ruby>装備<rt>そうび</rt></ruby>や<ruby>計画<rt>けいかく</rt></ruby>、<ruby>保険<rt>ほけん</rt></ruby>に<ruby>入<rt>はい</rt></ruby>っているかなども<ruby>見て<rt>みて</rt></ruby><ruby>決め<rt>きめ</rt></ruby>るそうです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "そして、届けた計画どおりに登っていたかどうかも、大切になります。",
+      "zh": "另外，是否按照申报的计划攀登，也很重要。",
+      "en": "And whether you actually climbed as planned will also matter.",
+      "ruby": "そして、<ruby>届け<rt>とどけ</rt></ruby>た<ruby>計画<rt>けいかく</rt></ruby>どおりに<ruby>登っ<rt>のぼっ</rt></ruby>ていたかどうかも、<ruby>大切<rt>たいせつ</rt></ruby>になります。"
+    },
+    {
+      "speaker": "guide",
+      "text": "きちんと準備した人と、そうでない人を、分けて考えるということですね。",
+      "zh": "也就是说，要把认真做了准备的人和没有准备的人区分开来考虑。",
+      "en": "In other words, it will treat people who prepared properly differently from those who didn't.",
+      "ruby": "きちんと<ruby>準備<rt>じゅんび</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>と、そうでない<ruby>人<rt>ひと</rt></ruby>を、<ruby>分け<rt>わけ</rt></ruby>て<ruby>考え<rt>かんがえ</rt></ruby>るということですね。"
+    },
+    {
+      "speaker": "guide",
+      "text": "それでは、もう一度、ニュースを聞いてみましょう。今度は、さっきより分かるはずです。",
+      "zh": "那么，我们再听一遍新闻吧。这次应该比刚才更容易听懂。",
+      "en": "Now let's listen to the news once more. This time it should be easier to follow.",
+      "break": true,
+      "ruby": "それでは、もう<ruby>一度<rt>いちど</rt></ruby>、ニュースを<ruby>聞い<rt>きい</rt></ruby>てみましょう。<ruby>今度<rt>こんど</rt></ruby>は、さっきより<ruby>分か<rt>わか</rt></ruby>るはずです。"
+    },
+    {
+      "speaker": "news",
+      "text": "冬の富士山で遭難が相次ぐなか、山梨県は、県の防災ヘリコプターで救助された人から、手数料を取る方針を固めました。",
+      "zh": "在冬季富士山遇险事故接连发生之际，山梨县确定了向被县防灾直升机救助的人收取手续费的方针。",
+      "en": "With people getting into trouble on Mt. Fuji in winter one after another, Yamanashi Prefecture has settled on a plan to charge a fee to people rescued by its disaster-response helicopter.",
+      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>富士山<rt>ふじさん</rt></ruby>で<span class=\"vw\" data-ja=\"遭難\" data-reading=\"そうなん\" data-en=\"getting into trouble in the mountains or at sea\"><ruby>遭難<rt>そうなん</rt></ruby></span>が<span class=\"vw\" data-ja=\"相次ぐ\" data-reading=\"あいつぐ\" data-en=\"to happen one after another\"><ruby>相次ぐ<rt>あいつぐ</rt></ruby></span>なか、<ruby>山梨県<rt>やまなしけん</rt></ruby>は、<ruby>県<rt>けん</rt></ruby>の<ruby>防災<rt>ぼうさい</rt></ruby>ヘリコプターで<ruby>救助<rt>きゅうじょ</rt></ruby>された<ruby>人<rt>ひと</rt></ruby>から、<span class=\"vw\" data-ja=\"手数料\" data-reading=\"てすうりょう\" data-en=\"fee, handling charge\"><ruby>手数料<rt>てすうりょう</rt></ruby></span>を<ruby>取る<rt>とる</rt></ruby><span class=\"vw\" data-ja=\"方針\" data-reading=\"ほうしん\" data-en=\"policy, plan\"><ruby>方針<rt>ほうしん</rt></ruby></span>を<ruby>固め<rt>かため</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "手数料は、ヘリが飛んだ時間5分ごとに、およそ1万300円です。",
+      "tts": "手数料は、ヘリが飛んだ時間、ごふんごとに、およそ、いちまんさんびゃくえんです。",
+      "zh": "手续费为直升机每飞行5分钟约1万300日元。",
+      "en": "The fee is about 10,300 yen for every 5 minutes the helicopter flies.",
+      "ruby": "<span class=\"vw\" data-ja=\"手数料\" data-reading=\"てすうりょう\" data-en=\"fee, handling charge\"><ruby>手数料<rt>てすうりょう</rt></ruby></span>は、ヘリが<ruby>飛ん<rt>とん</rt></ruby>だ<ruby>時間<rt>じかん</rt></ruby>5<ruby>分<rt>ふん</rt></ruby>ごとに、およそ1<ruby>万<rt>まん</rt></ruby>300<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "対象になるのは、富士山の登山道が閉じている「閉山期」に遭難した人です。",
+      "zh": "收费对象是在富士山登山道关闭的“闭山期”遇险的人。",
+      "en": "It applies to people who get into trouble during the \"closed season,\" when the trails on Mt. Fuji are closed.",
+      "ruby": "<ruby>対象<rt>たいしょう</rt></ruby>になるのは、<ruby>富士山<rt>ふじさん</rt></ruby>の<ruby>登山道<rt>とざんどう</rt></ruby>が<ruby>閉じ<rt>とじ</rt></ruby>ている「<ruby>閉山<rt>へいざん</rt></ruby><ruby>期<rt>き</rt></ruby>」に<span class=\"vw\" data-ja=\"遭難\" data-reading=\"そうなん\" data-en=\"getting into trouble in the mountains or at sea\"><ruby>遭難<rt>そうなん</rt></ruby></span>した<ruby>人<rt>ひと</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "閉山期は、9月11日から、次の年の7月の初めごろまでです。",
+      "tts": "閉山期は、くがつ、じゅういちにちから、次の年の、しちがつの初めごろまでです。",
+      "zh": "闭山期是从9月11日到第二年7月初左右。",
+      "en": "The closed season runs from September 11th until around the start of July the following year.",
+      "ruby": "<ruby>閉山<rt>へいざん</rt></ruby><ruby>期<rt>き</rt></ruby>は、9<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>から、<ruby>次の<rt>つぎの</rt></ruby><ruby>年<rt>ねん</rt></ruby>の7<ruby>月<rt>がつ</rt></ruby>の<ruby>初め<rt>はじめ</rt></ruby>ごろまでです。"
+    },
+    {
+      "speaker": "news",
+      "text": "この時期の富士山は雪や氷におおわれ、山小屋も閉まっています。",
+      "zh": "这个时期的富士山被冰雪覆盖，山间小屋也关闭了。",
+      "en": "At this time of year Mt. Fuji is covered in snow and ice, and the mountain huts are closed.",
+      "ruby": "この<ruby>時期<rt>じき</rt></ruby>の<ruby>富士山<rt>ふじさん</rt></ruby>は<ruby>雪<rt>ゆき</rt></ruby>や<ruby>氷<rt>こおり</rt></ruby>におおわれ、<ruby>山小屋<rt>やまごや</rt></ruby>も<ruby>閉ま<rt>しま</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "それでも登る人がいて、遭難する人が後を絶ちません。",
+      "zh": "尽管如此，还是有人去爬，遇险的人接连不断。",
+      "en": "Even so, some people still climb, and there is no end to people getting into trouble.",
+      "ruby": "それでも<ruby>登る<rt>のぼる</rt></ruby><ruby>人<rt>ひと</rt></ruby>がいて、<span class=\"vw\" data-ja=\"遭難\" data-reading=\"そうなん\" data-en=\"getting into trouble in the mountains or at sea\"><ruby>遭難<rt>そうなん</rt></ruby></span>する<ruby>人<rt>ひと</rt></ruby>が<ruby>後<rt>あと</rt></ruby>を<ruby>絶ち<rt>たち</rt></ruby>ません。"
+    },
+    {
+      "speaker": "news",
+      "text": "山梨県は、閉山期に6合目より上に登る人に、登山届の提出を義務づける方針です。",
+      "tts": "山梨県は、閉山期に、ろくごうめより上に登る人に、登山届の提出を義務づける方針です。",
+      "zh": "山梨县的方针是，要求闭山期登上6合目以上的人必须提交登山申报。",
+      "en": "Yamanashi plans to require anyone climbing above the 6th station in the closed season to submit a climbing notice.",
+      "ruby": "<ruby>山梨県<rt>やまなしけん</rt></ruby>は、<ruby>閉山<rt>へいざん</rt></ruby><ruby>期<rt>き</rt></ruby>に6<ruby>合目<rt>ごうめ</rt></ruby>より<ruby>上に<rt>うえに</rt></ruby><ruby>登る<rt>のぼる</rt></ruby><ruby>人<rt>ひと</rt></ruby>に、<ruby>登山<rt>とざん</rt></ruby><ruby>届<rt>とどけ</rt></ruby>の<ruby>提出<rt>ていしゅつ</rt></ruby>を<span class=\"vw\" data-ja=\"義務づける\" data-reading=\"ぎむづける\" data-en=\"to make compulsory\"><ruby>義務<rt>ぎむ</rt></ruby>づける</span><span class=\"vw\" data-ja=\"方針\" data-reading=\"ほうしん\" data-en=\"policy, plan\"><ruby>方針<rt>ほうしん</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "登山届を出し、安全対策をとっていた人は、手数料が減らされたり、免除されたりします。",
+      "zh": "提交了登山申报并采取了安全措施的人，手续费会被减少或免除。",
+      "en": "People who submitted a notice and took safety measures will have the fee reduced or waived.",
+      "ruby": "<ruby>登山<rt>とざん</rt></ruby><ruby>届<rt>とどけ</rt></ruby>を<ruby>出し<rt>だし</rt></ruby>、<ruby>安全対策<rt>あんぜんたいさく</rt></ruby>をとっていた<ruby>人<rt>ひと</rt></ruby>は、<span class=\"vw\" data-ja=\"手数料\" data-reading=\"てすうりょう\" data-en=\"fee, handling charge\"><ruby>手数料<rt>てすうりょう</rt></ruby></span>が<ruby>減ら<rt>へら</rt></ruby>されたり、<span class=\"vw\" data-ja=\"免除\" data-reading=\"めんじょ\" data-en=\"exemption, waiver\"><ruby>免除<rt>めんじょ</rt></ruby></span>されたりします。"
+    },
+    {
+      "speaker": "news",
+      "text": "県は、来年9月から制度を始められるよう、条例を作る準備を進めます。",
+      "tts": "県は、らいねん、くがつから制度を始められるよう、条例を作る準備を進めます。",
+      "zh": "县政府将推进制定条例的准备工作，以便从明年9月起实施这一制度。",
+      "en": "The prefecture will prepare an ordinance so that the system can start next September.",
+      "ruby": "<ruby>県<rt>けん</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>9<ruby>月<rt>がつ</rt></ruby>から<ruby>制度<rt>せいど</rt></ruby>を<ruby>始め<rt>はじめ</rt></ruby>られるよう、<ruby>条例<rt>じょうれい</rt></ruby>を<ruby>作る<rt>つくる</rt></ruby><ruby>準備<rt>じゅんび</rt></ruby>を<ruby>進め<rt>すすめ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "静岡県も、閉山期のヘリでの救助について、5分あたり1万1800円を取る方針です。",
+      "tts": "静岡県も、閉山期のヘリでの救助について、ごふんあたり、いちまんせんはっぴゃくえんを取る方針です。",
+      "zh": "静冈县也计划对闭山期的直升机救助按每5分钟1万1800日元收费。",
+      "en": "Shizuoka Prefecture also plans to charge 11,800 yen per 5 minutes for helicopter rescues in the closed season.",
+      "ruby": "<ruby>静岡県<rt>しずおかけん</rt></ruby>も、<ruby>閉山<rt>へいざん</rt></ruby><ruby>期<rt>き</rt></ruby>のヘリでの<ruby>救助<rt>きゅうじょ</rt></ruby>について、5<ruby>分<rt>ふん</rt></ruby>あたり1<ruby>万<rt>まん</rt></ruby>1800<ruby>円<rt>えん</rt></ruby>を<ruby>取る<rt>とる</rt></ruby><span class=\"vw\" data-ja=\"方針\" data-reading=\"ほうしん\" data-en=\"policy, plan\"><ruby>方針<rt>ほうしん</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "静岡県は、燃料代などをもとに、この金額を計算しました。",
+      "zh": "静冈县是根据燃油费等计算出这个金额的。",
+      "en": "Shizuoka worked out the amount based on fuel and other costs.",
+      "ruby": "<ruby>静岡県<rt>しずおかけん</rt></ruby>は、<ruby>燃料代<rt>ねんりょうだい</rt></ruby>などをもとに、この<ruby>金額<rt>きんがく</rt></ruby>を<ruby>計算<rt>けいさん</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "山での救助を有料にしている県は、ほかにもあります。",
+      "zh": "把山地救助改为收费的县，还有其他的。",
+      "en": "There are other prefectures that already charge for mountain rescues.",
+      "ruby": "<ruby>山<rt>やま</rt></ruby>での<ruby>救助<rt>きゅうじょ</rt></ruby>を<ruby>有料<rt>ゆうりょう</rt></ruby>にしている<ruby>県<rt>けん</rt></ruby>は、ほかにもあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "埼玉県は2018年から、山で遭難した人をヘリで救助したときに、手数料を取っています。",
+      "tts": "埼玉県は、にせんじゅうはちねんから、山で遭難した人をヘリで救助したときに、手数料を取っています。",
+      "zh": "埼玉县从2018年起，用直升机救助在山里遇险的人时收取手续费。",
+      "en": "Since 2018, Saitama Prefecture has charged a fee when it rescues people lost in the mountains by helicopter.",
+      "ruby": "<ruby>埼玉県<rt>さいたまけん</rt></ruby>は2018<ruby>年<rt>ねん</rt></ruby>から、<ruby>山<rt>やま</rt></ruby>で<span class=\"vw\" data-ja=\"遭難\" data-reading=\"そうなん\" data-en=\"getting into trouble in the mountains or at sea\"><ruby>遭難<rt>そうなん</rt></ruby></span>した<ruby>人<rt>ひと</rt></ruby>をヘリで<ruby>救助<rt>きゅうじょ</rt></ruby>したときに、<span class=\"vw\" data-ja=\"手数料\" data-reading=\"てすうりょう\" data-en=\"fee, handling charge\"><ruby>手数料<rt>てすうりょう</rt></ruby></span>を<ruby>取っ<rt>とっ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "埼玉県の手数料は、今は5分あたり8000円です。",
+      "tts": "埼玉県の手数料は、今は、ごふんあたり、はっせんえんです。",
+      "zh": "埼玉县的手续费现在是每5分钟8000日元。",
+      "en": "Saitama's fee is now 8,000 yen per 5 minutes.",
+      "ruby": "<ruby>埼玉県<rt>さいたまけん</rt></ruby>の<span class=\"vw\" data-ja=\"手数料\" data-reading=\"てすうりょう\" data-en=\"fee, handling charge\"><ruby>手数料<rt>てすうりょう</rt></ruby></span>は、<ruby>今<rt>いま</rt></ruby>は5<ruby>分<rt>ふん</rt></ruby>あたり8000<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "有料にする目的は、無理な登山を減らすことです。",
+      "zh": "收费的目的是减少鲁莽的登山行为。",
+      "en": "The aim of charging is to cut down on reckless climbing.",
+      "ruby": "<ruby>有料<rt>ゆうりょう</rt></ruby>にする<ruby>目的<rt>もくてき</rt></ruby>は、<ruby>無理<rt>むり</rt></ruby>な<ruby>登山<rt>とざん</rt></ruby>を<ruby>減ら<rt>へら</rt></ruby>すことです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "遭難した人が救助のお金を払うこと、あなたはどう思いますか。あなたの国では、どうですか。今日も聞いてくださって、ありがとうございました。また明日。",
+      "zh": "遇险的人支付救援费用，你怎么看？在你的国家又是怎样的呢？感谢你今天的收听。明天见。",
+      "en": "What do you think about people who get into trouble paying for their rescue? How does it work in your country? Thank you for listening today. See you tomorrow.",
+      "ruby": "<span class=\"vw\" data-ja=\"遭難\" data-reading=\"そうなん\" data-en=\"getting into trouble in the mountains or at sea\"><ruby>遭難<rt>そうなん</rt></ruby></span>した<ruby>人<rt>ひと</rt></ruby>が<ruby>救助<rt>きゅうじょ</rt></ruby>のお<ruby>金<rt>かね</rt></ruby>を<ruby>払う<rt>はらう</rt></ruby>こと、あなたはどう<ruby>思い<rt>おもい</rt></ruby>ますか。あなたの<ruby>国<rt>くに</rt></ruby>では、どうですか。<ruby>今日<rt>きょう</rt></ruby>も<ruby>聞い<rt>きい</rt></ruby>てくださって、ありがとうございました。また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
