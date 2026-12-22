@@ -1,0 +1,480 @@
+{
+  "episode": 361,
+  "title": "ホッキョクグマの「うみ」、豊橋の動物園で公開始まる",
+  "titleZh": "北极熊“海”在丰桥动物园开始与游客见面",
+  "titleEn": "Young polar bear Umi makes his debut at a zoo in Toyohashi",
+  "date": "2026-12-23",
+  "source": "中京テレビ / のんほいパーク / 仙台市八木山動物公園",
+  "level": "N5-N4",
+  "contentVersion": "2026122301",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "双子",
+      "reading": "ふたご",
+      "en": "twins",
+      "zh": "双胞胎"
+    },
+    {
+      "ja": "飼う",
+      "reading": "かう",
+      "en": "to keep or raise (an animal)",
+      "zh": "饲养；养"
+    },
+    {
+      "ja": "興味",
+      "reading": "きょうみ",
+      "en": "interest",
+      "zh": "兴趣"
+    },
+    {
+      "ja": "慣れる",
+      "reading": "なれる",
+      "en": "to get used to",
+      "zh": "习惯"
+    },
+    {
+      "ja": "戻る",
+      "reading": "もどる",
+      "en": "to go back; to return",
+      "zh": "回到；返回"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ようになりました",
+      "meaning": "has come to ~; now (can) ~",
+      "meaningZh": "变得（能）……了",
+      "formation": "Verb (potential) dictionary form + ようになりました",
+      "example": "12月22日から、ホッキョクグマの「うみ」が見られるようになりました。",
+      "translation": "From December 22, people can now see the polar bear Umi.",
+      "note": "Shows a change: something that was not possible before is now possible.",
+      "noteZh": "表示变化：以前做不到的事，现在可以了。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜たばかり",
+      "meaning": "just did ~",
+      "meaningZh": "刚刚……",
+      "formation": "Verb た-form + ばかり",
+      "example": "「うみ」はオスで、2歳になったばかりです。",
+      "translation": "Umi is a male and has just turned 2.",
+      "note": "Says that something happened only a short time ago.",
+      "noteZh": "表示某事刚发生不久。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ぶり",
+      "meaning": "for the first time in ~",
+      "meaningZh": "时隔……",
+      "formation": "Length of time + ぶり",
+      "example": "動物園でホッキョクグマを飼うのは、約8か月ぶりです。",
+      "translation": "It is the first time in about 8 months that the zoo has kept a polar bear.",
+      "note": "Used when something happens again after a period of time.",
+      "noteZh": "用于隔了一段时间后再次发生的事。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜によると",
+      "meaning": "according to ~",
+      "meaningZh": "据……说",
+      "formation": "Noun + によると",
+      "example": "動物園の人によると、「うみ」は若くて元気です。",
+      "translation": "According to zoo staff, Umi is young and lively.",
+      "note": "Gives the source of information; news often ends such sentences with ということです.",
+      "noteZh": "表示信息来源，新闻里常和「ということです」一起用。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "愛知県豊橋市の動物園「のんほいパーク」で、12月22日から、ホッキョクグマの「うみ」が見られるようになりました。\n从12月22日起，在爱知县丰桥市的动物园“NONHOI公园”，可以看到北极熊“海”了。",
+    "「うみ」はオスで、2歳になったばかりです。\n“海”是雄性，刚满2岁。",
+    "宮城県仙台市の八木山動物公園で、双子の1頭として生まれました。\n它在宫城县仙台市的八木山动物公园作为双胞胎之一出生。\n双子 = twins",
+    "「うみ」は、11月25日に、豊橋の動物園に来ました。\n“海”于11月25日来到了丰桥的动物园。",
+    "のんほいパークでは、前にいたメスのホッキョクグマが、今年の3月に死にました。\n在NONHOI公园，之前的雌性北极熊在今年3月死了。",
+    "動物園でホッキョクグマを飼うのは、約8か月ぶりです。\n动物园时隔约8个月再次饲养北极熊。\n飼う = to keep or raise (an animal)",
+    "動物園の人によると、「うみ」は若くて元気で、人やおもちゃに興味があります。\n据动物园的人说，“海”年轻有活力，对人和玩具很感兴趣。\n興味 = interest",
+    "新しい場所にもすぐに慣れて、毎日たくさん遊んで、ごはんもよく食べているということです。\n据说它很快就习惯了新环境，每天玩得很多，饭也吃得很好。\n慣れる = to get used to",
+    "「うみ」は午後4時になると部屋に戻るので、それからは見ることができません。\n“海”到下午4点就会回到房间，所以之后就看不到了。\n戻る = to go back; to return",
+    "12月26日の午前11時からは、動物園の人が「うみ」のことを話す特別なガイドもあります。\n12月26日上午11点起，还有动物园工作人员讲解“海”的特别导览。"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today: a young polar bear has moved to a new zoo in central Japan, and now visitors can see him. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "愛知県豊橋市の動物園「のんほいパーク」で、12月22日から、ホッキョクグマの「うみ」が見られるようになりました。",
+      "tts": "愛知県とよはし市の動物園「のんほいパーク」で、12月22日から、ホッキョクグマの「うみ」が見られるようになりました。",
+      "zh": "从12月22日起，在爱知县丰桥市的动物园“NONHOI公园”，可以看到北极熊“海”了。",
+      "en": "From December 22, visitors can see the polar bear Umi at Nonhoi Park, a zoo in Toyohashi, Aichi Prefecture.",
+      "ruby": "<ruby>愛知県<rt>あいちけん</rt></ruby><ruby>豊橋市<rt>とよはしし</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>「のんほいパーク」で、12<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>から、ホッキョクグマの「うみ」が<ruby>見ら<rt>みら</rt></ruby>れるようになりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "「うみ」はオスで、2歳になったばかりです。",
+      "zh": "“海”是雄性，刚满2岁。",
+      "en": "Umi is a male and has just turned 2.",
+      "ruby": "「うみ」はオスで、2<ruby>歳<rt>さい</rt></ruby>になったばかりです。"
+    },
+    {
+      "speaker": "news",
+      "text": "宮城県仙台市の八木山動物公園で、双子の1頭として生まれました。",
+      "tts": "宮城県仙台市のやぎやま動物公園で、双子の1頭として生まれました。",
+      "zh": "它在宫城县仙台市的八木山动物公园作为双胞胎之一出生。",
+      "en": "He was born as one of twins at Yagiyama Zoological Park in Sendai, Miyagi Prefecture.",
+      "ruby": "<ruby>宮城県仙台市<rt>みやぎけんせんだいし</rt></ruby>の<ruby>八木山<rt>やぎやま</rt></ruby><ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>で、<span class=\"vw\" data-ja=\"双子\" data-reading=\"ふたご\" data-en=\"twins\"><ruby>双子<rt>ふたご</rt></ruby></span>の1<ruby>頭<rt>とう</rt></ruby>として<ruby>生まれ<rt>うまれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "「うみ」は、11月25日に、豊橋の動物園に来ました。",
+      "tts": "「うみ」は、11月25日に、とよはしの動物園に来ました。",
+      "zh": "“海”于11月25日来到了丰桥的动物园。",
+      "en": "Umi came to the zoo in Toyohashi on November 25.",
+      "ruby": "「うみ」は、11<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>に、<ruby>豊橋<rt>とよはし</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>に<ruby>来ま<rt>きま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "のんほいパークでは、前にいたメスのホッキョクグマが、今年の3月に死にました。",
+      "zh": "在NONHOI公园，之前的雌性北极熊在今年3月死了。",
+      "en": "At Nonhoi Park, the female polar bear that lived there before died in March this year.",
+      "ruby": "のんほいパークでは、<ruby>前<rt>まえ</rt></ruby>にいたメスのホッキョクグマが、<ruby>今年<rt>ことし</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>に<ruby>死に<rt>しに</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "動物園でホッキョクグマを飼うのは、約8か月ぶりです。",
+      "tts": "動物園でホッキョクグマを飼うのは、やくはちかげつぶりです。",
+      "zh": "动物园时隔约8个月再次饲养北极熊。",
+      "en": "It is the first time in about 8 months that the zoo has kept a polar bear.",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>でホッキョクグマを<span class=\"vw\" data-ja=\"飼う\" data-reading=\"かう\" data-en=\"to keep or raise (an animal)\"><ruby>飼う<rt>かう</rt></ruby></span>のは、<ruby>約<rt>やく</rt></ruby>8か<ruby>月<rt>げつ</rt></ruby>ぶりです。"
+    },
+    {
+      "speaker": "news",
+      "text": "動物園の人によると、「うみ」は若くて元気で、人やおもちゃに興味があります。",
+      "zh": "据动物园的人说，“海”年轻有活力，对人和玩具很感兴趣。",
+      "en": "According to zoo staff, Umi is young and lively, and is interested in people and toys.",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>によると、「うみ」は<ruby>若く<rt>わかく</rt></ruby>て<ruby>元気<rt>げんき</rt></ruby>で、<ruby>人<rt>ひと</rt></ruby>やおもちゃに<span class=\"vw\" data-ja=\"興味\" data-reading=\"きょうみ\" data-en=\"interest\"><ruby>興味<rt>きょうみ</rt></ruby></span>があります。"
+    },
+    {
+      "speaker": "news",
+      "text": "新しい場所にもすぐに慣れて、毎日たくさん遊んで、ごはんもよく食べているということです。",
+      "zh": "据说它很快就习惯了新环境，每天玩得很多，饭也吃得很好。",
+      "en": "He quickly got used to his new home, plays a lot every day, and eats well.",
+      "ruby": "<ruby>新しい<rt>あたらしい</rt></ruby><ruby>場所<rt>ばしょ</rt></ruby>にもすぐに<ruby>慣れ<rt>なれ</rt></ruby>て、<ruby>毎日<rt>まいにち</rt></ruby>たくさん<ruby>遊んで<rt>あそんで</rt></ruby>、ごはんもよく<ruby>食べて<rt>たべて</rt></ruby>いるということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "「うみ」は午後4時になると部屋に戻るので、それからは見ることができません。",
+      "zh": "“海”到下午4点就会回到房间，所以之后就看不到了。",
+      "en": "Umi goes back to his room at 4 p.m., so he cannot be seen after that.",
+      "ruby": "「うみ」は<ruby>午後<rt>ごご</rt></ruby>4<ruby>時<rt>じ</rt></ruby>になると<ruby>部屋<rt>へや</rt></ruby>に<span class=\"vw\" data-ja=\"戻る\" data-reading=\"もどる\" data-en=\"to go back; to return\"><ruby>戻る<rt>もどる</rt></ruby></span>ので、それからは<ruby>見る<rt>みる</rt></ruby>ことができません。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月26日の午前11時からは、動物園の人が「うみ」のことを話す特別なガイドもあります。",
+      "zh": "12月26日上午11点起，还有动物园工作人员讲解“海”的特别导览。",
+      "en": "From 11 a.m. on December 26, there will also be a special guided talk about Umi by zoo staff.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>11<ruby>時<rt>じ</rt></ruby>からは、<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が「うみ」のことを<ruby>話す<rt>はなす</rt></ruby><ruby>特別<rt>とくべつ</rt></ruby>なガイドもあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "愛知県豊橋市の動物園「のんほいパーク」で、12月22日から、ホッキョクグマの「うみ」が見られるようになりました。",
+      "tts": "愛知県とよはし市の動物園「のんほいパーク」で、12月22日から、ホッキョクグマの「うみ」が見られるようになりました。",
+      "ruby": "<ruby>愛知県<rt>あいちけん</rt></ruby><ruby>豊橋市<rt>とよはしし</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>「のんほいパーク」で、12<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>から、ホッキョクグマの「うみ」が<ruby>見ら<rt>みら</rt></ruby>れるようになりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "From December twenty-second, people can see a polar bear named Umi at a zoo in Aichi, in central Japan."
+    },
+    {
+      "speaker": "host",
+      "text": "Umi is the bear's name. It means sea."
+    },
+    {
+      "speaker": "slow",
+      "text": "「うみ」はオスで、2歳になったばかりです。",
+      "ruby": "「うみ」はオスで、2<ruby>歳<rt>さい</rt></ruby>になったばかりです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Umi is a male, and he just turned two years old."
+    },
+    {
+      "speaker": "slow",
+      "text": "宮城県仙台市の八木山動物公園で、双子の1頭として生まれました。",
+      "tts": "宮城県仙台市のやぎやま動物公園で、双子の1頭として生まれました。",
+      "ruby": "<ruby>宮城県仙台市<rt>みやぎけんせんだいし</rt></ruby>の<ruby>八木山<rt>やぎやま</rt></ruby><ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>で、<span class=\"vw\" data-ja=\"双子\" data-reading=\"ふたご\" data-en=\"twins\"><ruby>双子<rt>ふたご</rt></ruby></span>の1<ruby>頭<rt>とう</rt></ruby>として<ruby>生まれ<rt>うまれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "He was born at a zoo in the city of Sendai, as one of twins."
+    },
+    {
+      "speaker": "vocab",
+      "text": "双子",
+      "ruby": "<span class=\"vw\" data-ja=\"双子\" data-reading=\"ふたご\" data-en=\"twins\"><ruby>双子<rt>ふたご</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means twins."
+    },
+    {
+      "speaker": "slow",
+      "text": "「うみ」は、11月25日に、豊橋の動物園に来ました。",
+      "tts": "「うみ」は、11月25日に、とよはしの動物園に来ました。",
+      "ruby": "「うみ」は、11<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>に、<ruby>豊橋<rt>とよはし</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>に<ruby>来ま<rt>きま</rt></ruby>した。"
+    },
+    {
+      "speaker": "host",
+      "text": "Umi came to the zoo on November twenty-fifth."
+    },
+    {
+      "speaker": "slow",
+      "text": "のんほいパークでは、前にいたメスのホッキョクグマが、今年の3月に死にました。",
+      "ruby": "のんほいパークでは、<ruby>前<rt>まえ</rt></ruby>にいたメスのホッキョクグマが、<ruby>今年<rt>ことし</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>に<ruby>死に<rt>しに</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "At this zoo, the female polar bear that lived there before died in March this year."
+    },
+    {
+      "speaker": "slow",
+      "text": "動物園でホッキョクグマを飼うのは、約8か月ぶりです。",
+      "tts": "動物園でホッキョクグマを飼うのは、やくはちかげつぶりです。",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>でホッキョクグマを<span class=\"vw\" data-ja=\"飼う\" data-reading=\"かう\" data-en=\"to keep or raise (an animal)\"><ruby>飼う<rt>かう</rt></ruby></span>のは、<ruby>約<rt>やく</rt></ruby>8か<ruby>月<rt>げつ</rt></ruby>ぶりです。"
+    },
+    {
+      "speaker": "host",
+      "text": "It's the first time in about eight months that the zoo has a polar bear."
+    },
+    {
+      "speaker": "vocab",
+      "text": "飼う",
+      "ruby": "<span class=\"vw\" data-ja=\"飼う\" data-reading=\"かう\" data-en=\"to keep or raise (an animal)\"><ruby>飼う<rt>かう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to keep or raise an animal, like a pet."
+    },
+    {
+      "speaker": "slow",
+      "text": "動物園の人によると、「うみ」は若くて元気で、人やおもちゃに興味があります。",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>によると、「うみ」は<ruby>若く<rt>わかく</rt></ruby>て<ruby>元気<rt>げんき</rt></ruby>で、<ruby>人<rt>ひと</rt></ruby>やおもちゃに<span class=\"vw\" data-ja=\"興味\" data-reading=\"きょうみ\" data-en=\"interest\"><ruby>興味<rt>きょうみ</rt></ruby></span>があります。"
+    },
+    {
+      "speaker": "host",
+      "text": "According to the zoo staff, Umi is young and full of energy, and he is interested in people and toys."
+    },
+    {
+      "speaker": "vocab",
+      "text": "興味",
+      "ruby": "<span class=\"vw\" data-ja=\"興味\" data-reading=\"きょうみ\" data-en=\"interest\"><ruby>興味<rt>きょうみ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means interest. Here, he is curious about people and toys."
+    },
+    {
+      "speaker": "slow",
+      "text": "新しい場所にもすぐに慣れて、毎日たくさん遊んで、ごはんもよく食べているということです。",
+      "ruby": "<ruby>新しい<rt>あたらしい</rt></ruby><ruby>場所<rt>ばしょ</rt></ruby>にもすぐに<ruby>慣れ<rt>なれ</rt></ruby>て、<ruby>毎日<rt>まいにち</rt></ruby>たくさん<ruby>遊んで<rt>あそんで</rt></ruby>、ごはんもよく<ruby>食べて<rt>たべて</rt></ruby>いるということです。"
+    },
+    {
+      "speaker": "host",
+      "text": "He got used to the new place quickly, plays a lot every day, and eats well."
+    },
+    {
+      "speaker": "vocab",
+      "text": "慣れる",
+      "ruby": "<span class=\"vw\" data-ja=\"慣れる\" data-reading=\"なれる\" data-en=\"to get used to\"><ruby>慣れ<rt>なれ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to get used to something."
+    },
+    {
+      "speaker": "slow",
+      "text": "「うみ」は午後4時になると部屋に戻るので、それからは見ることができません。",
+      "ruby": "「うみ」は<ruby>午後<rt>ごご</rt></ruby>4<ruby>時<rt>じ</rt></ruby>になると<ruby>部屋<rt>へや</rt></ruby>に<span class=\"vw\" data-ja=\"戻る\" data-reading=\"もどる\" data-en=\"to go back; to return\"><ruby>戻る<rt>もどる</rt></ruby></span>ので、それからは<ruby>見る<rt>みる</rt></ruby>ことができません。"
+    },
+    {
+      "speaker": "host",
+      "text": "Umi goes back to his room at four in the afternoon, so you can't see him after that."
+    },
+    {
+      "speaker": "vocab",
+      "text": "戻る",
+      "ruby": "<span class=\"vw\" data-ja=\"戻る\" data-reading=\"もどる\" data-en=\"to go back; to return\"><ruby>戻る<rt>もどる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to go back, or to return."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月26日の午前11時からは、動物園の人が「うみ」のことを話す特別なガイドもあります。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>11<ruby>時<rt>じ</rt></ruby>からは、<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が「うみ」のことを<ruby>話す<rt>はなす</rt></ruby><ruby>特別<rt>とくべつ</rt></ruby>なガイドもあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "On December twenty-sixth at eleven in the morning, zoo staff will also give a special talk about Umi."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "愛知県豊橋市の動物園「のんほいパーク」で、12月22日から、ホッキョクグマの「うみ」が見られるようになりました。",
+      "tts": "愛知県とよはし市の動物園「のんほいパーク」で、12月22日から、ホッキョクグマの「うみ」が見られるようになりました。",
+      "zh": "从12月22日起，在爱知县丰桥市的动物园“NONHOI公园”，可以看到北极熊“海”了。",
+      "en": "From December 22, visitors can see the polar bear Umi at Nonhoi Park, a zoo in Toyohashi, Aichi Prefecture.",
+      "ruby": "<ruby>愛知県<rt>あいちけん</rt></ruby><ruby>豊橋市<rt>とよはしし</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>「のんほいパーク」で、12<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>から、ホッキョクグマの「うみ」が<ruby>見ら<rt>みら</rt></ruby>れるようになりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "「うみ」はオスで、2歳になったばかりです。",
+      "zh": "“海”是雄性，刚满2岁。",
+      "en": "Umi is a male and has just turned 2.",
+      "ruby": "「うみ」はオスで、2<ruby>歳<rt>さい</rt></ruby>になったばかりです。"
+    },
+    {
+      "speaker": "news",
+      "text": "宮城県仙台市の八木山動物公園で、双子の1頭として生まれました。",
+      "tts": "宮城県仙台市のやぎやま動物公園で、双子の1頭として生まれました。",
+      "zh": "它在宫城县仙台市的八木山动物公园作为双胞胎之一出生。",
+      "en": "He was born as one of twins at Yagiyama Zoological Park in Sendai, Miyagi Prefecture.",
+      "ruby": "<ruby>宮城県仙台市<rt>みやぎけんせんだいし</rt></ruby>の<ruby>八木山<rt>やぎやま</rt></ruby><ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>で、<span class=\"vw\" data-ja=\"双子\" data-reading=\"ふたご\" data-en=\"twins\"><ruby>双子<rt>ふたご</rt></ruby></span>の1<ruby>頭<rt>とう</rt></ruby>として<ruby>生まれ<rt>うまれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "「うみ」は、11月25日に、豊橋の動物園に来ました。",
+      "tts": "「うみ」は、11月25日に、とよはしの動物園に来ました。",
+      "zh": "“海”于11月25日来到了丰桥的动物园。",
+      "en": "Umi came to the zoo in Toyohashi on November 25.",
+      "ruby": "「うみ」は、11<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>に、<ruby>豊橋<rt>とよはし</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>に<ruby>来ま<rt>きま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "のんほいパークでは、前にいたメスのホッキョクグマが、今年の3月に死にました。",
+      "zh": "在NONHOI公园，之前的雌性北极熊在今年3月死了。",
+      "en": "At Nonhoi Park, the female polar bear that lived there before died in March this year.",
+      "ruby": "のんほいパークでは、<ruby>前<rt>まえ</rt></ruby>にいたメスのホッキョクグマが、<ruby>今年<rt>ことし</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>に<ruby>死に<rt>しに</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "動物園でホッキョクグマを飼うのは、約8か月ぶりです。",
+      "tts": "動物園でホッキョクグマを飼うのは、やくはちかげつぶりです。",
+      "zh": "动物园时隔约8个月再次饲养北极熊。",
+      "en": "It is the first time in about 8 months that the zoo has kept a polar bear.",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>でホッキョクグマを<span class=\"vw\" data-ja=\"飼う\" data-reading=\"かう\" data-en=\"to keep or raise (an animal)\"><ruby>飼う<rt>かう</rt></ruby></span>のは、<ruby>約<rt>やく</rt></ruby>8か<ruby>月<rt>げつ</rt></ruby>ぶりです。"
+    },
+    {
+      "speaker": "news",
+      "text": "動物園の人によると、「うみ」は若くて元気で、人やおもちゃに興味があります。",
+      "zh": "据动物园的人说，“海”年轻有活力，对人和玩具很感兴趣。",
+      "en": "According to zoo staff, Umi is young and lively, and is interested in people and toys.",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>によると、「うみ」は<ruby>若く<rt>わかく</rt></ruby>て<ruby>元気<rt>げんき</rt></ruby>で、<ruby>人<rt>ひと</rt></ruby>やおもちゃに<span class=\"vw\" data-ja=\"興味\" data-reading=\"きょうみ\" data-en=\"interest\"><ruby>興味<rt>きょうみ</rt></ruby></span>があります。"
+    },
+    {
+      "speaker": "news",
+      "text": "新しい場所にもすぐに慣れて、毎日たくさん遊んで、ごはんもよく食べているということです。",
+      "zh": "据说它很快就习惯了新环境，每天玩得很多，饭也吃得很好。",
+      "en": "He quickly got used to his new home, plays a lot every day, and eats well.",
+      "ruby": "<ruby>新しい<rt>あたらしい</rt></ruby><ruby>場所<rt>ばしょ</rt></ruby>にもすぐに<ruby>慣れ<rt>なれ</rt></ruby>て、<ruby>毎日<rt>まいにち</rt></ruby>たくさん<ruby>遊んで<rt>あそんで</rt></ruby>、ごはんもよく<ruby>食べて<rt>たべて</rt></ruby>いるということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "「うみ」は午後4時になると部屋に戻るので、それからは見ることができません。",
+      "zh": "“海”到下午4点就会回到房间，所以之后就看不到了。",
+      "en": "Umi goes back to his room at 4 p.m., so he cannot be seen after that.",
+      "ruby": "「うみ」は<ruby>午後<rt>ごご</rt></ruby>4<ruby>時<rt>じ</rt></ruby>になると<ruby>部屋<rt>へや</rt></ruby>に<span class=\"vw\" data-ja=\"戻る\" data-reading=\"もどる\" data-en=\"to go back; to return\"><ruby>戻る<rt>もどる</rt></ruby></span>ので、それからは<ruby>見る<rt>みる</rt></ruby>ことができません。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月26日の午前11時からは、動物園の人が「うみ」のことを話す特別なガイドもあります。",
+      "zh": "12月26日上午11点起，还有动物园工作人员讲解“海”的特别导览。",
+      "en": "From 11 a.m. on December 26, there will also be a special guided talk about Umi by zoo staff.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>11<ruby>時<rt>じ</rt></ruby>からは、<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が「うみ」のことを<ruby>話す<rt>はなす</rt></ruby><ruby>特別<rt>とくべつ</rt></ruby>なガイドもあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen to each question and try to answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "「うみ」は、オスですか、メスですか。",
+      "ruby": "「うみ」は、オスですか、メスですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "A male."
+    },
+    {
+      "speaker": "slow",
+      "text": "「うみ」は、何歳ですか。",
+      "ruby": "「うみ」は、<ruby>何歳<rt>なんさい</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Two years old."
+    },
+    {
+      "speaker": "slow",
+      "text": "「うみ」は、どこの動物園で生まれましたか。",
+      "ruby": "「うみ」は、どこの<ruby>動物園<rt>どうぶつえん</rt></ruby>で<ruby>生まれ<rt>うまれ</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "At Yagiyama Zoological Park, in the city of Sendai."
+    },
+    {
+      "speaker": "slow",
+      "text": "「うみ」は、午後何時に部屋に戻りますか。",
+      "ruby": "「うみ」は、<ruby>午後<rt>ごご</rt></ruby><ruby>何時<rt>なんじ</rt></ruby>に<ruby>部屋<rt>へや</rt></ruby>に<ruby>戻り<rt>もどり</rt></ruby>ますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "At four in the afternoon."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
