@@ -128,7 +128,7 @@ function buildSummary(raw: RawEpisode): string {
 function buildDescription(raw: RawEpisode, summary: string): string {
   const base = summary || raw.title;
   const level = raw.level ? ` Level ${raw.level}.` : '';
-  return `${base} Learn Japanese with native audio, furigana, vocabulary and grammar.${level}`;
+  return `${base} Learn Japanese with audio, furigana, vocabulary and grammar.${level}`;
 }
 
 const LEVEL_ZH: Record<string, string> = { 'N5-N4': '初级 N5–N4', 'N4-N3': '中级 N4–N3', 'N3-N2': '中高级 N3–N2' };
