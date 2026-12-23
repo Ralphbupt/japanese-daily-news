@@ -1,0 +1,673 @@
+{
+  "episode": 362,
+  "title": "クリスマスケーキ平均4857円、5年で約1000円高く",
+  "titleZh": "圣诞蛋糕均价4857日元，5年涨约1000日元",
+  "titleEn": "Christmas cakes average 4,857 yen, up about 1,000 yen in five years",
+  "date": "2026-12-23",
+  "source": "帝国データバンク / NHK / マネーの達人 / 日本経済新聞",
+  "level": "N4-N3",
+  "contentVersion": "2026122301",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "物価高",
+      "reading": "ぶっかだか",
+      "en": "high prices; rising prices",
+      "zh": "物价高；物价上涨"
+    },
+    {
+      "ja": "平均",
+      "reading": "へいきん",
+      "en": "average",
+      "zh": "平均"
+    },
+    {
+      "ja": "連続",
+      "reading": "れんぞく",
+      "en": "in a row; consecutive",
+      "zh": "连续"
+    },
+    {
+      "ja": "材料",
+      "reading": "ざいりょう",
+      "en": "ingredients; materials",
+      "zh": "材料；原料"
+    },
+    {
+      "ja": "特に",
+      "reading": "とくに",
+      "en": "especially; in particular",
+      "zh": "特别；尤其"
+    },
+    {
+      "ja": "費用",
+      "reading": "ひよう",
+      "en": "cost; expenses",
+      "zh": "费用"
+    },
+    {
+      "ja": "給料",
+      "reading": "きゅうりょう",
+      "en": "pay; salary",
+      "zh": "工资"
+    },
+    {
+      "ja": "値上げ",
+      "reading": "ねあげ",
+      "en": "price increase; to raise prices",
+      "zh": "涨价"
+    },
+    {
+      "ja": "飾り",
+      "reading": "かざり",
+      "en": "decoration",
+      "zh": "装饰"
+    },
+    {
+      "ja": "抑える",
+      "reading": "おさえる",
+      "en": "to keep down; to hold back",
+      "zh": "抑制；压低"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜中",
+      "meaning": "while ~; amid ~",
+      "meaningZh": "在……的情况下",
+      "formation": "Verb plain form / Noun + の + 中",
+      "example": "物価高が続く中、クリスマスケーキの値段も上がっています。",
+      "translation": "With prices continuing to rise, Christmas cakes are getting more expensive too.",
+      "note": "Read なか. News uses it for the situation in the background of an event.",
+      "noteZh": "读作「なか」，新闻中用来说明事情发生的背景情况。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜ので",
+      "meaning": "because ~; so ~",
+      "meaningZh": "因为……所以……",
+      "formation": "Plain form + ので (Noun / な-adj + なので)",
+      "example": "5年前の2021年は3862円だったので、およそ1000円上がりました。",
+      "translation": "Five years ago it was 3,862 yen, so it has gone up by about 1,000 yen.",
+      "note": "Gives a reason or basis in a soft, objective way.",
+      "noteZh": "比较客观、柔和地说明原因或依据。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜まま",
+      "meaning": "still ~; remains ~",
+      "meaningZh": "一直……；保持……的状态",
+      "formation": "い-adj + まま / Noun + の + まま / Verb た-form + まま",
+      "example": "生クリームやバターも2%から4%上がり、卵も高いままです。",
+      "translation": "Fresh cream and butter rose 2% to 4%, and eggs are still expensive.",
+      "note": "Shows that a state has not changed.",
+      "noteZh": "表示状态没有变化，一直保持着。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜のうち",
+      "meaning": "out of ~; among ~",
+      "meaningZh": "在……之中",
+      "formation": "Noun + のうち",
+      "example": "調べた97の会社のうち、63の会社が値上げしました。",
+      "translation": "Of the 97 companies surveyed, 63 raised their prices.",
+      "note": "Picks a part out of a whole group.",
+      "noteZh": "从整体中取出一部分来说。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜たり〜たりする",
+      "meaning": "do things like ~ and ~",
+      "meaningZh": "又……又……；……啦……啦",
+      "formation": "Verb た-form + り, Verb た-form + り + する",
+      "example": "イチゴを少なくしたり、飾りを簡単にしたり、ケーキを小さくしたりして、値段を抑えています。",
+      "translation": "They keep prices down by using fewer strawberries, simpler decorations and smaller cakes.",
+      "note": "Lists some examples of actions, not all of them.",
+      "noteZh": "列举几个代表性的动作，并不是全部。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "物価高が続く中、クリスマスケーキの値段も上がっています。\n在物价持续上涨的情况下，圣诞蛋糕的价格也在上涨。\n物価高 = high prices; rising prices",
+    "信用調査会社の帝国データバンクが、大手のコンビニやデパート、洋菓子店など、およそ100の会社やブランドのクリスマスケーキを調べました。\n信用调查公司帝国数据银行调查了大型便利店、百货商店、西式点心店等约100家公司和品牌的圣诞蛋糕。",
+    "調べたのは、主に、直径15センチのイチゴのショートケーキです。\n调查的主要是直径15厘米的草莓奶油蛋糕。",
+    "今年の平均の値段は、税金を入れないで4857円でした。\n今年的平均价格不含税为4857日元。\n平均 = average",
+    "去年より117円、2.5%高くなりました。\n比去年贵了117日元，上涨了2.5%。",
+    "値上がりは、5年連続です。\n这是连续第5年涨价。\n連続 = in a row; consecutive",
+    "5年前の2021年は3862円だったので、およそ1000円上がりました。\n5年前的2021年是3862日元，所以贵了大约1000日元。",
+    "値段が上がった大きな理由は、材料が高いことです。\n价格上涨的主要原因是原材料很贵。\n材料 = ingredients; materials",
+    "特にイチゴは、11月の時点で、去年より10%ぐらい高くなっています。\n尤其是草莓，截至11月比去年贵了10%左右。\n特に = especially; in particular",
+    "生クリームやバターも2%から4%上がり、卵も高いままです。\n鲜奶油和黄油也上涨了2%到4%，鸡蛋价格也依然很高。",
+    "ケーキ1つの材料の費用は、9月の時点で1556円で、去年より10.7%増えました。\n截至9月，一个蛋糕的原材料费用为1556日元，比去年增加了10.7%。\n費用 = cost; expenses",
+    "ケーキを入れる箱や、電気代、ガス代、働く人の給料、運ぶお金も上がっています。\n装蛋糕的盒子、电费、燃气费、员工工资和运输费用也在上涨。\n給料 = pay; salary",
+    "調べた97の会社のうち、63の会社が値上げしました。\n在调查的97家公司中，有63家涨了价。\n値上げ = price increase; to raise prices",
+    "一方で、34の会社は、値段を上げなかったか、下げました。\n另一方面，有34家公司没有涨价或降了价。",
+    "スーパーなどでは、イチゴを少なくしたり、飾りを簡単にしたり、ケーキを小さくしたりして、値段を抑えています。\n超市等通过减少草莓、简化装饰、把蛋糕做小等方法来压低价格。\n飾り = decoration\n抑える = to keep down; to hold back"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today is December twenty-third, and in Japan, Christmas cakes cost more again this year. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "物価高が続く中、クリスマスケーキの値段も上がっています。",
+      "zh": "在物价持续上涨的情况下，圣诞蛋糕的价格也在上涨。",
+      "en": "With prices continuing to rise, Christmas cakes are getting more expensive too.",
+      "ruby": "<span class=\"vw\" data-ja=\"物価高\" data-reading=\"ぶっかだか\" data-en=\"high prices; rising prices\"><ruby>物価高<rt>ぶっかだか</rt></ruby></span>が<ruby>続く<rt>つづく</rt></ruby><ruby>中<rt>なか</rt></ruby>、クリスマスケーキの<ruby>値段<rt>ねだん</rt></ruby>も<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "信用調査会社の帝国データバンクが、大手のコンビニやデパート、洋菓子店など、およそ100の会社やブランドのクリスマスケーキを調べました。",
+      "zh": "信用调查公司帝国数据银行调查了大型便利店、百货商店、西式点心店等约100家公司和品牌的圣诞蛋糕。",
+      "en": "The credit research company Teikoku Databank looked at Christmas cakes from about 100 companies and brands, including major convenience stores, department stores and cake shops.",
+      "ruby": "<ruby>信用調査会社<rt>しんようちょうさがいしゃ</rt></ruby>の<ruby>帝国<rt>ていこく</rt></ruby>データバンクが、<ruby>大手<rt>おおて</rt></ruby>のコンビニやデパート、<ruby>洋菓子<rt>ようがし</rt></ruby><ruby>店<rt>みせ</rt></ruby>など、およそ100の<ruby>会社<rt>かいしゃ</rt></ruby>やブランドのクリスマスケーキを<ruby>調べ<rt>しらべ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "調べたのは、主に、直径15センチのイチゴのショートケーキです。",
+      "zh": "调查的主要是直径15厘米的草莓奶油蛋糕。",
+      "en": "It mainly looked at strawberry shortcakes 15 centimeters across.",
+      "ruby": "<ruby>調べ<rt>しらべ</rt></ruby>たのは、<ruby>主に<rt>おもに</rt></ruby>、<ruby>直径<rt>ちょっけい</rt></ruby>15センチのイチゴのショートケーキです。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年の平均の値段は、税金を入れないで4857円でした。",
+      "zh": "今年的平均价格不含税为4857日元。",
+      "en": "This year's average price was 4,857 yen, not including tax.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>の<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>の<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>税金<rt>ぜいきん</rt></ruby>を<ruby>入れ<rt>いれ</rt></ruby>ないで4857<ruby>円<rt>えん</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "去年より117円、2.5%高くなりました。",
+      "zh": "比去年贵了117日元，上涨了2.5%。",
+      "en": "That is 117 yen, or 2.5%, more than last year.",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>より117<ruby>円<rt>えん</rt></ruby>、2.5%<ruby>高く<rt>たかく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "値上がりは、5年連続です。",
+      "zh": "这是连续第5年涨价。",
+      "en": "It is the fifth year in a row that prices have gone up.",
+      "ruby": "<ruby>値上がり<rt>ねあがり</rt></ruby>は、5<ruby>年<rt>ねん</rt></ruby><span class=\"vw\" data-ja=\"連続\" data-reading=\"れんぞく\" data-en=\"in a row; consecutive\"><ruby>連続<rt>れんぞく</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "5年前の2021年は3862円だったので、およそ1000円上がりました。",
+      "zh": "5年前的2021年是3862日元，所以贵了大约1000日元。",
+      "en": "Five years ago, in 2021, it was 3,862 yen, so it has gone up by about 1,000 yen.",
+      "ruby": "5<ruby>年前<rt>ねんまえ</rt></ruby>の2021<ruby>年<rt>ねん</rt></ruby>は3862<ruby>円<rt>えん</rt></ruby>だったので、およそ1000<ruby>円<rt>えん</rt></ruby><ruby>上<rt>あ</rt></ruby>がりました。",
+      "tts": "5年前の2021年は3862円だったので、およそ1000円、上がりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "値段が上がった大きな理由は、材料が高いことです。",
+      "zh": "价格上涨的主要原因是原材料很贵。",
+      "en": "The main reason for the higher prices is that ingredients are expensive.",
+      "ruby": "<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上が<rt>あが</rt></ruby>った<ruby>大き<rt>おおき</rt></ruby>な<ruby>理由<rt>りゆう</rt></ruby>は、<span class=\"vw\" data-ja=\"材料\" data-reading=\"ざいりょう\" data-en=\"ingredients; materials\"><ruby>材料<rt>ざいりょう</rt></ruby></span>が<ruby>高い<rt>たかい</rt></ruby>ことです。"
+    },
+    {
+      "speaker": "news",
+      "text": "特にイチゴは、11月の時点で、去年より10%ぐらい高くなっています。",
+      "zh": "尤其是草莓，截至11月比去年贵了10%左右。",
+      "en": "Strawberries in particular were about 10% more expensive than last year as of November.",
+      "ruby": "<span class=\"vw\" data-ja=\"特に\" data-reading=\"とくに\" data-en=\"especially; in particular\"><ruby>特に<rt>とくに</rt></ruby></span>イチゴは、11<ruby>月<rt>がつ</rt></ruby>の<ruby>時点で<rt>じてんで</rt></ruby>、<ruby>去年<rt>きょねん</rt></ruby>より10%ぐらい<ruby>高く<rt>たかく</rt></ruby>なっています。"
+    },
+    {
+      "speaker": "news",
+      "text": "生クリームやバターも2%から4%上がり、卵も高いままです。",
+      "zh": "鲜奶油和黄油也上涨了2%到4%，鸡蛋价格也依然很高。",
+      "en": "Fresh cream and butter rose 2% to 4%, and eggs are still expensive.",
+      "ruby": "<ruby>生<rt>なま</rt></ruby>クリームやバターも2%から4%<ruby>上が<rt>あが</rt></ruby>り、<ruby>卵<rt>たまご</rt></ruby>も<ruby>高い<rt>たかい</rt></ruby>ままです。"
+    },
+    {
+      "speaker": "news",
+      "text": "ケーキ1つの材料の費用は、9月の時点で1556円で、去年より10.7%増えました。",
+      "zh": "截至9月，一个蛋糕的原材料费用为1556日元，比去年增加了10.7%。",
+      "en": "As of September, the ingredients for one cake cost 1,556 yen, up 10.7% from last year.",
+      "ruby": "ケーキ1つの<span class=\"vw\" data-ja=\"材料\" data-reading=\"ざいりょう\" data-en=\"ingredients; materials\"><ruby>材料<rt>ざいりょう</rt></ruby></span>の<span class=\"vw\" data-ja=\"費用\" data-reading=\"ひよう\" data-en=\"cost; expenses\"><ruby>費用<rt>ひよう</rt></ruby></span>は、9<ruby>月<rt>がつ</rt></ruby>の<ruby>時点で<rt>じてんで</rt></ruby>1556<ruby>円<rt>えん</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より10.7%<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ケーキを入れる箱や、電気代、ガス代、働く人の給料、運ぶお金も上がっています。",
+      "zh": "装蛋糕的盒子、电费、燃气费、员工工资和运输费用也在上涨。",
+      "en": "The cost of cake boxes, electricity, gas, workers' wages and delivery is also rising.",
+      "ruby": "ケーキを<ruby>入れ<rt>いれ</rt></ruby>る<ruby>箱<rt>はこ</rt></ruby>や、<ruby>電気代<rt>でんきだい</rt></ruby>、ガス<ruby>代<rt>だい</rt></ruby>、<ruby>働く<rt>はたらく</rt></ruby><ruby>人<rt>ひと</rt></ruby>の<span class=\"vw\" data-ja=\"給料\" data-reading=\"きゅうりょう\" data-en=\"pay; salary\"><ruby>給料<rt>きゅうりょう</rt></ruby></span>、<ruby>運ぶ<rt>はこぶ</rt></ruby>お<ruby>金<rt>かね</rt></ruby>も<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "調べた97の会社のうち、63の会社が値上げしました。",
+      "zh": "在调查的97家公司中，有63家涨了价。",
+      "en": "Of the 97 companies surveyed, 63 raised their prices.",
+      "ruby": "<ruby>調べ<rt>しらべ</rt></ruby>た97の<ruby>会社<rt>かいしゃ</rt></ruby>のうち、63の<ruby>会社<rt>かいしゃ</rt></ruby>が<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; to raise prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "一方で、34の会社は、値段を上げなかったか、下げました。",
+      "zh": "另一方面，有34家公司没有涨价或降了价。",
+      "en": "On the other hand, 34 companies kept their prices the same or lowered them.",
+      "ruby": "<ruby>一方<rt>いっぽう</rt></ruby>で、34の<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>値段<rt>ねだん</rt></ruby>を<ruby>上げ<rt>あげ</rt></ruby>なかったか、<ruby>下げ<rt>さげ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "スーパーなどでは、イチゴを少なくしたり、飾りを簡単にしたり、ケーキを小さくしたりして、値段を抑えています。",
+      "zh": "超市等通过减少草莓、简化装饰、把蛋糕做小等方法来压低价格。",
+      "en": "Supermarkets and other stores are keeping prices down by using fewer strawberries, simpler decorations and smaller cakes.",
+      "ruby": "スーパーなどでは、イチゴを<ruby>少なく<rt>すくなく</rt></ruby>したり、<span class=\"vw\" data-ja=\"飾り\" data-reading=\"かざり\" data-en=\"decoration\"><ruby>飾り<rt>かざり</rt></ruby></span>を<ruby>簡単<rt>かんたん</rt></ruby>にしたり、ケーキを<ruby>小さく<rt>ちいさく</rt></ruby>したりして、<ruby>値段<rt>ねだん</rt></ruby>を<ruby>抑え<rt>おさえ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "物価高が続く中、クリスマスケーキの値段も上がっています。",
+      "ruby": "<span class=\"vw\" data-ja=\"物価高\" data-reading=\"ぶっかだか\" data-en=\"high prices; rising prices\"><ruby>物価高<rt>ぶっかだか</rt></ruby></span>が<ruby>続く<rt>つづく</rt></ruby><ruby>中<rt>なか</rt></ruby>、クリスマスケーキの<ruby>値段<rt>ねだん</rt></ruby>も<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Prices keep rising in Japan, and Christmas cakes cost more too."
+    },
+    {
+      "speaker": "vocab",
+      "text": "物価高",
+      "ruby": "<span class=\"vw\" data-ja=\"物価高\" data-reading=\"ぶっかだか\" data-en=\"high prices; rising prices\"><ruby>物価高<rt>ぶっかだか</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means high prices, or rising prices."
+    },
+    {
+      "speaker": "slow",
+      "text": "信用調査会社の帝国データバンクが、大手のコンビニやデパート、洋菓子店など、およそ100の会社やブランドのクリスマスケーキを調べました。",
+      "ruby": "<ruby>信用調査会社<rt>しんようちょうさがいしゃ</rt></ruby>の<ruby>帝国<rt>ていこく</rt></ruby>データバンクが、<ruby>大手<rt>おおて</rt></ruby>のコンビニやデパート、<ruby>洋菓子<rt>ようがし</rt></ruby><ruby>店<rt>みせ</rt></ruby>など、およそ100の<ruby>会社<rt>かいしゃ</rt></ruby>やブランドのクリスマスケーキを<ruby>調べ<rt>しらべ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A research company checked Christmas cakes from about one hundred stores and brands."
+    },
+    {
+      "speaker": "slow",
+      "text": "調べたのは、主に、直径15センチのイチゴのショートケーキです。",
+      "ruby": "<ruby>調べ<rt>しらべ</rt></ruby>たのは、<ruby>主に<rt>おもに</rt></ruby>、<ruby>直径<rt>ちょっけい</rt></ruby>15センチのイチゴのショートケーキです。"
+    },
+    {
+      "speaker": "host",
+      "text": "It mainly looked at strawberry shortcakes, fifteen centimeters across."
+    },
+    {
+      "speaker": "slow",
+      "text": "今年の平均の値段は、税金を入れないで4857円でした。",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>の<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>の<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>税金<rt>ぜいきん</rt></ruby>を<ruby>入れ<rt>いれ</rt></ruby>ないで4857<ruby>円<rt>えん</rt></ruby>でした。"
+    },
+    {
+      "speaker": "host",
+      "text": "This year's average price was four thousand eight hundred fifty-seven yen, before tax."
+    },
+    {
+      "speaker": "vocab",
+      "text": "平均",
+      "ruby": "<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means average."
+    },
+    {
+      "speaker": "slow",
+      "text": "去年より117円、2.5%高くなりました。",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>より117<ruby>円<rt>えん</rt></ruby>、2.5%<ruby>高く<rt>たかく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "That's one hundred seventeen yen, or two point five percent, more than last year."
+    },
+    {
+      "speaker": "slow",
+      "text": "値上がりは、5年連続です。",
+      "ruby": "<ruby>値上がり<rt>ねあがり</rt></ruby>は、5<ruby>年<rt>ねん</rt></ruby><span class=\"vw\" data-ja=\"連続\" data-reading=\"れんぞく\" data-en=\"in a row; consecutive\"><ruby>連続<rt>れんぞく</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Prices have gone up five years in a row."
+    },
+    {
+      "speaker": "vocab",
+      "text": "連続",
+      "ruby": "<span class=\"vw\" data-ja=\"連続\" data-reading=\"れんぞく\" data-en=\"in a row; consecutive\"><ruby>連続<rt>れんぞく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means in a row, one after another."
+    },
+    {
+      "speaker": "slow",
+      "text": "5年前の2021年は3862円だったので、およそ1000円上がりました。",
+      "ruby": "5<ruby>年前<rt>ねんまえ</rt></ruby>の2021<ruby>年<rt>ねん</rt></ruby>は3862<ruby>円<rt>えん</rt></ruby>だったので、およそ1000<ruby>円<rt>えん</rt></ruby><ruby>上<rt>あ</rt></ruby>がりました。",
+      "tts": "5年前の2021年は3862円だったので、およそ1000円、上がりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "In twenty twenty-one it was three thousand eight hundred sixty-two yen, so cakes now cost about a thousand yen more."
+    },
+    {
+      "speaker": "slow",
+      "text": "値段が上がった大きな理由は、材料が高いことです。",
+      "ruby": "<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上が<rt>あが</rt></ruby>った<ruby>大き<rt>おおき</rt></ruby>な<ruby>理由<rt>りゆう</rt></ruby>は、<span class=\"vw\" data-ja=\"材料\" data-reading=\"ざいりょう\" data-en=\"ingredients; materials\"><ruby>材料<rt>ざいりょう</rt></ruby></span>が<ruby>高い<rt>たかい</rt></ruby>ことです。"
+    },
+    {
+      "speaker": "host",
+      "text": "The main reason is that ingredients are expensive."
+    },
+    {
+      "speaker": "vocab",
+      "text": "材料",
+      "ruby": "<span class=\"vw\" data-ja=\"材料\" data-reading=\"ざいりょう\" data-en=\"ingredients; materials\"><ruby>材料<rt>ざいりょう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means ingredients or materials."
+    },
+    {
+      "speaker": "slow",
+      "text": "特にイチゴは、11月の時点で、去年より10%ぐらい高くなっています。",
+      "ruby": "<span class=\"vw\" data-ja=\"特に\" data-reading=\"とくに\" data-en=\"especially; in particular\"><ruby>特に<rt>とくに</rt></ruby></span>イチゴは、11<ruby>月<rt>がつ</rt></ruby>の<ruby>時点で<rt>じてんで</rt></ruby>、<ruby>去年<rt>きょねん</rt></ruby>より10%ぐらい<ruby>高く<rt>たかく</rt></ruby>なっています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Strawberries especially were about ten percent more expensive than last year, as of November."
+    },
+    {
+      "speaker": "vocab",
+      "text": "特に",
+      "ruby": "<span class=\"vw\" data-ja=\"特に\" data-reading=\"とくに\" data-en=\"especially; in particular\"><ruby>特に<rt>とくに</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means especially."
+    },
+    {
+      "speaker": "slow",
+      "text": "生クリームやバターも2%から4%上がり、卵も高いままです。",
+      "ruby": "<ruby>生<rt>なま</rt></ruby>クリームやバターも2%から4%<ruby>上が<rt>あが</rt></ruby>り、<ruby>卵<rt>たまご</rt></ruby>も<ruby>高い<rt>たかい</rt></ruby>ままです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Cream and butter rose two to four percent, and eggs are still expensive."
+    },
+    {
+      "speaker": "slow",
+      "text": "ケーキ1つの材料の費用は、9月の時点で1556円で、去年より10.7%増えました。",
+      "ruby": "ケーキ1つの<span class=\"vw\" data-ja=\"材料\" data-reading=\"ざいりょう\" data-en=\"ingredients; materials\"><ruby>材料<rt>ざいりょう</rt></ruby></span>の<span class=\"vw\" data-ja=\"費用\" data-reading=\"ひよう\" data-en=\"cost; expenses\"><ruby>費用<rt>ひよう</rt></ruby></span>は、9<ruby>月<rt>がつ</rt></ruby>の<ruby>時点で<rt>じてんで</rt></ruby>1556<ruby>円<rt>えん</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より10.7%<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "As of September, the ingredients for one cake cost one thousand five hundred fifty-six yen, up ten point seven percent."
+    },
+    {
+      "speaker": "vocab",
+      "text": "費用",
+      "ruby": "<span class=\"vw\" data-ja=\"費用\" data-reading=\"ひよう\" data-en=\"cost; expenses\"><ruby>費用<rt>ひよう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means cost, the money needed for something."
+    },
+    {
+      "speaker": "slow",
+      "text": "ケーキを入れる箱や、電気代、ガス代、働く人の給料、運ぶお金も上がっています。",
+      "ruby": "ケーキを<ruby>入れ<rt>いれ</rt></ruby>る<ruby>箱<rt>はこ</rt></ruby>や、<ruby>電気代<rt>でんきだい</rt></ruby>、ガス<ruby>代<rt>だい</rt></ruby>、<ruby>働く<rt>はたらく</rt></ruby><ruby>人<rt>ひと</rt></ruby>の<span class=\"vw\" data-ja=\"給料\" data-reading=\"きゅうりょう\" data-en=\"pay; salary\"><ruby>給料<rt>きゅうりょう</rt></ruby></span>、<ruby>運ぶ<rt>はこぶ</rt></ruby>お<ruby>金<rt>かね</rt></ruby>も<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Boxes, electricity, gas, wages and delivery all cost more too."
+    },
+    {
+      "speaker": "vocab",
+      "text": "給料",
+      "ruby": "<span class=\"vw\" data-ja=\"給料\" data-reading=\"きゅうりょう\" data-en=\"pay; salary\"><ruby>給料<rt>きゅうりょう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means pay, or salary."
+    },
+    {
+      "speaker": "slow",
+      "text": "調べた97の会社のうち、63の会社が値上げしました。",
+      "ruby": "<ruby>調べ<rt>しらべ</rt></ruby>た97の<ruby>会社<rt>かいしゃ</rt></ruby>のうち、63の<ruby>会社<rt>かいしゃ</rt></ruby>が<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; to raise prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Of the ninety-seven companies, sixty-three raised their prices."
+    },
+    {
+      "speaker": "vocab",
+      "text": "値上げ",
+      "ruby": "<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; to raise prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a price increase."
+    },
+    {
+      "speaker": "slow",
+      "text": "一方で、34の会社は、値段を上げなかったか、下げました。",
+      "ruby": "<ruby>一方<rt>いっぽう</rt></ruby>で、34の<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>値段<rt>ねだん</rt></ruby>を<ruby>上げ<rt>あげ</rt></ruby>なかったか、<ruby>下げ<rt>さげ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "But thirty-four companies kept their prices the same or lowered them."
+    },
+    {
+      "speaker": "slow",
+      "text": "スーパーなどでは、イチゴを少なくしたり、飾りを簡単にしたり、ケーキを小さくしたりして、値段を抑えています。",
+      "ruby": "スーパーなどでは、イチゴを<ruby>少なく<rt>すくなく</rt></ruby>したり、<span class=\"vw\" data-ja=\"飾り\" data-reading=\"かざり\" data-en=\"decoration\"><ruby>飾り<rt>かざり</rt></ruby></span>を<ruby>簡単<rt>かんたん</rt></ruby>にしたり、ケーキを<ruby>小さく<rt>ちいさく</rt></ruby>したりして、<ruby>値段<rt>ねだん</rt></ruby>を<ruby>抑え<rt>おさえ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Supermarkets keep prices down with fewer strawberries, simpler decorations and smaller cakes."
+    },
+    {
+      "speaker": "vocab",
+      "text": "飾り",
+      "ruby": "<span class=\"vw\" data-ja=\"飾り\" data-reading=\"かざり\" data-en=\"decoration\"><ruby>飾り<rt>かざり</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means decoration."
+    },
+    {
+      "speaker": "vocab",
+      "text": "抑える",
+      "ruby": "<span class=\"vw\" data-ja=\"抑える\" data-reading=\"おさえる\" data-en=\"to keep down; to hold back\"><ruby>抑え<rt>おさえ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to keep something down, to hold it back."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "物価高が続く中、クリスマスケーキの値段も上がっています。",
+      "zh": "在物价持续上涨的情况下，圣诞蛋糕的价格也在上涨。",
+      "en": "With prices continuing to rise, Christmas cakes are getting more expensive too.",
+      "ruby": "<span class=\"vw\" data-ja=\"物価高\" data-reading=\"ぶっかだか\" data-en=\"high prices; rising prices\"><ruby>物価高<rt>ぶっかだか</rt></ruby></span>が<ruby>続く<rt>つづく</rt></ruby><ruby>中<rt>なか</rt></ruby>、クリスマスケーキの<ruby>値段<rt>ねだん</rt></ruby>も<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "信用調査会社の帝国データバンクが、大手のコンビニやデパート、洋菓子店など、およそ100の会社やブランドのクリスマスケーキを調べました。",
+      "zh": "信用调查公司帝国数据银行调查了大型便利店、百货商店、西式点心店等约100家公司和品牌的圣诞蛋糕。",
+      "en": "The credit research company Teikoku Databank looked at Christmas cakes from about 100 companies and brands, including major convenience stores, department stores and cake shops.",
+      "ruby": "<ruby>信用調査会社<rt>しんようちょうさがいしゃ</rt></ruby>の<ruby>帝国<rt>ていこく</rt></ruby>データバンクが、<ruby>大手<rt>おおて</rt></ruby>のコンビニやデパート、<ruby>洋菓子<rt>ようがし</rt></ruby><ruby>店<rt>みせ</rt></ruby>など、およそ100の<ruby>会社<rt>かいしゃ</rt></ruby>やブランドのクリスマスケーキを<ruby>調べ<rt>しらべ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "調べたのは、主に、直径15センチのイチゴのショートケーキです。",
+      "zh": "调查的主要是直径15厘米的草莓奶油蛋糕。",
+      "en": "It mainly looked at strawberry shortcakes 15 centimeters across.",
+      "ruby": "<ruby>調べ<rt>しらべ</rt></ruby>たのは、<ruby>主に<rt>おもに</rt></ruby>、<ruby>直径<rt>ちょっけい</rt></ruby>15センチのイチゴのショートケーキです。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年の平均の値段は、税金を入れないで4857円でした。",
+      "zh": "今年的平均价格不含税为4857日元。",
+      "en": "This year's average price was 4,857 yen, not including tax.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>の<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>の<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>税金<rt>ぜいきん</rt></ruby>を<ruby>入れ<rt>いれ</rt></ruby>ないで4857<ruby>円<rt>えん</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "去年より117円、2.5%高くなりました。",
+      "zh": "比去年贵了117日元，上涨了2.5%。",
+      "en": "That is 117 yen, or 2.5%, more than last year.",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>より117<ruby>円<rt>えん</rt></ruby>、2.5%<ruby>高く<rt>たかく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "値上がりは、5年連続です。",
+      "zh": "这是连续第5年涨价。",
+      "en": "It is the fifth year in a row that prices have gone up.",
+      "ruby": "<ruby>値上がり<rt>ねあがり</rt></ruby>は、5<ruby>年<rt>ねん</rt></ruby><span class=\"vw\" data-ja=\"連続\" data-reading=\"れんぞく\" data-en=\"in a row; consecutive\"><ruby>連続<rt>れんぞく</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "5年前の2021年は3862円だったので、およそ1000円上がりました。",
+      "zh": "5年前的2021年是3862日元，所以贵了大约1000日元。",
+      "en": "Five years ago, in 2021, it was 3,862 yen, so it has gone up by about 1,000 yen.",
+      "ruby": "5<ruby>年前<rt>ねんまえ</rt></ruby>の2021<ruby>年<rt>ねん</rt></ruby>は3862<ruby>円<rt>えん</rt></ruby>だったので、およそ1000<ruby>円<rt>えん</rt></ruby><ruby>上<rt>あ</rt></ruby>がりました。",
+      "tts": "5年前の2021年は3862円だったので、およそ1000円、上がりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "値段が上がった大きな理由は、材料が高いことです。",
+      "zh": "价格上涨的主要原因是原材料很贵。",
+      "en": "The main reason for the higher prices is that ingredients are expensive.",
+      "ruby": "<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上が<rt>あが</rt></ruby>った<ruby>大き<rt>おおき</rt></ruby>な<ruby>理由<rt>りゆう</rt></ruby>は、<span class=\"vw\" data-ja=\"材料\" data-reading=\"ざいりょう\" data-en=\"ingredients; materials\"><ruby>材料<rt>ざいりょう</rt></ruby></span>が<ruby>高い<rt>たかい</rt></ruby>ことです。"
+    },
+    {
+      "speaker": "news",
+      "text": "特にイチゴは、11月の時点で、去年より10%ぐらい高くなっています。",
+      "zh": "尤其是草莓，截至11月比去年贵了10%左右。",
+      "en": "Strawberries in particular were about 10% more expensive than last year as of November.",
+      "ruby": "<span class=\"vw\" data-ja=\"特に\" data-reading=\"とくに\" data-en=\"especially; in particular\"><ruby>特に<rt>とくに</rt></ruby></span>イチゴは、11<ruby>月<rt>がつ</rt></ruby>の<ruby>時点で<rt>じてんで</rt></ruby>、<ruby>去年<rt>きょねん</rt></ruby>より10%ぐらい<ruby>高く<rt>たかく</rt></ruby>なっています。"
+    },
+    {
+      "speaker": "news",
+      "text": "生クリームやバターも2%から4%上がり、卵も高いままです。",
+      "zh": "鲜奶油和黄油也上涨了2%到4%，鸡蛋价格也依然很高。",
+      "en": "Fresh cream and butter rose 2% to 4%, and eggs are still expensive.",
+      "ruby": "<ruby>生<rt>なま</rt></ruby>クリームやバターも2%から4%<ruby>上が<rt>あが</rt></ruby>り、<ruby>卵<rt>たまご</rt></ruby>も<ruby>高い<rt>たかい</rt></ruby>ままです。"
+    },
+    {
+      "speaker": "news",
+      "text": "ケーキ1つの材料の費用は、9月の時点で1556円で、去年より10.7%増えました。",
+      "zh": "截至9月，一个蛋糕的原材料费用为1556日元，比去年增加了10.7%。",
+      "en": "As of September, the ingredients for one cake cost 1,556 yen, up 10.7% from last year.",
+      "ruby": "ケーキ1つの<span class=\"vw\" data-ja=\"材料\" data-reading=\"ざいりょう\" data-en=\"ingredients; materials\"><ruby>材料<rt>ざいりょう</rt></ruby></span>の<span class=\"vw\" data-ja=\"費用\" data-reading=\"ひよう\" data-en=\"cost; expenses\"><ruby>費用<rt>ひよう</rt></ruby></span>は、9<ruby>月<rt>がつ</rt></ruby>の<ruby>時点で<rt>じてんで</rt></ruby>1556<ruby>円<rt>えん</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より10.7%<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ケーキを入れる箱や、電気代、ガス代、働く人の給料、運ぶお金も上がっています。",
+      "zh": "装蛋糕的盒子、电费、燃气费、员工工资和运输费用也在上涨。",
+      "en": "The cost of cake boxes, electricity, gas, workers' wages and delivery is also rising.",
+      "ruby": "ケーキを<ruby>入れ<rt>いれ</rt></ruby>る<ruby>箱<rt>はこ</rt></ruby>や、<ruby>電気代<rt>でんきだい</rt></ruby>、ガス<ruby>代<rt>だい</rt></ruby>、<ruby>働く<rt>はたらく</rt></ruby><ruby>人<rt>ひと</rt></ruby>の<span class=\"vw\" data-ja=\"給料\" data-reading=\"きゅうりょう\" data-en=\"pay; salary\"><ruby>給料<rt>きゅうりょう</rt></ruby></span>、<ruby>運ぶ<rt>はこぶ</rt></ruby>お<ruby>金<rt>かね</rt></ruby>も<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "調べた97の会社のうち、63の会社が値上げしました。",
+      "zh": "在调查的97家公司中，有63家涨了价。",
+      "en": "Of the 97 companies surveyed, 63 raised their prices.",
+      "ruby": "<ruby>調べ<rt>しらべ</rt></ruby>た97の<ruby>会社<rt>かいしゃ</rt></ruby>のうち、63の<ruby>会社<rt>かいしゃ</rt></ruby>が<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; to raise prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "一方で、34の会社は、値段を上げなかったか、下げました。",
+      "zh": "另一方面，有34家公司没有涨价或降了价。",
+      "en": "On the other hand, 34 companies kept their prices the same or lowered them.",
+      "ruby": "<ruby>一方<rt>いっぽう</rt></ruby>で、34の<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>値段<rt>ねだん</rt></ruby>を<ruby>上げ<rt>あげ</rt></ruby>なかったか、<ruby>下げ<rt>さげ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "スーパーなどでは、イチゴを少なくしたり、飾りを簡単にしたり、ケーキを小さくしたりして、値段を抑えています。",
+      "zh": "超市等通过减少草莓、简化装饰、把蛋糕做小等方法来压低价格。",
+      "en": "Supermarkets and other stores are keeping prices down by using fewer strawberries, simpler decorations and smaller cakes.",
+      "ruby": "スーパーなどでは、イチゴを<ruby>少なく<rt>すくなく</rt></ruby>したり、<span class=\"vw\" data-ja=\"飾り\" data-reading=\"かざり\" data-en=\"decoration\"><ruby>飾り<rt>かざり</rt></ruby></span>を<ruby>簡単<rt>かんたん</rt></ruby>にしたり、ケーキを<ruby>小さく<rt>ちいさく</rt></ruby>したりして、<ruby>値段<rt>ねだん</rt></ruby>を<ruby>抑え<rt>おさえ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now, a quick quiz."
+    },
+    {
+      "speaker": "slow",
+      "text": "今年のクリスマスケーキの平均の値段は、いくらでしたか。",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>のクリスマスケーキの<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>の<ruby>値段<rt>ねだん</rt></ruby>は、いくらでしたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Four thousand eight hundred fifty-seven yen, before tax."
+    },
+    {
+      "speaker": "slow",
+      "text": "値上がりは、何年連続ですか。",
+      "ruby": "<ruby>値上がり<rt>ねあがり</rt></ruby>は、<ruby>何年<rt>なんねん</rt></ruby><span class=\"vw\" data-ja=\"連続\" data-reading=\"れんぞく\" data-en=\"in a row; consecutive\"><ruby>連続<rt>れんぞく</rt></ruby></span>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Five years in a row."
+    },
+    {
+      "speaker": "slow",
+      "text": "材料の中で、特に高くなったのは何ですか。",
+      "ruby": "<span class=\"vw\" data-ja=\"材料\" data-reading=\"ざいりょう\" data-en=\"ingredients; materials\"><ruby>材料<rt>ざいりょう</rt></ruby></span>の<ruby>中<rt>なか</rt></ruby>で、<span class=\"vw\" data-ja=\"特に\" data-reading=\"とくに\" data-en=\"especially; in particular\"><ruby>特に<rt>とくに</rt></ruby></span><ruby>高く<rt>たかく</rt></ruby>なったのは<ruby>何<rt>なん</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Strawberries, about ten percent more than last year."
+    },
+    {
+      "speaker": "slow",
+      "text": "調べた97の会社のうち、いくつの会社が値上げしましたか。",
+      "ruby": "<ruby>調べ<rt>しらべ</rt></ruby>た97の<ruby>会社<rt>かいしゃ</rt></ruby>のうち、いくつの<ruby>会社<rt>かいしゃ</rt></ruby>が<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price increase; to raise prices\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>しましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Sixty-three companies."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
