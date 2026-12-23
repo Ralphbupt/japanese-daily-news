@@ -1,0 +1,541 @@
+{
+  "episode": 48,
+  "title": "12月の気温、平年より6.4度高く過去最高　暖冬でも週末は大雪に注意",
+  "titleZh": "12月上旬气温比常年高6.4度创纪录，暖冬下周末仍需防大雪",
+  "titleEn": "Early December hits a record 6.4°C above normal, but heavy snow looms",
+  "date": "2026-12-23",
+  "source": "NHK / テレビ朝日（ANN） / ウェザーニュース / 日本気象協会 tenki.jp（気象庁 3か月予報 2026年12月22日発表）",
+  "level": "N3-N2",
+  "contentVersion": "2026122301",
+  "grammar": [
+    {
+      "pattern": "〜にかけて",
+      "meaning": "from ~ through ~",
+      "meaningZh": "从……到……（一段范围或时间）",
+      "formation": "Noun + から + Noun + にかけて",
+      "example": "東北から九州・沖縄にかけて、気温が平年より高くなりそうです。",
+      "translation": "Temperatures are likely to be above normal from Tohoku through Kyushu and Okinawa.",
+      "note": "Marks a span of area or time without exact end points.",
+      "noteZh": "表示一段地域或时间范围，起止点不必很精确。",
+      "level": "N2"
+    },
+    {
+      "pattern": "〜ということです",
+      "meaning": "it is said that ~, reportedly",
+      "meaningZh": "据说……，据悉……",
+      "formation": "Plain form + ということです",
+      "example": "暖冬になる可能性が高いということです。",
+      "translation": "A warm winter is reportedly likely.",
+      "note": "News uses it to pass on information from a source.",
+      "noteZh": "新闻中用来转述消息来源的内容。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜おそれがある",
+      "meaning": "there is a risk that ~",
+      "meaningZh": "有……的危险，恐怕会……",
+      "formation": "Verb dictionary form / Noun + の + おそれがある",
+      "example": "太平洋側でも、大雪になるおそれがあります。",
+      "translation": "There is a risk of heavy snow even on the Pacific side.",
+      "note": "Only for bad things that might happen. Common in weather warnings.",
+      "noteZh": "只用于可能发生的坏事，天气预警中很常见。",
+      "level": "N2"
+    },
+    {
+      "pattern": "〜にくい",
+      "meaning": "hard to ~, not likely to ~",
+      "meaningZh": "难以……，不容易……",
+      "formation": "Verb ます-stem + にくい",
+      "example": "日本の近くには、冷たい空気が流れ込みにくくなっています。",
+      "translation": "Cold air is having a hard time flowing in near Japan.",
+      "note": "Also used for things, not only people: something does not happen easily.",
+      "noteZh": "不只用于人，也可以说事物不容易发生。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜かというと、そうではない",
+      "meaning": "if you ask whether ~, that's not the case",
+      "meaningZh": "要说是不是……，其实并非如此",
+      "formation": "Plain form + かというと、そうではない",
+      "example": "この冬はずっと暖かいのかというと、そうではないようです。",
+      "translation": "Will this winter stay warm all along? It seems not.",
+      "note": "Raises an easy guess, then corrects it.",
+      "noteZh": "先提出一个容易产生的想法，再加以否定。",
+      "level": "N2"
+    }
+  ],
+  "practiceZh": [
+    "気象庁は22日、来年1月から3月までの3か月予報を発表しました。\n气象厅22日发布了明年1月至3月的3个月天气预报。\n「3か月予報」：3个月天气预报",
+    "この冬は、東北から九州・沖縄にかけて、気温が平年より高く、暖冬になる可能性が高いということです。\n据悉，今年冬天从东北到九州、冲绳，气温将高于常年，出现暖冬的可能性很大。\n「平年」：常年；「暖冬」：暖冬；「〜にかけて」：从……到……",
+    "このため、日本の近くには、冷たい空気が流れ込みにくくなっています。\n因此，冷空气很难流入日本附近。\n「寒気」：冷空气；「流れ込む」：流入；「〜にくい」：不容易……",
+    "今月の上旬は、西日本で平年より6.4度、東日本で4.4度、気温が高くなりました。\n本月上旬，西日本气温比常年高6.4度，东日本高4.4度。\n「上旬」：上旬",
+    "どちらも、観測を始めてから最も高い記録です。\n两者都是有观测记录以来的最高纪录。\n「観測」：观测",
+    "ただ、気象庁は、気温が大きく変わることがあると注意を呼びかけています。\n不过，气象厅提醒说，气温可能会出现大幅波动。\n「呼びかける」：呼吁",
+    "寒気が強いと、いつもは雪が少ない太平洋側でも、大雪になるおそれがあります。\n冷空气强的话，平时很少下雪的太平洋一侧也可能下大雪。\n「〜おそれがある」：恐怕会……"
+  ],
+  "characters": {
+    "guide": {
+      "voice": "Charon",
+      "role": "日本語の案内役",
+      "lang": "ja",
+      "rate": "+0%"
+    },
+    "news": {
+      "voice": "Leda",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "+0%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "平年",
+      "reading": "へいねん",
+      "en": "a normal year (the 30-year average)",
+      "zh": "常年，往年平均"
+    },
+    {
+      "ja": "暖冬",
+      "reading": "だんとう",
+      "en": "warm winter",
+      "zh": "暖冬"
+    },
+    {
+      "ja": "寒気",
+      "reading": "かんき",
+      "en": "cold air (mass)",
+      "zh": "冷空气"
+    },
+    {
+      "ja": "流れ込む",
+      "reading": "ながれこむ",
+      "en": "to flow in",
+      "zh": "流入"
+    },
+    {
+      "ja": "観測",
+      "reading": "かんそく",
+      "en": "observation, measurement",
+      "zh": "观测"
+    },
+    {
+      "ja": "一時的",
+      "reading": "いちじてき",
+      "en": "temporary, for a while",
+      "zh": "暂时的，一时的"
+    },
+    {
+      "ja": "呼びかける",
+      "reading": "よびかける",
+      "en": "to call on, to urge",
+      "zh": "呼吁，号召"
+    },
+    {
+      "ja": "前例",
+      "reading": "ぜんれい",
+      "en": "precedent",
+      "zh": "先例，前例"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "今月の上旬、西日本の気温は、平年より何度高かったですか。",
+      "a": "6.4度高かったです。"
+    },
+    {
+      "q": "この冬が暖かくなりそうな、大きな理由は何ですか。",
+      "a": "エルニーニョ現象です。"
+    },
+    {
+      "q": "寒気が強いと、どこでも大雪になるおそれがありますか。",
+      "a": "いつもは雪が少ない太平洋側です。"
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "guide",
+      "text": "こんにちは。日本語で聞くニュースです。今日は12月23日、水曜日です。",
+      "tts": "こんにちは。日本語で聞くニュースです。きょうは、じゅうにがつ、にじゅうさんにち、すいようびです。",
+      "zh": "你好，这里是“用日语听新闻”。今天是12月23日，星期三。",
+      "en": "Hello, this is Japanese News to Listen To. Today is Wednesday, December 23rd.",
+      "ruby": "こんにちは。<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>聞く<rt>きく</rt></ruby>ニュースです。<ruby>今日<rt>きょう</rt></ruby>は12<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>、<ruby>水曜日<rt>すいようび</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "今年の12月、暖かいと感じましたか。実は、記録が出るほどだったんです。",
+      "tts": "今年の、じゅうにがつ、暖かいと感じましたか。実は、記録が出るほどだったんです。",
+      "zh": "今年12月，你觉得暖和吗？其实，暖和到了创纪录的程度。",
+      "en": "Did this December feel warm to you? In fact, it was warm enough to set records.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>の12<ruby>月<rt>がつ</rt></ruby>、<ruby>暖かい<rt>あたたかい</rt></ruby>と<ruby>感じ<rt>かんじ</rt></ruby>ましたか。<ruby>実は<rt>じつは</rt></ruby>、<ruby>記録<rt>きろく</rt></ruby>が<ruby>出る<rt>でる</rt></ruby>ほどだったんです。"
+    },
+    {
+      "speaker": "news",
+      "text": "気象庁は22日、来年1月から3月までの3か月予報を発表しました。",
+      "tts": "気象庁は、にじゅうににち、来年、いちがつから、さんがつまでの、さんかげつ予報を発表しました。",
+      "zh": "气象厅22日发布了明年1月至3月的3个月天气预报。",
+      "en": "On the 22nd, the Japan Meteorological Agency released its three-month forecast for January through March next year.",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は22<ruby>日<rt>にち</rt></ruby>、<ruby>来年<rt>らいねん</rt></ruby>1<ruby>月<rt>がつ</rt></ruby>から3<ruby>月<rt>がつ</rt></ruby>までの3か<ruby>月<rt>げつ</rt></ruby><ruby>予報<rt>よほう</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "この冬は、東北から九州・沖縄にかけて、気温が平年より高く、暖冬になる可能性が高いということです。",
+      "zh": "据悉，今年冬天从东北到九州、冲绳，气温将高于常年，出现暖冬的可能性很大。",
+      "en": "This winter, temperatures from Tohoku to Kyushu and Okinawa are expected to be above normal, and a warm winter is likely.",
+      "ruby": "この<ruby>冬<rt>ふゆ</rt></ruby>は、<ruby>東北<rt>とうほく</rt></ruby>から<ruby>九州<rt>きゅうしゅう</rt></ruby>・<ruby>沖縄<rt>おきなわ</rt></ruby>にかけて、<ruby>気温<rt>きおん</rt></ruby>が<span class=\"vw\" data-ja=\"平年\" data-reading=\"へいねん\" data-en=\"a normal year (the 30-year average)\"><ruby>平年<rt>へいねん</rt></ruby></span>より<ruby>高く<rt>たかく</rt></ruby>、<span class=\"vw\" data-ja=\"暖冬\" data-reading=\"だんとう\" data-en=\"warm winter\"><ruby>暖冬<rt>だんとう</rt></ruby></span>になる<ruby>可能性<rt>かのうせい</rt></ruby>が<ruby>高い<rt>たかい</rt></ruby>ということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "大きな理由は、エルニーニョ現象です。",
+      "zh": "主要原因是厄尔尼诺现象。",
+      "en": "The main reason is the El Niño phenomenon.",
+      "ruby": "<ruby>大き<rt>おおき</rt></ruby>な<ruby>理由<rt>りゆう</rt></ruby>は、エルニーニョ<ruby>現象<rt>げんしょう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "今回のエルニーニョ現象は、これまでで最も強くなっています。",
+      "zh": "这次的厄尔尼诺现象是迄今为止最强的。",
+      "en": "This El Niño is the strongest on record.",
+      "ruby": "<ruby>今回<rt>こんかい</rt></ruby>のエルニーニョ<ruby>現象<rt>げんしょう</rt></ruby>は、これまでで<ruby>最も<rt>もっとも</rt></ruby><ruby>強く<rt>つよく</rt></ruby>なっています。"
+    },
+    {
+      "speaker": "news",
+      "text": "このため、日本の近くには、冷たい空気が流れ込みにくくなっています。",
+      "zh": "因此，冷空气很难流入日本附近。",
+      "en": "Because of this, cold air is having a hard time flowing into the area around Japan.",
+      "ruby": "このため、<ruby>日本<rt>にほん</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>には、<ruby>冷たい<rt>つめたい</rt></ruby><ruby>空気<rt>くうき</rt></ruby>が<ruby>流れ<rt>ながれ</rt></ruby><ruby>込み<rt>こみ</rt></ruby>にくくなっています。"
+    },
+    {
+      "speaker": "news",
+      "text": "エルニーニョ現象は、来年の春にかけて続く見込みです。",
+      "tts": "エルニーニョ現象は、らいねんの春にかけて続く見込みです。",
+      "zh": "预计厄尔尼诺现象将持续到明年春天。",
+      "en": "El Niño is expected to continue into next spring.",
+      "ruby": "エルニーニョ<ruby>現象<rt>げんしょう</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>にかけて<ruby>続く<rt>つづく</rt></ruby><ruby>見込み<rt>みこみ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "今月の上旬は、西日本で平年より6.4度、東日本で4.4度、気温が高くなりました。",
+      "tts": "今月の上旬は、西日本で平年より、ろくてんよんど、東日本で、よんてんよんど、気温が高くなりました。",
+      "zh": "本月上旬，西日本气温比常年高6.4度，东日本高4.4度。",
+      "en": "In early this month, temperatures were 6.4 degrees above normal in western Japan and 4.4 degrees above normal in eastern Japan.",
+      "ruby": "<ruby>今月<rt>こんげつ</rt></ruby>の<ruby>上旬<rt>じょうじゅん</rt></ruby>は、<ruby>西日本<rt>にしにほん</rt></ruby>で<span class=\"vw\" data-ja=\"平年\" data-reading=\"へいねん\" data-en=\"a normal year (the 30-year average)\"><ruby>平年<rt>へいねん</rt></ruby></span>より6.4<ruby>度<rt>ど</rt></ruby>、<ruby>東日本<rt>ひがしにほん</rt></ruby>で4.4<ruby>度<rt>ど</rt></ruby>、<ruby>気温<rt>きおん</rt></ruby>が<ruby>高く<rt>たかく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "どちらも、観測を始めてから最も高い記録です。",
+      "zh": "两者都是有观测记录以来的最高纪录。",
+      "en": "Both are the highest since records began.",
+      "ruby": "どちらも、<span class=\"vw\" data-ja=\"観測\" data-reading=\"かんそく\" data-en=\"observation, measurement\"><ruby>観測<rt>かんそく</rt></ruby></span>を<ruby>始め<rt>はじめ</rt></ruby>てから<ruby>最も<rt>もっとも</rt></ruby><ruby>高い<rt>たかい</rt></ruby><ruby>記録<rt>きろく</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "東日本と西日本、沖縄・奄美では、1月から3月のどの月も、平年より気温が高い予想です。",
+      "tts": "東日本と西日本、沖縄・あまみでは、いちがつから、さんがつの、どの月も、平年より気温が高い予想です。",
+      "zh": "东日本、西日本以及冲绳、奄美地区，预计1月至3月每个月的气温都将高于常年。",
+      "en": "In eastern and western Japan and in Okinawa and Amami, temperatures are forecast to be above normal in every month from January to March.",
+      "ruby": "<ruby>東日本<rt>ひがしにほん</rt></ruby>と<ruby>西日本<rt>にしにほん</rt></ruby>、<ruby>沖縄<rt>おきなわ</rt></ruby>・<ruby>奄美<rt>あまみ</rt></ruby>では、1<ruby>月<rt>がつ</rt></ruby>から3<ruby>月<rt>がつ</rt></ruby>のどの<ruby>月<rt>つき</rt></ruby>も、<span class=\"vw\" data-ja=\"平年\" data-reading=\"へいねん\" data-en=\"a normal year (the 30-year average)\"><ruby>平年<rt>へいねん</rt></ruby></span>より<ruby>気温<rt>きおん</rt></ruby>が<ruby>高い<rt>たかい</rt></ruby><ruby>予想<rt>よそう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "北海道は、暖かい空気の影響が比較的小さく、1月は平年並みの気温になる見込みです。",
+      "tts": "北海道は、暖かい空気の影響が比較的小さく、いちがつは、平年並みの気温になる見込みです。",
+      "zh": "北海道受暖空气的影响相对较小，预计1月气温与常年持平。",
+      "en": "Hokkaido is less affected by the warm air, and January temperatures there are expected to be about normal.",
+      "ruby": "<ruby>北海道<rt>ほっかいどう</rt></ruby>は、<ruby>暖かい<rt>あたたかい</rt></ruby><ruby>空気<rt>くうき</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>比較的<rt>ひかくてき</rt></ruby><ruby>小さく<rt>ちいさく</rt></ruby>、1<ruby>月<rt>がつ</rt></ruby>は<span class=\"vw\" data-ja=\"平年\" data-reading=\"へいねん\" data-en=\"a normal year (the 30-year average)\"><ruby>平年並<rt>へいねんなみ</rt></ruby></span>みの<ruby>気温<rt>きおん</rt></ruby>になる<ruby>見込み<rt>みこみ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "雨や雪の量は、西日本から東日本の太平洋側で、平年より多くなりそうです。",
+      "zh": "从西日本到东日本的太平洋一侧，雨雪量可能多于常年。",
+      "en": "Rain and snow are likely to be above normal on the Pacific side from western to eastern Japan.",
+      "ruby": "<ruby>雨<rt>あめ</rt></ruby>や<ruby>雪<rt>ゆき</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>は、<ruby>西日本<rt>にしにほん</rt></ruby>から<ruby>東日本<rt>ひがしにほん</rt></ruby>の<ruby>太平洋側<rt>たいへいようがわ</rt></ruby>で、<span class=\"vw\" data-ja=\"平年\" data-reading=\"へいねん\" data-en=\"a normal year (the 30-year average)\"><ruby>平年<rt>へいねん</rt></ruby></span>より<ruby>多く<rt>おおく</rt></ruby>なりそうです。"
+    },
+    {
+      "speaker": "news",
+      "text": "一方、本州の日本海側では、雪の量は少ないと予想されています。",
+      "zh": "另一方面，本州的日本海一侧预计降雪量偏少。",
+      "en": "On the other hand, less snow than usual is forecast on the Sea of Japan side of Honshu.",
+      "ruby": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>本州<rt>ほんしゅう</rt></ruby>の<ruby>日本海側<rt>にほんかいがわ</rt></ruby>では、<ruby>雪<rt>ゆき</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>は<ruby>少ない<rt>すくない</rt></ruby>と<ruby>予想<rt>よそう</rt></ruby>されています。"
+    },
+    {
+      "speaker": "news",
+      "text": "ただ、気象庁は、気温が大きく変わることがあると注意を呼びかけています。",
+      "zh": "不过，气象厅提醒说，气温可能会出现大幅波动。",
+      "en": "However, the agency warns that temperatures may swing widely.",
+      "ruby": "ただ、<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>気温<rt>きおん</rt></ruby>が<ruby>大きく<rt>おおきく</rt></ruby><ruby>変わ<rt>かわ</rt></ruby>ることがあると<ruby>注意<rt>ちゅうい</rt></ruby>を<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "news",
+      "text": "一時的に強い寒気が入って、日本海側を中心に大雪になる可能性があります。",
+      "zh": "强冷空气可能暂时进入，以日本海一侧为中心出现大雪。",
+      "en": "Strong cold air may move in for a while, bringing heavy snow mainly to the Sea of Japan side.",
+      "ruby": "<span class=\"vw\" data-ja=\"一時的\" data-reading=\"いちじてき\" data-en=\"temporary, for a while\"><ruby>一時的<rt>いちじてき</rt></ruby></span>に<ruby>強い<rt>つよい</rt></ruby><span class=\"vw\" data-ja=\"寒気\" data-reading=\"かんき\" data-en=\"cold air (mass)\"><ruby>寒気<rt>かんき</rt></ruby></span>が<ruby>入っ<rt>はいっ</rt></ruby>て、<ruby>日本海側<rt>にほんかいがわ</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>大雪<rt>おおゆき</rt></ruby>になる<ruby>可能性<rt>かのうせい</rt></ruby>があります。"
+    },
+    {
+      "speaker": "news",
+      "text": "寒気が強いと、いつもは雪が少ない太平洋側でも、大雪になるおそれがあります。",
+      "zh": "冷空气强的话，平时很少下雪的太平洋一侧也可能下大雪。",
+      "en": "If the cold air is strong, even the Pacific side, which usually gets little snow, could see heavy snow.",
+      "ruby": "<span class=\"vw\" data-ja=\"寒気\" data-reading=\"かんき\" data-en=\"cold air (mass)\"><ruby>寒気<rt>かんき</rt></ruby></span>が<ruby>強い<rt>つよい</rt></ruby>と、いつもは<ruby>雪<rt>ゆき</rt></ruby>が<ruby>少ない<rt>すくない</rt></ruby><ruby>太平洋側<rt>たいへいようがわ</rt></ruby>でも、<ruby>大雪<rt>おおゆき</rt></ruby>になるおそれがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "気象庁は、最新の気象情報を確認するよう呼びかけています。",
+      "zh": "气象厅呼吁大家关注最新的气象信息。",
+      "en": "The agency is urging people to check the latest weather information.",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>最新<rt>さいしん</rt></ruby>の<ruby>気象情報<rt>きしょうじょうほう</rt></ruby>を<ruby>確認す<rt>かくにんす</rt></ruby>るよう<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "「平年」というのは、これまでの30年の平均のことです。",
+      "tts": "「平年」というのは、これまでの、さんじゅうねんの平均のことです。",
+      "zh": "“常年”指的是过去30年的平均值。",
+      "en": "\"Normal\" here means the average of the past 30 years.",
+      "ruby": "「<span class=\"vw\" data-ja=\"平年\" data-reading=\"へいねん\" data-en=\"a normal year (the 30-year average)\"><ruby>平年<rt>へいねん</rt></ruby></span>」というのは、これまでの30<ruby>年<rt>ねん</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby>のことです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "12月の上旬に、それより6度以上も高かったというのは、とても大きな差です。",
+      "tts": "じゅうにがつの上旬に、それより、ろくど以上も高かったというのは、とても大きな差です。",
+      "zh": "12月上旬比它高出6度以上，这是非常大的差距。",
+      "en": "Being more than 6 degrees above that in early December is a very big difference.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>の<ruby>上旬<rt>じょうじゅん</rt></ruby>に、それより6<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>も<ruby>高かっ<rt>たかっ</rt></ruby>たというのは、とても<ruby>大き<rt>おおき</rt></ruby>な<ruby>差<rt>さ</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "エルニーニョ現象というのは、南アメリカの近くの太平洋で、海の水の温度が高くなることです。",
+      "zh": "厄尔尼诺现象是指南美洲附近太平洋的海水温度升高。",
+      "en": "El Niño is when the sea water in the Pacific near South America gets warmer.",
+      "ruby": "エルニーニョ<ruby>現象<rt>げんしょう</rt></ruby>というのは、<ruby>南<rt>みなみ</rt></ruby>アメリカの<ruby>近く<rt>ちかく</rt></ruby>の<ruby>太平洋<rt>たいへいよう</rt></ruby>で、<ruby>海<rt>うみ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>が<ruby>高く<rt>たかく</rt></ruby>なることです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "11月には、その海の温度が、基準より4.6度も高くなり、過去最大になりました。",
+      "tts": "じゅういちがつには、その海の温度が、基準より、よんてんろくども高くなり、過去最大になりました。",
+      "zh": "11月，那片海域的温度比基准值高了4.6度，创下历史最高。",
+      "en": "In November, the sea temperature there was 4.6 degrees above the baseline, the largest ever.",
+      "ruby": "11<ruby>月<rt>がつ</rt></ruby>には、その<ruby>海<rt>うみ</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>が、<ruby>基準<rt>きじゅん</rt></ruby>より4.6<ruby>度<rt>ど</rt></ruby>も<ruby>高く<rt>たかく</rt></ruby>なり、<ruby>過去<rt>かこ</rt></ruby><ruby>最大<rt>さいだい</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "guide",
+      "text": "今年の冬は、偏西風という空の高いところの風が弱く、寒気の影響が小さくなるそうです。",
+      "zh": "据说今年冬天，名为西风带的高空气流较弱，冷空气的影响会变小。",
+      "en": "This winter, the westerlies, winds high in the sky, are weak, so the cold air is said to have less effect.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>は、<ruby>偏西風<rt>へんせいふう</rt></ruby>という<ruby>空<rt>そら</rt></ruby>の<ruby>高い<rt>たかい</rt></ruby>ところの<ruby>風<rt>かぜ</rt></ruby>が<ruby>弱く<rt>よわく</rt></ruby>、<span class=\"vw\" data-ja=\"寒気\" data-reading=\"かんき\" data-en=\"cold air (mass)\"><ruby>寒気<rt>かんき</rt></ruby></span>の<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>小さく<rt>ちいさく</rt></ruby>なるそうです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "前例のない強さなので、予報どおりにならない可能性もあると、気象庁は言っています。",
+      "zh": "由于强度前所未有，气象厅表示也有可能与预报不符。",
+      "en": "Because it is unprecedented, the agency says things may not go as forecast.",
+      "ruby": "<span class=\"vw\" data-ja=\"前例\" data-reading=\"ぜんれい\" data-en=\"precedent\"><ruby>前例<rt>ぜんれい</rt></ruby></span>のない<ruby>強さ<rt>つよさ</rt></ruby>なので、<ruby>予報<rt>よほう</rt></ruby>どおりにならない<ruby>可能性<rt>かのうせい</rt></ruby>もあると、<ruby>気象庁<rt>きしょうちょう</rt></ruby>は<ruby>言って<rt>いって</rt></ruby>います。"
+    },
+    {
+      "speaker": "guide",
+      "text": "では、この冬はずっと暖かいのかというと、そうではないようです。",
+      "zh": "那么，这个冬天会一直暖和吗？似乎并非如此。",
+      "en": "So will this winter stay warm the whole time? It seems not.",
+      "ruby": "では、この<ruby>冬<rt>ふゆ</rt></ruby>はずっと<ruby>暖かい<rt>あたたかい</rt></ruby>のかというと、そうではないようです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "その前に、25日のクリスマスは、九州から東北にかけて、広い範囲で雨になりそうです。",
+      "tts": "その前に、にじゅうごにちのクリスマスは、九州から東北にかけて、広い範囲で雨になりそうです。",
+      "zh": "在那之前，25日圣诞节，从九州到东北的大范围地区可能会下雨。",
+      "en": "Before that, on Christmas Day, the 25th, rain is likely over a wide area from Kyushu to Tohoku.",
+      "ruby": "その<ruby>前<rt>まえ</rt></ruby>に、25<ruby>日<rt>にち</rt></ruby>のクリスマスは、<ruby>九州<rt>きゅうしゅう</rt></ruby>から<ruby>東北<rt>とうほく</rt></ruby>にかけて、<ruby>広い<rt>ひろい</rt></ruby><ruby>範囲<rt>はんい</rt></ruby>で<ruby>雨<rt>あめ</rt></ruby>になりそうです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "今週の土曜日、26日から27日にかけて、強い寒気が流れ込む予想です。",
+      "tts": "今週の土曜日、にじゅうろくにちから、にじゅうしちにちにかけて、強い寒気が流れ込む予想です。",
+      "zh": "预计本周六，也就是26日至27日，将有强冷空气流入。",
+      "en": "This Saturday and Sunday, the 26th to the 27th, strong cold air is expected to flow in.",
+      "ruby": "<ruby>今週<rt>こんしゅう</rt></ruby>の<ruby>土曜日<rt>どようび</rt></ruby>、26<ruby>日<rt>にち</rt></ruby>から27<ruby>日<rt>にち</rt></ruby>にかけて、<ruby>強い<rt>つよい</rt></ruby><span class=\"vw\" data-ja=\"寒気\" data-reading=\"かんき\" data-en=\"cold air (mass)\"><ruby>寒気<rt>かんき</rt></ruby></span>が<span class=\"vw\" data-ja=\"流れ込む\" data-reading=\"ながれこむ\" data-en=\"to flow in\"><ruby>流れ<rt>ながれ</rt></ruby><ruby>込む<rt>こむ</rt></ruby></span><ruby>予想<rt>よそう</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "北陸や山陰では、ところによって大雪になるおそれがあります。",
+      "zh": "北陆和山阴部分地区可能会下大雪。",
+      "en": "In Hokuriku and San'in, some places could get heavy snow.",
+      "ruby": "<ruby>北陸<rt>ほくりく</rt></ruby>や<ruby>山陰<rt>さんいん</rt></ruby>では、ところによって<ruby>大雪<rt>おおゆき</rt></ruby>になるおそれがあります。"
+    },
+    {
+      "speaker": "guide",
+      "text": "26日の札幌の最高気温は、マイナス6度の予想です。",
+      "tts": "にじゅうろくにちの札幌の最高気温は、マイナスろくどの予想です。",
+      "zh": "26日札幌的最高气温预计为零下6度。",
+      "en": "Sapporo's high on the 26th is forecast to be minus 6 degrees.",
+      "ruby": "26<ruby>日<rt>にち</rt></ruby>の<ruby>札幌<rt>さっぽろ</rt></ruby>の<ruby>最高気温<rt>さいこうきおん</rt></ruby>は、マイナス6<ruby>度<rt>ど</rt></ruby>の<ruby>予想<rt>よそう</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "新潟は2度、福岡は5度の予想で、27日の朝は、各地で冷え込みが厳しくなりそうです。",
+      "tts": "新潟は、にど、福岡は、ごどの予想で、にじゅうしちにちの朝は、各地で冷え込みが厳しくなりそうです。",
+      "zh": "预计新潟2度、福冈5度，27日早上各地将十分寒冷。",
+      "en": "Niigata is forecast at 2 degrees and Fukuoka at 5, and the morning of the 27th looks bitterly cold in many places.",
+      "ruby": "<ruby>新潟<rt>にいがた</rt></ruby>は2<ruby>度<rt>ど</rt></ruby>、<ruby>福岡<rt>ふくおか</rt></ruby>は5<ruby>度<rt>ど</rt></ruby>の<ruby>予想<rt>よそう</rt></ruby>で、27<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>は、<ruby>各地<rt>かくち</rt></ruby>で<ruby>冷え<rt>ひえ</rt></ruby><ruby>込み<rt>こみ</rt></ruby>が<ruby>厳しく<rt>きびしく</rt></ruby>なりそうです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "年末年始も、名古屋や大阪、福岡で、最高気温が10度に届かない日が多くなりそうです。",
+      "tts": "年末年始も、名古屋や大阪、福岡で、最高気温が、じゅうどに届かない日が多くなりそうです。",
+      "zh": "年末年初，名古屋、大阪、福冈也可能有很多天最高气温不到10度。",
+      "en": "Over the New Year holidays, Nagoya, Osaka and Fukuoka may also have many days when the high doesn't reach 10 degrees.",
+      "ruby": "<ruby>年末年始<rt>ねんまつねんし</rt></ruby>も、<ruby>名古屋<rt>なごや</rt></ruby>や<ruby>大阪<rt>おおさか</rt></ruby>、<ruby>福岡<rt>ふくおか</rt></ruby>で、<ruby>最高気温<rt>さいこうきおん</rt></ruby>が10<ruby>度<rt>ど</rt></ruby>に<ruby>届か<rt>とどか</rt></ruby>ない<ruby>日<rt>ひ</rt></ruby>が<ruby>多く<rt>おおく</rt></ruby>なりそうです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "暖かい日が続いたあとなので、急な寒さには気をつけたいですね。",
+      "zh": "因为之前一直很暖和，所以要注意突然降温。",
+      "en": "After a run of warm days, we'll want to watch out for the sudden cold.",
+      "ruby": "<ruby>暖かい<rt>あたたかい</rt></ruby><ruby>日<rt>ひ</rt></ruby>が<ruby>続い<rt>つづい</rt></ruby>たあとなので、<ruby>急な<rt>きゅうな</rt></ruby><ruby>寒さ<rt>さむさ</rt></ruby>には<ruby>気を<rt>きを</rt></ruby>つけたいですね。"
+    },
+    {
+      "speaker": "guide",
+      "text": "年末に帰省や旅行をする人は、出かける前に天気予報を見ておくと安心です。",
+      "zh": "年末要回老家或旅行的人，出门前看看天气预报会更放心。",
+      "en": "If you're going home or traveling at the end of the year, checking the forecast before you leave will give you peace of mind.",
+      "ruby": "<ruby>年末<rt>ねんまつ</rt></ruby>に<ruby>帰省<rt>きせい</rt></ruby>や<ruby>旅行<rt>りょこう</rt></ruby>をする<ruby>人<rt>ひと</rt></ruby>は、<ruby>出か<rt>でか</rt></ruby>ける<ruby>前<rt>まえ</rt></ruby>に<ruby>天気予報<rt>てんきよほう</rt></ruby>を<ruby>見て<rt>みて</rt></ruby>おくと<ruby>安心<rt>あんしん</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "暖冬でも、雪の心配がなくなるわけではない、ということですね。",
+      "zh": "也就是说，即使是暖冬，也不是就不用担心下雪了。",
+      "en": "So even in a warm winter, it doesn't mean you don't have to worry about snow.",
+      "ruby": "<span class=\"vw\" data-ja=\"暖冬\" data-reading=\"だんとう\" data-en=\"warm winter\"><ruby>暖冬<rt>だんとう</rt></ruby></span>でも、<ruby>雪<rt>ゆき</rt></ruby>の<ruby>心配<rt>しんぱい</rt></ruby>がなくなるわけではない、ということですね。"
+    },
+    {
+      "speaker": "guide",
+      "text": "それでは、もう一度、ニュースを聞いてみましょう。今度は、さっきより分かるはずです。",
+      "zh": "那么，我们再听一遍新闻吧。这次应该比刚才更容易听懂。",
+      "en": "Now let's listen to the news once more. This time it should be easier to follow.",
+      "break": true,
+      "ruby": "それでは、もう<ruby>一度<rt>いちど</rt></ruby>、ニュースを<ruby>聞い<rt>きい</rt></ruby>てみましょう。<ruby>今度<rt>こんど</rt></ruby>は、さっきより<ruby>分か<rt>わか</rt></ruby>るはずです。"
+    },
+    {
+      "speaker": "news",
+      "text": "気象庁は22日、来年1月から3月までの3か月予報を発表しました。",
+      "tts": "気象庁は、にじゅうににち、来年、いちがつから、さんがつまでの、さんかげつ予報を発表しました。",
+      "zh": "气象厅22日发布了明年1月至3月的3个月天气预报。",
+      "en": "On the 22nd, the Japan Meteorological Agency released its three-month forecast for January through March next year.",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は22<ruby>日<rt>にち</rt></ruby>、<ruby>来年<rt>らいねん</rt></ruby>1<ruby>月<rt>がつ</rt></ruby>から3<ruby>月<rt>がつ</rt></ruby>までの3か<ruby>月<rt>げつ</rt></ruby><ruby>予報<rt>よほう</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "この冬は、東北から九州・沖縄にかけて、気温が平年より高く、暖冬になる可能性が高いということです。",
+      "zh": "据悉，今年冬天从东北到九州、冲绳，气温将高于常年，出现暖冬的可能性很大。",
+      "en": "This winter, temperatures from Tohoku to Kyushu and Okinawa are expected to be above normal, and a warm winter is likely.",
+      "ruby": "この<ruby>冬<rt>ふゆ</rt></ruby>は、<ruby>東北<rt>とうほく</rt></ruby>から<ruby>九州<rt>きゅうしゅう</rt></ruby>・<ruby>沖縄<rt>おきなわ</rt></ruby>にかけて、<ruby>気温<rt>きおん</rt></ruby>が<span class=\"vw\" data-ja=\"平年\" data-reading=\"へいねん\" data-en=\"a normal year (the 30-year average)\"><ruby>平年<rt>へいねん</rt></ruby></span>より<ruby>高く<rt>たかく</rt></ruby>、<span class=\"vw\" data-ja=\"暖冬\" data-reading=\"だんとう\" data-en=\"warm winter\"><ruby>暖冬<rt>だんとう</rt></ruby></span>になる<ruby>可能性<rt>かのうせい</rt></ruby>が<ruby>高い<rt>たかい</rt></ruby>ということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "大きな理由は、エルニーニョ現象です。",
+      "zh": "主要原因是厄尔尼诺现象。",
+      "en": "The main reason is the El Niño phenomenon.",
+      "ruby": "<ruby>大き<rt>おおき</rt></ruby>な<ruby>理由<rt>りゆう</rt></ruby>は、エルニーニョ<ruby>現象<rt>げんしょう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "今回のエルニーニョ現象は、これまでで最も強くなっています。",
+      "zh": "这次的厄尔尼诺现象是迄今为止最强的。",
+      "en": "This El Niño is the strongest on record.",
+      "ruby": "<ruby>今回<rt>こんかい</rt></ruby>のエルニーニョ<ruby>現象<rt>げんしょう</rt></ruby>は、これまでで<ruby>最も<rt>もっとも</rt></ruby><ruby>強く<rt>つよく</rt></ruby>なっています。"
+    },
+    {
+      "speaker": "news",
+      "text": "このため、日本の近くには、冷たい空気が流れ込みにくくなっています。",
+      "zh": "因此，冷空气很难流入日本附近。",
+      "en": "Because of this, cold air is having a hard time flowing into the area around Japan.",
+      "ruby": "このため、<ruby>日本<rt>にほん</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>には、<ruby>冷たい<rt>つめたい</rt></ruby><ruby>空気<rt>くうき</rt></ruby>が<ruby>流れ<rt>ながれ</rt></ruby><ruby>込み<rt>こみ</rt></ruby>にくくなっています。"
+    },
+    {
+      "speaker": "news",
+      "text": "エルニーニョ現象は、来年の春にかけて続く見込みです。",
+      "tts": "エルニーニョ現象は、らいねんの春にかけて続く見込みです。",
+      "zh": "预计厄尔尼诺现象将持续到明年春天。",
+      "en": "El Niño is expected to continue into next spring.",
+      "ruby": "エルニーニョ<ruby>現象<rt>げんしょう</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>にかけて<ruby>続く<rt>つづく</rt></ruby><ruby>見込み<rt>みこみ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "今月の上旬は、西日本で平年より6.4度、東日本で4.4度、気温が高くなりました。",
+      "tts": "今月の上旬は、西日本で平年より、ろくてんよんど、東日本で、よんてんよんど、気温が高くなりました。",
+      "zh": "本月上旬，西日本气温比常年高6.4度，东日本高4.4度。",
+      "en": "In early this month, temperatures were 6.4 degrees above normal in western Japan and 4.4 degrees above normal in eastern Japan.",
+      "ruby": "<ruby>今月<rt>こんげつ</rt></ruby>の<ruby>上旬<rt>じょうじゅん</rt></ruby>は、<ruby>西日本<rt>にしにほん</rt></ruby>で<span class=\"vw\" data-ja=\"平年\" data-reading=\"へいねん\" data-en=\"a normal year (the 30-year average)\"><ruby>平年<rt>へいねん</rt></ruby></span>より6.4<ruby>度<rt>ど</rt></ruby>、<ruby>東日本<rt>ひがしにほん</rt></ruby>で4.4<ruby>度<rt>ど</rt></ruby>、<ruby>気温<rt>きおん</rt></ruby>が<ruby>高く<rt>たかく</rt></ruby>なりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "どちらも、観測を始めてから最も高い記録です。",
+      "zh": "两者都是有观测记录以来的最高纪录。",
+      "en": "Both are the highest since records began.",
+      "ruby": "どちらも、<span class=\"vw\" data-ja=\"観測\" data-reading=\"かんそく\" data-en=\"observation, measurement\"><ruby>観測<rt>かんそく</rt></ruby></span>を<ruby>始め<rt>はじめ</rt></ruby>てから<ruby>最も<rt>もっとも</rt></ruby><ruby>高い<rt>たかい</rt></ruby><ruby>記録<rt>きろく</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "東日本と西日本、沖縄・奄美では、1月から3月のどの月も、平年より気温が高い予想です。",
+      "tts": "東日本と西日本、沖縄・あまみでは、いちがつから、さんがつの、どの月も、平年より気温が高い予想です。",
+      "zh": "东日本、西日本以及冲绳、奄美地区，预计1月至3月每个月的气温都将高于常年。",
+      "en": "In eastern and western Japan and in Okinawa and Amami, temperatures are forecast to be above normal in every month from January to March.",
+      "ruby": "<ruby>東日本<rt>ひがしにほん</rt></ruby>と<ruby>西日本<rt>にしにほん</rt></ruby>、<ruby>沖縄<rt>おきなわ</rt></ruby>・<ruby>奄美<rt>あまみ</rt></ruby>では、1<ruby>月<rt>がつ</rt></ruby>から3<ruby>月<rt>がつ</rt></ruby>のどの<ruby>月<rt>つき</rt></ruby>も、<span class=\"vw\" data-ja=\"平年\" data-reading=\"へいねん\" data-en=\"a normal year (the 30-year average)\"><ruby>平年<rt>へいねん</rt></ruby></span>より<ruby>気温<rt>きおん</rt></ruby>が<ruby>高い<rt>たかい</rt></ruby><ruby>予想<rt>よそう</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "北海道は、暖かい空気の影響が比較的小さく、1月は平年並みの気温になる見込みです。",
+      "tts": "北海道は、暖かい空気の影響が比較的小さく、いちがつは、平年並みの気温になる見込みです。",
+      "zh": "北海道受暖空气的影响相对较小，预计1月气温与常年持平。",
+      "en": "Hokkaido is less affected by the warm air, and January temperatures there are expected to be about normal.",
+      "ruby": "<ruby>北海道<rt>ほっかいどう</rt></ruby>は、<ruby>暖かい<rt>あたたかい</rt></ruby><ruby>空気<rt>くうき</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>比較的<rt>ひかくてき</rt></ruby><ruby>小さく<rt>ちいさく</rt></ruby>、1<ruby>月<rt>がつ</rt></ruby>は<span class=\"vw\" data-ja=\"平年\" data-reading=\"へいねん\" data-en=\"a normal year (the 30-year average)\"><ruby>平年並<rt>へいねんなみ</rt></ruby></span>みの<ruby>気温<rt>きおん</rt></ruby>になる<ruby>見込み<rt>みこみ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "雨や雪の量は、西日本から東日本の太平洋側で、平年より多くなりそうです。",
+      "zh": "从西日本到东日本的太平洋一侧，雨雪量可能多于常年。",
+      "en": "Rain and snow are likely to be above normal on the Pacific side from western to eastern Japan.",
+      "ruby": "<ruby>雨<rt>あめ</rt></ruby>や<ruby>雪<rt>ゆき</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>は、<ruby>西日本<rt>にしにほん</rt></ruby>から<ruby>東日本<rt>ひがしにほん</rt></ruby>の<ruby>太平洋側<rt>たいへいようがわ</rt></ruby>で、<span class=\"vw\" data-ja=\"平年\" data-reading=\"へいねん\" data-en=\"a normal year (the 30-year average)\"><ruby>平年<rt>へいねん</rt></ruby></span>より<ruby>多く<rt>おおく</rt></ruby>なりそうです。"
+    },
+    {
+      "speaker": "news",
+      "text": "一方、本州の日本海側では、雪の量は少ないと予想されています。",
+      "zh": "另一方面，本州的日本海一侧预计降雪量偏少。",
+      "en": "On the other hand, less snow than usual is forecast on the Sea of Japan side of Honshu.",
+      "ruby": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>本州<rt>ほんしゅう</rt></ruby>の<ruby>日本海側<rt>にほんかいがわ</rt></ruby>では、<ruby>雪<rt>ゆき</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>は<ruby>少ない<rt>すくない</rt></ruby>と<ruby>予想<rt>よそう</rt></ruby>されています。"
+    },
+    {
+      "speaker": "news",
+      "text": "ただ、気象庁は、気温が大きく変わることがあると注意を呼びかけています。",
+      "zh": "不过，气象厅提醒说，气温可能会出现大幅波动。",
+      "en": "However, the agency warns that temperatures may swing widely.",
+      "ruby": "ただ、<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>気温<rt>きおん</rt></ruby>が<ruby>大きく<rt>おおきく</rt></ruby><ruby>変わ<rt>かわ</rt></ruby>ることがあると<ruby>注意<rt>ちゅうい</rt></ruby>を<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "news",
+      "text": "一時的に強い寒気が入って、日本海側を中心に大雪になる可能性があります。",
+      "zh": "强冷空气可能暂时进入，以日本海一侧为中心出现大雪。",
+      "en": "Strong cold air may move in for a while, bringing heavy snow mainly to the Sea of Japan side.",
+      "ruby": "<span class=\"vw\" data-ja=\"一時的\" data-reading=\"いちじてき\" data-en=\"temporary, for a while\"><ruby>一時的<rt>いちじてき</rt></ruby></span>に<ruby>強い<rt>つよい</rt></ruby><span class=\"vw\" data-ja=\"寒気\" data-reading=\"かんき\" data-en=\"cold air (mass)\"><ruby>寒気<rt>かんき</rt></ruby></span>が<ruby>入っ<rt>はいっ</rt></ruby>て、<ruby>日本海側<rt>にほんかいがわ</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>大雪<rt>おおゆき</rt></ruby>になる<ruby>可能性<rt>かのうせい</rt></ruby>があります。"
+    },
+    {
+      "speaker": "news",
+      "text": "寒気が強いと、いつもは雪が少ない太平洋側でも、大雪になるおそれがあります。",
+      "zh": "冷空气强的话，平时很少下雪的太平洋一侧也可能下大雪。",
+      "en": "If the cold air is strong, even the Pacific side, which usually gets little snow, could see heavy snow.",
+      "ruby": "<span class=\"vw\" data-ja=\"寒気\" data-reading=\"かんき\" data-en=\"cold air (mass)\"><ruby>寒気<rt>かんき</rt></ruby></span>が<ruby>強い<rt>つよい</rt></ruby>と、いつもは<ruby>雪<rt>ゆき</rt></ruby>が<ruby>少ない<rt>すくない</rt></ruby><ruby>太平洋側<rt>たいへいようがわ</rt></ruby>でも、<ruby>大雪<rt>おおゆき</rt></ruby>になるおそれがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "気象庁は、最新の気象情報を確認するよう呼びかけています。",
+      "zh": "气象厅呼吁大家关注最新的气象信息。",
+      "en": "The agency is urging people to check the latest weather information.",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>最新<rt>さいしん</rt></ruby>の<ruby>気象情報<rt>きしょうじょうほう</rt></ruby>を<ruby>確認す<rt>かくにんす</rt></ruby>るよう<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "あなたの住んでいる町では、今年の冬はどうですか。暖かいですか、それとも寒いですか。今日も聞いてくださって、ありがとうございました。また明日。",
+      "zh": "你住的城市今年冬天怎么样？暖和，还是冷呢？感谢你今天的收听。明天见。",
+      "en": "How is this winter where you live? Is it warm, or is it cold? Thank you for listening today. See you tomorrow.",
+      "ruby": "あなたの<ruby>住ん<rt>すん</rt></ruby>でいる<ruby>町<rt>まち</rt></ruby>では、<ruby>今年<rt>ことし</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>はどうですか。<ruby>暖かい<rt>あたたかい</rt></ruby>ですか、それとも<ruby>寒い<rt>さむい</rt></ruby>ですか。<ruby>今日<rt>きょう</rt></ruby>も<ruby>聞い<rt>きい</rt></ruby>てくださって、ありがとうございました。また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
