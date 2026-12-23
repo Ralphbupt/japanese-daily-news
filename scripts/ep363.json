@@ -1,0 +1,494 @@
+{
+  "episode": 363,
+  "title": "サルがたき火で温まる、冬至の日本モンキーセンター",
+  "titleZh": "冬至日，日本猴子中心的猴子烤篝火取暖",
+  "titleEn": "Monkeys warm up by a bonfire at Japan Monkey Centre on the solstice",
+  "date": "2026-12-24",
+  "source": "中日新聞 / 東海テレビ / 新潟日報（共同） / 日本モンキーセンター",
+  "level": "N5-N4",
+  "contentVersion": "2026122401",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "たき火",
+      "reading": "たきび",
+      "en": "bonfire; an outdoor fire",
+      "zh": "篝火；火堆"
+    },
+    {
+      "ja": "集まる",
+      "reading": "あつまる",
+      "en": "to gather; to come together",
+      "zh": "聚集；集合"
+    },
+    {
+      "ja": "温める",
+      "reading": "あたためる",
+      "en": "to warm (something) up",
+      "zh": "使……暖和；加热"
+    },
+    {
+      "ja": "冷やす",
+      "reading": "ひやす",
+      "en": "to cool (something) down",
+      "zh": "使……变凉；冰镇"
+    },
+    {
+      "ja": "倒れる",
+      "reading": "たおれる",
+      "en": "to fall down",
+      "zh": "倒下"
+    },
+    {
+      "ja": "怖がる",
+      "reading": "こわがる",
+      "en": "to be afraid of",
+      "zh": "害怕"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜たり〜たりする",
+      "meaning": "do things like ~ and ~",
+      "meaningZh": "又……又……；有时……有时……",
+      "formation": "Verb た-form + り, Verb た-form + り + する",
+      "example": "サルたちは、横になったり、背中を向けたりして、体を温めていました。",
+      "translation": "The monkeys lay down or turned their backs to warm their bodies.",
+      "note": "Lists a few example actions, without saying they are all of them.",
+      "noteZh": "列举几个代表性的动作，并不是全部。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜てから",
+      "meaning": "after doing ~",
+      "meaningZh": "……之后（再）",
+      "formation": "Verb て-form + から",
+      "example": "熱いイモを池の水で冷やしてから食べるサルもいました。",
+      "translation": "Some monkeys cooled the hot potatoes in pond water before eating them.",
+      "note": "Shows that one action happens first, then the next.",
+      "noteZh": "表示先做前一个动作，再做后一个动作。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜ないように",
+      "meaning": "so that ~ does not happen",
+      "meaningZh": "为了不……",
+      "formation": "Verb ない-form + ように",
+      "example": "休みの間に生まれた子ザルが火を怖がらないように、たき火を続けることにしました。",
+      "translation": "They decided to keep the bonfire going so that baby monkeys born during the closure won't be afraid of fire.",
+      "note": "Gives the purpose: to keep something from happening.",
+      "noteZh": "表示目的：为了避免某种情况发生。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ことにしました",
+      "meaning": "decided to ~",
+      "meaningZh": "决定……了",
+      "formation": "Verb dictionary form + ことにしました",
+      "example": "たき火を続けることにしました。",
+      "translation": "They decided to keep the bonfire going.",
+      "note": "Shows a decision someone made.",
+      "noteZh": "表示某人做出的决定。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ということです",
+      "meaning": "it is said that ~; reportedly ~",
+      "meaningZh": "据说……",
+      "formation": "Plain form + ということです",
+      "example": "子ザルが火に近づいて、ほかのサルも集まってきたということです。",
+      "translation": "It is said that a young monkey came close to the fire and other monkeys gathered too.",
+      "note": "Common in the news to pass on information from someone else.",
+      "noteZh": "新闻中常用，转述从别人那里得到的信息。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "愛知県犬山市の動物園「日本モンキーセンター」で、12月22日、サルたちがたき火にあたる様子が公開されました。\n12月22日，在爱知县犬山市的动物园“日本猴子中心”，猴子们烤篝火取暖的样子被公开了。\nたき火 = bonfire; an outdoor fire",
+    "この日は冬至で、東海地方では、この冬いちばんの寒さになりました。\n这一天是冬至，东海地区迎来了今冬最冷的一天。",
+    "約110頭のサルが暮らす場所でたき火をすると、たくさんのサルが集まってきました。\n在约110只猴子生活的地方点起篝火后，很多猴子聚了过来。\n集まる = to gather; to come together",
+    "サルたちは、横になったり、背中を向けたりして、体を温めていました。\n猴子们有的躺下，有的背对着火，让身体暖和起来。\n温める = to warm (something) up",
+    "動物園の人が焼いたサツマイモをあげると、熱いイモを池の水で冷やしてから食べるサルもいました。\n动物园的工作人员给了烤红薯后，还有猴子先用池塘的水把烫的红薯弄凉再吃。\n冷やす = to cool (something) down",
+    "サルのたき火は、60年以上前の1959年の冬に始まりました。\n猴子的篝火始于60多年前的1959年冬天。",
+    "大きな台風で倒れた木を燃やしていたとき、子ザルが火に近づいて、ほかのサルも集まってきたということです。\n据说当时在烧被大台风刮倒的树木时，一只小猴子靠近了火堆，其他猴子也聚了过来。\n倒れる = to fall down",
+    "動物園は今、工事のため、長い休みに入っています。\n动物园现在因为施工，正处于长期闭园中。",
+    "それでも、休みの間に生まれた子ザルが火を怖がらないように、たき火を続けることにしました。\n即便如此，为了让闭园期间出生的小猴子不怕火，动物园决定继续烧篝火。\n怖がる = to be afraid of",
+    "12月26日からは、インターネットの動画でも、たき火の様子を見ることができます。\n从12月26日起，在网上的视频里也能看到篝火的样子。"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today: on the coldest day of the winter so far, monkeys at a zoo in central Japan gathered around a warm fire. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "愛知県犬山市の動物園「日本モンキーセンター」で、12月22日、サルたちがたき火にあたる様子が公開されました。",
+      "tts": "愛知県いぬやま市の動物園「日本モンキーセンター」で、12月22日、サルたちがたき火にあたる様子が公開されました。",
+      "zh": "12月22日，在爱知县犬山市的动物园“日本猴子中心”，猴子们烤篝火取暖的样子被公开了。",
+      "en": "On December 22, monkeys warming themselves at a bonfire were shown to the press at Japan Monkey Centre, a zoo in Inuyama, Aichi Prefecture.",
+      "ruby": "<ruby>愛知県<rt>あいちけん</rt></ruby><ruby>犬山市<rt>いぬやまし</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>「<ruby>日本<rt>にほん</rt></ruby>モンキーセンター」で、12<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>、サルたちがたき<ruby>火<rt>ひ</rt></ruby>にあたる<ruby>様子<rt>ようす</rt></ruby>が<ruby>公開<rt>こうかい</rt></ruby>されました。"
+    },
+    {
+      "speaker": "news",
+      "text": "この日は冬至で、東海地方では、この冬いちばんの寒さになりました。",
+      "zh": "这一天是冬至，东海地区迎来了今冬最冷的一天。",
+      "en": "That day was the winter solstice, and the Tokai region had its coldest weather of this winter.",
+      "ruby": "この<ruby>日<rt>ひ</rt></ruby>は<ruby>冬至<rt>とうじ</rt></ruby>で、<ruby>東海地方<rt>とうかいちほう</rt></ruby>では、この<ruby>冬<rt>ふゆ</rt></ruby>いちばんの<ruby>寒さ<rt>さむさ</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "約110頭のサルが暮らす場所でたき火をすると、たくさんのサルが集まってきました。",
+      "zh": "在约110只猴子生活的地方点起篝火后，很多猴子聚了过来。",
+      "en": "When a bonfire was lit where about 110 monkeys live, many of them gathered around.",
+      "ruby": "<ruby>約<rt>やく</rt></ruby>110<ruby>頭<rt>とう</rt></ruby>のサルが<ruby>暮ら<rt>くら</rt></ruby>す<ruby>場所<rt>ばしょ</rt></ruby>でたき<ruby>火<rt>ひ</rt></ruby>をすると、たくさんのサルが<ruby>集ま<rt>あつま</rt></ruby>ってきました。"
+    },
+    {
+      "speaker": "news",
+      "text": "サルたちは、横になったり、背中を向けたりして、体を温めていました。",
+      "zh": "猴子们有的躺下，有的背对着火，让身体暖和起来。",
+      "en": "The monkeys lay down or turned their backs to the fire to warm their bodies.",
+      "ruby": "サルたちは、<ruby>横<rt>よこ</rt></ruby>になったり、<ruby>背中<rt>せなか</rt></ruby>を<ruby>向け<rt>むけ</rt></ruby>たりして、<ruby>体<rt>からだ</rt></ruby>を<ruby>温め<rt>あたため</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "動物園の人が焼いたサツマイモをあげると、熱いイモを池の水で冷やしてから食べるサルもいました。",
+      "zh": "动物园的工作人员给了烤红薯后，还有猴子先用池塘的水把烫的红薯弄凉再吃。",
+      "en": "When zoo staff gave out roasted sweet potatoes, some monkeys cooled the hot potatoes in pond water before eating them.",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>焼い<rt>やい</rt></ruby>たサツマイモをあげると、<ruby>熱い<rt>あつい</rt></ruby>イモを<ruby>池<rt>いけ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>で<ruby>冷やし<rt>ひやし</rt></ruby>てから<ruby>食べ<rt>たべ</rt></ruby>るサルもいました。"
+    },
+    {
+      "speaker": "news",
+      "text": "サルのたき火は、60年以上前の1959年の冬に始まりました。",
+      "zh": "猴子的篝火始于60多年前的1959年冬天。",
+      "en": "The monkeys' bonfire began more than 60 years ago, in the winter of 1959.",
+      "ruby": "サルのたき<ruby>火<rt>ひ</rt></ruby>は、60<ruby>年以上<rt>ねんいじょう</rt></ruby><ruby>前<rt>まえ</rt></ruby>の1959<ruby>年<rt>ねん</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>に<ruby>始まり<rt>はじまり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "大きな台風で倒れた木を燃やしていたとき、子ザルが火に近づいて、ほかのサルも集まってきたということです。",
+      "zh": "据说当时在烧被大台风刮倒的树木时，一只小猴子靠近了火堆，其他猴子也聚了过来。",
+      "en": "It is said that while trees knocked down by a big typhoon were being burned, a young monkey came close to the fire and other monkeys gathered too.",
+      "ruby": "<ruby>大き<rt>おおき</rt></ruby>な<ruby>台風<rt>たいふう</rt></ruby>で<ruby>倒れ<rt>たおれ</rt></ruby>た<ruby>木<rt>き</rt></ruby>を<ruby>燃や<rt>もや</rt></ruby>していたとき、<ruby>子<rt>こ</rt></ruby>ザルが<ruby>火<rt>ひ</rt></ruby>に<ruby>近づ<rt>ちかづ</rt></ruby>いて、ほかのサルも<ruby>集ま<rt>あつま</rt></ruby>ってきたということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "動物園は今、工事のため、長い休みに入っています。",
+      "zh": "动物园现在因为施工，正处于长期闭园中。",
+      "en": "The zoo is now closed for a long time because of construction work.",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>工事<rt>こうじ</rt></ruby>のため、<ruby>長い<rt>ながい</rt></ruby><ruby>休み<rt>やすみ</rt></ruby>に<ruby>入っ<rt>はいっ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "それでも、休みの間に生まれた子ザルが火を怖がらないように、たき火を続けることにしました。",
+      "zh": "即便如此，为了让闭园期间出生的小猴子不怕火，动物园决定继续烧篝火。",
+      "en": "Even so, the zoo decided to keep the bonfire going so that baby monkeys born during the closure will not be afraid of fire.",
+      "ruby": "それでも、<ruby>休み<rt>やすみ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>に<ruby>生まれ<rt>うまれ</rt></ruby>た<ruby>子<rt>こ</rt></ruby>ザルが<ruby>火<rt>ひ</rt></ruby>を<ruby>怖が<rt>こわが</rt></ruby>らないように、<span class=\"vw\" data-ja=\"たき火\" data-reading=\"たきび\" data-en=\"bonfire; an outdoor fire\">たき<ruby>火<rt>ひ</rt></ruby></span>を<ruby>続け<rt>つづけ</rt></ruby>ることにしました。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月26日からは、インターネットの動画でも、たき火の様子を見ることができます。",
+      "zh": "从12月26日起，在网上的视频里也能看到篝火的样子。",
+      "en": "From December 26, people can also watch the bonfire in online videos.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>からは、インターネットの<ruby>動画<rt>どうが</rt></ruby>でも、<span class=\"vw\" data-ja=\"たき火\" data-reading=\"たきび\" data-en=\"bonfire; an outdoor fire\">たき<ruby>火<rt>ひ</rt></ruby></span>の<ruby>様子<rt>ようす</rt></ruby>を<ruby>見る<rt>みる</rt></ruby>ことができます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "愛知県犬山市の動物園「日本モンキーセンター」で、12月22日、サルたちがたき火にあたる様子が公開されました。",
+      "tts": "愛知県いぬやま市の動物園「日本モンキーセンター」で、12月22日、サルたちがたき火にあたる様子が公開されました。",
+      "ruby": "<ruby>愛知県<rt>あいちけん</rt></ruby><ruby>犬山市<rt>いぬやまし</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>「<ruby>日本<rt>にほん</rt></ruby>モンキーセンター」で、12<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>、サルたちがたき<ruby>火<rt>ひ</rt></ruby>にあたる<ruby>様子<rt>ようす</rt></ruby>が<ruby>公開<rt>こうかい</rt></ruby>されました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On December twenty-second, at a monkey zoo in Aichi, in central Japan, people were shown monkeys sitting by a bonfire."
+    },
+    {
+      "speaker": "vocab",
+      "text": "たき火",
+      "ruby": "<span class=\"vw\" data-ja=\"たき火\" data-reading=\"たきび\" data-en=\"bonfire; an outdoor fire\">たき<ruby>火<rt>ひ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a bonfire, a small fire you make outside."
+    },
+    {
+      "speaker": "slow",
+      "text": "この日は冬至で、東海地方では、この冬いちばんの寒さになりました。",
+      "ruby": "この<ruby>日<rt>ひ</rt></ruby>は<ruby>冬至<rt>とうじ</rt></ruby>で、<ruby>東海地方<rt>とうかいちほう</rt></ruby>では、この<ruby>冬<rt>ふゆ</rt></ruby>いちばんの<ruby>寒さ<rt>さむさ</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "That day was the winter solstice, the shortest day of the year, and it was the coldest day of this winter in the area."
+    },
+    {
+      "speaker": "slow",
+      "text": "約110頭のサルが暮らす場所でたき火をすると、たくさんのサルが集まってきました。",
+      "ruby": "<ruby>約<rt>やく</rt></ruby>110<ruby>頭<rt>とう</rt></ruby>のサルが<ruby>暮ら<rt>くら</rt></ruby>す<ruby>場所<rt>ばしょ</rt></ruby>でたき<ruby>火<rt>ひ</rt></ruby>をすると、たくさんのサルが<ruby>集ま<rt>あつま</rt></ruby>ってきました。"
+    },
+    {
+      "speaker": "host",
+      "text": "When the staff made a fire in the area where about one hundred and ten monkeys live, many monkeys came together around it."
+    },
+    {
+      "speaker": "vocab",
+      "text": "集まる",
+      "ruby": "<span class=\"vw\" data-ja=\"集まる\" data-reading=\"あつまる\" data-en=\"to gather; to come together\"><ruby>集まる<rt>あつまる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to gather, or to come together."
+    },
+    {
+      "speaker": "slow",
+      "text": "サルたちは、横になったり、背中を向けたりして、体を温めていました。",
+      "ruby": "サルたちは、<ruby>横<rt>よこ</rt></ruby>になったり、<ruby>背中<rt>せなか</rt></ruby>を<ruby>向け<rt>むけ</rt></ruby>たりして、<ruby>体<rt>からだ</rt></ruby>を<ruby>温め<rt>あたため</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The monkeys lay down, or turned their backs to the fire, to warm up their bodies."
+    },
+    {
+      "speaker": "vocab",
+      "text": "温める",
+      "ruby": "<span class=\"vw\" data-ja=\"温める\" data-reading=\"あたためる\" data-en=\"to warm (something) up\"><ruby>温め<rt>あたため</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to warm something up."
+    },
+    {
+      "speaker": "slow",
+      "text": "動物園の人が焼いたサツマイモをあげると、熱いイモを池の水で冷やしてから食べるサルもいました。",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>焼い<rt>やい</rt></ruby>たサツマイモをあげると、<ruby>熱い<rt>あつい</rt></ruby>イモを<ruby>池<rt>いけ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>で<ruby>冷やし<rt>ひやし</rt></ruby>てから<ruby>食べ<rt>たべ</rt></ruby>るサルもいました。"
+    },
+    {
+      "speaker": "host",
+      "text": "When the zoo staff gave them roasted sweet potatoes, some monkeys cooled the hot potatoes in the pond before eating them."
+    },
+    {
+      "speaker": "vocab",
+      "text": "冷やす",
+      "ruby": "<span class=\"vw\" data-ja=\"冷やす\" data-reading=\"ひやす\" data-en=\"to cool (something) down\"><ruby>冷やす<rt>ひやす</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to cool something down. It is the opposite of to warm."
+    },
+    {
+      "speaker": "slow",
+      "text": "サルのたき火は、60年以上前の1959年の冬に始まりました。",
+      "ruby": "サルのたき<ruby>火<rt>ひ</rt></ruby>は、60<ruby>年以上<rt>ねんいじょう</rt></ruby><ruby>前<rt>まえ</rt></ruby>の1959<ruby>年<rt>ねん</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>に<ruby>始まり<rt>はじまり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "This monkey bonfire started more than sixty years ago, in the winter of nineteen fifty-nine."
+    },
+    {
+      "speaker": "slow",
+      "text": "大きな台風で倒れた木を燃やしていたとき、子ザルが火に近づいて、ほかのサルも集まってきたということです。",
+      "ruby": "<ruby>大き<rt>おおき</rt></ruby>な<ruby>台風<rt>たいふう</rt></ruby>で<ruby>倒れ<rt>たおれ</rt></ruby>た<ruby>木<rt>き</rt></ruby>を<ruby>燃や<rt>もや</rt></ruby>していたとき、<ruby>子<rt>こ</rt></ruby>ザルが<ruby>火<rt>ひ</rt></ruby>に<ruby>近づ<rt>ちかづ</rt></ruby>いて、ほかのサルも<ruby>集ま<rt>あつま</rt></ruby>ってきたということです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Back then, people were burning trees that fell in a big typhoon. A baby monkey came close to the fire, and then other monkeys came too."
+    },
+    {
+      "speaker": "vocab",
+      "text": "倒れる",
+      "ruby": "<span class=\"vw\" data-ja=\"倒れる\" data-reading=\"たおれる\" data-en=\"to fall down\"><ruby>倒れ<rt>たおれ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to fall down, like a tree in a strong wind."
+    },
+    {
+      "speaker": "slow",
+      "text": "動物園は今、工事のため、長い休みに入っています。",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>工事<rt>こうじ</rt></ruby>のため、<ruby>長い<rt>ながい</rt></ruby><ruby>休み<rt>やすみ</rt></ruby>に<ruby>入っ<rt>はいっ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Right now, the zoo is closed for a long time because of building work."
+    },
+    {
+      "speaker": "slow",
+      "text": "それでも、休みの間に生まれた子ザルが火を怖がらないように、たき火を続けることにしました。",
+      "ruby": "それでも、<ruby>休み<rt>やすみ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>に<ruby>生まれ<rt>うまれ</rt></ruby>た<ruby>子<rt>こ</rt></ruby>ザルが<ruby>火<rt>ひ</rt></ruby>を<ruby>怖が<rt>こわが</rt></ruby>らないように、<span class=\"vw\" data-ja=\"たき火\" data-reading=\"たきび\" data-en=\"bonfire; an outdoor fire\">たき<ruby>火<rt>ひ</rt></ruby></span>を<ruby>続け<rt>つづけ</rt></ruby>ることにしました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Even so, the zoo decided to keep the bonfire going, so that baby monkeys born during the closure won't be afraid of fire."
+    },
+    {
+      "speaker": "vocab",
+      "text": "怖がる",
+      "ruby": "<span class=\"vw\" data-ja=\"怖がる\" data-reading=\"こわがる\" data-en=\"to be afraid of\"><ruby>怖が<rt>こわが</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to be afraid of something."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月26日からは、インターネットの動画でも、たき火の様子を見ることができます。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>からは、インターネットの<ruby>動画<rt>どうが</rt></ruby>でも、<span class=\"vw\" data-ja=\"たき火\" data-reading=\"たきび\" data-en=\"bonfire; an outdoor fire\">たき<ruby>火<rt>ひ</rt></ruby></span>の<ruby>様子<rt>ようす</rt></ruby>を<ruby>見る<rt>みる</rt></ruby>ことができます。"
+    },
+    {
+      "speaker": "host",
+      "text": "From December twenty-sixth, you can also watch the monkeys by the fire in videos on the internet."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "愛知県犬山市の動物園「日本モンキーセンター」で、12月22日、サルたちがたき火にあたる様子が公開されました。",
+      "tts": "愛知県いぬやま市の動物園「日本モンキーセンター」で、12月22日、サルたちがたき火にあたる様子が公開されました。",
+      "zh": "12月22日，在爱知县犬山市的动物园“日本猴子中心”，猴子们烤篝火取暖的样子被公开了。",
+      "en": "On December 22, monkeys warming themselves at a bonfire were shown to the press at Japan Monkey Centre, a zoo in Inuyama, Aichi Prefecture.",
+      "ruby": "<ruby>愛知県<rt>あいちけん</rt></ruby><ruby>犬山市<rt>いぬやまし</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>「<ruby>日本<rt>にほん</rt></ruby>モンキーセンター」で、12<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>、サルたちがたき<ruby>火<rt>ひ</rt></ruby>にあたる<ruby>様子<rt>ようす</rt></ruby>が<ruby>公開<rt>こうかい</rt></ruby>されました。"
+    },
+    {
+      "speaker": "news",
+      "text": "この日は冬至で、東海地方では、この冬いちばんの寒さになりました。",
+      "zh": "这一天是冬至，东海地区迎来了今冬最冷的一天。",
+      "en": "That day was the winter solstice, and the Tokai region had its coldest weather of this winter.",
+      "ruby": "この<ruby>日<rt>ひ</rt></ruby>は<ruby>冬至<rt>とうじ</rt></ruby>で、<ruby>東海地方<rt>とうかいちほう</rt></ruby>では、この<ruby>冬<rt>ふゆ</rt></ruby>いちばんの<ruby>寒さ<rt>さむさ</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "約110頭のサルが暮らす場所でたき火をすると、たくさんのサルが集まってきました。",
+      "zh": "在约110只猴子生活的地方点起篝火后，很多猴子聚了过来。",
+      "en": "When a bonfire was lit where about 110 monkeys live, many of them gathered around.",
+      "ruby": "<ruby>約<rt>やく</rt></ruby>110<ruby>頭<rt>とう</rt></ruby>のサルが<ruby>暮ら<rt>くら</rt></ruby>す<ruby>場所<rt>ばしょ</rt></ruby>でたき<ruby>火<rt>ひ</rt></ruby>をすると、たくさんのサルが<ruby>集ま<rt>あつま</rt></ruby>ってきました。"
+    },
+    {
+      "speaker": "news",
+      "text": "サルたちは、横になったり、背中を向けたりして、体を温めていました。",
+      "zh": "猴子们有的躺下，有的背对着火，让身体暖和起来。",
+      "en": "The monkeys lay down or turned their backs to the fire to warm their bodies.",
+      "ruby": "サルたちは、<ruby>横<rt>よこ</rt></ruby>になったり、<ruby>背中<rt>せなか</rt></ruby>を<ruby>向け<rt>むけ</rt></ruby>たりして、<ruby>体<rt>からだ</rt></ruby>を<ruby>温め<rt>あたため</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "動物園の人が焼いたサツマイモをあげると、熱いイモを池の水で冷やしてから食べるサルもいました。",
+      "zh": "动物园的工作人员给了烤红薯后，还有猴子先用池塘的水把烫的红薯弄凉再吃。",
+      "en": "When zoo staff gave out roasted sweet potatoes, some monkeys cooled the hot potatoes in pond water before eating them.",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>焼い<rt>やい</rt></ruby>たサツマイモをあげると、<ruby>熱い<rt>あつい</rt></ruby>イモを<ruby>池<rt>いけ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>で<ruby>冷やし<rt>ひやし</rt></ruby>てから<ruby>食べ<rt>たべ</rt></ruby>るサルもいました。"
+    },
+    {
+      "speaker": "news",
+      "text": "サルのたき火は、60年以上前の1959年の冬に始まりました。",
+      "zh": "猴子的篝火始于60多年前的1959年冬天。",
+      "en": "The monkeys' bonfire began more than 60 years ago, in the winter of 1959.",
+      "ruby": "サルのたき<ruby>火<rt>ひ</rt></ruby>は、60<ruby>年以上<rt>ねんいじょう</rt></ruby><ruby>前<rt>まえ</rt></ruby>の1959<ruby>年<rt>ねん</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>に<ruby>始まり<rt>はじまり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "大きな台風で倒れた木を燃やしていたとき、子ザルが火に近づいて、ほかのサルも集まってきたということです。",
+      "zh": "据说当时在烧被大台风刮倒的树木时，一只小猴子靠近了火堆，其他猴子也聚了过来。",
+      "en": "It is said that while trees knocked down by a big typhoon were being burned, a young monkey came close to the fire and other monkeys gathered too.",
+      "ruby": "<ruby>大き<rt>おおき</rt></ruby>な<ruby>台風<rt>たいふう</rt></ruby>で<ruby>倒れ<rt>たおれ</rt></ruby>た<ruby>木<rt>き</rt></ruby>を<ruby>燃や<rt>もや</rt></ruby>していたとき、<ruby>子<rt>こ</rt></ruby>ザルが<ruby>火<rt>ひ</rt></ruby>に<ruby>近づ<rt>ちかづ</rt></ruby>いて、ほかのサルも<ruby>集ま<rt>あつま</rt></ruby>ってきたということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "動物園は今、工事のため、長い休みに入っています。",
+      "zh": "动物园现在因为施工，正处于长期闭园中。",
+      "en": "The zoo is now closed for a long time because of construction work.",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>工事<rt>こうじ</rt></ruby>のため、<ruby>長い<rt>ながい</rt></ruby><ruby>休み<rt>やすみ</rt></ruby>に<ruby>入っ<rt>はいっ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "それでも、休みの間に生まれた子ザルが火を怖がらないように、たき火を続けることにしました。",
+      "zh": "即便如此，为了让闭园期间出生的小猴子不怕火，动物园决定继续烧篝火。",
+      "en": "Even so, the zoo decided to keep the bonfire going so that baby monkeys born during the closure will not be afraid of fire.",
+      "ruby": "それでも、<ruby>休み<rt>やすみ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>に<ruby>生まれ<rt>うまれ</rt></ruby>た<ruby>子<rt>こ</rt></ruby>ザルが<ruby>火<rt>ひ</rt></ruby>を<ruby>怖が<rt>こわが</rt></ruby>らないように、<span class=\"vw\" data-ja=\"たき火\" data-reading=\"たきび\" data-en=\"bonfire; an outdoor fire\">たき<ruby>火<rt>ひ</rt></ruby></span>を<ruby>続け<rt>つづけ</rt></ruby>ることにしました。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月26日からは、インターネットの動画でも、たき火の様子を見ることができます。",
+      "zh": "从12月26日起，在网上的视频里也能看到篝火的样子。",
+      "en": "From December 26, people can also watch the bonfire in online videos.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>からは、インターネットの<ruby>動画<rt>どうが</rt></ruby>でも、<span class=\"vw\" data-ja=\"たき火\" data-reading=\"たきび\" data-en=\"bonfire; an outdoor fire\">たき<ruby>火<rt>ひ</rt></ruby></span>の<ruby>様子<rt>ようす</rt></ruby>を<ruby>見る<rt>みる</rt></ruby>ことができます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen to each question and try to answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "動物園には、サルが何頭ぐらいいますか。",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>には、サルが<ruby>何頭<rt>なんとう</rt></ruby>ぐらいいますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About one hundred and ten."
+    },
+    {
+      "speaker": "slow",
+      "text": "サルたちは、熱いイモを何で冷やしましたか。",
+      "ruby": "サルたちは、<ruby>熱い<rt>あつい</rt></ruby>イモを<ruby>何<rt>なに</rt></ruby>で<ruby>冷やし<rt>ひやし</rt></ruby>ましたか。",
+      "tts": "サルたちは、熱いイモを、なにで冷やしましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "With water from the pond."
+    },
+    {
+      "speaker": "slow",
+      "text": "サルのたき火は、何年に始まりましたか。",
+      "ruby": "サルのたき<ruby>火<rt>ひ</rt></ruby>は、<ruby>何年<rt>なんねん</rt></ruby>に<ruby>始まり<rt>はじまり</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "In nineteen fifty-nine."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月26日からは、どこでたき火の様子を見ることができますか。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>からは、どこでたき<ruby>火<rt>ひ</rt></ruby>の<ruby>様子<rt>ようす</rt></ruby>を<ruby>見る<rt>みる</rt></ruby>ことができますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "In videos on the internet."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
