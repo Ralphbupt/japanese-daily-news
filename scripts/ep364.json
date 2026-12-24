@@ -1,0 +1,643 @@
+{
+  "episode": 364,
+  "title": "京成押上線で電車が脱線、5人けが　トンネル内で脱線か",
+  "titleZh": "东京京成押上线电车脱轨，5人受伤",
+  "titleEn": "Keisei train derails in Tokyo, injuring five",
+  "date": "2026-12-24",
+  "source": "東京新聞 / 時事通信（nippon.com） / TBS NEWS DIG / NHK / 日本経済新聞",
+  "level": "N4-N3",
+  "contentVersion": "2026122401",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "脱線",
+      "reading": "だっせん",
+      "en": "derailment; to derail (する)",
+      "zh": "脱轨"
+    },
+    {
+      "ja": "外れる",
+      "reading": "はずれる",
+      "en": "to come off; to come loose",
+      "zh": "脱落；脱离"
+    },
+    {
+      "ja": "意識",
+      "reading": "いしき",
+      "en": "consciousness",
+      "zh": "意识；知觉"
+    },
+    {
+      "ja": "引っ張る",
+      "reading": "ひっぱる",
+      "en": "to pull",
+      "zh": "拉；拽"
+    },
+    {
+      "ja": "跡",
+      "reading": "あと",
+      "en": "mark; trace",
+      "zh": "痕迹"
+    },
+    {
+      "ja": "点検",
+      "reading": "てんけん",
+      "en": "inspection; check",
+      "zh": "检查；检修"
+    },
+    {
+      "ja": "避難する",
+      "reading": "ひなんする",
+      "en": "to evacuate; to take refuge",
+      "zh": "避难；疏散"
+    },
+    {
+      "ja": "傾く",
+      "reading": "かたむく",
+      "en": "to tilt; to lean",
+      "zh": "倾斜"
+    },
+    {
+      "ja": "見合わせる",
+      "reading": "みあわせる",
+      "en": "to suspend for now (trains, plans)",
+      "zh": "暂停；暂缓"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ような感じがする",
+      "meaning": "it feels like ~",
+      "meaningZh": "感觉好像……",
+      "formation": "Verb plain form + ような感じがする",
+      "example": "後ろに引っ張られるような感じがした。",
+      "translation": "It felt like it was being pulled backward.",
+      "note": "Describes a feeling by comparing it to something.",
+      "noteZh": "用比喻来描述一种感觉。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ず（に）",
+      "meaning": "without ~; not ~ (and)",
+      "meaningZh": "没有……；不……（而）",
+      "formation": "Verb ない-stem + ず (する → せず)",
+      "example": "うまくスピードが上がらず、後ろに引っ張られるような感じがした。",
+      "translation": "The train couldn't pick up speed, and it felt like it was being pulled backward.",
+      "note": "A written / news form of 〜なくて, joining a negative to the next clause.",
+      "noteZh": "〜なくて的书面/新闻说法，用否定连接后句。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜とみられています",
+      "meaning": "it is thought that ~; it is believed that ~",
+      "meaningZh": "据推测……；被认为……",
+      "formation": "Plain form + とみられています",
+      "example": "およそ500メートル走って止まったとみられています。",
+      "translation": "It is believed to have run about 500 meters before stopping.",
+      "note": "News uses it for what is thought likely but not yet confirmed.",
+      "noteZh": "新闻中用于尚未确认、但被认为可能的情况。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜ということです",
+      "meaning": "it is said that ~; reportedly ~",
+      "meaningZh": "据说……",
+      "formation": "Plain form + ということです",
+      "example": "5人とも意識はあるということです。",
+      "translation": "All five are reported to be conscious.",
+      "note": "Passes on information from someone else.",
+      "noteZh": "转述从别人那里得到的信息。",
+      "level": "N4"
+    },
+    {
+      "pattern": "めどが立たない",
+      "meaning": "there is no prospect / no set time for ~",
+      "meaningZh": "没有眉目；还没有着落",
+      "formation": "Noun + のめどが立っていません",
+      "example": "再開のめどは立っていません。",
+      "translation": "There is no date yet for restarting.",
+      "note": "Common in news about delays: nobody knows yet when something will happen.",
+      "noteZh": "常用于延误类新闻，表示还不知道什么时候能实现。",
+      "level": "N3"
+    }
+  ],
+  "practiceZh": [
+    "12月23日の朝8時40分ごろ、東京の墨田区で、京成電鉄の押上線の電車が脱線しました。\n12月23日早上8点40分左右，在东京墨田区，京成电铁押上线的一列电车脱轨了。\n脱線 = derailment; to derail (する)",
+    "電車は8両で、押上駅と京成曳舟駅の間で、前から3両目と4両目がレールから外れました。\n这列电车有8节车厢，在押上站和京成曳舟站之间，从前面数第3节和第4节车厢脱离了铁轨。\n外れる = to come off; to come loose",
+    "電車には、およそ130人が乗っていました。\n电车上大约有130人。",
+    "20代から80代の男女5人が、けがをしました。\n20多岁到80多岁的5名男女受了伤。",
+    "40代の男性が腰の骨を折る大けがをしましたが、5人とも意識はあるということです。\n一名40多岁的男性腰骨骨折，受了重伤，但据说5人都有意识。\n意識 = consciousness",
+    "運転士は、「出発してすぐ、うまくスピードが上がらず、後ろに引っ張られるような感じがした」と話しています。\n司机说：“刚出发就没法顺利加速，感觉好像被往后拉一样。”\n引っ張る = to pull",
+    "調べると、押上駅からおよそ170メートルのトンネルの中に、脱線した跡がありました。\n经过调查，在距押上站约170米的隧道里，发现了脱轨的痕迹。\n跡 = mark; trace",
+    "電車は、トンネルの中で脱線したあと、およそ500メートル走って止まったとみられています。\n据推测，电车在隧道里脱轨后，又行驶了大约500米才停下来。",
+    "3両目の車輪が壊れていて、線路の上には部品が落ちていました。\n第3节车厢的车轮坏了，铁轨上还掉落着零件。",
+    "電車は1993年に作られた京急電鉄の車両で、最後の点検は12月14日でした。\n这列电车是1993年制造的京急电铁的车辆，最后一次检修是在12月14日。\n点検 = inspection; check",
+    "乗客は、およそ1時間後、線路の上を歩いて、近くの駅まで避難しました。\n大约1小时后，乘客们沿着铁轨步行，疏散到了附近的车站。\n避難する = to evacuate; to take refuge",
+    "乗っていた21歳の大学生は、「大きく揺れたあと、電車が止まって傾いた。突然で、びっくりした」と話しました。\n车上一名21岁的大学生说：“车身剧烈晃动之后，电车停下来并倾斜了。太突然了，吓了一跳。”\n傾く = to tilt; to lean",
+    "国の運輸安全委員会と警察が、事故の原因を詳しく調べています。\n国家的运输安全委员会和警方正在详细调查事故原因。",
+    "24日も、押上駅と青砥駅の間は、始発から運転を見合わせていて、再開のめどは立っていません。\n24日，押上站和青砥站之间从首班车起仍暂停运行，恢复运行的时间还没有着落。\n見合わせる = to suspend for now (trains, plans)"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today: a commuter train came off the rails in Tokyo, and five people were hurt. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "12月23日の朝8時40分ごろ、東京の墨田区で、京成電鉄の押上線の電車が脱線しました。",
+      "tts": "12月23日の朝8時40分ごろ、東京のすみだくで、京成電鉄のおしあげ線の電車が脱線しました。",
+      "zh": "12月23日早上8点40分左右，在东京墨田区，京成电铁押上线的一列电车脱轨了。",
+      "en": "At around 8:40 a.m. on December 23, a train on the Keisei Electric Railway's Oshiage Line derailed in Sumida Ward, Tokyo.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>8<ruby>時<rt>じ</rt></ruby>40<ruby>分<rt>ふん</rt></ruby>ごろ、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>墨田区<rt>すみだく</rt></ruby>で、<ruby>京成電鉄<rt>けいせいでんてつ</rt></ruby>の<ruby>押上線<rt>おしあげせん</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>が<span class=\"vw\" data-ja=\"脱線\" data-reading=\"だっせん\" data-en=\"derailment; to derail (する)\"><ruby>脱線<rt>だっせん</rt></ruby></span>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "電車は8両で、押上駅と京成曳舟駅の間で、前から3両目と4両目がレールから外れました。",
+      "tts": "電車は8両で、おしあげ駅と京成ひきふね駅の間で、前から3両目と4両目がレールから外れました。",
+      "zh": "这列电车有8节车厢，在押上站和京成曳舟站之间，从前面数第3节和第4节车厢脱离了铁轨。",
+      "en": "The train had 8 cars, and between Oshiage Station and Keisei Hikifune Station, the 3rd and 4th cars from the front came off the rails.",
+      "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>は8<ruby>両<rt>りょう</rt></ruby>で、<ruby>押上<rt>おしあげ</rt></ruby><ruby>駅<rt>えき</rt></ruby>と<ruby>京成<rt>けいせい</rt></ruby><ruby>曳舟<rt>ひきふね</rt></ruby><ruby>駅<rt>えき</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>で、<ruby>前<rt>まえ</rt></ruby>から3<ruby>両目<rt>りょうめ</rt></ruby>と4<ruby>両目<rt>りょうめ</rt></ruby>がレールから<ruby>外れ<rt>はずれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "電車には、およそ130人が乗っていました。",
+      "zh": "电车上大约有130人。",
+      "en": "About 130 people were on the train.",
+      "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>には、およそ130<ruby>人<rt>にん</rt></ruby>が<ruby>乗って<rt>のって</rt></ruby>いました。"
+    },
+    {
+      "speaker": "news",
+      "text": "20代から80代の男女5人が、けがをしました。",
+      "zh": "20多岁到80多岁的5名男女受了伤。",
+      "en": "Five men and women in their 20s to 80s were injured.",
+      "ruby": "20<ruby>代<rt>だい</rt></ruby>から80<ruby>代<rt>だい</rt></ruby>の<ruby>男女<rt>だんじょ</rt></ruby>5<ruby>人<rt>にん</rt></ruby>が、けがをしました。"
+    },
+    {
+      "speaker": "news",
+      "text": "40代の男性が腰の骨を折る大けがをしましたが、5人とも意識はあるということです。",
+      "zh": "一名40多岁的男性腰骨骨折，受了重伤，但据说5人都有意识。",
+      "en": "A man in his 40s was seriously hurt with a broken lower back bone, but all 5 are reported to be conscious.",
+      "ruby": "40<ruby>代<rt>だい</rt></ruby>の<ruby>男性<rt>だんせい</rt></ruby>が<ruby>腰<rt>こし</rt></ruby>の<ruby>骨<rt>ほね</rt></ruby>を<ruby>折る<rt>おる</rt></ruby><ruby>大け<rt>おおけ</rt></ruby>がをしましたが、5<ruby>人<rt>にん</rt></ruby>とも<span class=\"vw\" data-ja=\"意識\" data-reading=\"いしき\" data-en=\"consciousness\"><ruby>意識<rt>いしき</rt></ruby></span>はあるということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "運転士は、「出発してすぐ、うまくスピードが上がらず、後ろに引っ張られるような感じがした」と話しています。",
+      "zh": "司机说：“刚出发就没法顺利加速，感觉好像被往后拉一样。”",
+      "en": "The driver said, \"Right after we left, the train couldn't pick up speed, and it felt like it was being pulled backward.\"",
+      "ruby": "<ruby>運転士<rt>うんてんし</rt></ruby>は、「<ruby>出発<rt>しゅっぱつ</rt></ruby>してすぐ、うまくスピードが<ruby>上が<rt>あが</rt></ruby>らず、<ruby>後ろ<rt>うしろ</rt></ruby>に<ruby>引っ張ら<rt>ひっぱら</rt></ruby>れるような<ruby>感じ<rt>かんじ</rt></ruby>がした」と<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "調べると、押上駅からおよそ170メートルのトンネルの中に、脱線した跡がありました。",
+      "tts": "調べると、おしあげ駅からおよそ170メートルのトンネルの中に、脱線した跡がありました。",
+      "zh": "经过调查，在距押上站约170米的隧道里，发现了脱轨的痕迹。",
+      "en": "Investigators found marks of the derailment inside a tunnel, about 170 meters from Oshiage Station.",
+      "ruby": "<ruby>調べ<rt>しらべ</rt></ruby>ると、<ruby>押上<rt>おしあげ</rt></ruby><ruby>駅<rt>えき</rt></ruby>からおよそ170メートルのトンネルの<ruby>中に<rt>なかに</rt></ruby>、<span class=\"vw\" data-ja=\"脱線\" data-reading=\"だっせん\" data-en=\"derailment; to derail (する)\"><ruby>脱線<rt>だっせん</rt></ruby></span>した<span class=\"vw\" data-ja=\"跡\" data-reading=\"あと\" data-en=\"mark; trace\"><ruby>跡<rt>あと</rt></ruby></span>がありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "電車は、トンネルの中で脱線したあと、およそ500メートル走って止まったとみられています。",
+      "zh": "据推测，电车在隧道里脱轨后，又行驶了大约500米才停下来。",
+      "en": "The train is believed to have run about 500 meters after derailing in the tunnel before it stopped.",
+      "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>は、トンネルの<ruby>中<rt>なか</rt></ruby>で<span class=\"vw\" data-ja=\"脱線\" data-reading=\"だっせん\" data-en=\"derailment; to derail (する)\"><ruby>脱線<rt>だっせん</rt></ruby></span>したあと、およそ500メートル<ruby>走っ<rt>はしっ</rt></ruby>て<ruby>止ま<rt>とま</rt></ruby>ったとみられています。"
+    },
+    {
+      "speaker": "news",
+      "text": "3両目の車輪が壊れていて、線路の上には部品が落ちていました。",
+      "zh": "第3节车厢的车轮坏了，铁轨上还掉落着零件。",
+      "en": "A wheel on the 3rd car was broken, and parts were lying on the tracks.",
+      "ruby": "3<ruby>両目<rt>りょうめ</rt></ruby>の<ruby>車輪<rt>しゃりん</rt></ruby>が<ruby>壊れ<rt>こわれ</rt></ruby>ていて、<ruby>線路<rt>せんろ</rt></ruby>の<ruby>上に<rt>うえに</rt></ruby>は<ruby>部品<rt>ぶひん</rt></ruby>が<ruby>落ち<rt>おち</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "電車は1993年に作られた京急電鉄の車両で、最後の点検は12月14日でした。",
+      "zh": "这列电车是1993年制造的京急电铁的车辆，最后一次检修是在12月14日。",
+      "en": "The train was a Keikyu Corporation train built in 1993, and its last inspection was on December 14.",
+      "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>は1993<ruby>年<rt>ねん</rt></ruby>に<ruby>作ら<rt>つくら</rt></ruby>れた<ruby>京急<rt>けいきゅう</rt></ruby><ruby>電鉄<rt>でんてつ</rt></ruby>の<ruby>車両<rt>しゃりょう</rt></ruby>で、<ruby>最後<rt>さいご</rt></ruby>の<span class=\"vw\" data-ja=\"点検\" data-reading=\"てんけん\" data-en=\"inspection; check\"><ruby>点検<rt>てんけん</rt></ruby></span>は12<ruby>月<rt>がつ</rt></ruby>14<ruby>日<rt>にち</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "乗客は、およそ1時間後、線路の上を歩いて、近くの駅まで避難しました。",
+      "zh": "大约1小时后，乘客们沿着铁轨步行，疏散到了附近的车站。",
+      "en": "About an hour later, the passengers walked along the tracks to a nearby station to get to safety.",
+      "ruby": "<ruby>乗客<rt>じょうきゃく</rt></ruby>は、およそ1<ruby>時間後<rt>じかんご</rt></ruby>、<ruby>線路<rt>せんろ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>を<ruby>歩い<rt>あるい</rt></ruby>て、<ruby>近く<rt>ちかく</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>まで<ruby>避難<rt>ひなん</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "乗っていた21歳の大学生は、「大きく揺れたあと、電車が止まって傾いた。突然で、びっくりした」と話しました。",
+      "zh": "车上一名21岁的大学生说：“车身剧烈晃动之后，电车停下来并倾斜了。太突然了，吓了一跳。”",
+      "en": "A 21-year-old university student on the train said, \"After a big shake, the train stopped and tilted. It was so sudden, I was shocked.\"",
+      "ruby": "<ruby>乗って<rt>のって</rt></ruby>いた21<ruby>歳<rt>さい</rt></ruby>の<ruby>大学生<rt>だいがくせい</rt></ruby>は、「<ruby>大きく<rt>おおきく</rt></ruby><ruby>揺れ<rt>ゆれ</rt></ruby>たあと、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止ま<rt>とま</rt></ruby>って<ruby>傾い<rt>かたむい</rt></ruby>た。<ruby>突然<rt>とつぜん</rt></ruby>で、びっくりした」と<ruby>話し<rt>はなし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "国の運輸安全委員会と警察が、事故の原因を詳しく調べています。",
+      "zh": "国家的运输安全委员会和警方正在详细调查事故原因。",
+      "en": "The national Japan Transport Safety Board and the police are looking closely into the cause of the accident.",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>の<ruby>運輸<rt>うんゆ</rt></ruby><ruby>安全<rt>あんぜん</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>と<ruby>警察<rt>けいさつ</rt></ruby>が、<ruby>事故<rt>じこ</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>詳しく<rt>くわしく</rt></ruby><ruby>調べ<rt>しらべ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "24日も、押上駅と青砥駅の間は、始発から運転を見合わせていて、再開のめどは立っていません。",
+      "tts": "24日も、おしあげ駅とあおと駅の間は、始発から運転を見合わせていて、再開のめどは立っていません。",
+      "zh": "24日，押上站和青砥站之间从首班车起仍暂停运行，恢复运行的时间还没有着落。",
+      "en": "On the 24th, too, trains between Oshiage and Aoto stations were suspended from the first train, and there is no date yet for restarting.",
+      "ruby": "24<ruby>日<rt>にち</rt></ruby>も、<ruby>押上<rt>おしあげ</rt></ruby><ruby>駅<rt>えき</rt></ruby>と<ruby>青砥<rt>あおと</rt></ruby><ruby>駅<rt>えき</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>は、<ruby>始発<rt>しはつ</rt></ruby>から<ruby>運転<rt>うんてん</rt></ruby>を<ruby>見合わ<rt>みあわ</rt></ruby>せていて、<ruby>再開<rt>さいかい</rt></ruby>のめどは<ruby>立っ<rt>たっ</rt></ruby>ていません。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月23日の朝8時40分ごろ、東京の墨田区で、京成電鉄の押上線の電車が脱線しました。",
+      "tts": "12月23日の朝8時40分ごろ、東京のすみだくで、京成電鉄のおしあげ線の電車が脱線しました。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>8<ruby>時<rt>じ</rt></ruby>40<ruby>分<rt>ふん</rt></ruby>ごろ、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>墨田区<rt>すみだく</rt></ruby>で、<ruby>京成電鉄<rt>けいせいでんてつ</rt></ruby>の<ruby>押上線<rt>おしあげせん</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>が<span class=\"vw\" data-ja=\"脱線\" data-reading=\"だっせん\" data-en=\"derailment; to derail (する)\"><ruby>脱線<rt>だっせん</rt></ruby></span>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A Keisei train derailed in Tokyo on the morning of December twenty-third."
+    },
+    {
+      "speaker": "vocab",
+      "text": "脱線",
+      "ruby": "<span class=\"vw\" data-ja=\"脱線\" data-reading=\"だっせん\" data-en=\"derailment; to derail (する)\"><ruby>脱線<rt>だっせん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to derail, to come off the tracks."
+    },
+    {
+      "speaker": "slow",
+      "text": "電車は8両で、押上駅と京成曳舟駅の間で、前から3両目と4両目がレールから外れました。",
+      "tts": "電車は8両で、おしあげ駅と京成ひきふね駅の間で、前から3両目と4両目がレールから外れました。",
+      "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>は8<ruby>両<rt>りょう</rt></ruby>で、<ruby>押上<rt>おしあげ</rt></ruby><ruby>駅<rt>えき</rt></ruby>と<ruby>京成<rt>けいせい</rt></ruby><ruby>曳舟<rt>ひきふね</rt></ruby><ruby>駅<rt>えき</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>で、<ruby>前<rt>まえ</rt></ruby>から3<ruby>両目<rt>りょうめ</rt></ruby>と4<ruby>両目<rt>りょうめ</rt></ruby>がレールから<ruby>外れ<rt>はずれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The third and fourth cars came off the rails, between two stations."
+    },
+    {
+      "speaker": "vocab",
+      "text": "外れる",
+      "ruby": "<span class=\"vw\" data-ja=\"外れる\" data-reading=\"はずれる\" data-en=\"to come off; to come loose\"><ruby>外れ<rt>はずれ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to come off, to come loose."
+    },
+    {
+      "speaker": "slow",
+      "text": "電車には、およそ130人が乗っていました。",
+      "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>には、およそ130<ruby>人<rt>にん</rt></ruby>が<ruby>乗って<rt>のって</rt></ruby>いました。"
+    },
+    {
+      "speaker": "host",
+      "text": "About one hundred thirty people were on board."
+    },
+    {
+      "speaker": "slow",
+      "text": "20代から80代の男女5人が、けがをしました。",
+      "ruby": "20<ruby>代<rt>だい</rt></ruby>から80<ruby>代<rt>だい</rt></ruby>の<ruby>男女<rt>だんじょ</rt></ruby>5<ruby>人<rt>にん</rt></ruby>が、けがをしました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Five people, in their twenties to eighties, were hurt."
+    },
+    {
+      "speaker": "slow",
+      "text": "40代の男性が腰の骨を折る大けがをしましたが、5人とも意識はあるということです。",
+      "ruby": "40<ruby>代<rt>だい</rt></ruby>の<ruby>男性<rt>だんせい</rt></ruby>が<ruby>腰<rt>こし</rt></ruby>の<ruby>骨<rt>ほね</rt></ruby>を<ruby>折る<rt>おる</rt></ruby><ruby>大け<rt>おおけ</rt></ruby>がをしましたが、5<ruby>人<rt>にん</rt></ruby>とも<span class=\"vw\" data-ja=\"意識\" data-reading=\"いしき\" data-en=\"consciousness\"><ruby>意識<rt>いしき</rt></ruby></span>はあるということです。"
+    },
+    {
+      "speaker": "host",
+      "text": "One man broke a bone in his lower back, but all five are conscious."
+    },
+    {
+      "speaker": "vocab",
+      "text": "意識",
+      "ruby": "<span class=\"vw\" data-ja=\"意識\" data-reading=\"いしき\" data-en=\"consciousness\"><ruby>意識<rt>いしき</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means consciousness."
+    },
+    {
+      "speaker": "slow",
+      "text": "運転士は、「出発してすぐ、うまくスピードが上がらず、後ろに引っ張られるような感じがした」と話しています。",
+      "ruby": "<ruby>運転士<rt>うんてんし</rt></ruby>は、「<ruby>出発<rt>しゅっぱつ</rt></ruby>してすぐ、うまくスピードが<ruby>上が<rt>あが</rt></ruby>らず、<ruby>後ろ<rt>うしろ</rt></ruby>に<ruby>引っ張ら<rt>ひっぱら</rt></ruby>れるような<ruby>感じ<rt>かんじ</rt></ruby>がした」と<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The driver said the train couldn't speed up, and felt pulled backward."
+    },
+    {
+      "speaker": "vocab",
+      "text": "引っ張る",
+      "ruby": "<span class=\"vw\" data-ja=\"引っ張る\" data-reading=\"ひっぱる\" data-en=\"to pull\"><ruby>引っ張る<rt>ひっぱる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to pull."
+    },
+    {
+      "speaker": "slow",
+      "text": "調べると、押上駅からおよそ170メートルのトンネルの中に、脱線した跡がありました。",
+      "tts": "調べると、おしあげ駅からおよそ170メートルのトンネルの中に、脱線した跡がありました。",
+      "ruby": "<ruby>調べ<rt>しらべ</rt></ruby>ると、<ruby>押上<rt>おしあげ</rt></ruby><ruby>駅<rt>えき</rt></ruby>からおよそ170メートルのトンネルの<ruby>中に<rt>なかに</rt></ruby>、<span class=\"vw\" data-ja=\"脱線\" data-reading=\"だっせん\" data-en=\"derailment; to derail (する)\"><ruby>脱線<rt>だっせん</rt></ruby></span>した<span class=\"vw\" data-ja=\"跡\" data-reading=\"あと\" data-en=\"mark; trace\"><ruby>跡<rt>あと</rt></ruby></span>がありました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Marks of the derailment were found in a tunnel, about one hundred seventy meters from the station."
+    },
+    {
+      "speaker": "vocab",
+      "text": "跡",
+      "ruby": "<span class=\"vw\" data-ja=\"跡\" data-reading=\"あと\" data-en=\"mark; trace\"><ruby>跡<rt>あと</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a mark or trace left behind."
+    },
+    {
+      "speaker": "slow",
+      "text": "電車は、トンネルの中で脱線したあと、およそ500メートル走って止まったとみられています。",
+      "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>は、トンネルの<ruby>中<rt>なか</rt></ruby>で<span class=\"vw\" data-ja=\"脱線\" data-reading=\"だっせん\" data-en=\"derailment; to derail (する)\"><ruby>脱線<rt>だっせん</rt></ruby></span>したあと、およそ500メートル<ruby>走っ<rt>はしっ</rt></ruby>て<ruby>止ま<rt>とま</rt></ruby>ったとみられています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The train seems to have run about five hundred meters after derailing."
+    },
+    {
+      "speaker": "slow",
+      "text": "3両目の車輪が壊れていて、線路の上には部品が落ちていました。",
+      "ruby": "3<ruby>両目<rt>りょうめ</rt></ruby>の<ruby>車輪<rt>しゃりん</rt></ruby>が<ruby>壊れ<rt>こわれ</rt></ruby>ていて、<ruby>線路<rt>せんろ</rt></ruby>の<ruby>上に<rt>うえに</rt></ruby>は<ruby>部品<rt>ぶひん</rt></ruby>が<ruby>落ち<rt>おち</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A wheel was broken, and parts were lying on the tracks."
+    },
+    {
+      "speaker": "slow",
+      "text": "電車は1993年に作られた京急電鉄の車両で、最後の点検は12月14日でした。",
+      "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>は1993<ruby>年<rt>ねん</rt></ruby>に<ruby>作ら<rt>つくら</rt></ruby>れた<ruby>京急<rt>けいきゅう</rt></ruby><ruby>電鉄<rt>でんてつ</rt></ruby>の<ruby>車両<rt>しゃりょう</rt></ruby>で、<ruby>最後<rt>さいご</rt></ruby>の<span class=\"vw\" data-ja=\"点検\" data-reading=\"てんけん\" data-en=\"inspection; check\"><ruby>点検<rt>てんけん</rt></ruby></span>は12<ruby>月<rt>がつ</rt></ruby>14<ruby>日<rt>にち</rt></ruby>でした。"
+    },
+    {
+      "speaker": "host",
+      "text": "The train was built in nineteen ninety-three, and last checked on December fourteenth."
+    },
+    {
+      "speaker": "vocab",
+      "text": "点検",
+      "ruby": "<span class=\"vw\" data-ja=\"点検\" data-reading=\"てんけん\" data-en=\"inspection; check\"><ruby>点検<rt>てんけん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means an inspection, a check."
+    },
+    {
+      "speaker": "slow",
+      "text": "乗客は、およそ1時間後、線路の上を歩いて、近くの駅まで避難しました。",
+      "ruby": "<ruby>乗客<rt>じょうきゃく</rt></ruby>は、およそ1<ruby>時間後<rt>じかんご</rt></ruby>、<ruby>線路<rt>せんろ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>を<ruby>歩い<rt>あるい</rt></ruby>て、<ruby>近く<rt>ちかく</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>まで<ruby>避難<rt>ひなん</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "About an hour later, passengers walked along the tracks to a nearby station."
+    },
+    {
+      "speaker": "vocab",
+      "text": "避難する",
+      "ruby": "<span class=\"vw\" data-ja=\"避難する\" data-reading=\"ひなんする\" data-en=\"to evacuate; to take refuge\"><ruby>避難<rt>ひなん</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to evacuate, to get to safety."
+    },
+    {
+      "speaker": "slow",
+      "text": "乗っていた21歳の大学生は、「大きく揺れたあと、電車が止まって傾いた。突然で、びっくりした」と話しました。",
+      "ruby": "<ruby>乗って<rt>のって</rt></ruby>いた21<ruby>歳<rt>さい</rt></ruby>の<ruby>大学生<rt>だいがくせい</rt></ruby>は、「<ruby>大きく<rt>おおきく</rt></ruby><ruby>揺れ<rt>ゆれ</rt></ruby>たあと、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止ま<rt>とま</rt></ruby>って<ruby>傾い<rt>かたむい</rt></ruby>た。<ruby>突然<rt>とつぜん</rt></ruby>で、びっくりした」と<ruby>話し<rt>はなし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A student said the train shook hard, stopped and tilted, and it was a shock."
+    },
+    {
+      "speaker": "vocab",
+      "text": "傾く",
+      "ruby": "<span class=\"vw\" data-ja=\"傾く\" data-reading=\"かたむく\" data-en=\"to tilt; to lean\"><ruby>傾く<rt>かたむく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to tilt or lean."
+    },
+    {
+      "speaker": "slow",
+      "text": "国の運輸安全委員会と警察が、事故の原因を詳しく調べています。",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>の<ruby>運輸<rt>うんゆ</rt></ruby><ruby>安全<rt>あんぜん</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>と<ruby>警察<rt>けいさつ</rt></ruby>が、<ruby>事故<rt>じこ</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>詳しく<rt>くわしく</rt></ruby><ruby>調べ<rt>しらべ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "A national safety board and the police are investigating the cause."
+    },
+    {
+      "speaker": "slow",
+      "text": "24日も、押上駅と青砥駅の間は、始発から運転を見合わせていて、再開のめどは立っていません。",
+      "tts": "24日も、おしあげ駅とあおと駅の間は、始発から運転を見合わせていて、再開のめどは立っていません。",
+      "ruby": "24<ruby>日<rt>にち</rt></ruby>も、<ruby>押上<rt>おしあげ</rt></ruby><ruby>駅<rt>えき</rt></ruby>と<ruby>青砥<rt>あおと</rt></ruby><ruby>駅<rt>えき</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>は、<ruby>始発<rt>しはつ</rt></ruby>から<ruby>運転<rt>うんてん</rt></ruby>を<ruby>見合わ<rt>みあわ</rt></ruby>せていて、<ruby>再開<rt>さいかい</rt></ruby>のめどは<ruby>立っ<rt>たっ</rt></ruby>ていません。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the twenty-fourth, trains were still stopped, with no date to restart."
+    },
+    {
+      "speaker": "vocab",
+      "text": "見合わせる",
+      "ruby": "<span class=\"vw\" data-ja=\"見合わせる\" data-reading=\"みあわせる\" data-en=\"to suspend for now (trains, plans)\"><ruby>見合わ<rt>みあわ</rt></ruby>せる</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "On trains, it means to suspend service for now."
+    },
+    {
+      "speaker": "host",
+      "text": "Let's listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "12月23日の朝8時40分ごろ、東京の墨田区で、京成電鉄の押上線の電車が脱線しました。",
+      "tts": "12月23日の朝8時40分ごろ、東京のすみだくで、京成電鉄のおしあげ線の電車が脱線しました。",
+      "zh": "12月23日早上8点40分左右，在东京墨田区，京成电铁押上线的一列电车脱轨了。",
+      "en": "At around 8:40 a.m. on December 23, a train on the Keisei Electric Railway's Oshiage Line derailed in Sumida Ward, Tokyo.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>8<ruby>時<rt>じ</rt></ruby>40<ruby>分<rt>ふん</rt></ruby>ごろ、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>墨田区<rt>すみだく</rt></ruby>で、<ruby>京成電鉄<rt>けいせいでんてつ</rt></ruby>の<ruby>押上線<rt>おしあげせん</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>が<span class=\"vw\" data-ja=\"脱線\" data-reading=\"だっせん\" data-en=\"derailment; to derail (する)\"><ruby>脱線<rt>だっせん</rt></ruby></span>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "電車は8両で、押上駅と京成曳舟駅の間で、前から3両目と4両目がレールから外れました。",
+      "tts": "電車は8両で、おしあげ駅と京成ひきふね駅の間で、前から3両目と4両目がレールから外れました。",
+      "zh": "这列电车有8节车厢，在押上站和京成曳舟站之间，从前面数第3节和第4节车厢脱离了铁轨。",
+      "en": "The train had 8 cars, and between Oshiage Station and Keisei Hikifune Station, the 3rd and 4th cars from the front came off the rails.",
+      "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>は8<ruby>両<rt>りょう</rt></ruby>で、<ruby>押上<rt>おしあげ</rt></ruby><ruby>駅<rt>えき</rt></ruby>と<ruby>京成<rt>けいせい</rt></ruby><ruby>曳舟<rt>ひきふね</rt></ruby><ruby>駅<rt>えき</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>で、<ruby>前<rt>まえ</rt></ruby>から3<ruby>両目<rt>りょうめ</rt></ruby>と4<ruby>両目<rt>りょうめ</rt></ruby>がレールから<ruby>外れ<rt>はずれ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "電車には、およそ130人が乗っていました。",
+      "zh": "电车上大约有130人。",
+      "en": "About 130 people were on the train.",
+      "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>には、およそ130<ruby>人<rt>にん</rt></ruby>が<ruby>乗って<rt>のって</rt></ruby>いました。"
+    },
+    {
+      "speaker": "news",
+      "text": "20代から80代の男女5人が、けがをしました。",
+      "zh": "20多岁到80多岁的5名男女受了伤。",
+      "en": "Five men and women in their 20s to 80s were injured.",
+      "ruby": "20<ruby>代<rt>だい</rt></ruby>から80<ruby>代<rt>だい</rt></ruby>の<ruby>男女<rt>だんじょ</rt></ruby>5<ruby>人<rt>にん</rt></ruby>が、けがをしました。"
+    },
+    {
+      "speaker": "news",
+      "text": "40代の男性が腰の骨を折る大けがをしましたが、5人とも意識はあるということです。",
+      "zh": "一名40多岁的男性腰骨骨折，受了重伤，但据说5人都有意识。",
+      "en": "A man in his 40s was seriously hurt with a broken lower back bone, but all 5 are reported to be conscious.",
+      "ruby": "40<ruby>代<rt>だい</rt></ruby>の<ruby>男性<rt>だんせい</rt></ruby>が<ruby>腰<rt>こし</rt></ruby>の<ruby>骨<rt>ほね</rt></ruby>を<ruby>折る<rt>おる</rt></ruby><ruby>大け<rt>おおけ</rt></ruby>がをしましたが、5<ruby>人<rt>にん</rt></ruby>とも<span class=\"vw\" data-ja=\"意識\" data-reading=\"いしき\" data-en=\"consciousness\"><ruby>意識<rt>いしき</rt></ruby></span>はあるということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "運転士は、「出発してすぐ、うまくスピードが上がらず、後ろに引っ張られるような感じがした」と話しています。",
+      "zh": "司机说：“刚出发就没法顺利加速，感觉好像被往后拉一样。”",
+      "en": "The driver said, \"Right after we left, the train couldn't pick up speed, and it felt like it was being pulled backward.\"",
+      "ruby": "<ruby>運転士<rt>うんてんし</rt></ruby>は、「<ruby>出発<rt>しゅっぱつ</rt></ruby>してすぐ、うまくスピードが<ruby>上が<rt>あが</rt></ruby>らず、<ruby>後ろ<rt>うしろ</rt></ruby>に<ruby>引っ張ら<rt>ひっぱら</rt></ruby>れるような<ruby>感じ<rt>かんじ</rt></ruby>がした」と<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "調べると、押上駅からおよそ170メートルのトンネルの中に、脱線した跡がありました。",
+      "tts": "調べると、おしあげ駅からおよそ170メートルのトンネルの中に、脱線した跡がありました。",
+      "zh": "经过调查，在距押上站约170米的隧道里，发现了脱轨的痕迹。",
+      "en": "Investigators found marks of the derailment inside a tunnel, about 170 meters from Oshiage Station.",
+      "ruby": "<ruby>調べ<rt>しらべ</rt></ruby>ると、<ruby>押上<rt>おしあげ</rt></ruby><ruby>駅<rt>えき</rt></ruby>からおよそ170メートルのトンネルの<ruby>中に<rt>なかに</rt></ruby>、<span class=\"vw\" data-ja=\"脱線\" data-reading=\"だっせん\" data-en=\"derailment; to derail (する)\"><ruby>脱線<rt>だっせん</rt></ruby></span>した<span class=\"vw\" data-ja=\"跡\" data-reading=\"あと\" data-en=\"mark; trace\"><ruby>跡<rt>あと</rt></ruby></span>がありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "電車は、トンネルの中で脱線したあと、およそ500メートル走って止まったとみられています。",
+      "zh": "据推测，电车在隧道里脱轨后，又行驶了大约500米才停下来。",
+      "en": "The train is believed to have run about 500 meters after derailing in the tunnel before it stopped.",
+      "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>は、トンネルの<ruby>中<rt>なか</rt></ruby>で<span class=\"vw\" data-ja=\"脱線\" data-reading=\"だっせん\" data-en=\"derailment; to derail (する)\"><ruby>脱線<rt>だっせん</rt></ruby></span>したあと、およそ500メートル<ruby>走っ<rt>はしっ</rt></ruby>て<ruby>止ま<rt>とま</rt></ruby>ったとみられています。"
+    },
+    {
+      "speaker": "news",
+      "text": "3両目の車輪が壊れていて、線路の上には部品が落ちていました。",
+      "zh": "第3节车厢的车轮坏了，铁轨上还掉落着零件。",
+      "en": "A wheel on the 3rd car was broken, and parts were lying on the tracks.",
+      "ruby": "3<ruby>両目<rt>りょうめ</rt></ruby>の<ruby>車輪<rt>しゃりん</rt></ruby>が<ruby>壊れ<rt>こわれ</rt></ruby>ていて、<ruby>線路<rt>せんろ</rt></ruby>の<ruby>上に<rt>うえに</rt></ruby>は<ruby>部品<rt>ぶひん</rt></ruby>が<ruby>落ち<rt>おち</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "電車は1993年に作られた京急電鉄の車両で、最後の点検は12月14日でした。",
+      "zh": "这列电车是1993年制造的京急电铁的车辆，最后一次检修是在12月14日。",
+      "en": "The train was a Keikyu Corporation train built in 1993, and its last inspection was on December 14.",
+      "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>は1993<ruby>年<rt>ねん</rt></ruby>に<ruby>作ら<rt>つくら</rt></ruby>れた<ruby>京急<rt>けいきゅう</rt></ruby><ruby>電鉄<rt>でんてつ</rt></ruby>の<ruby>車両<rt>しゃりょう</rt></ruby>で、<ruby>最後<rt>さいご</rt></ruby>の<span class=\"vw\" data-ja=\"点検\" data-reading=\"てんけん\" data-en=\"inspection; check\"><ruby>点検<rt>てんけん</rt></ruby></span>は12<ruby>月<rt>がつ</rt></ruby>14<ruby>日<rt>にち</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "乗客は、およそ1時間後、線路の上を歩いて、近くの駅まで避難しました。",
+      "zh": "大约1小时后，乘客们沿着铁轨步行，疏散到了附近的车站。",
+      "en": "About an hour later, the passengers walked along the tracks to a nearby station to get to safety.",
+      "ruby": "<ruby>乗客<rt>じょうきゃく</rt></ruby>は、およそ1<ruby>時間後<rt>じかんご</rt></ruby>、<ruby>線路<rt>せんろ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>を<ruby>歩い<rt>あるい</rt></ruby>て、<ruby>近く<rt>ちかく</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>まで<ruby>避難<rt>ひなん</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "乗っていた21歳の大学生は、「大きく揺れたあと、電車が止まって傾いた。突然で、びっくりした」と話しました。",
+      "zh": "车上一名21岁的大学生说：“车身剧烈晃动之后，电车停下来并倾斜了。太突然了，吓了一跳。”",
+      "en": "A 21-year-old university student on the train said, \"After a big shake, the train stopped and tilted. It was so sudden, I was shocked.\"",
+      "ruby": "<ruby>乗って<rt>のって</rt></ruby>いた21<ruby>歳<rt>さい</rt></ruby>の<ruby>大学生<rt>だいがくせい</rt></ruby>は、「<ruby>大きく<rt>おおきく</rt></ruby><ruby>揺れ<rt>ゆれ</rt></ruby>たあと、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止ま<rt>とま</rt></ruby>って<ruby>傾い<rt>かたむい</rt></ruby>た。<ruby>突然<rt>とつぜん</rt></ruby>で、びっくりした」と<ruby>話し<rt>はなし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "国の運輸安全委員会と警察が、事故の原因を詳しく調べています。",
+      "zh": "国家的运输安全委员会和警方正在详细调查事故原因。",
+      "en": "The national Japan Transport Safety Board and the police are looking closely into the cause of the accident.",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>の<ruby>運輸<rt>うんゆ</rt></ruby><ruby>安全<rt>あんぜん</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>と<ruby>警察<rt>けいさつ</rt></ruby>が、<ruby>事故<rt>じこ</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>詳しく<rt>くわしく</rt></ruby><ruby>調べ<rt>しらべ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "24日も、押上駅と青砥駅の間は、始発から運転を見合わせていて、再開のめどは立っていません。",
+      "tts": "24日も、おしあげ駅とあおと駅の間は、始発から運転を見合わせていて、再開のめどは立っていません。",
+      "zh": "24日，押上站和青砥站之间从首班车起仍暂停运行，恢复运行的时间还没有着落。",
+      "en": "On the 24th, too, trains between Oshiage and Aoto stations were suspended from the first train, and there is no date yet for restarting.",
+      "ruby": "24<ruby>日<rt>にち</rt></ruby>も、<ruby>押上<rt>おしあげ</rt></ruby><ruby>駅<rt>えき</rt></ruby>と<ruby>青砥<rt>あおと</rt></ruby><ruby>駅<rt>えき</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>は、<ruby>始発<rt>しはつ</rt></ruby>から<ruby>運転<rt>うんてん</rt></ruby>を<ruby>見合わ<rt>みあわ</rt></ruby>せていて、<ruby>再開<rt>さいかい</rt></ruby>のめどは<ruby>立っ<rt>たっ</rt></ruby>ていません。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now, a quick quiz."
+    },
+    {
+      "speaker": "slow",
+      "text": "電車には、およそ何人が乗っていましたか。",
+      "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>には、およそ<ruby>何人<rt>なんにん</rt></ruby>が<ruby>乗って<rt>のって</rt></ruby>いましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About one hundred thirty people."
+    },
+    {
+      "speaker": "slow",
+      "text": "何人がけがをしましたか。",
+      "ruby": "<ruby>何人<rt>なんにん</rt></ruby>がけがをしましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Five people."
+    },
+    {
+      "speaker": "slow",
+      "text": "脱線した跡は、どこにありましたか。",
+      "ruby": "<span class=\"vw\" data-ja=\"脱線\" data-reading=\"だっせん\" data-en=\"derailment; to derail (する)\"><ruby>脱線<rt>だっせん</rt></ruby></span>した<span class=\"vw\" data-ja=\"跡\" data-reading=\"あと\" data-en=\"mark; trace\"><ruby>跡<rt>あと</rt></ruby></span>は、どこにありましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Inside a tunnel, about one hundred seventy meters from Oshiage Station."
+    },
+    {
+      "speaker": "slow",
+      "text": "乗客は、どうやって近くの駅まで行きましたか。",
+      "ruby": "<ruby>乗客<rt>じょうきゃく</rt></ruby>は、どうやって<ruby>近く<rt>ちかく</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>まで<ruby>行き<rt>いき</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "They walked along the tracks."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
