@@ -1,0 +1,512 @@
+{
+  "episode": 365,
+  "title": "年末年始に強い寒波、日本海側で大雪のおそれ",
+  "titleZh": "年末年初强寒潮来袭，日本海一侧或降大雪",
+  "titleEn": "A strong cold wave brings a risk of heavy snow over the New Year",
+  "date": "2026-12-25",
+  "source": "NHK / 京都新聞 / tenki.jp（日本気象協会） / STV札幌テレビ",
+  "level": "N5-N4",
+  "contentVersion": "2026122501",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "大雪",
+      "reading": "おおゆき",
+      "en": "heavy snow",
+      "zh": "大雪"
+    },
+    {
+      "ja": "おそれ",
+      "reading": "おそれ",
+      "en": "a risk; a fear (that something bad may happen)",
+      "zh": "（坏事发生的）可能性；担心"
+    },
+    {
+      "ja": "降る",
+      "reading": "ふる",
+      "en": "to fall (rain, snow)",
+      "zh": "（雨、雪）下，降"
+    },
+    {
+      "ja": "予想する",
+      "reading": "よそうする",
+      "en": "to expect; to forecast",
+      "zh": "预测；预想"
+    },
+    {
+      "ja": "年末年始",
+      "reading": "ねんまつねんし",
+      "en": "the year-end and New Year holidays",
+      "zh": "年末年初"
+    },
+    {
+      "ja": "続く",
+      "reading": "つづく",
+      "en": "to continue; to go on",
+      "zh": "持续；继续"
+    },
+    {
+      "ja": "ふるさと",
+      "reading": "ふるさと",
+      "en": "hometown",
+      "zh": "故乡；老家"
+    },
+    {
+      "ja": "確認する",
+      "reading": "かくにんする",
+      "en": "to check; to make sure",
+      "zh": "确认"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜おそれがある",
+      "meaning": "there is a risk that ~ (something bad)",
+      "meaningZh": "有……的危险；恐怕会……",
+      "formation": "Verb dictionary form / Noun + の + おそれがある",
+      "example": "太平洋側の平地でも、雪が降るおそれがあります。",
+      "translation": "Snow may fall even on flat land on the Pacific side.",
+      "note": "Used in news and weather reports for bad things that might happen.",
+      "noteZh": "用于新闻、天气预报中，表示可能发生不好的事情。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜かもしれません",
+      "meaning": "may ~; might ~",
+      "meaningZh": "也许……；可能……",
+      "formation": "Verb plain form + かもしれません",
+      "example": "北陸から山陰では、短い時間に、雪がたくさん降るかもしれません。",
+      "translation": "From Hokuriku to San'in, a lot of snow may fall in a short time.",
+      "note": "Shows that something is possible but not sure.",
+      "noteZh": "表示有可能，但不确定。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜たり〜たりする",
+      "meaning": "do things like ~ and ~; sometimes ~, sometimes ~",
+      "meaningZh": "又……又……；时而……时而……",
+      "formation": "Verb た-form + り, Verb た-form + り + する",
+      "example": "この寒さは、強くなったり弱くなったりしながら、続くかもしれません。",
+      "translation": "This cold may continue, getting stronger and weaker.",
+      "note": "With opposite words, it shows a change that goes back and forth.",
+      "noteZh": "用在意思相反的词上，表示反复变化。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ように話す",
+      "meaning": "tell (someone) to ~",
+      "meaningZh": "提醒/要求（某人）……",
+      "formation": "Verb dictionary form + ように + 話す／言う",
+      "example": "新しい情報を確認するように話しています。",
+      "translation": "(The forecaster) is telling people to check the latest information.",
+      "note": "Reports a request or advice someone gave.",
+      "noteZh": "转述别人提出的要求或建议。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "気象庁は24日、26日から27日にかけて、日本海側を中心に、広い範囲で大雪になるおそれがあると発表しました。\n日本气象厅24日发布消息称，26日至27日，以日本海一侧为中心，大范围地区可能会下大雪。\n大雪 = heavy snow\nおそれ = a risk; a fear (that something bad may happen)",
+    "冬の、とても冷たい空気が、日本の上に入ってくるためです。\n这是因为强烈的冬季冷空气将进入日本上空。",
+    "北陸から山陰では、短い時間に、雪がたくさん降るかもしれません。\n从北陆到山阴一带，短时间内可能会下很多雪。\n降る = to fall (rain, snow)",
+    "太平洋側の平地でも、雪が降るおそれがあります。\n在太平洋一侧的平原地区，也有可能下雪。",
+    "大阪の気象台は、26日は大阪府や奈良県でも、雪が降ると予想しています。\n大阪的气象台预测，26日大阪府和奈良县也会下雪。\n予想する = to expect; to forecast",
+    "京都府や兵庫県では、26日の午後から27日にかけて、警報が出るような大雪になる可能性があります。\n京都府和兵库县从26日下午到27日，可能会下达到发布警报程度的大雪。",
+    "この寒さは、年末年始の間、強くなったり弱くなったりしながら、続くかもしれません。\n这股寒冷在年末年初期间，可能会时强时弱地持续下去。\n年末年始 = the year-end and New Year holidays\n続く = to continue; to go on",
+    "北海道や東北の日本海側では、30日ごろから、また大雪になるおそれがあります。\n北海道和东北的日本海一侧，从30日前后起，可能会再次下大雪。",
+    "ちょうど、ふるさとに帰る人が多い時期で、電車や車に影響が出るおそれがあります。\n正好是很多人回老家的时期，电车和汽车可能会受到影响。\nふるさと = hometown",
+    "気象予報士は、車を運転する人は冬用のタイヤを使って、新しい情報を確認するように話しています。\n气象预报员提醒，开车的人要使用冬季轮胎，并确认最新的信息。\n確認する = to check; to make sure"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today: a strong cold wave is coming to Japan just before the New Year holidays, with heavy snow in many places. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "気象庁は24日、26日から27日にかけて、日本海側を中心に、広い範囲で大雪になるおそれがあると発表しました。",
+      "zh": "日本气象厅24日发布消息称，26日至27日，以日本海一侧为中心，大范围地区可能会下大雪。",
+      "en": "On the 24th, the Japan Meteorological Agency said heavy snow could fall over a wide area from the 26th to the 27th, mainly on the Sea of Japan side.",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は<ruby>24日<rt>にじゅうよっか</rt></ruby>、26<ruby>日<rt>にち</rt></ruby>から27<ruby>日<rt>にち</rt></ruby>にかけて、<ruby>日本海側<rt>にほんかいがわ</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に、<ruby>広い<rt>ひろい</rt></ruby><ruby>範囲<rt>はんい</rt></ruby>で<span class=\"vw\" data-ja=\"大雪\" data-reading=\"おおゆき\" data-en=\"heavy snow\"><ruby>大雪<rt>おおゆき</rt></ruby></span>になるおそれがあると<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "冬の、とても冷たい空気が、日本の上に入ってくるためです。",
+      "zh": "这是因为强烈的冬季冷空气将进入日本上空。",
+      "en": "This is because strong winter cold air is coming in over Japan.",
+      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>の、とても<ruby>冷たい<rt>つめたい</rt></ruby><ruby>空気<rt>くうき</rt></ruby>が、<ruby>日本<rt>にほん</rt></ruby>の<ruby>上に<rt>うえに</rt></ruby><ruby>入<rt>はい</rt></ruby>ってくるためです。"
+    },
+    {
+      "speaker": "news",
+      "text": "北陸から山陰では、短い時間に、雪がたくさん降るかもしれません。",
+      "zh": "从北陆到山阴一带，短时间内可能会下很多雪。",
+      "en": "From Hokuriku to San'in, a lot of snow may fall in a short time.",
+      "ruby": "<ruby>北陸<rt>ほくりく</rt></ruby>から<ruby>山陰<rt>さんいん</rt></ruby>では、<ruby>短い<rt>みじかい</rt></ruby><ruby>時間<rt>じかん</rt></ruby>に、<ruby>雪<rt>ゆき</rt></ruby>がたくさん<span class=\"vw\" data-ja=\"降る\" data-reading=\"ふる\" data-en=\"to fall (rain, snow)\"><ruby>降る<rt>ふる</rt></ruby></span>かもしれません。"
+    },
+    {
+      "speaker": "news",
+      "text": "太平洋側の平地でも、雪が降るおそれがあります。",
+      "zh": "在太平洋一侧的平原地区，也有可能下雪。",
+      "en": "Snow may fall even on flat land on the Pacific side.",
+      "ruby": "<ruby>太平洋側<rt>たいへいようがわ</rt></ruby>の<ruby>平地<rt>へいち</rt></ruby>でも、<ruby>雪<rt>ゆき</rt></ruby>が<span class=\"vw\" data-ja=\"降る\" data-reading=\"ふる\" data-en=\"to fall (rain, snow)\"><ruby>降る<rt>ふる</rt></ruby></span><span class=\"vw\" data-ja=\"おそれ\" data-reading=\"おそれ\" data-en=\"a risk; a fear (that something bad may happen)\">おそれがあります</span>。"
+    },
+    {
+      "speaker": "news",
+      "text": "大阪の気象台は、26日は大阪府や奈良県でも、雪が降ると予想しています。",
+      "zh": "大阪的气象台预测，26日大阪府和奈良县也会下雪。",
+      "en": "The weather office in Osaka expects snow on the 26th in Osaka and Nara prefectures too.",
+      "ruby": "<ruby>大阪<rt>おおさか</rt></ruby>の<ruby>気象台<rt>きしょうだい</rt></ruby>は、26<ruby>日<rt>にち</rt></ruby>は<ruby>大阪府<rt>おおさかふ</rt></ruby>や<ruby>奈良県<rt>ならけん</rt></ruby>でも、<ruby>雪<rt>ゆき</rt></ruby>が<span class=\"vw\" data-ja=\"降る\" data-reading=\"ふる\" data-en=\"to fall (rain, snow)\"><ruby>降る<rt>ふる</rt></ruby></span>と<ruby>予想<rt>よそう</rt></ruby>しています。"
+    },
+    {
+      "speaker": "news",
+      "text": "京都府や兵庫県では、26日の午後から27日にかけて、警報が出るような大雪になる可能性があります。",
+      "zh": "京都府和兵库县从26日下午到27日，可能会下达到发布警报程度的大雪。",
+      "en": "In Kyoto and Hyogo prefectures, from the afternoon of the 26th to the 27th, snow could be heavy enough for warnings.",
+      "ruby": "<ruby>京都府<rt>きょうとふ</rt></ruby>や<ruby>兵庫県<rt>ひょうごけん</rt></ruby>では、26<ruby>日<rt>にち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>から27<ruby>日<rt>にち</rt></ruby>にかけて、<ruby>警報<rt>けいほう</rt></ruby>が<ruby>出る<rt>でる</rt></ruby>ような<span class=\"vw\" data-ja=\"大雪\" data-reading=\"おおゆき\" data-en=\"heavy snow\"><ruby>大雪<rt>おおゆき</rt></ruby></span>になる<ruby>可能性<rt>かのうせい</rt></ruby>があります。"
+    },
+    {
+      "speaker": "news",
+      "text": "この寒さは、年末年始の間、強くなったり弱くなったりしながら、続くかもしれません。",
+      "zh": "这股寒冷在年末年初期间，可能会时强时弱地持续下去。",
+      "en": "This cold may continue through the New Year holidays, getting stronger and weaker.",
+      "ruby": "この<ruby>寒さ<rt>さむさ</rt></ruby>は、<span class=\"vw\" data-ja=\"年末年始\" data-reading=\"ねんまつねんし\" data-en=\"the year-end and New Year holidays\"><ruby>年末年始<rt>ねんまつねんし</rt></ruby></span>の<ruby>間<rt>あいだ</rt></ruby>、<ruby>強く<rt>つよく</rt></ruby>なったり<ruby>弱く<rt>よわく</rt></ruby>なったりしながら、<span class=\"vw\" data-ja=\"続く\" data-reading=\"つづく\" data-en=\"to continue; to go on\"><ruby>続く<rt>つづく</rt></ruby></span>かもしれません。"
+    },
+    {
+      "speaker": "news",
+      "text": "北海道や東北の日本海側では、30日ごろから、また大雪になるおそれがあります。",
+      "zh": "北海道和东北的日本海一侧，从30日前后起，可能会再次下大雪。",
+      "en": "On the Sea of Japan side of Hokkaido and Tohoku, heavy snow may come again from around the 30th.",
+      "ruby": "<ruby>北海道<rt>ほっかいどう</rt></ruby>や<ruby>東北<rt>とうほく</rt></ruby>の<ruby>日本海側<rt>にほんかいがわ</rt></ruby>では、30<ruby>日<rt>にち</rt></ruby>ごろから、また<span class=\"vw\" data-ja=\"大雪\" data-reading=\"おおゆき\" data-en=\"heavy snow\"><ruby>大雪<rt>おおゆき</rt></ruby></span>になるおそれがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "ちょうど、ふるさとに帰る人が多い時期で、電車や車に影響が出るおそれがあります。",
+      "zh": "正好是很多人回老家的时期，电车和汽车可能会受到影响。",
+      "en": "It is just the time when many people go back to their hometowns, so trains and cars may be affected.",
+      "ruby": "ちょうど、<span class=\"vw\" data-ja=\"ふるさと\" data-reading=\"ふるさと\" data-en=\"hometown\">ふるさとに</span><ruby>帰る<rt>かえる</rt></ruby><ruby>人<rt>ひと</rt></ruby>が<ruby>多い<rt>おおい</rt></ruby><ruby>時期<rt>じき</rt></ruby>で、<ruby>電車<rt>でんしゃ</rt></ruby>や<ruby>車<rt>くるま</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出る<rt>でる</rt></ruby><span class=\"vw\" data-ja=\"おそれ\" data-reading=\"おそれ\" data-en=\"a risk; a fear (that something bad may happen)\">おそれがあります</span>。"
+    },
+    {
+      "speaker": "news",
+      "text": "気象予報士は、車を運転する人は冬用のタイヤを使って、新しい情報を確認するように話しています。",
+      "tts": "気象予報士は、車を運転する人は、ふゆようのタイヤを使って、新しい情報を確認するように話しています。",
+      "zh": "气象预报员提醒，开车的人要使用冬季轮胎，并确认最新的信息。",
+      "en": "A weather forecaster says people who drive should use winter tires and check the latest information.",
+      "ruby": "<ruby>気象<rt>きしょう</rt></ruby><ruby>予報<rt>よほう</rt></ruby><ruby>士<rt>し</rt></ruby>は、<ruby>車<rt>くるま</rt></ruby>を<ruby>運転<rt>うんてん</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>は<ruby>冬用<rt>ふゆよう</rt></ruby>のタイヤを<ruby>使って<rt>つかって</rt></ruby>、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>を<span class=\"vw\" data-ja=\"確認する\" data-reading=\"かくにんする\" data-en=\"to check; to make sure\"><ruby>確認す<rt>かくにんす</rt></ruby>るように</span><ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "気象庁は24日、26日から27日にかけて、日本海側を中心に、広い範囲で大雪になるおそれがあると発表しました。",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は<ruby>24日<rt>にじゅうよっか</rt></ruby>、26<ruby>日<rt>にち</rt></ruby>から27<ruby>日<rt>にち</rt></ruby>にかけて、<ruby>日本海側<rt>にほんかいがわ</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に、<ruby>広い<rt>ひろい</rt></ruby><ruby>範囲<rt>はんい</rt></ruby>で<span class=\"vw\" data-ja=\"大雪\" data-reading=\"おおゆき\" data-en=\"heavy snow\"><ruby>大雪<rt>おおゆき</rt></ruby></span>になるおそれがあると<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The weather agency said that from the twenty-sixth to the twenty-seventh, there could be heavy snow over a wide area, mostly on the side of Japan that faces the Sea of Japan."
+    },
+    {
+      "speaker": "vocab",
+      "text": "大雪",
+      "ruby": "<span class=\"vw\" data-ja=\"大雪\" data-reading=\"おおゆき\" data-en=\"heavy snow\"><ruby>大雪<rt>おおゆき</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means heavy snow, a lot of snow."
+    },
+    {
+      "speaker": "vocab",
+      "text": "おそれ",
+      "ruby": "<span class=\"vw\" data-ja=\"おそれ\" data-reading=\"おそれ\" data-en=\"a risk; a fear (that something bad may happen)\">おそれ</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a risk, or a fear that something bad may happen."
+    },
+    {
+      "speaker": "slow",
+      "text": "冬の、とても冷たい空気が、日本の上に入ってくるためです。",
+      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>の、とても<ruby>冷たい<rt>つめたい</rt></ruby><ruby>空気<rt>くうき</rt></ruby>が、<ruby>日本<rt>にほん</rt></ruby>の<ruby>上に<rt>うえに</rt></ruby><ruby>入<rt>はい</rt></ruby>ってくるためです。"
+    },
+    {
+      "speaker": "host",
+      "text": "This is because strong, cold winter air is coming in over Japan."
+    },
+    {
+      "speaker": "slow",
+      "text": "北陸から山陰では、短い時間に、雪がたくさん降るかもしれません。",
+      "ruby": "<ruby>北陸<rt>ほくりく</rt></ruby>から<ruby>山陰<rt>さんいん</rt></ruby>では、<ruby>短い<rt>みじかい</rt></ruby><ruby>時間<rt>じかん</rt></ruby>に、<ruby>雪<rt>ゆき</rt></ruby>がたくさん<span class=\"vw\" data-ja=\"降る\" data-reading=\"ふる\" data-en=\"to fall (rain, snow)\"><ruby>降る<rt>ふる</rt></ruby></span>かもしれません。"
+    },
+    {
+      "speaker": "host",
+      "text": "In the areas along the west coast of central and western Japan, a lot of snow may fall in a short time."
+    },
+    {
+      "speaker": "vocab",
+      "text": "降る",
+      "ruby": "<span class=\"vw\" data-ja=\"降る\" data-reading=\"ふる\" data-en=\"to fall (rain, snow)\"><ruby>降る<rt>ふる</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to fall, for rain or snow."
+    },
+    {
+      "speaker": "slow",
+      "text": "太平洋側の平地でも、雪が降るおそれがあります。",
+      "ruby": "<ruby>太平洋側<rt>たいへいようがわ</rt></ruby>の<ruby>平地<rt>へいち</rt></ruby>でも、<ruby>雪<rt>ゆき</rt></ruby>が<span class=\"vw\" data-ja=\"降る\" data-reading=\"ふる\" data-en=\"to fall (rain, snow)\"><ruby>降る<rt>ふる</rt></ruby></span><span class=\"vw\" data-ja=\"おそれ\" data-reading=\"おそれ\" data-en=\"a risk; a fear (that something bad may happen)\">おそれがあります</span>。"
+    },
+    {
+      "speaker": "host",
+      "text": "Even on the low, flat land on the Pacific side, snow may fall."
+    },
+    {
+      "speaker": "slow",
+      "text": "大阪の気象台は、26日は大阪府や奈良県でも、雪が降ると予想しています。",
+      "ruby": "<ruby>大阪<rt>おおさか</rt></ruby>の<ruby>気象台<rt>きしょうだい</rt></ruby>は、26<ruby>日<rt>にち</rt></ruby>は<ruby>大阪府<rt>おおさかふ</rt></ruby>や<ruby>奈良県<rt>ならけん</rt></ruby>でも、<ruby>雪<rt>ゆき</rt></ruby>が<span class=\"vw\" data-ja=\"降る\" data-reading=\"ふる\" data-en=\"to fall (rain, snow)\"><ruby>降る<rt>ふる</rt></ruby></span>と<ruby>予想<rt>よそう</rt></ruby>しています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The weather office in Osaka expects snow on the twenty-sixth, even in Osaka and Nara."
+    },
+    {
+      "speaker": "vocab",
+      "text": "予想する",
+      "ruby": "<span class=\"vw\" data-ja=\"予想する\" data-reading=\"よそうする\" data-en=\"to expect; to forecast\"><ruby>予想<rt>よそう</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to expect, or to forecast."
+    },
+    {
+      "speaker": "slow",
+      "text": "京都府や兵庫県では、26日の午後から27日にかけて、警報が出るような大雪になる可能性があります。",
+      "ruby": "<ruby>京都府<rt>きょうとふ</rt></ruby>や<ruby>兵庫県<rt>ひょうごけん</rt></ruby>では、26<ruby>日<rt>にち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>から27<ruby>日<rt>にち</rt></ruby>にかけて、<ruby>警報<rt>けいほう</rt></ruby>が<ruby>出る<rt>でる</rt></ruby>ような<span class=\"vw\" data-ja=\"大雪\" data-reading=\"おおゆき\" data-en=\"heavy snow\"><ruby>大雪<rt>おおゆき</rt></ruby></span>になる<ruby>可能性<rt>かのうせい</rt></ruby>があります。"
+    },
+    {
+      "speaker": "host",
+      "text": "In Kyoto and Hyogo, from the afternoon of the twenty-sixth to the twenty-seventh, the snow could be heavy enough for official warnings."
+    },
+    {
+      "speaker": "slow",
+      "text": "この寒さは、年末年始の間、強くなったり弱くなったりしながら、続くかもしれません。",
+      "ruby": "この<ruby>寒さ<rt>さむさ</rt></ruby>は、<span class=\"vw\" data-ja=\"年末年始\" data-reading=\"ねんまつねんし\" data-en=\"the year-end and New Year holidays\"><ruby>年末年始<rt>ねんまつねんし</rt></ruby></span>の<ruby>間<rt>あいだ</rt></ruby>、<ruby>強く<rt>つよく</rt></ruby>なったり<ruby>弱く<rt>よわく</rt></ruby>なったりしながら、<span class=\"vw\" data-ja=\"続く\" data-reading=\"つづく\" data-en=\"to continue; to go on\"><ruby>続く<rt>つづく</rt></ruby></span>かもしれません。"
+    },
+    {
+      "speaker": "host",
+      "text": "This cold may go on through the year-end and New Year holidays, sometimes stronger and sometimes weaker."
+    },
+    {
+      "speaker": "vocab",
+      "text": "年末年始",
+      "ruby": "<span class=\"vw\" data-ja=\"年末年始\" data-reading=\"ねんまつねんし\" data-en=\"the year-end and New Year holidays\"><ruby>年末年始<rt>ねんまつねんし</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means the end of the year and the start of the new year, the holiday season."
+    },
+    {
+      "speaker": "vocab",
+      "text": "続く",
+      "ruby": "<span class=\"vw\" data-ja=\"続く\" data-reading=\"つづく\" data-en=\"to continue; to go on\"><ruby>続く<rt>つづく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to continue, or to go on."
+    },
+    {
+      "speaker": "slow",
+      "text": "北海道や東北の日本海側では、30日ごろから、また大雪になるおそれがあります。",
+      "ruby": "<ruby>北海道<rt>ほっかいどう</rt></ruby>や<ruby>東北<rt>とうほく</rt></ruby>の<ruby>日本海側<rt>にほんかいがわ</rt></ruby>では、30<ruby>日<rt>にち</rt></ruby>ごろから、また<span class=\"vw\" data-ja=\"大雪\" data-reading=\"おおゆき\" data-en=\"heavy snow\"><ruby>大雪<rt>おおゆき</rt></ruby></span>になるおそれがあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "In the far north, on the Sea of Japan side, heavy snow may come again from around the thirtieth."
+    },
+    {
+      "speaker": "slow",
+      "text": "ちょうど、ふるさとに帰る人が多い時期で、電車や車に影響が出るおそれがあります。",
+      "ruby": "ちょうど、<span class=\"vw\" data-ja=\"ふるさと\" data-reading=\"ふるさと\" data-en=\"hometown\">ふるさとに</span><ruby>帰る<rt>かえる</rt></ruby><ruby>人<rt>ひと</rt></ruby>が<ruby>多い<rt>おおい</rt></ruby><ruby>時期<rt>じき</rt></ruby>で、<ruby>電車<rt>でんしゃ</rt></ruby>や<ruby>車<rt>くるま</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出る<rt>でる</rt></ruby><span class=\"vw\" data-ja=\"おそれ\" data-reading=\"おそれ\" data-en=\"a risk; a fear (that something bad may happen)\">おそれがあります</span>。"
+    },
+    {
+      "speaker": "host",
+      "text": "It's just the time when many people go back to their hometowns, so trains and cars may be affected."
+    },
+    {
+      "speaker": "vocab",
+      "text": "ふるさと",
+      "ruby": "<span class=\"vw\" data-ja=\"ふるさと\" data-reading=\"ふるさと\" data-en=\"hometown\">ふるさと</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means your hometown, the place you come from."
+    },
+    {
+      "speaker": "slow",
+      "text": "気象予報士は、車を運転する人は冬用のタイヤを使って、新しい情報を確認するように話しています。",
+      "tts": "気象予報士は、車を運転する人は、ふゆようのタイヤを使って、新しい情報を確認するように話しています。",
+      "ruby": "<ruby>気象<rt>きしょう</rt></ruby><ruby>予報<rt>よほう</rt></ruby><ruby>士<rt>し</rt></ruby>は、<ruby>車<rt>くるま</rt></ruby>を<ruby>運転<rt>うんてん</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>は<ruby>冬用<rt>ふゆよう</rt></ruby>のタイヤを<ruby>使って<rt>つかって</rt></ruby>、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>を<span class=\"vw\" data-ja=\"確認する\" data-reading=\"かくにんする\" data-en=\"to check; to make sure\"><ruby>確認す<rt>かくにんす</rt></ruby>るように</span><ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "A weather forecaster says that drivers should use winter tires and check the newest information."
+    },
+    {
+      "speaker": "vocab",
+      "text": "確認する",
+      "ruby": "<span class=\"vw\" data-ja=\"確認する\" data-reading=\"かくにんする\" data-en=\"to check; to make sure\"><ruby>確認す<rt>かくにんす</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to check, or to make sure."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "気象庁は24日、26日から27日にかけて、日本海側を中心に、広い範囲で大雪になるおそれがあると発表しました。",
+      "zh": "日本气象厅24日发布消息称，26日至27日，以日本海一侧为中心，大范围地区可能会下大雪。",
+      "en": "On the 24th, the Japan Meteorological Agency said heavy snow could fall over a wide area from the 26th to the 27th, mainly on the Sea of Japan side.",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は<ruby>24日<rt>にじゅうよっか</rt></ruby>、26<ruby>日<rt>にち</rt></ruby>から27<ruby>日<rt>にち</rt></ruby>にかけて、<ruby>日本海側<rt>にほんかいがわ</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に、<ruby>広い<rt>ひろい</rt></ruby><ruby>範囲<rt>はんい</rt></ruby>で<span class=\"vw\" data-ja=\"大雪\" data-reading=\"おおゆき\" data-en=\"heavy snow\"><ruby>大雪<rt>おおゆき</rt></ruby></span>になるおそれがあると<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "冬の、とても冷たい空気が、日本の上に入ってくるためです。",
+      "zh": "这是因为强烈的冬季冷空气将进入日本上空。",
+      "en": "This is because strong winter cold air is coming in over Japan.",
+      "ruby": "<ruby>冬<rt>ふゆ</rt></ruby>の、とても<ruby>冷たい<rt>つめたい</rt></ruby><ruby>空気<rt>くうき</rt></ruby>が、<ruby>日本<rt>にほん</rt></ruby>の<ruby>上に<rt>うえに</rt></ruby><ruby>入<rt>はい</rt></ruby>ってくるためです。"
+    },
+    {
+      "speaker": "news",
+      "text": "北陸から山陰では、短い時間に、雪がたくさん降るかもしれません。",
+      "zh": "从北陆到山阴一带，短时间内可能会下很多雪。",
+      "en": "From Hokuriku to San'in, a lot of snow may fall in a short time.",
+      "ruby": "<ruby>北陸<rt>ほくりく</rt></ruby>から<ruby>山陰<rt>さんいん</rt></ruby>では、<ruby>短い<rt>みじかい</rt></ruby><ruby>時間<rt>じかん</rt></ruby>に、<ruby>雪<rt>ゆき</rt></ruby>がたくさん<span class=\"vw\" data-ja=\"降る\" data-reading=\"ふる\" data-en=\"to fall (rain, snow)\"><ruby>降る<rt>ふる</rt></ruby></span>かもしれません。"
+    },
+    {
+      "speaker": "news",
+      "text": "太平洋側の平地でも、雪が降るおそれがあります。",
+      "zh": "在太平洋一侧的平原地区，也有可能下雪。",
+      "en": "Snow may fall even on flat land on the Pacific side.",
+      "ruby": "<ruby>太平洋側<rt>たいへいようがわ</rt></ruby>の<ruby>平地<rt>へいち</rt></ruby>でも、<ruby>雪<rt>ゆき</rt></ruby>が<span class=\"vw\" data-ja=\"降る\" data-reading=\"ふる\" data-en=\"to fall (rain, snow)\"><ruby>降る<rt>ふる</rt></ruby></span><span class=\"vw\" data-ja=\"おそれ\" data-reading=\"おそれ\" data-en=\"a risk; a fear (that something bad may happen)\">おそれがあります</span>。"
+    },
+    {
+      "speaker": "news",
+      "text": "大阪の気象台は、26日は大阪府や奈良県でも、雪が降ると予想しています。",
+      "zh": "大阪的气象台预测，26日大阪府和奈良县也会下雪。",
+      "en": "The weather office in Osaka expects snow on the 26th in Osaka and Nara prefectures too.",
+      "ruby": "<ruby>大阪<rt>おおさか</rt></ruby>の<ruby>気象台<rt>きしょうだい</rt></ruby>は、26<ruby>日<rt>にち</rt></ruby>は<ruby>大阪府<rt>おおさかふ</rt></ruby>や<ruby>奈良県<rt>ならけん</rt></ruby>でも、<ruby>雪<rt>ゆき</rt></ruby>が<span class=\"vw\" data-ja=\"降る\" data-reading=\"ふる\" data-en=\"to fall (rain, snow)\"><ruby>降る<rt>ふる</rt></ruby></span>と<ruby>予想<rt>よそう</rt></ruby>しています。"
+    },
+    {
+      "speaker": "news",
+      "text": "京都府や兵庫県では、26日の午後から27日にかけて、警報が出るような大雪になる可能性があります。",
+      "zh": "京都府和兵库县从26日下午到27日，可能会下达到发布警报程度的大雪。",
+      "en": "In Kyoto and Hyogo prefectures, from the afternoon of the 26th to the 27th, snow could be heavy enough for warnings.",
+      "ruby": "<ruby>京都府<rt>きょうとふ</rt></ruby>や<ruby>兵庫県<rt>ひょうごけん</rt></ruby>では、26<ruby>日<rt>にち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>から27<ruby>日<rt>にち</rt></ruby>にかけて、<ruby>警報<rt>けいほう</rt></ruby>が<ruby>出る<rt>でる</rt></ruby>ような<span class=\"vw\" data-ja=\"大雪\" data-reading=\"おおゆき\" data-en=\"heavy snow\"><ruby>大雪<rt>おおゆき</rt></ruby></span>になる<ruby>可能性<rt>かのうせい</rt></ruby>があります。"
+    },
+    {
+      "speaker": "news",
+      "text": "この寒さは、年末年始の間、強くなったり弱くなったりしながら、続くかもしれません。",
+      "zh": "这股寒冷在年末年初期间，可能会时强时弱地持续下去。",
+      "en": "This cold may continue through the New Year holidays, getting stronger and weaker.",
+      "ruby": "この<ruby>寒さ<rt>さむさ</rt></ruby>は、<span class=\"vw\" data-ja=\"年末年始\" data-reading=\"ねんまつねんし\" data-en=\"the year-end and New Year holidays\"><ruby>年末年始<rt>ねんまつねんし</rt></ruby></span>の<ruby>間<rt>あいだ</rt></ruby>、<ruby>強く<rt>つよく</rt></ruby>なったり<ruby>弱く<rt>よわく</rt></ruby>なったりしながら、<span class=\"vw\" data-ja=\"続く\" data-reading=\"つづく\" data-en=\"to continue; to go on\"><ruby>続く<rt>つづく</rt></ruby></span>かもしれません。"
+    },
+    {
+      "speaker": "news",
+      "text": "北海道や東北の日本海側では、30日ごろから、また大雪になるおそれがあります。",
+      "zh": "北海道和东北的日本海一侧，从30日前后起，可能会再次下大雪。",
+      "en": "On the Sea of Japan side of Hokkaido and Tohoku, heavy snow may come again from around the 30th.",
+      "ruby": "<ruby>北海道<rt>ほっかいどう</rt></ruby>や<ruby>東北<rt>とうほく</rt></ruby>の<ruby>日本海側<rt>にほんかいがわ</rt></ruby>では、30<ruby>日<rt>にち</rt></ruby>ごろから、また<span class=\"vw\" data-ja=\"大雪\" data-reading=\"おおゆき\" data-en=\"heavy snow\"><ruby>大雪<rt>おおゆき</rt></ruby></span>になるおそれがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "ちょうど、ふるさとに帰る人が多い時期で、電車や車に影響が出るおそれがあります。",
+      "zh": "正好是很多人回老家的时期，电车和汽车可能会受到影响。",
+      "en": "It is just the time when many people go back to their hometowns, so trains and cars may be affected.",
+      "ruby": "ちょうど、<span class=\"vw\" data-ja=\"ふるさと\" data-reading=\"ふるさと\" data-en=\"hometown\">ふるさとに</span><ruby>帰る<rt>かえる</rt></ruby><ruby>人<rt>ひと</rt></ruby>が<ruby>多い<rt>おおい</rt></ruby><ruby>時期<rt>じき</rt></ruby>で、<ruby>電車<rt>でんしゃ</rt></ruby>や<ruby>車<rt>くるま</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出る<rt>でる</rt></ruby><span class=\"vw\" data-ja=\"おそれ\" data-reading=\"おそれ\" data-en=\"a risk; a fear (that something bad may happen)\">おそれがあります</span>。"
+    },
+    {
+      "speaker": "news",
+      "text": "気象予報士は、車を運転する人は冬用のタイヤを使って、新しい情報を確認するように話しています。",
+      "tts": "気象予報士は、車を運転する人は、ふゆようのタイヤを使って、新しい情報を確認するように話しています。",
+      "zh": "气象预报员提醒，开车的人要使用冬季轮胎，并确认最新的信息。",
+      "en": "A weather forecaster says people who drive should use winter tires and check the latest information.",
+      "ruby": "<ruby>気象<rt>きしょう</rt></ruby><ruby>予報<rt>よほう</rt></ruby><ruby>士<rt>し</rt></ruby>は、<ruby>車<rt>くるま</rt></ruby>を<ruby>運転<rt>うんてん</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>は<ruby>冬用<rt>ふゆよう</rt></ruby>のタイヤを<ruby>使って<rt>つかって</rt></ruby>、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>を<span class=\"vw\" data-ja=\"確認する\" data-reading=\"かくにんする\" data-en=\"to check; to make sure\"><ruby>確認す<rt>かくにんす</rt></ruby>るように</span><ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen to each question and try to answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "大雪になるおそれがあるのは、何日から何日ですか。",
+      "ruby": "<span class=\"vw\" data-ja=\"大雪\" data-reading=\"おおゆき\" data-en=\"heavy snow\"><ruby>大雪<rt>おおゆき</rt></ruby></span>になるおそれがあるのは、<ruby>何日<rt>なんにち</rt></ruby>から<ruby>何日<rt>なんにち</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "From the twenty-sixth to the twenty-seventh."
+    },
+    {
+      "speaker": "slow",
+      "text": "26日は、大阪府と、どこで雪が降ると予想されていますか。",
+      "ruby": "26<ruby>日<rt>にち</rt></ruby>は、<ruby>大阪府<rt>おおさかふ</rt></ruby>と、どこで<ruby>雪<rt>ゆき</rt></ruby>が<span class=\"vw\" data-ja=\"降る\" data-reading=\"ふる\" data-en=\"to fall (rain, snow)\"><ruby>降る<rt>ふる</rt></ruby></span>と<ruby>予想<rt>よそう</rt></ruby>されていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "In Nara."
+    },
+    {
+      "speaker": "slow",
+      "text": "北海道や東北の日本海側では、何日ごろから、また大雪になるおそれがありますか。",
+      "ruby": "<ruby>北海道<rt>ほっかいどう</rt></ruby>や<ruby>東北<rt>とうほく</rt></ruby>の<ruby>日本海側<rt>にほんかいがわ</rt></ruby>では、<ruby>何日<rt>なんにち</rt></ruby>ごろから、また<span class=\"vw\" data-ja=\"大雪\" data-reading=\"おおゆき\" data-en=\"heavy snow\"><ruby>大雪<rt>おおゆき</rt></ruby></span>になるおそれがありますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "From around the thirtieth."
+    },
+    {
+      "speaker": "slow",
+      "text": "車を運転する人は、どんなタイヤを使いますか。",
+      "ruby": "<ruby>車<rt>くるま</rt></ruby>を<ruby>運転<rt>うんてん</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>は、どんなタイヤを<ruby>使い<rt>つかい</rt></ruby>ますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Winter tires."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
