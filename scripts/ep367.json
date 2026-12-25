@@ -1,0 +1,503 @@
+{
+  "episode": 367,
+  "title": "クリスマスイブにコーヒー店へシカ、4時間半後につかまえる",
+  "titleZh": "平安夜鹿闯进埼玉咖啡店，约4个半小时后被抓住",
+  "titleEn": "A deer walks into a coffee shop on Christmas Eve in Saitama",
+  "date": "2026-12-26",
+  "source": "NHK / 朝日新聞 / TBS",
+  "level": "N5-N4",
+  "contentVersion": "2026122601",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "避難する",
+      "reading": "ひなんする",
+      "en": "to evacuate; to move to a safe place",
+      "zh": "避难；撤离"
+    },
+    {
+      "ja": "角",
+      "reading": "つの",
+      "en": "horn; antler",
+      "zh": "角（动物的角）"
+    },
+    {
+      "ja": "血",
+      "reading": "ち",
+      "en": "blood",
+      "zh": "血"
+    },
+    {
+      "ja": "じっとする",
+      "reading": "じっとする",
+      "en": "to stay still; to not move",
+      "zh": "一动不动；待着不动"
+    },
+    {
+      "ja": "つかまえる",
+      "reading": "つかまえる",
+      "en": "to catch",
+      "zh": "抓住；捕捉"
+    },
+    {
+      "ja": "放す",
+      "reading": "はなす",
+      "en": "to let go; to release (an animal)",
+      "zh": "放开；放生（动物）"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜てきた",
+      "meaning": "came ~ing; (moved) toward here",
+      "meaningZh": "……过来了（朝说话人方向）",
+      "formation": "Verb て-form + きた",
+      "example": "店の中にシカが入ってきた。",
+      "translation": "A deer has come into the shop.",
+      "note": "Shows movement toward the speaker or the place they are in.",
+      "noteZh": "表示动作朝着说话人或其所在的地方进行。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜させる (causative)",
+      "meaning": "make / let someone do ~",
+      "meaningZh": "让……；使……（使役）",
+      "formation": "する → させる; Group 1: ない-stem + せる",
+      "example": "警察官が来て、お客さんを店の外へ避難させました。",
+      "translation": "Police officers came and moved the customers out of the shop to safety.",
+      "note": "The causative shows someone has another person do something.",
+      "noteZh": "使役形表示让别人做某事。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ということです",
+      "meaning": "it is said that ~; reportedly ~",
+      "meaningZh": "据说……",
+      "formation": "Plain form + ということです",
+      "example": "シカは、店のカウンターの内側で、じっとしていたということです。",
+      "translation": "It is said that the deer stayed still behind the shop's counter.",
+      "note": "Common in the news to pass on information from someone else.",
+      "noteZh": "新闻中常用，转述从别人那里得到的信息。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜てから",
+      "meaning": "after ~; since ~",
+      "meaningZh": "……之后；从……开始",
+      "formation": "Verb て-form + から",
+      "example": "シカが店に入ってから、およそ4時間半かかりました。",
+      "translation": "It took about four and a half hours from when the deer came into the shop.",
+      "note": "Marks the starting point of an action or a length of time.",
+      "noteZh": "表示动作或时间的起点。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜られる (passive)",
+      "meaning": "is / was ~ed",
+      "meaningZh": "被……（被动）",
+      "formation": "Group 1: ない-stem + れる (放す → 放される)",
+      "example": "シカは次の日の午前11時ごろ、東松山市の山の中に放されました。",
+      "translation": "At around 11 a.m. the next day, the deer was released into the mountains in Higashimatsuyama.",
+      "note": "The news often uses the passive when who did it is not important.",
+      "noteZh": "新闻中不强调动作执行者时常用被动。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "12月24日、クリスマスイブの夕方、埼玉県東松山市のコーヒーの店に、シカが入りました。\n12月24日平安夜的傍晚，一头鹿闯进了埼玉县东松山市的一家咖啡店。",
+    "午後5時すぎ、店の人が「店の中にシカが入ってきた」と警察に電話しました。\n下午5点多，店员打电话报警说：“有鹿进到店里来了。”",
+    "店はそのとき開いていて、中にはお客さんもいました。\n当时店正在营业，店里也有客人。",
+    "警察官が来て、お客さんを店の外へ避難させました。\n警察赶到后，让客人们撤离到了店外。\n避難する = to evacuate; to move to a safe place",
+    "シカは角がある大人のオスで、鼻や口のあたりから血が出ていました。\n这头鹿是长着角的成年公鹿，鼻子和嘴巴附近在流血。\n角 = horn; antler\n血 = blood",
+    "シカは、店のカウンターの内側で、じっとしていたということです。\n据说，这头鹿一直待在店里柜台的里面，一动不动。\nじっとする = to stay still; to not move",
+    "市の人たちは、イノシシをつかまえるときに使う、箱の形のわなを置きました。\n市里的工作人员放置了一个捕捉野猪时用的箱子形状的陷阱。\nつかまえる = to catch",
+    "そして、シカをわなのほうへ追って、午後9時40分ごろにつかまえました。\n然后他们把鹿往陷阱那边赶，在晚上9点40分左右抓住了它。",
+    "シカが店に入ってから、およそ4時間半かかりました。けがをした人はいませんでした。\n从鹿进店开始，大约花了4个半小时。没有人受伤。",
+    "シカは次の日の午前11時ごろ、東松山市の山の中に放されました。\n第二天上午11点左右，这头鹿被放回了东松山市的山里。\n放す = to let go; to release (an animal)"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today: on Christmas Eve, a coffee shop near Tokyo got a very surprising visitor. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "12月24日、クリスマスイブの夕方、埼玉県東松山市のコーヒーの店に、シカが入りました。",
+      "tts": "12月24日、クリスマスイブの夕方、埼玉県ひがしまつやま市のコーヒーの店に、シカが入りました。",
+      "zh": "12月24日平安夜的傍晚，一头鹿闯进了埼玉县东松山市的一家咖啡店。",
+      "en": "On the evening of December 24, Christmas Eve, a deer came into a coffee shop in Higashimatsuyama, Saitama Prefecture.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>24<ruby>日<rt>にち</rt></ruby>、クリスマスイブの<ruby>夕方<rt>ゆうがた</rt></ruby>、<ruby>埼玉県<rt>さいたまけん</rt></ruby><ruby>東松山<rt>ひがしまつやま</rt></ruby><ruby>市<rt>し</rt></ruby>のコーヒーの<ruby>店<rt>みせ</rt></ruby>に、シカが<ruby>入り<rt>はいり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "午後5時すぎ、店の人が「店の中にシカが入ってきた」と警察に電話しました。",
+      "zh": "下午5点多，店员打电话报警说：“有鹿进到店里来了。”",
+      "en": "Just after 5 p.m., a shop worker called the police, saying, \"A deer has come into the shop.\"",
+      "ruby": "<ruby>午後<rt>ごご</rt></ruby>5<ruby>時<rt>じ</rt></ruby>すぎ、<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が「<ruby>店<rt>みせ</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby>シカが<ruby>入っ<rt>はいっ</rt></ruby>てきた」と<ruby>警察<rt>けいさつ</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "店はそのとき開いていて、中にはお客さんもいました。",
+      "zh": "当时店正在营业，店里也有客人。",
+      "en": "The shop was open at the time, and there were customers inside.",
+      "ruby": "<ruby>店<rt>みせ</rt></ruby>はそのとき<ruby>開い<rt>あい</rt></ruby>ていて、<ruby>中に<rt>なかに</rt></ruby>はお<ruby>客<rt>きゃく</rt></ruby>さんもいました。",
+      "tts": "店はそのときあいていて、中にはお客さんもいました。"
+    },
+    {
+      "speaker": "news",
+      "text": "警察官が来て、お客さんを店の外へ避難させました。",
+      "zh": "警察赶到后，让客人们撤离到了店外。",
+      "en": "Police officers came and moved the customers out of the shop to safety.",
+      "ruby": "<ruby>警察官<rt>けいさつかん</rt></ruby>が<ruby>来て<rt>きて</rt></ruby>、お<ruby>客<rt>きゃく</rt></ruby>さんを<ruby>店<rt>みせ</rt></ruby>の<ruby>外<rt>そと</rt></ruby>へ<ruby>避難<rt>ひなん</rt></ruby>させました。"
+    },
+    {
+      "speaker": "news",
+      "text": "シカは角がある大人のオスで、鼻や口のあたりから血が出ていました。",
+      "zh": "这头鹿是长着角的成年公鹿，鼻子和嘴巴附近在流血。",
+      "en": "The deer was an adult male with antlers, and it was bleeding from around its nose and mouth.",
+      "ruby": "シカは<span class=\"vw\" data-ja=\"角\" data-reading=\"つの\" data-en=\"horn; antler\"><ruby>角<rt>つの</rt></ruby></span>がある<ruby>大人<rt>おとな</rt></ruby>のオスで、<ruby>鼻<rt>はな</rt></ruby>や<ruby>口<rt>くち</rt></ruby>のあたりから<span class=\"vw\" data-ja=\"血\" data-reading=\"ち\" data-en=\"blood\"><ruby>血が<rt>ちが</rt></ruby></span><ruby>出て<rt>でて</rt></ruby>いました。",
+      "tts": "シカはつのがある大人のオスで、鼻や口のあたりから血が出ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "シカは、店のカウンターの内側で、じっとしていたということです。",
+      "zh": "据说，这头鹿一直待在店里柜台的里面，一动不动。",
+      "en": "It is said that the deer stayed still behind the shop's counter.",
+      "ruby": "シカは、<ruby>店<rt>みせ</rt></ruby>のカウンターの<ruby>内側<rt>うちがわ</rt></ruby>で、じっとしていたということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "市の人たちは、イノシシをつかまえるときに使う、箱の形のわなを置きました。",
+      "zh": "市里的工作人员放置了一个捕捉野猪时用的箱子形状的陷阱。",
+      "en": "City workers set up a box-shaped trap, the kind used to catch wild boars.",
+      "ruby": "<ruby>市<rt>し</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは、イノシシをつかまえるときに<ruby>使う<rt>つかう</rt></ruby>、<ruby>箱<rt>はこ</rt></ruby>の<ruby>形<rt>かたち</rt></ruby>のわなを<ruby>置き<rt>おき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "そして、シカをわなのほうへ追って、午後9時40分ごろにつかまえました。",
+      "zh": "然后他们把鹿往陷阱那边赶，在晚上9点40分左右抓住了它。",
+      "en": "Then they drove the deer toward the trap and caught it at around 9:40 p.m.",
+      "ruby": "そして、シカをわなのほうへ<ruby>追っ<rt>おっ</rt></ruby>て、<ruby>午後<rt>ごご</rt></ruby>9<ruby>時<rt>じ</rt></ruby>40<ruby>分<rt>ふん</rt></ruby>ごろにつかまえました。"
+    },
+    {
+      "speaker": "news",
+      "text": "シカが店に入ってから、およそ4時間半かかりました。けがをした人はいませんでした。",
+      "zh": "从鹿进店开始，大约花了4个半小时。没有人受伤。",
+      "en": "It took about four and a half hours from when the deer came into the shop. No one was hurt.",
+      "ruby": "シカが<ruby>店<rt>みせ</rt></ruby>に<ruby>入っ<rt>はいっ</rt></ruby>てから、およそ4<ruby>時間半<rt>じかんはん</rt></ruby>かかりました。けがをした<ruby>人<rt>ひと</rt></ruby>はいませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "シカは次の日の午前11時ごろ、東松山市の山の中に放されました。",
+      "tts": "シカは次の日の午前11時ごろ、ひがしまつやま市の山の中に放されました。",
+      "zh": "第二天上午11点左右，这头鹿被放回了东松山市的山里。",
+      "en": "At around 11 a.m. the next day, the deer was released into the mountains in Higashimatsuyama.",
+      "ruby": "シカは<ruby>次の<rt>つぎの</rt></ruby><ruby>日<rt>ひ</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>11<ruby>時<rt>じ</rt></ruby>ごろ、<ruby>東松山<rt>ひがしまつやま</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>山<rt>やま</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby><ruby>放さ<rt>はなさ</rt></ruby>れました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月24日、クリスマスイブの夕方、埼玉県東松山市のコーヒーの店に、シカが入りました。",
+      "tts": "12月24日、クリスマスイブの夕方、埼玉県ひがしまつやま市のコーヒーの店に、シカが入りました。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>24<ruby>日<rt>にち</rt></ruby>、クリスマスイブの<ruby>夕方<rt>ゆうがた</rt></ruby>、<ruby>埼玉県<rt>さいたまけん</rt></ruby><ruby>東松山<rt>ひがしまつやま</rt></ruby><ruby>市<rt>し</rt></ruby>のコーヒーの<ruby>店<rt>みせ</rt></ruby>に、シカが<ruby>入り<rt>はいり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the evening of December twenty-fourth, Christmas Eve, a deer walked into a coffee shop in Saitama, near Tokyo."
+    },
+    {
+      "speaker": "slow",
+      "text": "午後5時すぎ、店の人が「店の中にシカが入ってきた」と警察に電話しました。",
+      "ruby": "<ruby>午後<rt>ごご</rt></ruby>5<ruby>時<rt>じ</rt></ruby>すぎ、<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が「<ruby>店<rt>みせ</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby>シカが<ruby>入っ<rt>はいっ</rt></ruby>てきた」と<ruby>警察<rt>けいさつ</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Just after five in the afternoon, a shop worker called the police and said, a deer has come into the shop."
+    },
+    {
+      "speaker": "slow",
+      "text": "店はそのとき開いていて、中にはお客さんもいました。",
+      "ruby": "<ruby>店<rt>みせ</rt></ruby>はそのとき<ruby>開い<rt>あい</rt></ruby>ていて、<ruby>中に<rt>なかに</rt></ruby>はお<ruby>客<rt>きゃく</rt></ruby>さんもいました。",
+      "tts": "店はそのときあいていて、中にはお客さんもいました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The shop was open at that time, and there were customers inside."
+    },
+    {
+      "speaker": "slow",
+      "text": "警察官が来て、お客さんを店の外へ避難させました。",
+      "ruby": "<ruby>警察官<rt>けいさつかん</rt></ruby>が<ruby>来て<rt>きて</rt></ruby>、お<ruby>客<rt>きゃく</rt></ruby>さんを<ruby>店<rt>みせ</rt></ruby>の<ruby>外<rt>そと</rt></ruby>へ<ruby>避難<rt>ひなん</rt></ruby>させました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Police officers came and moved the customers outside, to a safe place."
+    },
+    {
+      "speaker": "vocab",
+      "text": "避難する",
+      "ruby": "<span class=\"vw\" data-ja=\"避難する\" data-reading=\"ひなんする\" data-en=\"to evacuate; to move to a safe place\"><ruby>避難<rt>ひなん</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to evacuate, to move to a safe place. You will hear it a lot in news about earthquakes and storms."
+    },
+    {
+      "speaker": "slow",
+      "text": "シカは角がある大人のオスで、鼻や口のあたりから血が出ていました。",
+      "ruby": "シカは<span class=\"vw\" data-ja=\"角\" data-reading=\"つの\" data-en=\"horn; antler\"><ruby>角<rt>つの</rt></ruby></span>がある<ruby>大人<rt>おとな</rt></ruby>のオスで、<ruby>鼻<rt>はな</rt></ruby>や<ruby>口<rt>くち</rt></ruby>のあたりから<span class=\"vw\" data-ja=\"血\" data-reading=\"ち\" data-en=\"blood\"><ruby>血が<rt>ちが</rt></ruby></span><ruby>出て<rt>でて</rt></ruby>いました。",
+      "tts": "シカはつのがある大人のオスで、鼻や口のあたりから血が出ていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The deer was a grown male with antlers, and blood was coming from around its nose and mouth."
+    },
+    {
+      "speaker": "vocab",
+      "text": "角",
+      "ruby": "<span class=\"vw\" data-ja=\"角\" data-reading=\"つの\" data-en=\"horn; antler\"><ruby>角<rt>つの</rt></ruby></span>",
+      "tts": "つの"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a horn, like the antlers on a deer's head."
+    },
+    {
+      "speaker": "vocab",
+      "text": "血",
+      "ruby": "<span class=\"vw\" data-ja=\"血\" data-reading=\"ち\" data-en=\"blood\"><ruby>血<rt>ち</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means blood."
+    },
+    {
+      "speaker": "slow",
+      "text": "シカは、店のカウンターの内側で、じっとしていたということです。",
+      "ruby": "シカは、<ruby>店<rt>みせ</rt></ruby>のカウンターの<ruby>内側<rt>うちがわ</rt></ruby>で、じっとしていたということです。"
+    },
+    {
+      "speaker": "host",
+      "text": "It is said the deer stayed very still behind the shop counter."
+    },
+    {
+      "speaker": "vocab",
+      "text": "じっとする",
+      "ruby": "<span class=\"vw\" data-ja=\"じっとする\" data-reading=\"じっとする\" data-en=\"to stay still; to not move\">じっとする</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to stay still and not move at all."
+    },
+    {
+      "speaker": "slow",
+      "text": "市の人たちは、イノシシをつかまえるときに使う、箱の形のわなを置きました。",
+      "ruby": "<ruby>市<rt>し</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは、イノシシをつかまえるときに<ruby>使う<rt>つかう</rt></ruby>、<ruby>箱<rt>はこ</rt></ruby>の<ruby>形<rt>かたち</rt></ruby>のわなを<ruby>置き<rt>おき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "City workers put down a trap shaped like a box. It is the kind they use to catch wild boars."
+    },
+    {
+      "speaker": "vocab",
+      "text": "つかまえる",
+      "ruby": "<span class=\"vw\" data-ja=\"つかまえる\" data-reading=\"つかまえる\" data-en=\"to catch\">つかまえる</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to catch, like catching an animal or a ball."
+    },
+    {
+      "speaker": "slow",
+      "text": "そして、シカをわなのほうへ追って、午後9時40分ごろにつかまえました。",
+      "ruby": "そして、シカをわなのほうへ<ruby>追っ<rt>おっ</rt></ruby>て、<ruby>午後<rt>ごご</rt></ruby>9<ruby>時<rt>じ</rt></ruby>40<ruby>分<rt>ふん</rt></ruby>ごろにつかまえました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Then they slowly pushed the deer toward the trap, and caught it at around nine forty at night."
+    },
+    {
+      "speaker": "slow",
+      "text": "シカが店に入ってから、およそ4時間半かかりました。けがをした人はいませんでした。",
+      "ruby": "シカが<ruby>店<rt>みせ</rt></ruby>に<ruby>入っ<rt>はいっ</rt></ruby>てから、およそ4<ruby>時間半<rt>じかんはん</rt></ruby>かかりました。けがをした<ruby>人<rt>ひと</rt></ruby>はいませんでした。"
+    },
+    {
+      "speaker": "host",
+      "text": "It took about four and a half hours from the time the deer came in. Nobody was hurt."
+    },
+    {
+      "speaker": "slow",
+      "text": "シカは次の日の午前11時ごろ、東松山市の山の中に放されました。",
+      "tts": "シカは次の日の午前11時ごろ、ひがしまつやま市の山の中に放されました。",
+      "ruby": "シカは<ruby>次の<rt>つぎの</rt></ruby><ruby>日<rt>ひ</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>11<ruby>時<rt>じ</rt></ruby>ごろ、<ruby>東松山<rt>ひがしまつやま</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>山<rt>やま</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby><ruby>放さ<rt>はなさ</rt></ruby>れました。"
+    },
+    {
+      "speaker": "host",
+      "text": "At around eleven the next morning, the deer was let go in the mountains of the same city."
+    },
+    {
+      "speaker": "vocab",
+      "text": "放す",
+      "ruby": "<span class=\"vw\" data-ja=\"放す\" data-reading=\"はなす\" data-en=\"to let go; to release (an animal)\"><ruby>放す<rt>はなす</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to let go of something, or to set an animal free."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "12月24日、クリスマスイブの夕方、埼玉県東松山市のコーヒーの店に、シカが入りました。",
+      "tts": "12月24日、クリスマスイブの夕方、埼玉県ひがしまつやま市のコーヒーの店に、シカが入りました。",
+      "zh": "12月24日平安夜的傍晚，一头鹿闯进了埼玉县东松山市的一家咖啡店。",
+      "en": "On the evening of December 24, Christmas Eve, a deer came into a coffee shop in Higashimatsuyama, Saitama Prefecture.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>24<ruby>日<rt>にち</rt></ruby>、クリスマスイブの<ruby>夕方<rt>ゆうがた</rt></ruby>、<ruby>埼玉県<rt>さいたまけん</rt></ruby><ruby>東松山<rt>ひがしまつやま</rt></ruby><ruby>市<rt>し</rt></ruby>のコーヒーの<ruby>店<rt>みせ</rt></ruby>に、シカが<ruby>入り<rt>はいり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "午後5時すぎ、店の人が「店の中にシカが入ってきた」と警察に電話しました。",
+      "zh": "下午5点多，店员打电话报警说：“有鹿进到店里来了。”",
+      "en": "Just after 5 p.m., a shop worker called the police, saying, \"A deer has come into the shop.\"",
+      "ruby": "<ruby>午後<rt>ごご</rt></ruby>5<ruby>時<rt>じ</rt></ruby>すぎ、<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が「<ruby>店<rt>みせ</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby>シカが<ruby>入っ<rt>はいっ</rt></ruby>てきた」と<ruby>警察<rt>けいさつ</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "店はそのとき開いていて、中にはお客さんもいました。",
+      "zh": "当时店正在营业，店里也有客人。",
+      "en": "The shop was open at the time, and there were customers inside.",
+      "ruby": "<ruby>店<rt>みせ</rt></ruby>はそのとき<ruby>開い<rt>あい</rt></ruby>ていて、<ruby>中に<rt>なかに</rt></ruby>はお<ruby>客<rt>きゃく</rt></ruby>さんもいました。",
+      "tts": "店はそのときあいていて、中にはお客さんもいました。"
+    },
+    {
+      "speaker": "news",
+      "text": "警察官が来て、お客さんを店の外へ避難させました。",
+      "zh": "警察赶到后，让客人们撤离到了店外。",
+      "en": "Police officers came and moved the customers out of the shop to safety.",
+      "ruby": "<ruby>警察官<rt>けいさつかん</rt></ruby>が<ruby>来て<rt>きて</rt></ruby>、お<ruby>客<rt>きゃく</rt></ruby>さんを<ruby>店<rt>みせ</rt></ruby>の<ruby>外<rt>そと</rt></ruby>へ<ruby>避難<rt>ひなん</rt></ruby>させました。"
+    },
+    {
+      "speaker": "news",
+      "text": "シカは角がある大人のオスで、鼻や口のあたりから血が出ていました。",
+      "zh": "这头鹿是长着角的成年公鹿，鼻子和嘴巴附近在流血。",
+      "en": "The deer was an adult male with antlers, and it was bleeding from around its nose and mouth.",
+      "ruby": "シカは<span class=\"vw\" data-ja=\"角\" data-reading=\"つの\" data-en=\"horn; antler\"><ruby>角<rt>つの</rt></ruby></span>がある<ruby>大人<rt>おとな</rt></ruby>のオスで、<ruby>鼻<rt>はな</rt></ruby>や<ruby>口<rt>くち</rt></ruby>のあたりから<span class=\"vw\" data-ja=\"血\" data-reading=\"ち\" data-en=\"blood\"><ruby>血が<rt>ちが</rt></ruby></span><ruby>出て<rt>でて</rt></ruby>いました。",
+      "tts": "シカはつのがある大人のオスで、鼻や口のあたりから血が出ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "シカは、店のカウンターの内側で、じっとしていたということです。",
+      "zh": "据说，这头鹿一直待在店里柜台的里面，一动不动。",
+      "en": "It is said that the deer stayed still behind the shop's counter.",
+      "ruby": "シカは、<ruby>店<rt>みせ</rt></ruby>のカウンターの<ruby>内側<rt>うちがわ</rt></ruby>で、じっとしていたということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "市の人たちは、イノシシをつかまえるときに使う、箱の形のわなを置きました。",
+      "zh": "市里的工作人员放置了一个捕捉野猪时用的箱子形状的陷阱。",
+      "en": "City workers set up a box-shaped trap, the kind used to catch wild boars.",
+      "ruby": "<ruby>市<rt>し</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは、イノシシをつかまえるときに<ruby>使う<rt>つかう</rt></ruby>、<ruby>箱<rt>はこ</rt></ruby>の<ruby>形<rt>かたち</rt></ruby>のわなを<ruby>置き<rt>おき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "そして、シカをわなのほうへ追って、午後9時40分ごろにつかまえました。",
+      "zh": "然后他们把鹿往陷阱那边赶，在晚上9点40分左右抓住了它。",
+      "en": "Then they drove the deer toward the trap and caught it at around 9:40 p.m.",
+      "ruby": "そして、シカをわなのほうへ<ruby>追っ<rt>おっ</rt></ruby>て、<ruby>午後<rt>ごご</rt></ruby>9<ruby>時<rt>じ</rt></ruby>40<ruby>分<rt>ふん</rt></ruby>ごろにつかまえました。"
+    },
+    {
+      "speaker": "news",
+      "text": "シカが店に入ってから、およそ4時間半かかりました。けがをした人はいませんでした。",
+      "zh": "从鹿进店开始，大约花了4个半小时。没有人受伤。",
+      "en": "It took about four and a half hours from when the deer came into the shop. No one was hurt.",
+      "ruby": "シカが<ruby>店<rt>みせ</rt></ruby>に<ruby>入っ<rt>はいっ</rt></ruby>てから、およそ4<ruby>時間半<rt>じかんはん</rt></ruby>かかりました。けがをした<ruby>人<rt>ひと</rt></ruby>はいませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "シカは次の日の午前11時ごろ、東松山市の山の中に放されました。",
+      "tts": "シカは次の日の午前11時ごろ、ひがしまつやま市の山の中に放されました。",
+      "zh": "第二天上午11点左右，这头鹿被放回了东松山市的山里。",
+      "en": "At around 11 a.m. the next day, the deer was released into the mountains in Higashimatsuyama.",
+      "ruby": "シカは<ruby>次の<rt>つぎの</rt></ruby><ruby>日<rt>ひ</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>11<ruby>時<rt>じ</rt></ruby>ごろ、<ruby>東松山<rt>ひがしまつやま</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>山<rt>やま</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby><ruby>放さ<rt>はなさ</rt></ruby>れました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen to each question and try to answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "シカは、何の店に入りましたか。",
+      "ruby": "シカは、<ruby>何の<rt>なんの</rt></ruby><ruby>店<rt>みせ</rt></ruby>に<ruby>入り<rt>はいり</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "A coffee shop."
+    },
+    {
+      "speaker": "slow",
+      "text": "シカは、店のどこにいましたか。",
+      "ruby": "シカは、<ruby>店<rt>みせ</rt></ruby>のどこにいましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Behind the counter."
+    },
+    {
+      "speaker": "slow",
+      "text": "シカをつかまえるまで、どのぐらいかかりましたか。",
+      "ruby": "シカをつかまえるまで、どのぐらいかかりましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About four and a half hours."
+    },
+    {
+      "speaker": "slow",
+      "text": "けがをした人はいましたか。",
+      "ruby": "けがをした<ruby>人<rt>ひと</rt></ruby>はいましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "No. Nobody was hurt."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
