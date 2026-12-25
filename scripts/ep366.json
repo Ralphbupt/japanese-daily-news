@@ -1,0 +1,594 @@
+{
+  "episode": 366,
+  "title": "電子チケット「LivePocket」、メールアドレス1040万件が漏れる",
+  "titleZh": "电子票务LivePocket泄露约1040万个邮箱地址",
+  "titleEn": "E-ticket service LivePocket leaks 10.4 million email addresses",
+  "date": "2026-12-25",
+  "source": "NHK / ケータイ Watch / GameBusiness.jp / サイバーセキュリティ.com",
+  "level": "N4-N3",
+  "contentVersion": "2026122501",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today: an online ticket service in Japan says about ten million email addresses were leaked, and warns about fake emails. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "電子チケットを売るサービス「LivePocket」は、チケットを買った人などのメールアドレス、およそ1040万件が漏れたと発表しました。",
+      "tts": "電子チケットを売るサービス「ライブポケット」は、チケットを買った人などのメールアドレス、およそ1040万件が漏れたと発表しました。",
+      "zh": "电子票务销售服务“LivePocket”宣布，购票者等人的电子邮件地址约1040万条遭到泄露。",
+      "en": "The e-ticket sales service LivePocket announced that about 10.4 million email addresses, including those of people who bought tickets, were leaked.",
+      "ruby": "<ruby>電子<rt>でんし</rt></ruby>チケットを<ruby>売る<rt>うる</rt></ruby>サービス「LivePocket」は、チケットを<ruby>買っ<rt>かっ</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>などのメールアドレス、およそ1040<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たと<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "LivePocketは、通信会社KDDIのグループの会社です。",
+      "tts": "ライブポケットは、通信会社ケーディーディーアイのグループの会社です。",
+      "zh": "LivePocket是通信公司KDDI旗下的集团公司。",
+      "en": "LivePocket is a group company of the telecom firm KDDI.",
+      "ruby": "LivePocketは、<ruby>通信会社<rt>つうしんがいしゃ</rt></ruby>KDDIのグループの<ruby>会社<rt>かいしゃ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "メールを送る仕事を頼んでいた別の会社のサーバーが、12月6日に、不正アクセスを受けました。",
+      "zh": "12月6日，受托为其发送邮件的另一家公司的服务器遭到了非法访问。",
+      "en": "On December 6, the server of another company it had asked to send its emails suffered unauthorized access.",
+      "ruby": "メールを<ruby>送る<rt>おくる</rt></ruby><ruby>仕事<rt>しごと</rt></ruby>を<ruby>頼ん<rt>たのん</rt></ruby>でいた<ruby>別の<rt>べつの</rt></ruby><ruby>会社<rt>かいしゃ</rt></ruby>のサーバーが、12<ruby>月<rt>がつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>に、<ruby>不正<rt>ふせい</rt></ruby>アクセスを<ruby>受け<rt>うけ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "同じアドレスを除いて数えると、漏れたのは全部で1039万件あまりです。",
+      "zh": "除去重复的地址后计算，泄露的总数为1039万多条。",
+      "en": "Counting each address only once, a total of just over 10.39 million were leaked.",
+      "ruby": "<ruby>同じ<rt>おなじ</rt></ruby>アドレスを<ruby>除い<rt>のぞい</rt></ruby>て<ruby>数え<rt>かぞえ</rt></ruby>ると、<ruby>漏れ<rt>もれ</rt></ruby>たのは<ruby>全部<rt>ぜんぶ</rt></ruby>で1039<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>あまりです。"
+    },
+    {
+      "speaker": "news",
+      "text": "9月6日から12月7日までに、会社がメールを送った人のアドレスなどが対象です。",
+      "zh": "涉及的是9月6日至12月7日期间公司发送过邮件的人的地址等。",
+      "en": "Those affected include the addresses of people the company sent emails to from September 6 to December 7.",
+      "ruby": "9<ruby>月<rt>がつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>から12<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>までに、<ruby>会社<rt>かいしゃ</rt></ruby>がメールを<ruby>送っ<rt>おくっ</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>のアドレスなどが<span class=\"vw\" data-ja=\"対象\" data-reading=\"たいしょう\" data-en=\"the target; the people or things affected\"><ruby>対象<rt>たいしょう</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "このうち、およそ28万件は、メールの題名や中身も読まれたおそれがあります。",
+      "zh": "其中约28万条，邮件的标题和内容也可能已被读取。",
+      "en": "Of these, for about 280,000, the subject and contents of the emails may also have been read.",
+      "ruby": "このうち、およそ28<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>は、メールの<ruby>題名<rt>だいめい</rt></ruby>や<ruby>中身<rt>なかみ</rt></ruby>も<ruby>読ま<rt>よま</rt></ruby>れたおそれがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "メールの中には、名前や、申し込んだイベントの名前、チケットの枚数や金額が書いてありました。",
+      "zh": "邮件中写有姓名、所申请活动的名称、门票的张数和金额。",
+      "en": "The emails included names, the names of the events people applied for, and the number and price of tickets.",
+      "ruby": "メールの<ruby>中に<rt>なかに</rt></ruby>は、<ruby>名前<rt>なまえ</rt></ruby>や、<ruby>申し込ん<rt>もうしこん</rt></ruby>だイベントの<ruby>名前<rt>なまえ</rt></ruby>、チケットの<ruby>枚数<rt>まいすう</rt></ruby>や<span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"an amount of money; a price\"><ruby>金額<rt>きんがく</rt></ruby></span>が<ruby>書い<rt>かい</rt></ruby>てありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "クレジットカードの情報や、ログインするときのパスワードは、漏れていないということです。",
+      "zh": "据称，信用卡信息和登录时使用的密码没有泄露。",
+      "en": "Credit card information and the passwords used to log in were not leaked, the company says.",
+      "ruby": "クレジットカードの<ruby>情報<rt>じょうほう</rt></ruby>や、ログインするときのパスワードは、<ruby>漏れ<rt>もれ</rt></ruby>ていないということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "サービスはいつもどおり使えて、もう買ったチケットにも影響はないということです。",
+      "zh": "据称，服务可以照常使用，已购买的门票也不受影响。",
+      "en": "The service can be used as usual, and tickets already bought are not affected, it says.",
+      "ruby": "サービスはいつもどおり<ruby>使え<rt>つかえ</rt></ruby>て、もう<ruby>買っ<rt>かっ</rt></ruby>たチケットにも<span class=\"vw\" data-ja=\"影響\" data-reading=\"えいきょう\" data-en=\"an effect; an influence\"><ruby>影響<rt>えいきょう</rt></ruby></span>はないということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は24日から、対象の人に、メールで順番に知らせています。",
+      "zh": "公司从24日起，正通过电子邮件依次通知相关人员。",
+      "en": "From the 24th, the company has been notifying affected people by email, one after another.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>24日<rt>にじゅうよっか</rt></ruby>から、<span class=\"vw\" data-ja=\"対象\" data-reading=\"たいしょう\" data-en=\"the target; the people or things affected\"><ruby>対象<rt>たいしょう</rt></ruby></span>の<ruby>人<rt>ひと</rt></ruby>に、メールで<span class=\"vw\" data-ja=\"順番に\" data-reading=\"じゅんばんに\" data-en=\"in order; one after another\"><ruby>順番<rt>じゅんばん</rt></ruby>に</span><ruby>知らせ<rt>しらせ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "このお知らせのメールには、URLは書いていません。",
+      "zh": "这封通知邮件里没有写任何网址链接。",
+      "en": "These notification emails do not contain any URLs.",
+      "ruby": "このお<ruby>知らせ<rt>しらせ</rt></ruby>のメールには、URLは<ruby>書い<rt>かい</rt></ruby>ていません。"
+    },
+    {
+      "speaker": "news",
+      "text": "パスワードやカードの番号を聞くこともありません。",
+      "zh": "也不会询问密码或银行卡号码。",
+      "en": "They also never ask for passwords or card numbers.",
+      "ruby": "パスワードやカードの<ruby>番号<rt>ばんごう</rt></ruby>を<ruby>聞く<rt>きく</rt></ruby>こともありません。"
+    },
+    {
+      "speaker": "news",
+      "text": "本物のメールだと確かめるために使う「鍵」の情報も、漏れてしまいました。",
+      "zh": "用来确认邮件是否为真的“密钥”信息也泄露了。",
+      "en": "Information on the \"key\" used to confirm that an email is genuine was also leaked.",
+      "ruby": "<ruby>本物<rt>ほんもの</rt></ruby>のメールだと<ruby>確か<rt>たしか</rt></ruby>めるために<ruby>使う<rt>つかう</rt></ruby>「<ruby>鍵<rt>かぎ</rt></ruby>」の<ruby>情報<rt>じょうほう</rt></ruby>も、<ruby>漏れ<rt>もれ</rt></ruby>てしまいました。"
+    },
+    {
+      "speaker": "news",
+      "text": "そのため会社は、LivePocketのふりをした怪しいメールに気をつけるよう呼びかけています。",
+      "tts": "そのため会社は、ライブポケットのふりをした怪しいメールに気をつけるよう呼びかけています。",
+      "zh": "因此，公司呼吁大家警惕冒充LivePocket的可疑邮件。",
+      "en": "So the company is urging people to watch out for suspicious emails pretending to be from LivePocket.",
+      "ruby": "そのため<ruby>会社<rt>かいしゃ</rt></ruby>は、LivePocketのふりをした<span class=\"vw\" data-ja=\"怪しい\" data-reading=\"あやしい\" data-en=\"suspicious; strange\"><ruby>怪しい<rt>あやしい</rt></ruby></span>メールに<ruby>気を<rt>きを</rt></ruby>つけるよう<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "電子チケットを売るサービス「LivePocket」は、チケットを買った人などのメールアドレス、およそ1040万件が漏れたと発表しました。",
+      "tts": "電子チケットを売るサービス「ライブポケット」は、チケットを買った人などのメールアドレス、およそ1040万件が漏れたと発表しました。",
+      "ruby": "<ruby>電子<rt>でんし</rt></ruby>チケットを<ruby>売る<rt>うる</rt></ruby>サービス「LivePocket」は、チケットを<ruby>買っ<rt>かっ</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>などのメールアドレス、およそ1040<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たと<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The ticket service announced that about ten point four million email addresses, of people who bought tickets and others, were leaked."
+    },
+    {
+      "speaker": "vocab",
+      "text": "漏れる",
+      "ruby": "<span class=\"vw\" data-ja=\"漏れる\" data-reading=\"もれる\" data-en=\"to leak; to get out\"><ruby>漏れ<rt>もれ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to leak, when water or information gets out."
+    },
+    {
+      "speaker": "slow",
+      "text": "メールを送る仕事を頼んでいた別の会社のサーバーが、12月6日に、不正アクセスを受けました。",
+      "ruby": "メールを<ruby>送る<rt>おくる</rt></ruby><ruby>仕事<rt>しごと</rt></ruby>を<ruby>頼ん<rt>たのん</rt></ruby>でいた<ruby>別の<rt>べつの</rt></ruby><ruby>会社<rt>かいしゃ</rt></ruby>のサーバーが、12<ruby>月<rt>がつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>に、<ruby>不正<rt>ふせい</rt></ruby>アクセスを<ruby>受け<rt>うけ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On December sixth, the server of another company it had asked to send its emails was hacked."
+    },
+    {
+      "speaker": "vocab",
+      "text": "頼む",
+      "ruby": "<span class=\"vw\" data-ja=\"頼む\" data-reading=\"たのむ\" data-en=\"to ask (someone to do something)\"><ruby>頼む<rt>たのむ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to ask someone to do something for you."
+    },
+    {
+      "speaker": "slow",
+      "text": "9月6日から12月7日までに、会社がメールを送った人のアドレスなどが対象です。",
+      "ruby": "9<ruby>月<rt>がつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>から12<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>までに、<ruby>会社<rt>かいしゃ</rt></ruby>がメールを<ruby>送っ<rt>おくっ</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>のアドレスなどが<span class=\"vw\" data-ja=\"対象\" data-reading=\"たいしょう\" data-en=\"the target; the people or things affected\"><ruby>対象<rt>たいしょう</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The addresses of people the company emailed between September sixth and December seventh are affected."
+    },
+    {
+      "speaker": "vocab",
+      "text": "対象",
+      "ruby": "<span class=\"vw\" data-ja=\"対象\" data-reading=\"たいしょう\" data-en=\"the target; the people or things affected\"><ruby>対象<rt>たいしょう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means the people or things that are affected or included."
+    },
+    {
+      "speaker": "slow",
+      "text": "このうち、およそ28万件は、メールの題名や中身も読まれたおそれがあります。",
+      "ruby": "このうち、およそ28<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>は、メールの<ruby>題名<rt>だいめい</rt></ruby>や<ruby>中身<rt>なかみ</rt></ruby>も<ruby>読ま<rt>よま</rt></ruby>れたおそれがあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "For about two hundred eighty thousand of them, the email subjects and contents may also have been read."
+    },
+    {
+      "speaker": "slow",
+      "text": "メールの中には、名前や、申し込んだイベントの名前、チケットの枚数や金額が書いてありました。",
+      "ruby": "メールの<ruby>中に<rt>なかに</rt></ruby>は、<ruby>名前<rt>なまえ</rt></ruby>や、<ruby>申し込ん<rt>もうしこん</rt></ruby>だイベントの<ruby>名前<rt>なまえ</rt></ruby>、チケットの<ruby>枚数<rt>まいすう</rt></ruby>や<span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"an amount of money; a price\"><ruby>金額<rt>きんがく</rt></ruby></span>が<ruby>書い<rt>かい</rt></ruby>てありました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The emails had names, the event people applied for, and the number and price of the tickets."
+    },
+    {
+      "speaker": "vocab",
+      "text": "金額",
+      "ruby": "<span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"an amount of money; a price\"><ruby>金額<rt>きんがく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means an amount of money."
+    },
+    {
+      "speaker": "slow",
+      "text": "クレジットカードの情報や、ログインするときのパスワードは、漏れていないということです。",
+      "ruby": "クレジットカードの<ruby>情報<rt>じょうほう</rt></ruby>や、ログインするときのパスワードは、<ruby>漏れ<rt>もれ</rt></ruby>ていないということです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Credit card details and login passwords were not leaked."
+    },
+    {
+      "speaker": "slow",
+      "text": "サービスはいつもどおり使えて、もう買ったチケットにも影響はないということです。",
+      "ruby": "サービスはいつもどおり<ruby>使え<rt>つかえ</rt></ruby>て、もう<ruby>買っ<rt>かっ</rt></ruby>たチケットにも<span class=\"vw\" data-ja=\"影響\" data-reading=\"えいきょう\" data-en=\"an effect; an influence\"><ruby>影響<rt>えいきょう</rt></ruby></span>はないということです。"
+    },
+    {
+      "speaker": "host",
+      "text": "The service works as usual, and tickets already bought are not affected."
+    },
+    {
+      "speaker": "vocab",
+      "text": "影響",
+      "ruby": "<span class=\"vw\" data-ja=\"影響\" data-reading=\"えいきょう\" data-en=\"an effect; an influence\"><ruby>影響<rt>えいきょう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means an effect, or an influence."
+    },
+    {
+      "speaker": "slow",
+      "text": "会社は24日から、対象の人に、メールで順番に知らせています。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>24日<rt>にじゅうよっか</rt></ruby>から、<span class=\"vw\" data-ja=\"対象\" data-reading=\"たいしょう\" data-en=\"the target; the people or things affected\"><ruby>対象<rt>たいしょう</rt></ruby></span>の<ruby>人<rt>ひと</rt></ruby>に、メールで<span class=\"vw\" data-ja=\"順番に\" data-reading=\"じゅんばんに\" data-en=\"in order; one after another\"><ruby>順番<rt>じゅんばん</rt></ruby>に</span><ruby>知らせ<rt>しらせ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "From the twenty-fourth, the company is telling affected people by email, one after another."
+    },
+    {
+      "speaker": "vocab",
+      "text": "順番に",
+      "ruby": "<span class=\"vw\" data-ja=\"順番に\" data-reading=\"じゅんばんに\" data-en=\"in order; one after another\"><ruby>順番<rt>じゅんばん</rt></ruby>に</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means in order, one after another."
+    },
+    {
+      "speaker": "slow",
+      "text": "このお知らせのメールには、URLは書いていません。",
+      "ruby": "このお<ruby>知らせ<rt>しらせ</rt></ruby>のメールには、URLは<ruby>書い<rt>かい</rt></ruby>ていません。"
+    },
+    {
+      "speaker": "host",
+      "text": "These notice emails have no links in them."
+    },
+    {
+      "speaker": "slow",
+      "text": "本物のメールだと確かめるために使う「鍵」の情報も、漏れてしまいました。",
+      "ruby": "<ruby>本物<rt>ほんもの</rt></ruby>のメールだと<ruby>確か<rt>たしか</rt></ruby>めるために<ruby>使う<rt>つかう</rt></ruby>「<ruby>鍵<rt>かぎ</rt></ruby>」の<ruby>情報<rt>じょうほう</rt></ruby>も、<ruby>漏れ<rt>もれ</rt></ruby>てしまいました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The secret key used to prove an email is real was leaked too."
+    },
+    {
+      "speaker": "slow",
+      "text": "そのため会社は、LivePocketのふりをした怪しいメールに気をつけるよう呼びかけています。",
+      "tts": "そのため会社は、ライブポケットのふりをした怪しいメールに気をつけるよう呼びかけています。",
+      "ruby": "そのため<ruby>会社<rt>かいしゃ</rt></ruby>は、LivePocketのふりをした<span class=\"vw\" data-ja=\"怪しい\" data-reading=\"あやしい\" data-en=\"suspicious; strange\"><ruby>怪しい<rt>あやしい</rt></ruby></span>メールに<ruby>気を<rt>きを</rt></ruby>つけるよう<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "host",
+      "text": "So the company is urging people to watch out for suspicious emails pretending to be from it."
+    },
+    {
+      "speaker": "vocab",
+      "text": "怪しい",
+      "ruby": "<span class=\"vw\" data-ja=\"怪しい\" data-reading=\"あやしい\" data-en=\"suspicious; strange\"><ruby>怪しい<rt>あやしい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means suspicious, or strange in a worrying way."
+    },
+    {
+      "speaker": "vocab",
+      "text": "呼びかける",
+      "ruby": "<span class=\"vw\" data-ja=\"呼びかける\" data-reading=\"よびかける\" data-en=\"to call on; to urge (people to do something)\"><ruby>呼び<rt>よび</rt></ruby>かける</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to call on people to do something."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "電子チケットを売るサービス「LivePocket」は、チケットを買った人などのメールアドレス、およそ1040万件が漏れたと発表しました。",
+      "tts": "電子チケットを売るサービス「ライブポケット」は、チケットを買った人などのメールアドレス、およそ1040万件が漏れたと発表しました。",
+      "zh": "电子票务销售服务“LivePocket”宣布，购票者等人的电子邮件地址约1040万条遭到泄露。",
+      "en": "The e-ticket sales service LivePocket announced that about 10.4 million email addresses, including those of people who bought tickets, were leaked.",
+      "ruby": "<ruby>電子<rt>でんし</rt></ruby>チケットを<ruby>売る<rt>うる</rt></ruby>サービス「LivePocket」は、チケットを<ruby>買っ<rt>かっ</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>などのメールアドレス、およそ1040<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たと<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "LivePocketは、通信会社KDDIのグループの会社です。",
+      "tts": "ライブポケットは、通信会社ケーディーディーアイのグループの会社です。",
+      "zh": "LivePocket是通信公司KDDI旗下的集团公司。",
+      "en": "LivePocket is a group company of the telecom firm KDDI.",
+      "ruby": "LivePocketは、<ruby>通信会社<rt>つうしんがいしゃ</rt></ruby>KDDIのグループの<ruby>会社<rt>かいしゃ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "メールを送る仕事を頼んでいた別の会社のサーバーが、12月6日に、不正アクセスを受けました。",
+      "zh": "12月6日，受托为其发送邮件的另一家公司的服务器遭到了非法访问。",
+      "en": "On December 6, the server of another company it had asked to send its emails suffered unauthorized access.",
+      "ruby": "メールを<ruby>送る<rt>おくる</rt></ruby><ruby>仕事<rt>しごと</rt></ruby>を<ruby>頼ん<rt>たのん</rt></ruby>でいた<ruby>別の<rt>べつの</rt></ruby><ruby>会社<rt>かいしゃ</rt></ruby>のサーバーが、12<ruby>月<rt>がつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>に、<ruby>不正<rt>ふせい</rt></ruby>アクセスを<ruby>受け<rt>うけ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "同じアドレスを除いて数えると、漏れたのは全部で1039万件あまりです。",
+      "zh": "除去重复的地址后计算，泄露的总数为1039万多条。",
+      "en": "Counting each address only once, a total of just over 10.39 million were leaked.",
+      "ruby": "<ruby>同じ<rt>おなじ</rt></ruby>アドレスを<ruby>除い<rt>のぞい</rt></ruby>て<ruby>数え<rt>かぞえ</rt></ruby>ると、<ruby>漏れ<rt>もれ</rt></ruby>たのは<ruby>全部<rt>ぜんぶ</rt></ruby>で1039<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>あまりです。"
+    },
+    {
+      "speaker": "news",
+      "text": "9月6日から12月7日までに、会社がメールを送った人のアドレスなどが対象です。",
+      "zh": "涉及的是9月6日至12月7日期间公司发送过邮件的人的地址等。",
+      "en": "Those affected include the addresses of people the company sent emails to from September 6 to December 7.",
+      "ruby": "9<ruby>月<rt>がつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>から12<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>までに、<ruby>会社<rt>かいしゃ</rt></ruby>がメールを<ruby>送っ<rt>おくっ</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>のアドレスなどが<span class=\"vw\" data-ja=\"対象\" data-reading=\"たいしょう\" data-en=\"the target; the people or things affected\"><ruby>対象<rt>たいしょう</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "このうち、およそ28万件は、メールの題名や中身も読まれたおそれがあります。",
+      "zh": "其中约28万条，邮件的标题和内容也可能已被读取。",
+      "en": "Of these, for about 280,000, the subject and contents of the emails may also have been read.",
+      "ruby": "このうち、およそ28<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>は、メールの<ruby>題名<rt>だいめい</rt></ruby>や<ruby>中身<rt>なかみ</rt></ruby>も<ruby>読ま<rt>よま</rt></ruby>れたおそれがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "メールの中には、名前や、申し込んだイベントの名前、チケットの枚数や金額が書いてありました。",
+      "zh": "邮件中写有姓名、所申请活动的名称、门票的张数和金额。",
+      "en": "The emails included names, the names of the events people applied for, and the number and price of tickets.",
+      "ruby": "メールの<ruby>中に<rt>なかに</rt></ruby>は、<ruby>名前<rt>なまえ</rt></ruby>や、<ruby>申し込ん<rt>もうしこん</rt></ruby>だイベントの<ruby>名前<rt>なまえ</rt></ruby>、チケットの<ruby>枚数<rt>まいすう</rt></ruby>や<span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"an amount of money; a price\"><ruby>金額<rt>きんがく</rt></ruby></span>が<ruby>書い<rt>かい</rt></ruby>てありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "クレジットカードの情報や、ログインするときのパスワードは、漏れていないということです。",
+      "zh": "据称，信用卡信息和登录时使用的密码没有泄露。",
+      "en": "Credit card information and the passwords used to log in were not leaked, the company says.",
+      "ruby": "クレジットカードの<ruby>情報<rt>じょうほう</rt></ruby>や、ログインするときのパスワードは、<ruby>漏れ<rt>もれ</rt></ruby>ていないということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "サービスはいつもどおり使えて、もう買ったチケットにも影響はないということです。",
+      "zh": "据称，服务可以照常使用，已购买的门票也不受影响。",
+      "en": "The service can be used as usual, and tickets already bought are not affected, it says.",
+      "ruby": "サービスはいつもどおり<ruby>使え<rt>つかえ</rt></ruby>て、もう<ruby>買っ<rt>かっ</rt></ruby>たチケットにも<span class=\"vw\" data-ja=\"影響\" data-reading=\"えいきょう\" data-en=\"an effect; an influence\"><ruby>影響<rt>えいきょう</rt></ruby></span>はないということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "会社は24日から、対象の人に、メールで順番に知らせています。",
+      "zh": "公司从24日起，正通过电子邮件依次通知相关人员。",
+      "en": "From the 24th, the company has been notifying affected people by email, one after another.",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>24日<rt>にじゅうよっか</rt></ruby>から、<span class=\"vw\" data-ja=\"対象\" data-reading=\"たいしょう\" data-en=\"the target; the people or things affected\"><ruby>対象<rt>たいしょう</rt></ruby></span>の<ruby>人<rt>ひと</rt></ruby>に、メールで<span class=\"vw\" data-ja=\"順番に\" data-reading=\"じゅんばんに\" data-en=\"in order; one after another\"><ruby>順番<rt>じゅんばん</rt></ruby>に</span><ruby>知らせ<rt>しらせ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "このお知らせのメールには、URLは書いていません。",
+      "zh": "这封通知邮件里没有写任何网址链接。",
+      "en": "These notification emails do not contain any URLs.",
+      "ruby": "このお<ruby>知らせ<rt>しらせ</rt></ruby>のメールには、URLは<ruby>書い<rt>かい</rt></ruby>ていません。"
+    },
+    {
+      "speaker": "news",
+      "text": "パスワードやカードの番号を聞くこともありません。",
+      "zh": "也不会询问密码或银行卡号码。",
+      "en": "They also never ask for passwords or card numbers.",
+      "ruby": "パスワードやカードの<ruby>番号<rt>ばんごう</rt></ruby>を<ruby>聞く<rt>きく</rt></ruby>こともありません。"
+    },
+    {
+      "speaker": "news",
+      "text": "本物のメールだと確かめるために使う「鍵」の情報も、漏れてしまいました。",
+      "zh": "用来确认邮件是否为真的“密钥”信息也泄露了。",
+      "en": "Information on the \"key\" used to confirm that an email is genuine was also leaked.",
+      "ruby": "<ruby>本物<rt>ほんもの</rt></ruby>のメールだと<ruby>確か<rt>たしか</rt></ruby>めるために<ruby>使う<rt>つかう</rt></ruby>「<ruby>鍵<rt>かぎ</rt></ruby>」の<ruby>情報<rt>じょうほう</rt></ruby>も、<ruby>漏れ<rt>もれ</rt></ruby>てしまいました。"
+    },
+    {
+      "speaker": "news",
+      "text": "そのため会社は、LivePocketのふりをした怪しいメールに気をつけるよう呼びかけています。",
+      "tts": "そのため会社は、ライブポケットのふりをした怪しいメールに気をつけるよう呼びかけています。",
+      "zh": "因此，公司呼吁大家警惕冒充LivePocket的可疑邮件。",
+      "en": "So the company is urging people to watch out for suspicious emails pretending to be from LivePocket.",
+      "ruby": "そのため<ruby>会社<rt>かいしゃ</rt></ruby>は、LivePocketのふりをした<span class=\"vw\" data-ja=\"怪しい\" data-reading=\"あやしい\" data-en=\"suspicious; strange\"><ruby>怪しい<rt>あやしい</rt></ruby></span>メールに<ruby>気を<rt>きを</rt></ruby>つけるよう<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen to each question and try to answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "漏れたメールアドレスは、およそ何件ですか。",
+      "ruby": "<ruby>漏れ<rt>もれ</rt></ruby>たメールアドレスは、およそ<ruby>何件<rt>なんけん</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About ten point four million."
+    },
+    {
+      "speaker": "slow",
+      "text": "不正アクセスを受けたのは、何月何日ですか。",
+      "ruby": "<ruby>不正<rt>ふせい</rt></ruby>アクセスを<ruby>受け<rt>うけ</rt></ruby>たのは、<ruby>何月何日<rt>なんがつなんにち</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "December sixth."
+    },
+    {
+      "speaker": "slow",
+      "text": "クレジットカードの情報は、漏れましたか。",
+      "ruby": "クレジットカードの<ruby>情報<rt>じょうほう</rt></ruby>は、<ruby>漏れ<rt>もれ</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "No, it was not leaked."
+    },
+    {
+      "speaker": "slow",
+      "text": "会社は、どんなメールに気をつけるよう呼びかけていますか。",
+      "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>は、どんなメールに<ruby>気を<rt>きを</rt></ruby>つけるよう<ruby>呼び<rt>よび</rt></ruby>かけていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Suspicious emails pretending to be from the company."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "漏れる",
+      "reading": "もれる",
+      "en": "to leak; to get out",
+      "zh": "泄露；漏出"
+    },
+    {
+      "ja": "頼む",
+      "reading": "たのむ",
+      "en": "to ask (someone to do something)",
+      "zh": "委托；请求"
+    },
+    {
+      "ja": "対象",
+      "reading": "たいしょう",
+      "en": "the target; the people or things affected",
+      "zh": "对象；涉及范围"
+    },
+    {
+      "ja": "金額",
+      "reading": "きんがく",
+      "en": "an amount of money; a price",
+      "zh": "金额"
+    },
+    {
+      "ja": "影響",
+      "reading": "えいきょう",
+      "en": "an effect; an influence",
+      "zh": "影响"
+    },
+    {
+      "ja": "順番に",
+      "reading": "じゅんばんに",
+      "en": "in order; one after another",
+      "zh": "依次；按顺序"
+    },
+    {
+      "ja": "怪しい",
+      "reading": "あやしい",
+      "en": "suspicious; strange",
+      "zh": "可疑的"
+    },
+    {
+      "ja": "呼びかける",
+      "reading": "よびかける",
+      "en": "to call on; to urge (people to do something)",
+      "zh": "呼吁；号召"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜おそれがある",
+      "meaning": "there is a risk that ~ (something bad)",
+      "meaningZh": "有……的危险；恐怕会……",
+      "formation": "Verb plain form / Noun + の + おそれがある",
+      "example": "このうち、およそ28万件は、メールの題名や中身も読まれたおそれがあります。",
+      "translation": "Of these, for about 280,000, the subject and contents of the emails may also have been read.",
+      "note": "Used in news for bad things that may have happened or may happen.",
+      "noteZh": "用于新闻中，表示可能已经或将会发生不好的事情。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜ということです",
+      "meaning": "it is said that ~; reportedly ~",
+      "meaningZh": "据说……；据称……",
+      "formation": "Plain form + ということです",
+      "example": "クレジットカードの情報や、ログインするときのパスワードは、漏れていないということです。",
+      "translation": "Credit card information and login passwords were reportedly not leaked.",
+      "note": "News readers use it to pass on what a company or official said.",
+      "noteZh": "新闻中用来转述公司或官方的说法。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜よう(に)呼びかける",
+      "meaning": "to urge (people) to ~",
+      "meaningZh": "呼吁（大家）……",
+      "formation": "Verb dictionary form / ない form + よう(に)呼びかける",
+      "example": "会社は、LivePocketのふりをした怪しいメールに気をつけるよう呼びかけています。",
+      "translation": "The company is urging people to watch out for suspicious emails pretending to be LivePocket.",
+      "note": "Common in news when companies or officials ask the public to do something.",
+      "noteZh": "新闻中常用，表示公司或政府呼吁公众做某事。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜ふりをする",
+      "meaning": "to pretend to be ~; to act as if ~",
+      "meaningZh": "假装……；冒充……",
+      "formation": "Noun + の + ふりをする / Verb plain form + ふりをする",
+      "example": "LivePocketのふりをした怪しいメールに気をつけてください。",
+      "translation": "Watch out for suspicious emails pretending to be LivePocket.",
+      "note": "Often used when talking about scams and fake messages.",
+      "noteZh": "常用于谈论诈骗或虚假信息。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜てしまう",
+      "meaning": "to end up ~ (something unwanted)",
+      "meaningZh": "（不希望地）……了",
+      "formation": "Verb て form + しまう",
+      "example": "本物のメールだと確かめるために使う「鍵」の情報も、漏れてしまいました。",
+      "translation": "Information on the key used to confirm an email is genuine was also leaked.",
+      "note": "Shows that something bad or regrettable happened.",
+      "noteZh": "表示发生了不好或遗憾的事情。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "電子チケットを売るサービス「LivePocket」は、チケットを買った人などのメールアドレス、およそ1040万件が漏れたと発表しました。\n电子票务销售服务“LivePocket”宣布，购票者等人的电子邮件地址约1040万条遭到泄露。\n漏れる = to leak; to get out",
+    "メールを送る仕事を頼んでいた別の会社のサーバーが、12月6日に、不正アクセスを受けました。\n12月6日，受托为其发送邮件的另一家公司的服务器遭到了非法访问。\n頼む = to ask (someone to do something)",
+    "9月6日から12月7日までに、会社がメールを送った人のアドレスなどが対象です。\n涉及的是9月6日至12月7日期间公司发送过邮件的人的地址等。\n対象 = the target; the people or things affected",
+    "このうち、およそ28万件は、メールの題名や中身も読まれたおそれがあります。\n其中约28万条，邮件的标题和内容也可能已被读取。",
+    "メールの中には、名前や、申し込んだイベントの名前、チケットの枚数や金額が書いてありました。\n邮件中写有姓名、所申请活动的名称、门票的张数和金额。\n金額 = an amount of money; a price",
+    "クレジットカードの情報や、ログインするときのパスワードは、漏れていないということです。\n据称，信用卡信息和登录时使用的密码没有泄露。",
+    "サービスはいつもどおり使えて、もう買ったチケットにも影響はないということです。\n据称，服务可以照常使用，已购买的门票也不受影响。\n影響 = an effect; an influence",
+    "会社は24日から、対象の人に、メールで順番に知らせています。\n公司从24日起，正通过电子邮件依次通知相关人员。\n順番に = in order; one after another",
+    "このお知らせのメールには、URLは書いていません。\n这封通知邮件里没有写任何网址链接。",
+    "本物のメールだと確かめるために使う「鍵」の情報も、漏れてしまいました。\n用来确认邮件是否为真的“密钥”信息也泄露了。",
+    "そのため会社は、LivePocketのふりをした怪しいメールに気をつけるよう呼びかけています。\n因此，公司呼吁大家警惕冒充LivePocket的可疑邮件。\n怪しい = suspicious; strange\n呼びかける = to call on; to urge (people to do something)"
+  ]
+}
