@@ -1,0 +1,614 @@
+{
+  "episode": 368,
+  "title": "マイナポータルに不正アクセス、30万人の情報が漏れたおそれ",
+  "titleZh": "日本“My Number门户”遭非法访问，约30万人信息或泄露",
+  "titleEn": "Hackers hit Japan's Mynaportal; data on 300,000 people may have leaked",
+  "date": "2026-12-26",
+  "source": "デジタル庁 / ITmedia NEWS / ケータイ Watch / Impress Watch / coki",
+  "level": "N4-N3",
+  "contentVersion": "2026122601",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today: hackers got into a Japanese government website, and data on about three hundred thousand people may have leaked. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "国のデジタル庁は、「マイナポータル」から使えるシステムが不正アクセスを受けて、およそ30万人の個人情報が漏れたおそれがあると発表しました。",
+      "zh": "日本数字厅宣布，可通过“My Number门户（Mynaportal）”使用的系统遭到非法访问，约30万人的个人信息可能已经泄露。",
+      "en": "Japan's Digital Agency announced that systems used through the Mynaportal site suffered unauthorized access, and the personal information of about 300,000 people may have leaked.",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>のデジタル<ruby>庁<rt>ちょう</rt></ruby>は、「マイナポータル」から<ruby>使え<rt>つかえ</rt></ruby>るシステムが<ruby>不正<rt>ふせい</rt></ruby>アクセスを<ruby>受け<rt>うけ</rt></ruby>て、およそ30<ruby>万人<rt>まんにん</rt></ruby>の<ruby>個人情報<rt>こじんじょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たおそれがあると<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "マイナポータルは、役所の手続きをインターネットでできる、国のウェブサイトです。",
+      "zh": "Mynaportal是可以在网上办理政府部门手续的国家网站。",
+      "en": "Mynaportal is a national website where people can do procedures with government offices online.",
+      "ruby": "マイナポータルは、<ruby>役所<rt>やくしょ</rt></ruby>の<span class=\"vw\" data-ja=\"手続き\" data-reading=\"てつづき\" data-en=\"a procedure; paperwork\"><ruby>手続き<rt>てつづき</rt></ruby></span>をインターネットでできる、<ruby>国<rt>くに</rt></ruby>のウェブサイトです。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月19日、役所に申請をするシステムで、エラーがいくつも見つかりました。",
+      "zh": "12月19日，向政府部门提交申请的系统中发现了多处错误。",
+      "en": "On December 19, several errors were found in the system for sending applications to government offices.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>19<ruby>日<rt>にち</rt></ruby>、<ruby>役所<rt>やくしょ</rt></ruby>に<span class=\"vw\" data-ja=\"申請\" data-reading=\"しんせい\" data-en=\"an application (to an office)\"><ruby>申請<rt>しんせい</rt></ruby></span>をするシステムで、エラーがいくつも<ruby>見つ<rt>みつ</rt></ruby>かりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "調べると、外から不正にアクセスされていたことがわかり、その日のうちにシステムを止めました。",
+      "zh": "经调查发现系统曾遭外部非法访问，当天就停止了系统。",
+      "en": "An investigation found it had been accessed illegally from outside, and the system was stopped that same day.",
+      "ruby": "<ruby>調べ<rt>しらべ</rt></ruby>ると、<ruby>外<rt>そと</rt></ruby>から<ruby>不正<rt>ふせい</rt></ruby>にアクセスされていたことがわかり、その<ruby>日<rt>ひ</rt></ruby>のうちにシステムを<ruby>止め<rt>とめ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "漏れたおそれがあるのは、申請を途中でやめたときに残っていたデータなどです。",
+      "zh": "可能泄露的是中途放弃申请时留下的数据等。",
+      "en": "The data that may have leaked includes data left behind when people stopped an application partway through.",
+      "ruby": "<ruby>漏れ<rt>もれ</rt></ruby>たおそれがあるのは、<span class=\"vw\" data-ja=\"申請\" data-reading=\"しんせい\" data-en=\"an application (to an office)\"><ruby>申請<rt>しんせい</rt></ruby></span>を<span class=\"vw\" data-ja=\"途中で\" data-reading=\"とちゅうで\" data-en=\"partway; in the middle\"><ruby>途中<rt>とちゅう</rt></ruby>でやめたときに</span><ruby>残っ<rt>のこっ</rt></ruby>ていたデータなどです。"
+    },
+    {
+      "speaker": "news",
+      "text": "名前や住所、メールアドレス、電話番号などが含まれています。",
+      "zh": "其中包括姓名、住址、电子邮件地址和电话号码等。",
+      "en": "It includes names, addresses, email addresses and phone numbers.",
+      "ruby": "<ruby>名前<rt>なまえ</rt></ruby>や<ruby>住所<rt>じゅうしょ</rt></ruby>、メールアドレス、<ruby>電話番号<rt>でんわばんごう</rt></ruby>などが<ruby>含ま<rt>ふくま</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "このうち、およそ9000人分には、マイナンバーも含まれていました。",
+      "zh": "其中约9000人的数据还包含个人编号（My Number）。",
+      "en": "Of these, the data of about 9,000 people also included their My Number.",
+      "ruby": "このうち、およそ9000<ruby>人分<rt>にんぶん</rt></ruby>には、マイナンバーも<ruby>含ま<rt>ふくま</rt></ruby>れていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "また、およそ1万1000人分には、銀行の口座の番号も含まれていました。",
+      "zh": "另外，约1万1000人的数据还包含银行账户号码。",
+      "en": "Also, the data of about 11,000 people included their bank account numbers.",
+      "ruby": "また、およそ1<ruby>万<rt>まん</rt></ruby>1000<ruby>人分<rt>にんぶん</rt></ruby>には、<ruby>銀行<rt>ぎんこう</rt></ruby>の<span class=\"vw\" data-ja=\"口座\" data-reading=\"こうざ\" data-en=\"a bank account\"><ruby>口座<rt>こうざ</rt></ruby></span>の<ruby>番号<rt>ばんごう</rt></ruby>も<ruby>含ま<rt>ふくま</rt></ruby>れていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "口座にいくらお金があるかという情報は、漏れていないということです。",
+      "zh": "据称，账户里有多少钱的信息没有泄露。",
+      "en": "Information on how much money is in the accounts reportedly did not leak.",
+      "ruby": "<span class=\"vw\" data-ja=\"口座\" data-reading=\"こうざ\" data-en=\"a bank account\"><ruby>口座<rt>こうざ</rt></ruby></span>にいくらお<ruby>金<rt>かね</rt></ruby>があるかという<ruby>情報<rt>じょうほう</rt></ruby>は、<ruby>漏れ<rt>もれ</rt></ruby>ていないということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "今、引っ越しやパスポート、年金などの手続きが、インターネットでできなくなっています。",
+      "zh": "目前，搬家、护照、养老金等手续都无法在网上办理。",
+      "en": "Right now, procedures such as moving house, passports and pensions cannot be done online.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、<ruby>引っ越し<rt>ひっこし</rt></ruby>やパスポート、<ruby>年金<rt>ねんきん</rt></ruby>などの<span class=\"vw\" data-ja=\"手続き\" data-reading=\"てつづき\" data-en=\"a procedure; paperwork\"><ruby>手続き<rt>てつづき</rt></ruby></span>が、インターネットでできなくなっています。"
+    },
+    {
+      "speaker": "news",
+      "text": "マイナ保険証は、今までどおり使うことができます。",
+      "zh": "My Number医保卡可以和以前一样继续使用。",
+      "en": "The My Number health insurance card can still be used as before.",
+      "ruby": "マイナ<ruby>保険証<rt>ほけんしょう</rt></ruby>は、<ruby>今まで<rt>いままで</rt></ruby>どおり<ruby>使う<rt>つかう</rt></ruby>ことができます。"
+    },
+    {
+      "speaker": "news",
+      "text": "デジタル庁は、来年1月のできるだけ早い時期に、システムを元に戻したいと話しています。",
+      "zh": "数字厅表示，希望在明年1月尽早恢复系统。",
+      "en": "The Digital Agency says it wants to restore the system as early as possible in January next year.",
+      "ruby": "デジタル<ruby>庁<rt>ちょう</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>1<ruby>月<rt>がつ</rt></ruby>のできるだけ<ruby>早い<rt>はやい</rt></ruby><ruby>時期<rt>じき</rt></ruby>に、システムを<ruby>元に<rt>もとに</rt></ruby><ruby>戻し<rt>もどし</rt></ruby>たいと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "情報が漏れたおそれがある人には、これから順番に知らせる予定です。",
+      "zh": "对于信息可能泄露的人，今后将依次通知。",
+      "en": "It plans to notify the people whose information may have leaked, one after another.",
+      "ruby": "<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たおそれがある<ruby>人<rt>ひと</rt></ruby>には、これから<ruby>順番<rt>じゅんばん</rt></ruby>に<ruby>知らせ<rt>しらせ</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "今のところ、この情報を使った被害は見つかっていません。",
+      "zh": "目前尚未发现利用这些信息造成的损害。",
+      "en": "So far, no harm from use of this information has been found.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>のところ、この<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>使った<rt>つかった</rt></ruby><span class=\"vw\" data-ja=\"被害\" data-reading=\"ひがい\" data-en=\"damage; harm\"><ruby>被害<rt>ひがい</rt></ruby></span>は<ruby>見つ<rt>みつ</rt></ruby>かっていません。"
+    },
+    {
+      "speaker": "news",
+      "text": "デジタル庁は、メールや電話でパスワードやカードの番号を尋ねることはないと話しています。",
+      "zh": "数字厅表示，不会通过邮件或电话询问密码或卡号。",
+      "en": "The Digital Agency says it never asks for passwords or card numbers by email or phone.",
+      "ruby": "デジタル<ruby>庁<rt>ちょう</rt></ruby>は、メールや<ruby>電話<rt>でんわ</rt></ruby>でパスワードやカードの<ruby>番号<rt>ばんごう</rt></ruby>を<span class=\"vw\" data-ja=\"尋ねる\" data-reading=\"たずねる\" data-en=\"to ask (a question)\"><ruby>尋ね<rt>たずね</rt></ruby>ることはないと</span><ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "そして、怪しいメールのリンクやファイルは開かないよう呼びかけています。",
+      "zh": "并呼吁大家不要打开可疑邮件中的链接和文件。",
+      "en": "It is also urging people not to open links or files in suspicious emails.",
+      "ruby": "そして、<ruby>怪しい<rt>あやしい</rt></ruby>メールのリンクやファイルは<ruby>開か<rt>ひらか</rt></ruby>ないよう<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "国のデジタル庁は、「マイナポータル」から使えるシステムが不正アクセスを受けて、およそ30万人の個人情報が漏れたおそれがあると発表しました。",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>のデジタル<ruby>庁<rt>ちょう</rt></ruby>は、「マイナポータル」から<ruby>使え<rt>つかえ</rt></ruby>るシステムが<ruby>不正<rt>ふせい</rt></ruby>アクセスを<ruby>受け<rt>うけ</rt></ruby>て、およそ30<ruby>万人<rt>まんにん</rt></ruby>の<ruby>個人情報<rt>こじんじょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たおそれがあると<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The Digital Agency announced that systems used through its government portal were hacked, and personal information of about three hundred thousand people may have leaked."
+    },
+    {
+      "speaker": "slow",
+      "text": "12月19日、役所に申請をするシステムで、エラーがいくつも見つかりました。",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>19<ruby>日<rt>にち</rt></ruby>、<ruby>役所<rt>やくしょ</rt></ruby>に<span class=\"vw\" data-ja=\"申請\" data-reading=\"しんせい\" data-en=\"an application (to an office)\"><ruby>申請<rt>しんせい</rt></ruby></span>をするシステムで、エラーがいくつも<ruby>見つ<rt>みつ</rt></ruby>かりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On December nineteenth, several errors were found in the system for sending applications to offices."
+    },
+    {
+      "speaker": "vocab",
+      "text": "申請",
+      "ruby": "<span class=\"vw\" data-ja=\"申請\" data-reading=\"しんせい\" data-en=\"an application (to an office)\"><ruby>申請<rt>しんせい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means an application, like a form you send to an office."
+    },
+    {
+      "speaker": "slow",
+      "text": "調べると、外から不正にアクセスされていたことがわかり、その日のうちにシステムを止めました。",
+      "ruby": "<ruby>調べ<rt>しらべ</rt></ruby>ると、<ruby>外<rt>そと</rt></ruby>から<ruby>不正<rt>ふせい</rt></ruby>にアクセスされていたことがわかり、その<ruby>日<rt>ひ</rt></ruby>のうちにシステムを<ruby>止め<rt>とめ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Checking showed it had been accessed illegally from outside, and the system was stopped that same day."
+    },
+    {
+      "speaker": "slow",
+      "text": "漏れたおそれがあるのは、申請を途中でやめたときに残っていたデータなどです。",
+      "ruby": "<ruby>漏れ<rt>もれ</rt></ruby>たおそれがあるのは、<span class=\"vw\" data-ja=\"申請\" data-reading=\"しんせい\" data-en=\"an application (to an office)\"><ruby>申請<rt>しんせい</rt></ruby></span>を<span class=\"vw\" data-ja=\"途中で\" data-reading=\"とちゅうで\" data-en=\"partway; in the middle\"><ruby>途中<rt>とちゅう</rt></ruby>でやめたときに</span><ruby>残っ<rt>のこっ</rt></ruby>ていたデータなどです。"
+    },
+    {
+      "speaker": "host",
+      "text": "What may have leaked includes data left over when people stopped an application partway."
+    },
+    {
+      "speaker": "vocab",
+      "text": "途中で",
+      "ruby": "<span class=\"vw\" data-ja=\"途中で\" data-reading=\"とちゅうで\" data-en=\"partway; in the middle\"><ruby>途中<rt>とちゅう</rt></ruby>で</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means partway, in the middle of doing something."
+    },
+    {
+      "speaker": "slow",
+      "text": "このうち、およそ9000人分には、マイナンバーも含まれていました。",
+      "ruby": "このうち、およそ9000<ruby>人分<rt>にんぶん</rt></ruby>には、マイナンバーも<ruby>含ま<rt>ふくま</rt></ruby>れていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Of these, the data of about nine thousand people also included their personal ID number."
+    },
+    {
+      "speaker": "vocab",
+      "text": "含まれる",
+      "ruby": "<span class=\"vw\" data-ja=\"含まれる\" data-reading=\"ふくまれる\" data-en=\"to be included\"><ruby>含ま<rt>ふくま</rt></ruby>れる</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to be included."
+    },
+    {
+      "speaker": "slow",
+      "text": "また、およそ1万1000人分には、銀行の口座の番号も含まれていました。",
+      "ruby": "また、およそ1<ruby>万<rt>まん</rt></ruby>1000<ruby>人分<rt>にんぶん</rt></ruby>には、<ruby>銀行<rt>ぎんこう</rt></ruby>の<span class=\"vw\" data-ja=\"口座\" data-reading=\"こうざ\" data-en=\"a bank account\"><ruby>口座<rt>こうざ</rt></ruby></span>の<ruby>番号<rt>ばんごう</rt></ruby>も<ruby>含ま<rt>ふくま</rt></ruby>れていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "And the data of about eleven thousand people included bank account numbers."
+    },
+    {
+      "speaker": "vocab",
+      "text": "口座",
+      "ruby": "<span class=\"vw\" data-ja=\"口座\" data-reading=\"こうざ\" data-en=\"a bank account\"><ruby>口座<rt>こうざ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a bank account."
+    },
+    {
+      "speaker": "slow",
+      "text": "今、引っ越しやパスポート、年金などの手続きが、インターネットでできなくなっています。",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、<ruby>引っ越し<rt>ひっこし</rt></ruby>やパスポート、<ruby>年金<rt>ねんきん</rt></ruby>などの<span class=\"vw\" data-ja=\"手続き\" data-reading=\"てつづき\" data-en=\"a procedure; paperwork\"><ruby>手続き<rt>てつづき</rt></ruby></span>が、インターネットでできなくなっています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Right now, procedures like moving house, passports and pensions can't be done online."
+    },
+    {
+      "speaker": "vocab",
+      "text": "手続き",
+      "ruby": "<span class=\"vw\" data-ja=\"手続き\" data-reading=\"てつづき\" data-en=\"a procedure; paperwork\"><ruby>手続き<rt>てつづき</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a procedure, the steps or paperwork to get something done."
+    },
+    {
+      "speaker": "slow",
+      "text": "デジタル庁は、来年1月のできるだけ早い時期に、システムを元に戻したいと話しています。",
+      "ruby": "デジタル<ruby>庁<rt>ちょう</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>1<ruby>月<rt>がつ</rt></ruby>のできるだけ<ruby>早い<rt>はやい</rt></ruby><ruby>時期<rt>じき</rt></ruby>に、システムを<ruby>元に<rt>もとに</rt></ruby><ruby>戻し<rt>もどし</rt></ruby>たいと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The agency says it wants to restore the system as early as possible in January."
+    },
+    {
+      "speaker": "vocab",
+      "text": "元に戻す",
+      "ruby": "<span class=\"vw\" data-ja=\"元に戻す\" data-reading=\"もとにもどす\" data-en=\"to put back; to restore\"><ruby>元に<rt>もとに</rt></ruby><ruby>戻す<rt>もどす</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to put something back the way it was."
+    },
+    {
+      "speaker": "slow",
+      "text": "情報が漏れたおそれがある人には、これから順番に知らせる予定です。",
+      "ruby": "<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たおそれがある<ruby>人<rt>ひと</rt></ruby>には、これから<ruby>順番<rt>じゅんばん</rt></ruby>に<ruby>知らせ<rt>しらせ</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "It plans to notify the people affected, one after another."
+    },
+    {
+      "speaker": "slow",
+      "text": "今のところ、この情報を使った被害は見つかっていません。",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>のところ、この<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>使った<rt>つかった</rt></ruby><span class=\"vw\" data-ja=\"被害\" data-reading=\"ひがい\" data-en=\"damage; harm\"><ruby>被害<rt>ひがい</rt></ruby></span>は<ruby>見つ<rt>みつ</rt></ruby>かっていません。"
+    },
+    {
+      "speaker": "host",
+      "text": "So far, no damage from this information has been found."
+    },
+    {
+      "speaker": "vocab",
+      "text": "被害",
+      "ruby": "<span class=\"vw\" data-ja=\"被害\" data-reading=\"ひがい\" data-en=\"damage; harm\"><ruby>被害<rt>ひがい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means damage or harm that people suffer."
+    },
+    {
+      "speaker": "slow",
+      "text": "デジタル庁は、メールや電話でパスワードやカードの番号を尋ねることはないと話しています。",
+      "ruby": "デジタル<ruby>庁<rt>ちょう</rt></ruby>は、メールや<ruby>電話<rt>でんわ</rt></ruby>でパスワードやカードの<ruby>番号<rt>ばんごう</rt></ruby>を<span class=\"vw\" data-ja=\"尋ねる\" data-reading=\"たずねる\" data-en=\"to ask (a question)\"><ruby>尋ね<rt>たずね</rt></ruby>ることはないと</span><ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The agency says it never asks for passwords or card numbers by email or phone."
+    },
+    {
+      "speaker": "vocab",
+      "text": "尋ねる",
+      "ruby": "<span class=\"vw\" data-ja=\"尋ねる\" data-reading=\"たずねる\" data-en=\"to ask (a question)\"><ruby>尋ね<rt>たずね</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to ask, a little more formal than the everyday word."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the full news again."
+    },
+    {
+      "speaker": "news",
+      "text": "国のデジタル庁は、「マイナポータル」から使えるシステムが不正アクセスを受けて、およそ30万人の個人情報が漏れたおそれがあると発表しました。",
+      "zh": "日本数字厅宣布，可通过“My Number门户（Mynaportal）”使用的系统遭到非法访问，约30万人的个人信息可能已经泄露。",
+      "en": "Japan's Digital Agency announced that systems used through the Mynaportal site suffered unauthorized access, and the personal information of about 300,000 people may have leaked.",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>のデジタル<ruby>庁<rt>ちょう</rt></ruby>は、「マイナポータル」から<ruby>使え<rt>つかえ</rt></ruby>るシステムが<ruby>不正<rt>ふせい</rt></ruby>アクセスを<ruby>受け<rt>うけ</rt></ruby>て、およそ30<ruby>万人<rt>まんにん</rt></ruby>の<ruby>個人情報<rt>こじんじょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たおそれがあると<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "マイナポータルは、役所の手続きをインターネットでできる、国のウェブサイトです。",
+      "zh": "Mynaportal是可以在网上办理政府部门手续的国家网站。",
+      "en": "Mynaportal is a national website where people can do procedures with government offices online.",
+      "ruby": "マイナポータルは、<ruby>役所<rt>やくしょ</rt></ruby>の<span class=\"vw\" data-ja=\"手続き\" data-reading=\"てつづき\" data-en=\"a procedure; paperwork\"><ruby>手続き<rt>てつづき</rt></ruby></span>をインターネットでできる、<ruby>国<rt>くに</rt></ruby>のウェブサイトです。"
+    },
+    {
+      "speaker": "news",
+      "text": "12月19日、役所に申請をするシステムで、エラーがいくつも見つかりました。",
+      "zh": "12月19日，向政府部门提交申请的系统中发现了多处错误。",
+      "en": "On December 19, several errors were found in the system for sending applications to government offices.",
+      "ruby": "12<ruby>月<rt>がつ</rt></ruby>19<ruby>日<rt>にち</rt></ruby>、<ruby>役所<rt>やくしょ</rt></ruby>に<span class=\"vw\" data-ja=\"申請\" data-reading=\"しんせい\" data-en=\"an application (to an office)\"><ruby>申請<rt>しんせい</rt></ruby></span>をするシステムで、エラーがいくつも<ruby>見つ<rt>みつ</rt></ruby>かりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "調べると、外から不正にアクセスされていたことがわかり、その日のうちにシステムを止めました。",
+      "zh": "经调查发现系统曾遭外部非法访问，当天就停止了系统。",
+      "en": "An investigation found it had been accessed illegally from outside, and the system was stopped that same day.",
+      "ruby": "<ruby>調べ<rt>しらべ</rt></ruby>ると、<ruby>外<rt>そと</rt></ruby>から<ruby>不正<rt>ふせい</rt></ruby>にアクセスされていたことがわかり、その<ruby>日<rt>ひ</rt></ruby>のうちにシステムを<ruby>止め<rt>とめ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "漏れたおそれがあるのは、申請を途中でやめたときに残っていたデータなどです。",
+      "zh": "可能泄露的是中途放弃申请时留下的数据等。",
+      "en": "The data that may have leaked includes data left behind when people stopped an application partway through.",
+      "ruby": "<ruby>漏れ<rt>もれ</rt></ruby>たおそれがあるのは、<span class=\"vw\" data-ja=\"申請\" data-reading=\"しんせい\" data-en=\"an application (to an office)\"><ruby>申請<rt>しんせい</rt></ruby></span>を<span class=\"vw\" data-ja=\"途中で\" data-reading=\"とちゅうで\" data-en=\"partway; in the middle\"><ruby>途中<rt>とちゅう</rt></ruby>でやめたときに</span><ruby>残っ<rt>のこっ</rt></ruby>ていたデータなどです。"
+    },
+    {
+      "speaker": "news",
+      "text": "名前や住所、メールアドレス、電話番号などが含まれています。",
+      "zh": "其中包括姓名、住址、电子邮件地址和电话号码等。",
+      "en": "It includes names, addresses, email addresses and phone numbers.",
+      "ruby": "<ruby>名前<rt>なまえ</rt></ruby>や<ruby>住所<rt>じゅうしょ</rt></ruby>、メールアドレス、<ruby>電話番号<rt>でんわばんごう</rt></ruby>などが<ruby>含ま<rt>ふくま</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "このうち、およそ9000人分には、マイナンバーも含まれていました。",
+      "zh": "其中约9000人的数据还包含个人编号（My Number）。",
+      "en": "Of these, the data of about 9,000 people also included their My Number.",
+      "ruby": "このうち、およそ9000<ruby>人分<rt>にんぶん</rt></ruby>には、マイナンバーも<ruby>含ま<rt>ふくま</rt></ruby>れていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "また、およそ1万1000人分には、銀行の口座の番号も含まれていました。",
+      "zh": "另外，约1万1000人的数据还包含银行账户号码。",
+      "en": "Also, the data of about 11,000 people included their bank account numbers.",
+      "ruby": "また、およそ1<ruby>万<rt>まん</rt></ruby>1000<ruby>人分<rt>にんぶん</rt></ruby>には、<ruby>銀行<rt>ぎんこう</rt></ruby>の<span class=\"vw\" data-ja=\"口座\" data-reading=\"こうざ\" data-en=\"a bank account\"><ruby>口座<rt>こうざ</rt></ruby></span>の<ruby>番号<rt>ばんごう</rt></ruby>も<ruby>含ま<rt>ふくま</rt></ruby>れていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "口座にいくらお金があるかという情報は、漏れていないということです。",
+      "zh": "据称，账户里有多少钱的信息没有泄露。",
+      "en": "Information on how much money is in the accounts reportedly did not leak.",
+      "ruby": "<span class=\"vw\" data-ja=\"口座\" data-reading=\"こうざ\" data-en=\"a bank account\"><ruby>口座<rt>こうざ</rt></ruby></span>にいくらお<ruby>金<rt>かね</rt></ruby>があるかという<ruby>情報<rt>じょうほう</rt></ruby>は、<ruby>漏れ<rt>もれ</rt></ruby>ていないということです。"
+    },
+    {
+      "speaker": "news",
+      "text": "今、引っ越しやパスポート、年金などの手続きが、インターネットでできなくなっています。",
+      "zh": "目前，搬家、护照、养老金等手续都无法在网上办理。",
+      "en": "Right now, procedures such as moving house, passports and pensions cannot be done online.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、<ruby>引っ越し<rt>ひっこし</rt></ruby>やパスポート、<ruby>年金<rt>ねんきん</rt></ruby>などの<span class=\"vw\" data-ja=\"手続き\" data-reading=\"てつづき\" data-en=\"a procedure; paperwork\"><ruby>手続き<rt>てつづき</rt></ruby></span>が、インターネットでできなくなっています。"
+    },
+    {
+      "speaker": "news",
+      "text": "マイナ保険証は、今までどおり使うことができます。",
+      "zh": "My Number医保卡可以和以前一样继续使用。",
+      "en": "The My Number health insurance card can still be used as before.",
+      "ruby": "マイナ<ruby>保険証<rt>ほけんしょう</rt></ruby>は、<ruby>今まで<rt>いままで</rt></ruby>どおり<ruby>使う<rt>つかう</rt></ruby>ことができます。"
+    },
+    {
+      "speaker": "news",
+      "text": "デジタル庁は、来年1月のできるだけ早い時期に、システムを元に戻したいと話しています。",
+      "zh": "数字厅表示，希望在明年1月尽早恢复系统。",
+      "en": "The Digital Agency says it wants to restore the system as early as possible in January next year.",
+      "ruby": "デジタル<ruby>庁<rt>ちょう</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>1<ruby>月<rt>がつ</rt></ruby>のできるだけ<ruby>早い<rt>はやい</rt></ruby><ruby>時期<rt>じき</rt></ruby>に、システムを<ruby>元に<rt>もとに</rt></ruby><ruby>戻し<rt>もどし</rt></ruby>たいと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "情報が漏れたおそれがある人には、これから順番に知らせる予定です。",
+      "zh": "对于信息可能泄露的人，今后将依次通知。",
+      "en": "It plans to notify the people whose information may have leaked, one after another.",
+      "ruby": "<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たおそれがある<ruby>人<rt>ひと</rt></ruby>には、これから<ruby>順番<rt>じゅんばん</rt></ruby>に<ruby>知らせ<rt>しらせ</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "今のところ、この情報を使った被害は見つかっていません。",
+      "zh": "目前尚未发现利用这些信息造成的损害。",
+      "en": "So far, no harm from use of this information has been found.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>のところ、この<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>使った<rt>つかった</rt></ruby><span class=\"vw\" data-ja=\"被害\" data-reading=\"ひがい\" data-en=\"damage; harm\"><ruby>被害<rt>ひがい</rt></ruby></span>は<ruby>見つ<rt>みつ</rt></ruby>かっていません。"
+    },
+    {
+      "speaker": "news",
+      "text": "デジタル庁は、メールや電話でパスワードやカードの番号を尋ねることはないと話しています。",
+      "zh": "数字厅表示，不会通过邮件或电话询问密码或卡号。",
+      "en": "The Digital Agency says it never asks for passwords or card numbers by email or phone.",
+      "ruby": "デジタル<ruby>庁<rt>ちょう</rt></ruby>は、メールや<ruby>電話<rt>でんわ</rt></ruby>でパスワードやカードの<ruby>番号<rt>ばんごう</rt></ruby>を<span class=\"vw\" data-ja=\"尋ねる\" data-reading=\"たずねる\" data-en=\"to ask (a question)\"><ruby>尋ね<rt>たずね</rt></ruby>ることはないと</span><ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "そして、怪しいメールのリンクやファイルは開かないよう呼びかけています。",
+      "zh": "并呼吁大家不要打开可疑邮件中的链接和文件。",
+      "en": "It is also urging people not to open links or files in suspicious emails.",
+      "ruby": "そして、<ruby>怪しい<rt>あやしい</rt></ruby>メールのリンクやファイルは<ruby>開か<rt>ひらか</rt></ruby>ないよう<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time."
+    },
+    {
+      "speaker": "slow",
+      "text": "システムでエラーが見つかったのは、何月何日ですか。",
+      "ruby": "システムでエラーが<ruby>見つ<rt>みつ</rt></ruby>かったのは、<ruby>何月何日<rt>なんがつなんにち</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "December nineteenth."
+    },
+    {
+      "speaker": "slow",
+      "text": "情報が漏れたおそれがあるのは、およそ何人ですか。",
+      "ruby": "<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たおそれがあるのは、およそ<ruby>何人<rt>なんにん</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About three hundred thousand people."
+    },
+    {
+      "speaker": "slow",
+      "text": "マイナ保険証は、今も使うことができますか。",
+      "ruby": "マイナ<ruby>保険証<rt>ほけんしょう</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>も<ruby>使う<rt>つかう</rt></ruby>ことができますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Yes, it can be used as before."
+    },
+    {
+      "speaker": "slow",
+      "text": "デジタル庁は、メールや電話で何を尋ねることはないと話していますか。",
+      "ruby": "デジタル<ruby>庁<rt>ちょう</rt></ruby>は、メールや<ruby>電話<rt>でんわ</rt></ruby>で<ruby>何を<rt>なにを</rt></ruby><span class=\"vw\" data-ja=\"尋ねる\" data-reading=\"たずねる\" data-en=\"to ask (a question)\"><ruby>尋ね<rt>たずね</rt></ruby>ることはないと</span><ruby>話し<rt>はなし</rt></ruby>ていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Passwords and card numbers."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "申請",
+      "reading": "しんせい",
+      "en": "an application (to an office)",
+      "zh": "申请"
+    },
+    {
+      "ja": "途中で",
+      "reading": "とちゅうで",
+      "en": "partway; in the middle",
+      "zh": "中途"
+    },
+    {
+      "ja": "含まれる",
+      "reading": "ふくまれる",
+      "en": "to be included",
+      "zh": "被包含；包括在内"
+    },
+    {
+      "ja": "口座",
+      "reading": "こうざ",
+      "en": "a bank account",
+      "zh": "账户"
+    },
+    {
+      "ja": "手続き",
+      "reading": "てつづき",
+      "en": "a procedure; paperwork",
+      "zh": "手续"
+    },
+    {
+      "ja": "元に戻す",
+      "reading": "もとにもどす",
+      "en": "to put back; to restore",
+      "zh": "恢复原状"
+    },
+    {
+      "ja": "被害",
+      "reading": "ひがい",
+      "en": "damage; harm",
+      "zh": "损害；受害"
+    },
+    {
+      "ja": "尋ねる",
+      "reading": "たずねる",
+      "en": "to ask (a question)",
+      "zh": "询问"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜おそれがある",
+      "meaning": "there is a risk that ~; ~ may have happened (something bad)",
+      "meaningZh": "有……的危险；可能已经……",
+      "formation": "Verb plain form / Noun + の + おそれがある",
+      "example": "およそ30万人の個人情報が漏れたおそれがあると発表しました。",
+      "translation": "It announced that the personal information of about 300,000 people may have leaked.",
+      "note": "A news expression for bad things that may happen or may have happened.",
+      "noteZh": "新闻用语，表示可能发生或已经发生不好的事情。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜うちに",
+      "meaning": "within ~; while still ~",
+      "meaningZh": "在……之内；趁着……",
+      "formation": "Noun + の + うちに / Verb dictionary form + うちに",
+      "example": "その日のうちにシステムを止めました。",
+      "translation": "They stopped the system that same day.",
+      "note": "その日のうちに means before that day was over.",
+      "noteZh": "「その日のうちに」表示在当天之内。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜ということです",
+      "meaning": "reportedly ~; it is said that ~",
+      "meaningZh": "据说……；据称……",
+      "formation": "Plain form + ということです",
+      "example": "口座にいくらお金があるかという情報は、漏れていないということです。",
+      "translation": "Information on how much money is in the accounts reportedly did not leak.",
+      "note": "News reporters use it to pass on what someone else said.",
+      "noteZh": "新闻中用来转述他人的说法。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜なくなる",
+      "meaning": "to become unable to ~; to stop ~",
+      "meaningZh": "变得不能……；不再……",
+      "formation": "Verb ない-form (drop い) + くなる",
+      "example": "手続きが、インターネットでできなくなっています。",
+      "translation": "The procedures can no longer be done online.",
+      "note": "Shows a change into a state where something does not happen.",
+      "noteZh": "表示状态变为不能或不再做某事。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜よう呼びかける",
+      "meaning": "to call on people to ~",
+      "meaningZh": "呼吁（人们）……",
+      "formation": "Verb dictionary / ない form + よう（に）呼びかける",
+      "example": "怪しいメールのリンクやファイルは開かないよう呼びかけています。",
+      "translation": "It is urging people not to open links or files in suspicious emails.",
+      "note": "Common in news when officials ask the public to do or not do something.",
+      "noteZh": "新闻中常用于官方呼吁民众做或不做某事。",
+      "level": "N3"
+    }
+  ],
+  "practiceZh": [
+    "国のデジタル庁は、「マイナポータル」から使えるシステムが不正アクセスを受けて、およそ30万人の個人情報が漏れたおそれがあると発表しました。\n日本数字厅宣布，可通过“My Number门户（Mynaportal）”使用的系统遭到非法访问，约30万人的个人信息可能已经泄露。",
+    "12月19日、役所に申請をするシステムで、エラーがいくつも見つかりました。\n12月19日，向政府部门提交申请的系统中发现了多处错误。\n申請 = an application (to an office)",
+    "調べると、外から不正にアクセスされていたことがわかり、その日のうちにシステムを止めました。\n经调查发现系统曾遭外部非法访问，当天就停止了系统。",
+    "漏れたおそれがあるのは、申請を途中でやめたときに残っていたデータなどです。\n可能泄露的是中途放弃申请时留下的数据等。\n途中で = partway; in the middle",
+    "このうち、およそ9000人分には、マイナンバーも含まれていました。\n其中约9000人的数据还包含个人编号（My Number）。\n含まれる = to be included",
+    "また、およそ1万1000人分には、銀行の口座の番号も含まれていました。\n另外，约1万1000人的数据还包含银行账户号码。\n口座 = a bank account",
+    "今、引っ越しやパスポート、年金などの手続きが、インターネットでできなくなっています。\n目前，搬家、护照、养老金等手续都无法在网上办理。\n手続き = a procedure; paperwork",
+    "デジタル庁は、来年1月のできるだけ早い時期に、システムを元に戻したいと話しています。\n数字厅表示，希望在明年1月尽早恢复系统。\n元に戻す = to put back; to restore",
+    "情報が漏れたおそれがある人には、これから順番に知らせる予定です。\n对于信息可能泄露的人，今后将依次通知。",
+    "今のところ、この情報を使った被害は見つかっていません。\n目前尚未发现利用这些信息造成的损害。\n被害 = damage; harm",
+    "デジタル庁は、メールや電話でパスワードやカードの番号を尋ねることはないと話しています。\n数字厅表示，不会通过邮件或电话询问密码或卡号。\n尋ねる = to ask (a question)"
+  ]
+}
