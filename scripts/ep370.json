@@ -1,0 +1,641 @@
+{
+  "episode": 370,
+  "title": "1月の電気代、大手10社すべてで値下がり　国の補助増える",
+  "titleZh": "日本1月电费10家大型电力公司全部下调",
+  "titleEn": "January power bills fall at all 10 major utilities as subsidy grows",
+  "date": "2026-12-27",
+  "source": "NHK / 共同通信 / テレビ朝日 / 時事通信",
+  "level": "N4-N3",
+  "contentVersion": "2026122701",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "料金",
+      "reading": "りょうきん",
+      "en": "fee; charge; bill",
+      "zh": "费用；（水电等）费"
+    },
+    {
+      "ja": "大手",
+      "reading": "おおて",
+      "en": "major company; big firm",
+      "zh": "大型企业；大公司"
+    },
+    {
+      "ja": "補助",
+      "reading": "ほじょ",
+      "en": "subsidy; financial help",
+      "zh": "补助；补贴"
+    },
+    {
+      "ja": "支援する",
+      "reading": "しえんする",
+      "en": "to support; to back up",
+      "zh": "支援；支持"
+    },
+    {
+      "ja": "標準的",
+      "reading": "ひょうじゅんてき",
+      "en": "standard; typical",
+      "zh": "标准的；一般的"
+    },
+    {
+      "ja": "値上がり",
+      "reading": "ねあがり",
+      "en": "rise in price",
+      "zh": "涨价；价格上涨"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ため（に）",
+      "meaning": "because of ~; due to ~",
+      "meaningZh": "因为……；由于……",
+      "formation": "Plain form / Noun + の + ため",
+      "example": "料金が下がるのは、国の補助が増えるためです。",
+      "translation": "The bills are going down because the government's subsidy is increasing.",
+      "note": "A formal way to give a reason, common in the news.",
+      "noteZh": "表示原因的书面说法，新闻中很常用。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜あたり",
+      "meaning": "per ~",
+      "meaningZh": "每……",
+      "formation": "Number + unit + あたり",
+      "example": "電気の補助は、1キロワット時あたり1円でした。",
+      "translation": "The electricity subsidy was 1 yen per kilowatt-hour.",
+      "note": "Shows a rate for each unit.",
+      "noteZh": "表示每个单位的比率。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜分",
+      "meaning": "the portion for ~; the amount for ~",
+      "meaningZh": "……的部分；……的份",
+      "formation": "Verb dictionary form / Noun + の + 分",
+      "example": "1月に使う分の電気料金は、前の月より安くなります。",
+      "translation": "Electricity bills for the amount used in January will be cheaper than the month before.",
+      "note": "Here it marks which part of the usage the bill is for.",
+      "noteZh": "这里表示账单对应的使用部分。",
+      "level": "N3"
+    },
+    {
+      "pattern": "どちらも",
+      "meaning": "both",
+      "meaningZh": "两个都……",
+      "formation": "AとBは、どちらも + predicate",
+      "example": "中部電力と関西電力は、どちらも910円安くなります。",
+      "translation": "At Chubu Electric and Kansai Electric, it will be 910 yen cheaper at both.",
+      "note": "Used when the same thing is true of two items.",
+      "noteZh": "用于两者情况相同时。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜が、〜",
+      "meaning": "~, but ~",
+      "meaningZh": "虽然……，但是……",
+      "formation": "Clause + が + clause",
+      "example": "液化天然ガスは値上がりしましたが、補助が増えたため、料金は下がります。",
+      "translation": "LNG has gone up in price, but because the subsidy has grown, the bills will go down.",
+      "note": "Joins two contrasting facts in one sentence.",
+      "noteZh": "在一句话中连接两个相反的事实。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "1月に使う分の電気料金は、大手の電力会社10社すべてで、前の月より安くなります。\n1月份用电的电费，10家大型电力公司全部比上个月便宜。\n料金 = fee; charge; bill\n大手 = major company; big firm",
+    "電力会社10社が25日、1月に使って、2月に払う分の料金を発表しました。\n10家电力公司25日公布了1月使用、2月支付的电费。",
+    "料金が下がるのは、国の補助が増えるためです。\n电费下降是因为国家的补贴增加了。\n補助 = subsidy; financial help",
+    "国は、寒い冬の間、家庭の電気とガスの料金を支援しています。\n在寒冷的冬季，国家为家庭的电费和燃气费提供支援。\n支援する = to support; to back up",
+    "電気の補助は、12月に使う分は、1キロワット時あたり1円でした。\n电费补贴在12月用电部分为每千瓦时1日元。",
+    "1月と2月に使う分は、4円50銭に増えます。\n1月和2月用电部分将增加到4日元50钱。",
+    "このため、標準的な家庭の電気料金は、713円から910円安くなります。\n因此，标准家庭的电费将便宜713日元到910日元。\n標準的 = standard; typical",
+    "東京電力では780円安くなって、8783円になります。\n东京电力将便宜780日元，变为8783日元。",
+    "中部電力と関西電力は、どちらも910円安くなります。\n中部电力和关西电力都将便宜910日元。",
+    "いちばん安いのは九州電力で、6990円です。\n最便宜的是九州电力，为6990日元。",
+    "いちばん高いのは沖縄電力で、9821円です。\n最贵的是冲绳电力，为9821日元。",
+    "発電に使う液化天然ガスは値上がりしましたが、補助が増えたため、料金は下がります。\n发电用的液化天然气涨价了，但由于补贴增加，电费还是会下降。\n値上がり = rise in price",
+    "都市ガスの料金も、大手4社すべてで、179円から236円安くなります。\n城市燃气费在4家大型公司也全部便宜179日元到236日元。",
+    "東京ガスは224円安くなって、6502円になります。\n东京燃气将便宜224日元，变为6502日元。",
+    "国は、来年の3月まで、電気とガスの料金の支援を続けます。\n国家将把对电费和燃气费的支援持续到明年3月。"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today: power and gas bills in Japan get cheaper in January. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "1月に使う分の電気料金は、大手の電力会社10社すべてで、前の月より安くなります。",
+      "zh": "1月份用电的电费，10家大型电力公司全部比上个月便宜。",
+      "en": "Electricity bills for January use will be cheaper than the month before at all 10 major power companies.",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby>に<ruby>使う<rt>つかう</rt></ruby><ruby>分<rt>ぶん</rt></ruby>の<ruby>電気料金<rt>でんきりょうきん</rt></ruby>は、<span class=\"vw\" data-ja=\"大手\" data-reading=\"おおて\" data-en=\"major company; big firm\"><ruby>大手<rt>おおて</rt></ruby></span>の<ruby>電力会社<rt>でんりょくがいしゃ</rt></ruby>10<ruby>社<rt>しゃ</rt></ruby>すべてで、<ruby>前<rt>まえ</rt></ruby>の<ruby>月<rt>がつ</rt></ruby>より<ruby>安く<rt>やすく</rt></ruby>なります。"
+    },
+    {
+      "speaker": "news",
+      "text": "電力会社10社が25日、1月に使って、2月に払う分の料金を発表しました。",
+      "zh": "10家电力公司25日公布了1月使用、2月支付的电费。",
+      "en": "On the 25th, the 10 power companies announced the rates for electricity used in January and paid for in February.",
+      "ruby": "<ruby>電力会社<rt>でんりょくがいしゃ</rt></ruby>10<ruby>社<rt>しゃ</rt></ruby>が25<ruby>日<rt>にち</rt></ruby>、1<ruby>月<rt>がつ</rt></ruby>に<ruby>使って<rt>つかって</rt></ruby>、2<ruby>月<rt>がつ</rt></ruby>に<ruby>払う<rt>はらう</rt></ruby><ruby>分<rt>ぶん</rt></ruby>の<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "料金が下がるのは、国の補助が増えるためです。",
+      "zh": "电费下降是因为国家的补贴增加了。",
+      "en": "The bills are going down because the government's subsidy is increasing.",
+      "ruby": "<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>が<ruby>下が<rt>さが</rt></ruby>るのは、<ruby>国<rt>くに</rt></ruby>の<span class=\"vw\" data-ja=\"補助\" data-reading=\"ほじょ\" data-en=\"subsidy; financial help\"><ruby>補助<rt>ほじょ</rt></ruby></span>が<ruby>増え<rt>ふえ</rt></ruby>るためです。"
+    },
+    {
+      "speaker": "news",
+      "text": "国は、寒い冬の間、家庭の電気とガスの料金を支援しています。",
+      "zh": "在寒冷的冬季，国家为家庭的电费和燃气费提供支援。",
+      "en": "During the cold winter, the government is supporting households with their electricity and gas bills.",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>は、<ruby>寒い<rt>さむい</rt></ruby><ruby>冬<rt>ふゆ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>、<ruby>家庭<rt>かてい</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>とガスの<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>を<ruby>支援<rt>しえん</rt></ruby>しています。"
+    },
+    {
+      "speaker": "news",
+      "text": "電気の補助は、12月に使う分は、1キロワット時あたり1円でした。",
+      "tts": "電気の補助は、12月に使う分は、いちキロワットじあたりいちえんでした。",
+      "zh": "电费补贴在12月用电部分为每千瓦时1日元。",
+      "en": "For electricity used in December, the subsidy was 1 yen per kilowatt-hour.",
+      "ruby": "<ruby>電気<rt>でんき</rt></ruby>の<span class=\"vw\" data-ja=\"補助\" data-reading=\"ほじょ\" data-en=\"subsidy; financial help\"><ruby>補助<rt>ほじょ</rt></ruby></span>は、12<ruby>月<rt>がつ</rt></ruby>に<ruby>使う<rt>つかう</rt></ruby><ruby>分<rt>ぶん</rt></ruby>は、1キロワット<ruby>時<rt>じ</rt></ruby>あたり1<ruby>円<rt>えん</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "1月と2月に使う分は、4円50銭に増えます。",
+      "tts": "1月と2月に使う分は、よえんごじっせんに増えます。",
+      "zh": "1月和2月用电部分将增加到4日元50钱。",
+      "en": "For electricity used in January and February, it will rise to 4 yen 50 sen.",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby>と2<ruby>月<rt>がつ</rt></ruby>に<ruby>使う<rt>つかう</rt></ruby><ruby>分<rt>ぶん</rt></ruby>は、4<ruby>円<rt>えん</rt></ruby>50<ruby>銭<rt>せん</rt></ruby>に<ruby>増え<rt>ふえ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "このため、標準的な家庭の電気料金は、713円から910円安くなります。",
+      "tts": "このため、標準的な家庭の電気料金は、ななひゃくじゅうさんえんからきゅうひゃくじゅうえん安くなります。",
+      "zh": "因此，标准家庭的电费将便宜713日元到910日元。",
+      "en": "Because of this, a standard household's electricity bill will be 713 to 910 yen cheaper.",
+      "ruby": "このため、<span class=\"vw\" data-ja=\"標準的\" data-reading=\"ひょうじゅんてき\" data-en=\"standard; typical\"><ruby>標準的<rt>ひょうじゅんてき</rt></ruby></span>な<ruby>家庭<rt>かてい</rt></ruby>の<ruby>電気料金<rt>でんきりょうきん</rt></ruby>は、713<ruby>円<rt>えん</rt></ruby>から910<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなります。"
+    },
+    {
+      "speaker": "news",
+      "text": "東京電力では780円安くなって、8783円になります。",
+      "tts": "東京電力ではななひゃくはちじゅうえん安くなって、はっせんななひゃくはちじゅうさんえんになります。",
+      "zh": "东京电力将便宜780日元，变为8783日元。",
+      "en": "At Tokyo Electric Power, it will be 780 yen cheaper, at 8,783 yen.",
+      "ruby": "<ruby>東京電力<rt>とうきょうでんりょく</rt></ruby>では780<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなって、8783<ruby>円<rt>えん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "中部電力と関西電力は、どちらも910円安くなります。",
+      "tts": "中部電力と関西電力は、どちらもきゅうひゃくじゅうえん安くなります。",
+      "zh": "中部电力和关西电力都将便宜910日元。",
+      "en": "At Chubu Electric Power and Kansai Electric Power, it will be 910 yen cheaper at both.",
+      "ruby": "<ruby>中部電力<rt>ちゅうぶでんりょく</rt></ruby>と<ruby>関西電力<rt>かんさいでんりょく</rt></ruby>は、どちらも910<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなります。"
+    },
+    {
+      "speaker": "news",
+      "text": "いちばん安いのは九州電力で、6990円です。",
+      "tts": "いちばん安いのは九州電力で、ろくせんきゅうひゃくきゅうじゅうえんです。",
+      "zh": "最便宜的是九州电力，为6990日元。",
+      "en": "The cheapest is Kyushu Electric Power, at 6,990 yen.",
+      "ruby": "いちばん<ruby>安い<rt>やすい</rt></ruby>のは<ruby>九州電力<rt>きゅうしゅうでんりょく</rt></ruby>で、6990<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "いちばん高いのは沖縄電力で、9821円です。",
+      "tts": "いちばん高いのは沖縄電力で、きゅうせんはっぴゃくにじゅういちえんです。",
+      "zh": "最贵的是冲绳电力，为9821日元。",
+      "en": "The most expensive is Okinawa Electric Power, at 9,821 yen.",
+      "ruby": "いちばん<ruby>高い<rt>たかい</rt></ruby>のは<ruby>沖縄<rt>おきなわ</rt></ruby><ruby>電力<rt>でんりょく</rt></ruby>で、9821<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "発電に使う液化天然ガスは値上がりしましたが、補助が増えたため、料金は下がります。",
+      "tts": "発電に使うえきかてんねんガスは値上がりしましたが、補助が増えたため、料金は下がります。",
+      "zh": "发电用的液化天然气涨价了，但由于补贴增加，电费还是会下降。",
+      "en": "Liquefied natural gas used to make electricity has gone up in price, but because the subsidy has grown, the bills will go down.",
+      "ruby": "<ruby>発電<rt>はつでん</rt></ruby>に<ruby>使う<rt>つかう</rt></ruby><ruby>液化<rt>えきか</rt></ruby><ruby>天然<rt>てんねん</rt></ruby>ガスは<span class=\"vw\" data-ja=\"値上がり\" data-reading=\"ねあがり\" data-en=\"rise in price\"><ruby>値上がり<rt>ねあがり</rt></ruby></span>しましたが、<span class=\"vw\" data-ja=\"補助\" data-reading=\"ほじょ\" data-en=\"subsidy; financial help\"><ruby>補助<rt>ほじょ</rt></ruby></span>が<ruby>増え<rt>ふえ</rt></ruby>たため、<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>は<ruby>下が<rt>さが</rt></ruby>ります。"
+    },
+    {
+      "speaker": "news",
+      "text": "都市ガスの料金も、大手4社すべてで、179円から236円安くなります。",
+      "tts": "都市ガスの料金も、大手4社すべてで、ひゃくななじゅうきゅうえんからにひゃくさんじゅうろくえん安くなります。",
+      "zh": "城市燃气费在4家大型公司也全部便宜179日元到236日元。",
+      "en": "City gas bills will also be 179 to 236 yen cheaper at all 4 major companies.",
+      "ruby": "<ruby>都市<rt>とし</rt></ruby>ガスの<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>も、<span class=\"vw\" data-ja=\"大手\" data-reading=\"おおて\" data-en=\"major company; big firm\"><ruby>大手<rt>おおて</rt></ruby></span>4<ruby>社<rt>しゃ</rt></ruby>すべてで、179<ruby>円<rt>えん</rt></ruby>から236<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなります。"
+    },
+    {
+      "speaker": "news",
+      "text": "東京ガスは224円安くなって、6502円になります。",
+      "tts": "東京ガスはにひゃくにじゅうよえん安くなって、ろくせんごひゃくにえんになります。",
+      "zh": "东京燃气将便宜224日元，变为6502日元。",
+      "en": "At Tokyo Gas, it will be 224 yen cheaper, at 6,502 yen.",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>ガスは224<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなって、6502<ruby>円<rt>えん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "国は、来年の3月まで、電気とガスの料金の支援を続けます。",
+      "zh": "国家将把对电费和燃气费的支援持续到明年3月。",
+      "en": "The government will continue supporting electricity and gas bills until March next year.",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>まで、<ruby>電気<rt>でんき</rt></ruby>とガスの<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>の<ruby>支援<rt>しえん</rt></ruby>を<ruby>続け<rt>つづけ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "1月に使う分の電気料金は、大手の電力会社10社すべてで、前の月より安くなります。",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby>に<ruby>使う<rt>つかう</rt></ruby><ruby>分<rt>ぶん</rt></ruby>の<ruby>電気料金<rt>でんきりょうきん</rt></ruby>は、<span class=\"vw\" data-ja=\"大手\" data-reading=\"おおて\" data-en=\"major company; big firm\"><ruby>大手<rt>おおて</rt></ruby></span>の<ruby>電力会社<rt>でんりょくがいしゃ</rt></ruby>10<ruby>社<rt>しゃ</rt></ruby>すべてで、<ruby>前<rt>まえ</rt></ruby>の<ruby>月<rt>がつ</rt></ruby>より<ruby>安く<rt>やすく</rt></ruby>なります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Electricity bills for January will be cheaper at all ten big power companies."
+    },
+    {
+      "speaker": "vocab",
+      "text": "料金",
+      "ruby": "<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a fee or charge, like a bill."
+    },
+    {
+      "speaker": "vocab",
+      "text": "大手",
+      "ruby": "<span class=\"vw\" data-ja=\"大手\" data-reading=\"おおて\" data-en=\"major company; big firm\"><ruby>大手<rt>おおて</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means major, one of the biggest companies."
+    },
+    {
+      "speaker": "slow",
+      "text": "電力会社10社が25日、1月に使って、2月に払う分の料金を発表しました。",
+      "ruby": "<ruby>電力会社<rt>でんりょくがいしゃ</rt></ruby>10<ruby>社<rt>しゃ</rt></ruby>が25<ruby>日<rt>にち</rt></ruby>、1<ruby>月<rt>がつ</rt></ruby>に<ruby>使って<rt>つかって</rt></ruby>、2<ruby>月<rt>がつ</rt></ruby>に<ruby>払う<rt>はらう</rt></ruby><ruby>分<rt>ぶん</rt></ruby>の<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "They announced the rates on the twenty-fifth. You use it in January and pay in February."
+    },
+    {
+      "speaker": "slow",
+      "text": "料金が下がるのは、国の補助が増えるためです。",
+      "ruby": "<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>が<ruby>下が<rt>さが</rt></ruby>るのは、<ruby>国<rt>くに</rt></ruby>の<span class=\"vw\" data-ja=\"補助\" data-reading=\"ほじょ\" data-en=\"subsidy; financial help\"><ruby>補助<rt>ほじょ</rt></ruby></span>が<ruby>増え<rt>ふえ</rt></ruby>るためです。"
+    },
+    {
+      "speaker": "host",
+      "text": "The bills go down because the government's help is growing."
+    },
+    {
+      "speaker": "vocab",
+      "text": "補助",
+      "ruby": "<span class=\"vw\" data-ja=\"補助\" data-reading=\"ほじょ\" data-en=\"subsidy; financial help\"><ruby>補助<rt>ほじょ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a subsidy, money to help pay."
+    },
+    {
+      "speaker": "slow",
+      "text": "国は、寒い冬の間、家庭の電気とガスの料金を支援しています。",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>は、<ruby>寒い<rt>さむい</rt></ruby><ruby>冬<rt>ふゆ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>、<ruby>家庭<rt>かてい</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>とガスの<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>を<ruby>支援<rt>しえん</rt></ruby>しています。"
+    },
+    {
+      "speaker": "host",
+      "text": "In the cold winter, the government helps homes pay for power and gas."
+    },
+    {
+      "speaker": "vocab",
+      "text": "支援する",
+      "ruby": "<span class=\"vw\" data-ja=\"支援する\" data-reading=\"しえんする\" data-en=\"to support; to back up\"><ruby>支援<rt>しえん</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to support or back up."
+    },
+    {
+      "speaker": "slow",
+      "text": "電気の補助は、12月に使う分は、1キロワット時あたり1円でした。",
+      "tts": "電気の補助は、12月に使う分は、いちキロワットじあたりいちえんでした。",
+      "ruby": "<ruby>電気<rt>でんき</rt></ruby>の<span class=\"vw\" data-ja=\"補助\" data-reading=\"ほじょ\" data-en=\"subsidy; financial help\"><ruby>補助<rt>ほじょ</rt></ruby></span>は、12<ruby>月<rt>がつ</rt></ruby>に<ruby>使う<rt>つかう</rt></ruby><ruby>分<rt>ぶん</rt></ruby>は、1キロワット<ruby>時<rt>じ</rt></ruby>あたり1<ruby>円<rt>えん</rt></ruby>でした。"
+    },
+    {
+      "speaker": "host",
+      "text": "In December, the help was one yen per kilowatt-hour."
+    },
+    {
+      "speaker": "slow",
+      "text": "1月と2月に使う分は、4円50銭に増えます。",
+      "tts": "1月と2月に使う分は、よえんごじっせんに増えます。",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby>と2<ruby>月<rt>がつ</rt></ruby>に<ruby>使う<rt>つかう</rt></ruby><ruby>分<rt>ぶん</rt></ruby>は、4<ruby>円<rt>えん</rt></ruby>50<ruby>銭<rt>せん</rt></ruby>に<ruby>増え<rt>ふえ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "For January and February, it rises to four and a half yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "このため、標準的な家庭の電気料金は、713円から910円安くなります。",
+      "tts": "このため、標準的な家庭の電気料金は、ななひゃくじゅうさんえんからきゅうひゃくじゅうえん安くなります。",
+      "ruby": "このため、<span class=\"vw\" data-ja=\"標準的\" data-reading=\"ひょうじゅんてき\" data-en=\"standard; typical\"><ruby>標準的<rt>ひょうじゅんてき</rt></ruby></span>な<ruby>家庭<rt>かてい</rt></ruby>の<ruby>電気料金<rt>でんきりょうきん</rt></ruby>は、713<ruby>円<rt>えん</rt></ruby>から910<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなります。"
+    },
+    {
+      "speaker": "host",
+      "text": "So a standard home pays seven hundred thirteen to nine hundred ten yen less."
+    },
+    {
+      "speaker": "vocab",
+      "text": "標準的",
+      "ruby": "<span class=\"vw\" data-ja=\"標準的\" data-reading=\"ひょうじゅんてき\" data-en=\"standard; typical\"><ruby>標準的<rt>ひょうじゅんてき</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means standard or typical."
+    },
+    {
+      "speaker": "slow",
+      "text": "東京電力では780円安くなって、8783円になります。",
+      "tts": "東京電力ではななひゃくはちじゅうえん安くなって、はっせんななひゃくはちじゅうさんえんになります。",
+      "ruby": "<ruby>東京電力<rt>とうきょうでんりょく</rt></ruby>では780<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなって、8783<ruby>円<rt>えん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "host",
+      "text": "In Tokyo, the bill falls by seven hundred eighty yen, to eight thousand seven hundred eighty-three yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "中部電力と関西電力は、どちらも910円安くなります。",
+      "tts": "中部電力と関西電力は、どちらもきゅうひゃくじゅうえん安くなります。",
+      "ruby": "<ruby>中部電力<rt>ちゅうぶでんりょく</rt></ruby>と<ruby>関西電力<rt>かんさいでんりょく</rt></ruby>は、どちらも910<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Two companies in central and western Japan both cut nine hundred ten yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "いちばん安いのは九州電力で、6990円です。",
+      "tts": "いちばん安いのは九州電力で、ろくせんきゅうひゃくきゅうじゅうえんです。",
+      "ruby": "いちばん<ruby>安い<rt>やすい</rt></ruby>のは<ruby>九州電力<rt>きゅうしゅうでんりょく</rt></ruby>で、6990<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The cheapest is in Kyushu: six thousand nine hundred ninety yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "いちばん高いのは沖縄電力で、9821円です。",
+      "tts": "いちばん高いのは沖縄電力で、きゅうせんはっぴゃくにじゅういちえんです。",
+      "ruby": "いちばん<ruby>高い<rt>たかい</rt></ruby>のは<ruby>沖縄<rt>おきなわ</rt></ruby><ruby>電力<rt>でんりょく</rt></ruby>で、9821<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The most expensive is in Okinawa: nine thousand eight hundred twenty-one yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "発電に使う液化天然ガスは値上がりしましたが、補助が増えたため、料金は下がります。",
+      "tts": "発電に使うえきかてんねんガスは値上がりしましたが、補助が増えたため、料金は下がります。",
+      "ruby": "<ruby>発電<rt>はつでん</rt></ruby>に<ruby>使う<rt>つかう</rt></ruby><ruby>液化<rt>えきか</rt></ruby><ruby>天然<rt>てんねん</rt></ruby>ガスは<span class=\"vw\" data-ja=\"値上がり\" data-reading=\"ねあがり\" data-en=\"rise in price\"><ruby>値上がり<rt>ねあがり</rt></ruby></span>しましたが、<span class=\"vw\" data-ja=\"補助\" data-reading=\"ほじょ\" data-en=\"subsidy; financial help\"><ruby>補助<rt>ほじょ</rt></ruby></span>が<ruby>増え<rt>ふえ</rt></ruby>たため、<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>は<ruby>下が<rt>さが</rt></ruby>ります。"
+    },
+    {
+      "speaker": "host",
+      "text": "The gas used to make power got more expensive, but the bigger subsidy still brings bills down."
+    },
+    {
+      "speaker": "vocab",
+      "text": "値上がり",
+      "ruby": "<span class=\"vw\" data-ja=\"値上がり\" data-reading=\"ねあがり\" data-en=\"rise in price\"><ruby>値上がり<rt>ねあがり</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a rise in price."
+    },
+    {
+      "speaker": "slow",
+      "text": "都市ガスの料金も、大手4社すべてで、179円から236円安くなります。",
+      "tts": "都市ガスの料金も、大手4社すべてで、ひゃくななじゅうきゅうえんからにひゃくさんじゅうろくえん安くなります。",
+      "ruby": "<ruby>都市<rt>とし</rt></ruby>ガスの<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>も、<span class=\"vw\" data-ja=\"大手\" data-reading=\"おおて\" data-en=\"major company; big firm\"><ruby>大手<rt>おおて</rt></ruby></span>4<ruby>社<rt>しゃ</rt></ruby>すべてで、179<ruby>円<rt>えん</rt></ruby>から236<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなります。"
+    },
+    {
+      "speaker": "host",
+      "text": "City gas bills also fall, by one hundred seventy-nine to two hundred thirty-six yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "東京ガスは224円安くなって、6502円になります。",
+      "tts": "東京ガスはにひゃくにじゅうよえん安くなって、ろくせんごひゃくにえんになります。",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>ガスは224<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなって、6502<ruby>円<rt>えん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Tokyo Gas drops by two hundred twenty-four yen, to six thousand five hundred two yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "国は、来年の3月まで、電気とガスの料金の支援を続けます。",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>まで、<ruby>電気<rt>でんき</rt></ruby>とガスの<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>の<ruby>支援<rt>しえん</rt></ruby>を<ruby>続け<rt>つづけ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "The government will keep this support until next March."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "1月に使う分の電気料金は、大手の電力会社10社すべてで、前の月より安くなります。",
+      "zh": "1月份用电的电费，10家大型电力公司全部比上个月便宜。",
+      "en": "Electricity bills for January use will be cheaper than the month before at all 10 major power companies.",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby>に<ruby>使う<rt>つかう</rt></ruby><ruby>分<rt>ぶん</rt></ruby>の<ruby>電気料金<rt>でんきりょうきん</rt></ruby>は、<span class=\"vw\" data-ja=\"大手\" data-reading=\"おおて\" data-en=\"major company; big firm\"><ruby>大手<rt>おおて</rt></ruby></span>の<ruby>電力会社<rt>でんりょくがいしゃ</rt></ruby>10<ruby>社<rt>しゃ</rt></ruby>すべてで、<ruby>前<rt>まえ</rt></ruby>の<ruby>月<rt>がつ</rt></ruby>より<ruby>安く<rt>やすく</rt></ruby>なります。"
+    },
+    {
+      "speaker": "news",
+      "text": "電力会社10社が25日、1月に使って、2月に払う分の料金を発表しました。",
+      "zh": "10家电力公司25日公布了1月使用、2月支付的电费。",
+      "en": "On the 25th, the 10 power companies announced the rates for electricity used in January and paid for in February.",
+      "ruby": "<ruby>電力会社<rt>でんりょくがいしゃ</rt></ruby>10<ruby>社<rt>しゃ</rt></ruby>が25<ruby>日<rt>にち</rt></ruby>、1<ruby>月<rt>がつ</rt></ruby>に<ruby>使って<rt>つかって</rt></ruby>、2<ruby>月<rt>がつ</rt></ruby>に<ruby>払う<rt>はらう</rt></ruby><ruby>分<rt>ぶん</rt></ruby>の<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "料金が下がるのは、国の補助が増えるためです。",
+      "zh": "电费下降是因为国家的补贴增加了。",
+      "en": "The bills are going down because the government's subsidy is increasing.",
+      "ruby": "<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>が<ruby>下が<rt>さが</rt></ruby>るのは、<ruby>国<rt>くに</rt></ruby>の<span class=\"vw\" data-ja=\"補助\" data-reading=\"ほじょ\" data-en=\"subsidy; financial help\"><ruby>補助<rt>ほじょ</rt></ruby></span>が<ruby>増え<rt>ふえ</rt></ruby>るためです。"
+    },
+    {
+      "speaker": "news",
+      "text": "国は、寒い冬の間、家庭の電気とガスの料金を支援しています。",
+      "zh": "在寒冷的冬季，国家为家庭的电费和燃气费提供支援。",
+      "en": "During the cold winter, the government is supporting households with their electricity and gas bills.",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>は、<ruby>寒い<rt>さむい</rt></ruby><ruby>冬<rt>ふゆ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>、<ruby>家庭<rt>かてい</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>とガスの<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>を<ruby>支援<rt>しえん</rt></ruby>しています。"
+    },
+    {
+      "speaker": "news",
+      "text": "電気の補助は、12月に使う分は、1キロワット時あたり1円でした。",
+      "tts": "電気の補助は、12月に使う分は、いちキロワットじあたりいちえんでした。",
+      "zh": "电费补贴在12月用电部分为每千瓦时1日元。",
+      "en": "For electricity used in December, the subsidy was 1 yen per kilowatt-hour.",
+      "ruby": "<ruby>電気<rt>でんき</rt></ruby>の<span class=\"vw\" data-ja=\"補助\" data-reading=\"ほじょ\" data-en=\"subsidy; financial help\"><ruby>補助<rt>ほじょ</rt></ruby></span>は、12<ruby>月<rt>がつ</rt></ruby>に<ruby>使う<rt>つかう</rt></ruby><ruby>分<rt>ぶん</rt></ruby>は、1キロワット<ruby>時<rt>じ</rt></ruby>あたり1<ruby>円<rt>えん</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "1月と2月に使う分は、4円50銭に増えます。",
+      "tts": "1月と2月に使う分は、よえんごじっせんに増えます。",
+      "zh": "1月和2月用电部分将增加到4日元50钱。",
+      "en": "For electricity used in January and February, it will rise to 4 yen 50 sen.",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby>と2<ruby>月<rt>がつ</rt></ruby>に<ruby>使う<rt>つかう</rt></ruby><ruby>分<rt>ぶん</rt></ruby>は、4<ruby>円<rt>えん</rt></ruby>50<ruby>銭<rt>せん</rt></ruby>に<ruby>増え<rt>ふえ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "このため、標準的な家庭の電気料金は、713円から910円安くなります。",
+      "tts": "このため、標準的な家庭の電気料金は、ななひゃくじゅうさんえんからきゅうひゃくじゅうえん安くなります。",
+      "zh": "因此，标准家庭的电费将便宜713日元到910日元。",
+      "en": "Because of this, a standard household's electricity bill will be 713 to 910 yen cheaper.",
+      "ruby": "このため、<span class=\"vw\" data-ja=\"標準的\" data-reading=\"ひょうじゅんてき\" data-en=\"standard; typical\"><ruby>標準的<rt>ひょうじゅんてき</rt></ruby></span>な<ruby>家庭<rt>かてい</rt></ruby>の<ruby>電気料金<rt>でんきりょうきん</rt></ruby>は、713<ruby>円<rt>えん</rt></ruby>から910<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなります。"
+    },
+    {
+      "speaker": "news",
+      "text": "東京電力では780円安くなって、8783円になります。",
+      "tts": "東京電力ではななひゃくはちじゅうえん安くなって、はっせんななひゃくはちじゅうさんえんになります。",
+      "zh": "东京电力将便宜780日元，变为8783日元。",
+      "en": "At Tokyo Electric Power, it will be 780 yen cheaper, at 8,783 yen.",
+      "ruby": "<ruby>東京電力<rt>とうきょうでんりょく</rt></ruby>では780<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなって、8783<ruby>円<rt>えん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "中部電力と関西電力は、どちらも910円安くなります。",
+      "tts": "中部電力と関西電力は、どちらもきゅうひゃくじゅうえん安くなります。",
+      "zh": "中部电力和关西电力都将便宜910日元。",
+      "en": "At Chubu Electric Power and Kansai Electric Power, it will be 910 yen cheaper at both.",
+      "ruby": "<ruby>中部電力<rt>ちゅうぶでんりょく</rt></ruby>と<ruby>関西電力<rt>かんさいでんりょく</rt></ruby>は、どちらも910<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなります。"
+    },
+    {
+      "speaker": "news",
+      "text": "いちばん安いのは九州電力で、6990円です。",
+      "tts": "いちばん安いのは九州電力で、ろくせんきゅうひゃくきゅうじゅうえんです。",
+      "zh": "最便宜的是九州电力，为6990日元。",
+      "en": "The cheapest is Kyushu Electric Power, at 6,990 yen.",
+      "ruby": "いちばん<ruby>安い<rt>やすい</rt></ruby>のは<ruby>九州電力<rt>きゅうしゅうでんりょく</rt></ruby>で、6990<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "いちばん高いのは沖縄電力で、9821円です。",
+      "tts": "いちばん高いのは沖縄電力で、きゅうせんはっぴゃくにじゅういちえんです。",
+      "zh": "最贵的是冲绳电力，为9821日元。",
+      "en": "The most expensive is Okinawa Electric Power, at 9,821 yen.",
+      "ruby": "いちばん<ruby>高い<rt>たかい</rt></ruby>のは<ruby>沖縄<rt>おきなわ</rt></ruby><ruby>電力<rt>でんりょく</rt></ruby>で、9821<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "発電に使う液化天然ガスは値上がりしましたが、補助が増えたため、料金は下がります。",
+      "tts": "発電に使うえきかてんねんガスは値上がりしましたが、補助が増えたため、料金は下がります。",
+      "zh": "发电用的液化天然气涨价了，但由于补贴增加，电费还是会下降。",
+      "en": "Liquefied natural gas used to make electricity has gone up in price, but because the subsidy has grown, the bills will go down.",
+      "ruby": "<ruby>発電<rt>はつでん</rt></ruby>に<ruby>使う<rt>つかう</rt></ruby><ruby>液化<rt>えきか</rt></ruby><ruby>天然<rt>てんねん</rt></ruby>ガスは<span class=\"vw\" data-ja=\"値上がり\" data-reading=\"ねあがり\" data-en=\"rise in price\"><ruby>値上がり<rt>ねあがり</rt></ruby></span>しましたが、<span class=\"vw\" data-ja=\"補助\" data-reading=\"ほじょ\" data-en=\"subsidy; financial help\"><ruby>補助<rt>ほじょ</rt></ruby></span>が<ruby>増え<rt>ふえ</rt></ruby>たため、<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>は<ruby>下が<rt>さが</rt></ruby>ります。"
+    },
+    {
+      "speaker": "news",
+      "text": "都市ガスの料金も、大手4社すべてで、179円から236円安くなります。",
+      "tts": "都市ガスの料金も、大手4社すべてで、ひゃくななじゅうきゅうえんからにひゃくさんじゅうろくえん安くなります。",
+      "zh": "城市燃气费在4家大型公司也全部便宜179日元到236日元。",
+      "en": "City gas bills will also be 179 to 236 yen cheaper at all 4 major companies.",
+      "ruby": "<ruby>都市<rt>とし</rt></ruby>ガスの<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>も、<span class=\"vw\" data-ja=\"大手\" data-reading=\"おおて\" data-en=\"major company; big firm\"><ruby>大手<rt>おおて</rt></ruby></span>4<ruby>社<rt>しゃ</rt></ruby>すべてで、179<ruby>円<rt>えん</rt></ruby>から236<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなります。"
+    },
+    {
+      "speaker": "news",
+      "text": "東京ガスは224円安くなって、6502円になります。",
+      "tts": "東京ガスはにひゃくにじゅうよえん安くなって、ろくせんごひゃくにえんになります。",
+      "zh": "东京燃气将便宜224日元，变为6502日元。",
+      "en": "At Tokyo Gas, it will be 224 yen cheaper, at 6,502 yen.",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>ガスは224<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなって、6502<ruby>円<rt>えん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "国は、来年の3月まで、電気とガスの料金の支援を続けます。",
+      "zh": "国家将把对电费和燃气费的支援持续到明年3月。",
+      "en": "The government will continue supporting electricity and gas bills until March next year.",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>まで、<ruby>電気<rt>でんき</rt></ruby>とガスの<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>の<ruby>支援<rt>しえん</rt></ruby>を<ruby>続け<rt>つづけ</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen to each question and try to answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "1月に使う分の電気料金は、何社で安くなりますか。",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby>に<ruby>使う<rt>つかう</rt></ruby><ruby>分<rt>ぶん</rt></ruby>の<ruby>電気料金<rt>でんきりょうきん</rt></ruby>は、<ruby>何<rt>なん</rt></ruby><ruby>社<rt>しゃ</rt></ruby>で<ruby>安く<rt>やすく</rt></ruby>なりますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "At all ten major power companies."
+    },
+    {
+      "speaker": "slow",
+      "text": "料金が下がるのは、なぜですか。",
+      "ruby": "<span class=\"vw\" data-ja=\"料金\" data-reading=\"りょうきん\" data-en=\"fee; charge; bill\"><ruby>料金<rt>りょうきん</rt></ruby></span>が<ruby>下が<rt>さが</rt></ruby>るのは、なぜですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Because the government's subsidy is increasing."
+    },
+    {
+      "speaker": "slow",
+      "text": "1月と2月に使う分の補助は、1キロワット時あたりいくらですか。",
+      "tts": "1月と2月に使う分の補助は、いちキロワットじあたりいくらですか。",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby>と2<ruby>月<rt>がつ</rt></ruby>に<ruby>使う<rt>つかう</rt></ruby><ruby>分<rt>ぶん</rt></ruby>の<span class=\"vw\" data-ja=\"補助\" data-reading=\"ほじょ\" data-en=\"subsidy; financial help\"><ruby>補助<rt>ほじょ</rt></ruby></span>は、1キロワット<ruby>時<rt>じ</rt></ruby>あたりいくらですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Four yen fifty sen, or four and a half yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "国は、いつまで支援を続けますか。",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>は、いつまで<ruby>支援<rt>しえん</rt></ruby>を<ruby>続け<rt>つづけ</rt></ruby>ますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Until March next year."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
