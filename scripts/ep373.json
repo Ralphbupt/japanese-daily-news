@@ -1,0 +1,514 @@
+{
+  "episode": 373,
+  "title": "動物園で干支の引き継ぎ式、「うま」から「ひつじ」へ",
+  "titleZh": "动物园举行生肖交接仪式，马年交棒羊年",
+  "titleEn": "Zoo hands the zodiac year from the horse to the sheep",
+  "date": "2026-12-29",
+  "source": "長野朝日放送 / NHK",
+  "level": "N5-N4",
+  "contentVersion": "2026122901",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "引き継ぎ",
+      "reading": "ひきつぎ",
+      "en": "handover; passing on",
+      "zh": "交接；移交"
+    },
+    {
+      "ja": "年をとる",
+      "reading": "としをとる",
+      "en": "to grow old",
+      "zh": "上年纪；变老"
+    },
+    {
+      "ja": "飼育員",
+      "reading": "しいくいん",
+      "en": "zookeeper",
+      "zh": "饲养员"
+    },
+    {
+      "ja": "渡す",
+      "reading": "わたす",
+      "en": "to hand over",
+      "zh": "递交；交给"
+    },
+    {
+      "ja": "健康",
+      "reading": "けんこう",
+      "en": "health; healthy",
+      "zh": "健康"
+    },
+    {
+      "ja": "ふわふわ",
+      "reading": "ふわふわ",
+      "en": "soft and fluffy",
+      "zh": "软绵绵；蓬松"
+    },
+    {
+      "ja": "過ごす",
+      "reading": "すごす",
+      "en": "to spend (time)",
+      "zh": "度过"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜の中で、いちばん〜",
+      "meaning": "the most ~ of all ~",
+      "meaningZh": "在……之中最……",
+      "formation": "Noun + の中で + いちばん + adjective / verb",
+      "example": "「ゆき」は、長野県の動物園にいる馬の中で、いちばん年をとっています。",
+      "translation": "Yuki is the oldest of the horses at zoos in Nagano Prefecture.",
+      "note": "Picks out the top one in a group.",
+      "noteZh": "用于从一个群体中选出程度最高的一个。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜たい",
+      "meaning": "want to ~",
+      "meaningZh": "想要……",
+      "formation": "Verb ます stem + たい",
+      "example": "ふわふわした楽しい気持ちで1年を過ごしたい。",
+      "translation": "I want to spend the year with a soft, happy feeling.",
+      "note": "Says what the speaker wants to do.",
+      "noteZh": "表示说话人想做的事情。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜のように",
+      "meaning": "like ~; in the way of ~",
+      "meaningZh": "像……一样",
+      "formation": "Noun + のように",
+      "example": "ひつじの毛のように、ふわふわした気持ち。",
+      "translation": "A soft feeling, like sheep's wool.",
+      "note": "Compares something to an example.",
+      "noteZh": "用于打比方，把事物比作某个例子。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜て、〜",
+      "meaning": "do ~ and (then) ~",
+      "meaningZh": "……之后……；……着……",
+      "formation": "Verb て-form + next verb",
+      "example": "動物といっしょに写真をとって、楽しんでいました。",
+      "translation": "They took photos with the animals and enjoyed themselves.",
+      "note": "Links two actions in order.",
+      "noteZh": "用て形把两个动作按顺序连接起来。",
+      "level": "N5"
+    }
+  ],
+  "practiceZh": [
+    "長野県須坂市の動物園で、「干支」の引き継ぎ式がありました。\n長野县须坂市的动物园举行了“生肖”交接仪式。\n引き継ぎ = handover",
+    "干支は、年ごとに決まっている12の動物です。\n生肖是每一年对应的12种动物。",
+    "今年は「うま」の年で、来年は「ひつじ」の年です。\n今年是“马”年，明年是“羊”年。",
+    "式には、39歳のポニー「ゆき」と、ひつじの「そら」と「みく」が出ました。\n仪式上，39岁的小马“雪”和绵羊“空”“美久”登场了。",
+    "「ゆき」は、長野県の動物園にいる馬の中で、いちばん年をとっています。\n在长野县动物园里的马中，“雪”年纪最大。\n年をとる = to grow old",
+    "馬のかっこうをした飼育員が、ひつじのかっこうをした飼育員に、「引き継ぎ証」を渡しました。\n打扮成马的饲养员把“交接证书”递给了打扮成羊的饲养员。\n飼育員 = zookeeper\n渡す = to hand over",
+    "ひつじの飼育員は、人もひつじも健康で、幸せな毎日を送りたいと話しました。\n羊的饲养员说，希望人和羊都健健康康，过上幸福的每一天。\n健康 = health",
+    "動物園に来た人は、「ひつじの毛のように、ふわふわした楽しい気持ちで1年を過ごしたい」と話していました。\n来动物园的人说：“希望像羊毛一样，带着软绵绵的快乐心情度过这一年。”\nふわふわ = soft and fluffy\n過ごす = to spend (time)",
+    "来た人たちは、動物といっしょに写真をとって、楽しんでいました。\n来的人们和动物一起拍照，玩得很开心。",
+    "年の終わりには、ほかの動物園でも、同じような式が行われています。\n每到年底，其他动物园也会举行类似的仪式。"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today: as the year ends, a zoo in Nagano holds a ceremony where the horse hands the new year over to the sheep. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "長野県須坂市の動物園で、「干支」の引き継ぎ式がありました。",
+      "tts": "長野県すざかしの動物園で、「えと」の引き継ぎ式がありました。",
+      "zh": "長野县须坂市的动物园举行了“生肖”交接仪式。",
+      "en": "A zoo in Suzaka, Nagano Prefecture, held a handover ceremony for the zodiac animals.",
+      "ruby": "<ruby>長野県<rt>ながのけん</rt></ruby><ruby>須坂<rt>すざか</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>で、「<ruby>干支<rt>えと</rt></ruby>」の<span class=\"vw\" data-ja=\"引き継ぎ\" data-reading=\"ひきつぎ\" data-en=\"handover; passing on\"><ruby>引き継ぎ<rt>ひきつぎ</rt></ruby></span><ruby>式<rt>しき</rt></ruby>がありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "干支は、年ごとに決まっている12の動物です。",
+      "tts": "えとは、としごとに決まっている12の動物です。",
+      "zh": "生肖是每一年对应的12种动物。",
+      "en": "The zodiac is a set of 12 animals, one for each year.",
+      "ruby": "<ruby>干支<rt>えと</rt></ruby>は、<ruby>年<rt>とし</rt></ruby>ごとに<ruby>決ま<rt>きま</rt></ruby>っている12の<ruby>動物<rt>どうぶつ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年は「うま」の年で、来年は「ひつじ」の年です。",
+      "zh": "今年是“马”年，明年是“羊”年。",
+      "en": "This year is the year of the horse, and next year is the year of the sheep.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>は「うま」の<ruby>年<rt>とし</rt></ruby>で、<ruby>来年<rt>らいねん</rt></ruby>は「ひつじ」の<ruby>年<rt>とし</rt></ruby>です。",
+      "tts": "今年は「うま」のとしで、来年は「ひつじ」のとしです。"
+    },
+    {
+      "speaker": "news",
+      "text": "式には、39歳のポニー「ゆき」と、ひつじの「そら」と「みく」が出ました。",
+      "zh": "仪式上，39岁的小马“雪”和绵羊“空”“美久”登场了。",
+      "en": "A 39-year-old pony named Yuki and two sheep named Sora and Miku took part in the ceremony.",
+      "ruby": "<ruby>式<rt>しき</rt></ruby>には、39<ruby>歳<rt>さい</rt></ruby>のポニー「ゆき」と、ひつじの「そら」と「みく」が<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "「ゆき」は、長野県の動物園にいる馬の中で、いちばん年をとっています。",
+      "zh": "在长野县动物园里的马中，“雪”年纪最大。",
+      "en": "Yuki is the oldest of all the horses at zoos in Nagano Prefecture.",
+      "ruby": "「ゆき」は、<ruby>長野県<rt>ながのけん</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>にいる<ruby>馬<rt>うま</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、いちばん<ruby>年<rt>とし</rt></ruby>をとっています。",
+      "tts": "「ゆき」は、長野県の動物園にいる馬の中で、いちばんとしをとっています。"
+    },
+    {
+      "speaker": "news",
+      "text": "馬のかっこうをした飼育員が、ひつじのかっこうをした飼育員に、「引き継ぎ証」を渡しました。",
+      "zh": "打扮成马的饲养员把“交接证书”递给了打扮成羊的饲养员。",
+      "en": "A keeper dressed as a horse handed a handover certificate to a keeper dressed as a sheep.",
+      "ruby": "<ruby>馬<rt>うま</rt></ruby>のかっこうをした<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"zookeeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>が、ひつじのかっこうをした<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"zookeeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>に、「<span class=\"vw\" data-ja=\"引き継ぎ\" data-reading=\"ひきつぎ\" data-en=\"handover; passing on\"><ruby>引き継ぎ<rt>ひきつぎ</rt></ruby></span><ruby>証<rt>しょう</rt></ruby>」を<ruby>渡し<rt>わたし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ひつじの飼育員は、人もひつじも健康で、幸せな毎日を送りたいと話しました。",
+      "zh": "羊的饲养员说，希望人和羊都健健康康，过上幸福的每一天。",
+      "en": "The sheep keeper said they hope both people and sheep stay healthy and have happy days.",
+      "ruby": "ひつじの<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"zookeeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>は、<ruby>人<rt>ひと</rt></ruby>もひつじも<span class=\"vw\" data-ja=\"健康\" data-reading=\"けんこう\" data-en=\"health; healthy\"><ruby>健康<rt>けんこう</rt></ruby></span>で、<ruby>幸せ<rt>しあわせ</rt></ruby>な<ruby>毎日<rt>まいにち</rt></ruby>を<ruby>送り<rt>おくり</rt></ruby>たいと<ruby>話し<rt>はなし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "動物園に来た人は、「ひつじの毛のように、ふわふわした楽しい気持ちで1年を過ごしたい」と話していました。",
+      "tts": "動物園に来た人は、「ひつじの毛のように、ふわふわした楽しい気持ちでいちねんを過ごしたい」と話していました。",
+      "zh": "来动物园的人说：“希望像羊毛一样，带着软绵绵的快乐心情度过这一年。”",
+      "en": "A visitor said, \"I want to spend the year with a soft, fluffy, happy feeling, like sheep's wool.\"",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>に<ruby>来た<rt>きた</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、「ひつじの<ruby>毛<rt>け</rt></ruby>のように、<span class=\"vw\" data-ja=\"ふわふわ\" data-reading=\"ふわふわ\" data-en=\"soft and fluffy\">ふわふわした</span><ruby>楽しい<rt>たのしい</rt></ruby><ruby>気持ち<rt>きもち</rt></ruby>で1<ruby>年<rt>ねん</rt></ruby>を<ruby>過ご<rt>すご</rt></ruby>したい」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "来た人たちは、動物といっしょに写真をとって、楽しんでいました。",
+      "zh": "来的人们和动物一起拍照，玩得很开心。",
+      "en": "Visitors enjoyed taking photos with the animals.",
+      "ruby": "<ruby>来た<rt>きた</rt></ruby><ruby>人<rt>ひと</rt></ruby>たちは、<ruby>動物<rt>どうぶつ</rt></ruby>といっしょに<ruby>写真<rt>しゃしん</rt></ruby>をとって、<ruby>楽し<rt>たのし</rt></ruby>んでいました。"
+    },
+    {
+      "speaker": "news",
+      "text": "年の終わりには、ほかの動物園でも、同じような式が行われています。",
+      "zh": "每到年底，其他动物园也会举行类似的仪式。",
+      "en": "At the end of the year, similar ceremonies are also held at other zoos.",
+      "ruby": "<ruby>年<rt>とし</rt></ruby>の<ruby>終わり<rt>おわり</rt></ruby>には、ほかの<ruby>動物園<rt>どうぶつえん</rt></ruby>でも、<ruby>同じ<rt>おなじ</rt></ruby>ような<ruby>式<rt>しき</rt></ruby>が<ruby>行わ<rt>おこなわ</rt></ruby>れています。",
+      "tts": "としの終わりには、ほかの動物園でも、同じような式が行われています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "長野県須坂市の動物園で、「干支」の引き継ぎ式がありました。",
+      "tts": "長野県すざかしの動物園で、「えと」の引き継ぎ式がありました。",
+      "ruby": "<ruby>長野県<rt>ながのけん</rt></ruby><ruby>須坂<rt>すざか</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>で、「<ruby>干支<rt>えと</rt></ruby>」の<span class=\"vw\" data-ja=\"引き継ぎ\" data-reading=\"ひきつぎ\" data-en=\"handover; passing on\"><ruby>引き継ぎ<rt>ひきつぎ</rt></ruby></span><ruby>式<rt>しき</rt></ruby>がありました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A zoo in Suzaka, Nagano, held a handover ceremony for the zodiac animals."
+    },
+    {
+      "speaker": "vocab",
+      "text": "引き継ぎ",
+      "ruby": "<span class=\"vw\" data-ja=\"引き継ぎ\" data-reading=\"ひきつぎ\" data-en=\"handover; passing on\"><ruby>引き継ぎ<rt>ひきつぎ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a handover, passing something on to the next person."
+    },
+    {
+      "speaker": "slow",
+      "text": "干支は、年ごとに決まっている12の動物です。",
+      "tts": "えとは、としごとに決まっている12の動物です。",
+      "ruby": "<ruby>干支<rt>えと</rt></ruby>は、<ruby>年<rt>とし</rt></ruby>ごとに<ruby>決ま<rt>きま</rt></ruby>っている12の<ruby>動物<rt>どうぶつ</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The zodiac is the set of twelve animals, with one animal for each year."
+    },
+    {
+      "speaker": "slow",
+      "text": "今年は「うま」の年で、来年は「ひつじ」の年です。",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>は「うま」の<ruby>年<rt>とし</rt></ruby>で、<ruby>来年<rt>らいねん</rt></ruby>は「ひつじ」の<ruby>年<rt>とし</rt></ruby>です。",
+      "tts": "今年は「うま」のとしで、来年は「ひつじ」のとしです。"
+    },
+    {
+      "speaker": "host",
+      "text": "This year is the year of the horse, and next year is the year of the sheep."
+    },
+    {
+      "speaker": "slow",
+      "text": "式には、39歳のポニー「ゆき」と、ひつじの「そら」と「みく」が出ました。",
+      "ruby": "<ruby>式<rt>しき</rt></ruby>には、39<ruby>歳<rt>さい</rt></ruby>のポニー「ゆき」と、ひつじの「そら」と「みく」が<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "host",
+      "text": "A thirty-nine-year-old pony and two sheep came to the ceremony."
+    },
+    {
+      "speaker": "slow",
+      "text": "「ゆき」は、長野県の動物園にいる馬の中で、いちばん年をとっています。",
+      "ruby": "「ゆき」は、<ruby>長野県<rt>ながのけん</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>にいる<ruby>馬<rt>うま</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、いちばん<ruby>年<rt>とし</rt></ruby>をとっています。",
+      "tts": "「ゆき」は、長野県の動物園にいる馬の中で、いちばんとしをとっています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The pony is the oldest horse at any zoo in Nagano."
+    },
+    {
+      "speaker": "vocab",
+      "text": "年をとる",
+      "ruby": "<span class=\"vw\" data-ja=\"年をとる\" data-reading=\"としをとる\" data-en=\"to grow old\"><ruby>年<rt>とし</rt></ruby>をとる</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to grow old, to get older."
+    },
+    {
+      "speaker": "slow",
+      "text": "馬のかっこうをした飼育員が、ひつじのかっこうをした飼育員に、「引き継ぎ証」を渡しました。",
+      "ruby": "<ruby>馬<rt>うま</rt></ruby>のかっこうをした<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"zookeeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>が、ひつじのかっこうをした<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"zookeeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>に、「<span class=\"vw\" data-ja=\"引き継ぎ\" data-reading=\"ひきつぎ\" data-en=\"handover; passing on\"><ruby>引き継ぎ<rt>ひきつぎ</rt></ruby></span><ruby>証<rt>しょう</rt></ruby>」を<ruby>渡し<rt>わたし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A keeper dressed as a horse handed a certificate to a keeper dressed as a sheep."
+    },
+    {
+      "speaker": "vocab",
+      "text": "飼育員",
+      "ruby": "<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"zookeeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a zookeeper, a person who looks after the animals."
+    },
+    {
+      "speaker": "vocab",
+      "text": "渡す",
+      "ruby": "<span class=\"vw\" data-ja=\"渡す\" data-reading=\"わたす\" data-en=\"to hand over\"><ruby>渡す<rt>わたす</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to hand something to someone."
+    },
+    {
+      "speaker": "slow",
+      "text": "ひつじの飼育員は、人もひつじも健康で、幸せな毎日を送りたいと話しました。",
+      "ruby": "ひつじの<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"zookeeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>は、<ruby>人<rt>ひと</rt></ruby>もひつじも<span class=\"vw\" data-ja=\"健康\" data-reading=\"けんこう\" data-en=\"health; healthy\"><ruby>健康<rt>けんこう</rt></ruby></span>で、<ruby>幸せ<rt>しあわせ</rt></ruby>な<ruby>毎日<rt>まいにち</rt></ruby>を<ruby>送り<rt>おくり</rt></ruby>たいと<ruby>話し<rt>はなし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The sheep keeper wished for health and happy days for both people and sheep."
+    },
+    {
+      "speaker": "vocab",
+      "text": "健康",
+      "ruby": "<span class=\"vw\" data-ja=\"健康\" data-reading=\"けんこう\" data-en=\"health; healthy\"><ruby>健康<rt>けんこう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means health, or healthy."
+    },
+    {
+      "speaker": "slow",
+      "text": "動物園に来た人は、「ひつじの毛のように、ふわふわした楽しい気持ちで1年を過ごしたい」と話していました。",
+      "tts": "動物園に来た人は、「ひつじの毛のように、ふわふわした楽しい気持ちでいちねんを過ごしたい」と話していました。",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>に<ruby>来た<rt>きた</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、「ひつじの<ruby>毛<rt>け</rt></ruby>のように、<span class=\"vw\" data-ja=\"ふわふわ\" data-reading=\"ふわふわ\" data-en=\"soft and fluffy\">ふわふわした</span><ruby>楽しい<rt>たのしい</rt></ruby><ruby>気持ち<rt>きもち</rt></ruby>で1<ruby>年<rt>ねん</rt></ruby>を<ruby>過ご<rt>すご</rt></ruby>したい」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A visitor wants to spend the year feeling soft and happy, like sheep's wool."
+    },
+    {
+      "speaker": "vocab",
+      "text": "ふわふわ",
+      "ruby": "<span class=\"vw\" data-ja=\"ふわふわ\" data-reading=\"ふわふわ\" data-en=\"soft and fluffy\">ふわふわ</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It describes something soft and fluffy, like wool or a cloud."
+    },
+    {
+      "speaker": "vocab",
+      "text": "過ごす",
+      "ruby": "<span class=\"vw\" data-ja=\"過ごす\" data-reading=\"すごす\" data-en=\"to spend (time)\"><ruby>過ご<rt>すご</rt></ruby>す</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to spend time."
+    },
+    {
+      "speaker": "slow",
+      "text": "来た人たちは、動物といっしょに写真をとって、楽しんでいました。",
+      "ruby": "<ruby>来た<rt>きた</rt></ruby><ruby>人<rt>ひと</rt></ruby>たちは、<ruby>動物<rt>どうぶつ</rt></ruby>といっしょに<ruby>写真<rt>しゃしん</rt></ruby>をとって、<ruby>楽し<rt>たのし</rt></ruby>んでいました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Visitors enjoyed taking photos with the animals."
+    },
+    {
+      "speaker": "slow",
+      "text": "年の終わりには、ほかの動物園でも、同じような式が行われています。",
+      "ruby": "<ruby>年<rt>とし</rt></ruby>の<ruby>終わり<rt>おわり</rt></ruby>には、ほかの<ruby>動物園<rt>どうぶつえん</rt></ruby>でも、<ruby>同じ<rt>おなじ</rt></ruby>ような<ruby>式<rt>しき</rt></ruby>が<ruby>行わ<rt>おこなわ</rt></ruby>れています。",
+      "tts": "としの終わりには、ほかの動物園でも、同じような式が行われています。"
+    },
+    {
+      "speaker": "host",
+      "text": "At the end of the year, other zoos hold similar ceremonies too."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "長野県須坂市の動物園で、「干支」の引き継ぎ式がありました。",
+      "tts": "長野県すざかしの動物園で、「えと」の引き継ぎ式がありました。",
+      "zh": "長野县须坂市的动物园举行了“生肖”交接仪式。",
+      "en": "A zoo in Suzaka, Nagano Prefecture, held a handover ceremony for the zodiac animals.",
+      "ruby": "<ruby>長野県<rt>ながのけん</rt></ruby><ruby>須坂<rt>すざか</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>で、「<ruby>干支<rt>えと</rt></ruby>」の<span class=\"vw\" data-ja=\"引き継ぎ\" data-reading=\"ひきつぎ\" data-en=\"handover; passing on\"><ruby>引き継ぎ<rt>ひきつぎ</rt></ruby></span><ruby>式<rt>しき</rt></ruby>がありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "干支は、年ごとに決まっている12の動物です。",
+      "tts": "えとは、としごとに決まっている12の動物です。",
+      "zh": "生肖是每一年对应的12种动物。",
+      "en": "The zodiac is a set of 12 animals, one for each year.",
+      "ruby": "<ruby>干支<rt>えと</rt></ruby>は、<ruby>年<rt>とし</rt></ruby>ごとに<ruby>決ま<rt>きま</rt></ruby>っている12の<ruby>動物<rt>どうぶつ</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年は「うま」の年で、来年は「ひつじ」の年です。",
+      "zh": "今年是“马”年，明年是“羊”年。",
+      "en": "This year is the year of the horse, and next year is the year of the sheep.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>は「うま」の<ruby>年<rt>とし</rt></ruby>で、<ruby>来年<rt>らいねん</rt></ruby>は「ひつじ」の<ruby>年<rt>とし</rt></ruby>です。",
+      "tts": "今年は「うま」のとしで、来年は「ひつじ」のとしです。"
+    },
+    {
+      "speaker": "news",
+      "text": "式には、39歳のポニー「ゆき」と、ひつじの「そら」と「みく」が出ました。",
+      "zh": "仪式上，39岁的小马“雪”和绵羊“空”“美久”登场了。",
+      "en": "A 39-year-old pony named Yuki and two sheep named Sora and Miku took part in the ceremony.",
+      "ruby": "<ruby>式<rt>しき</rt></ruby>には、39<ruby>歳<rt>さい</rt></ruby>のポニー「ゆき」と、ひつじの「そら」と「みく」が<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "「ゆき」は、長野県の動物園にいる馬の中で、いちばん年をとっています。",
+      "zh": "在长野县动物园里的马中，“雪”年纪最大。",
+      "en": "Yuki is the oldest of all the horses at zoos in Nagano Prefecture.",
+      "ruby": "「ゆき」は、<ruby>長野県<rt>ながのけん</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>にいる<ruby>馬<rt>うま</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、いちばん<ruby>年<rt>とし</rt></ruby>をとっています。",
+      "tts": "「ゆき」は、長野県の動物園にいる馬の中で、いちばんとしをとっています。"
+    },
+    {
+      "speaker": "news",
+      "text": "馬のかっこうをした飼育員が、ひつじのかっこうをした飼育員に、「引き継ぎ証」を渡しました。",
+      "zh": "打扮成马的饲养员把“交接证书”递给了打扮成羊的饲养员。",
+      "en": "A keeper dressed as a horse handed a handover certificate to a keeper dressed as a sheep.",
+      "ruby": "<ruby>馬<rt>うま</rt></ruby>のかっこうをした<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"zookeeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>が、ひつじのかっこうをした<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"zookeeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>に、「<span class=\"vw\" data-ja=\"引き継ぎ\" data-reading=\"ひきつぎ\" data-en=\"handover; passing on\"><ruby>引き継ぎ<rt>ひきつぎ</rt></ruby></span><ruby>証<rt>しょう</rt></ruby>」を<ruby>渡し<rt>わたし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ひつじの飼育員は、人もひつじも健康で、幸せな毎日を送りたいと話しました。",
+      "zh": "羊的饲养员说，希望人和羊都健健康康，过上幸福的每一天。",
+      "en": "The sheep keeper said they hope both people and sheep stay healthy and have happy days.",
+      "ruby": "ひつじの<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"zookeeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>は、<ruby>人<rt>ひと</rt></ruby>もひつじも<span class=\"vw\" data-ja=\"健康\" data-reading=\"けんこう\" data-en=\"health; healthy\"><ruby>健康<rt>けんこう</rt></ruby></span>で、<ruby>幸せ<rt>しあわせ</rt></ruby>な<ruby>毎日<rt>まいにち</rt></ruby>を<ruby>送り<rt>おくり</rt></ruby>たいと<ruby>話し<rt>はなし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "動物園に来た人は、「ひつじの毛のように、ふわふわした楽しい気持ちで1年を過ごしたい」と話していました。",
+      "tts": "動物園に来た人は、「ひつじの毛のように、ふわふわした楽しい気持ちでいちねんを過ごしたい」と話していました。",
+      "zh": "来动物园的人说：“希望像羊毛一样，带着软绵绵的快乐心情度过这一年。”",
+      "en": "A visitor said, \"I want to spend the year with a soft, fluffy, happy feeling, like sheep's wool.\"",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>に<ruby>来た<rt>きた</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、「ひつじの<ruby>毛<rt>け</rt></ruby>のように、<span class=\"vw\" data-ja=\"ふわふわ\" data-reading=\"ふわふわ\" data-en=\"soft and fluffy\">ふわふわした</span><ruby>楽しい<rt>たのしい</rt></ruby><ruby>気持ち<rt>きもち</rt></ruby>で1<ruby>年<rt>ねん</rt></ruby>を<ruby>過ご<rt>すご</rt></ruby>したい」と<ruby>話し<rt>はなし</rt></ruby>ていました。"
+    },
+    {
+      "speaker": "news",
+      "text": "来た人たちは、動物といっしょに写真をとって、楽しんでいました。",
+      "zh": "来的人们和动物一起拍照，玩得很开心。",
+      "en": "Visitors enjoyed taking photos with the animals.",
+      "ruby": "<ruby>来た<rt>きた</rt></ruby><ruby>人<rt>ひと</rt></ruby>たちは、<ruby>動物<rt>どうぶつ</rt></ruby>といっしょに<ruby>写真<rt>しゃしん</rt></ruby>をとって、<ruby>楽し<rt>たのし</rt></ruby>んでいました。"
+    },
+    {
+      "speaker": "news",
+      "text": "年の終わりには、ほかの動物園でも、同じような式が行われています。",
+      "zh": "每到年底，其他动物园也会举行类似的仪式。",
+      "en": "At the end of the year, similar ceremonies are also held at other zoos.",
+      "ruby": "<ruby>年<rt>とし</rt></ruby>の<ruby>終わり<rt>おわり</rt></ruby>には、ほかの<ruby>動物園<rt>どうぶつえん</rt></ruby>でも、<ruby>同じ<rt>おなじ</rt></ruby>ような<ruby>式<rt>しき</rt></ruby>が<ruby>行わ<rt>おこなわ</rt></ruby>れています。",
+      "tts": "としの終わりには、ほかの動物園でも、同じような式が行われています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen to each question and try to answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "ポニーの「ゆき」は、何歳ですか。",
+      "ruby": "ポニーの「ゆき」は、<ruby>何歳<rt>なんさい</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Thirty-nine years old."
+    },
+    {
+      "speaker": "slow",
+      "text": "来年は、何の年ですか。",
+      "ruby": "<ruby>来年<rt>らいねん</rt></ruby>は、<ruby>何の<rt>なんの</rt></ruby><ruby>年<rt>とし</rt></ruby>ですか。",
+      "tts": "来年は、なんのとしですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "The year of the sheep."
+    },
+    {
+      "speaker": "slow",
+      "text": "馬のかっこうをした飼育員は、何を渡しましたか。",
+      "ruby": "<ruby>馬<rt>うま</rt></ruby>のかっこうをした<span class=\"vw\" data-ja=\"飼育員\" data-reading=\"しいくいん\" data-en=\"zookeeper\"><ruby>飼育員<rt>しいくいん</rt></ruby></span>は、<ruby>何を<rt>なにを</rt></ruby><ruby>渡し<rt>わたし</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "A handover certificate."
+    },
+    {
+      "speaker": "slow",
+      "text": "動物園に来た人は、どんな気持ちで1年を過ごしたいと話しましたか。",
+      "tts": "動物園に来た人は、どんな気持ちでいちねんを過ごしたいと話しましたか。",
+      "ruby": "<ruby>動物園<rt>どうぶつえん</rt></ruby>に<ruby>来た<rt>きた</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、どんな<ruby>気持ち<rt>きもち</rt></ruby>で1<ruby>年<rt>ねん</rt></ruby>を<ruby>過ご<rt>すご</rt></ruby>したいと<ruby>話し<rt>はなし</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "With a soft, fluffy, happy feeling, like sheep's wool."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
