@@ -1,0 +1,653 @@
+{
+  "episode": 372,
+  "title": "ハウステンボス、2月から値上げ　大人の1日券7900円に",
+  "titleZh": "豪斯登堡2月起涨价，成人一日券7900日元",
+  "titleEn": "Huis Ten Bosch raises adult one-day pass to 7,900 yen",
+  "date": "2026-12-28",
+  "source": "共同通信 / 熊本日日新聞",
+  "level": "N4-N3",
+  "contentVersion": "2026122801",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "施設",
+      "reading": "しせつ",
+      "en": "facility",
+      "zh": "设施"
+    },
+    {
+      "ja": "発表する",
+      "reading": "はっぴょうする",
+      "en": "to announce",
+      "zh": "发表；宣布"
+    },
+    {
+      "ja": "値上げ",
+      "reading": "ねあげ",
+      "en": "price rise",
+      "zh": "涨价"
+    },
+    {
+      "ja": "説明する",
+      "reading": "せつめいする",
+      "en": "to explain",
+      "zh": "说明；解释"
+    },
+    {
+      "ja": "予定",
+      "reading": "よてい",
+      "en": "plan; schedule",
+      "zh": "预定；计划"
+    },
+    {
+      "ja": "町並み",
+      "reading": "まちなみ",
+      "en": "townscape; row of streets and houses",
+      "zh": "街景；街道"
+    },
+    {
+      "ja": "年齢",
+      "reading": "ねんれい",
+      "en": "age",
+      "zh": "年龄"
+    },
+    {
+      "ja": "増やす",
+      "reading": "ふやす",
+      "en": "to increase; to add more",
+      "zh": "增加"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ぶり",
+      "meaning": "for the first time in (a period)",
+      "meaningZh": "时隔……",
+      "formation": "Time span + ぶり",
+      "example": "値上げは、2年ぶりです。",
+      "translation": "It is the first price rise in two years.",
+      "note": "Shows that something happens again after a gap of that length.",
+      "noteZh": "表示隔了这么长时间之后再次发生。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ながら",
+      "meaning": "while doing ~",
+      "meaningZh": "一边……一边……",
+      "formation": "Verb ます stem + ながら",
+      "example": "ヨーロッパのような町並みを見ながら、高い所を走れます。",
+      "translation": "You can ride up high while looking at European-style streets.",
+      "note": "Two actions by the same person at the same time; the main action comes last.",
+      "noteZh": "同一主语同时进行两个动作，主要动作放在后面。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜予定です",
+      "meaning": "is planned to ~; is scheduled to ~",
+      "meaningZh": "预定……；计划……",
+      "formation": "Verb dictionary form + 予定です",
+      "example": "来年の春には、初めてのジェットコースターができる予定です。",
+      "translation": "Next spring, the first roller coaster is scheduled to open.",
+      "note": "Used for fixed plans and schedules, common in news.",
+      "noteZh": "用于已定的计划、日程，新闻中很常见。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ため(に)",
+      "meaning": "in order to ~; because of ~",
+      "meaningZh": "为了……；因为……",
+      "formation": "Verb dictionary form + ため(に)",
+      "example": "いろいろな年齢の人に来てもらうため、新しいエリアを増やしています。",
+      "translation": "They are adding new areas to bring in people of all ages.",
+      "note": "With a will-controlled verb it shows purpose; 〜ためだ can also give a reason.",
+      "noteZh": "接意志动词表示目的；「〜ためだ」也可表示原因。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜てもらう",
+      "meaning": "to have someone do ~ (for you)",
+      "meaningZh": "请别人（为自己）做……",
+      "formation": "Verb て form + もらう",
+      "example": "いろいろな年齢の人に来てもらいたいです。",
+      "translation": "We want people of all ages to come.",
+      "note": "The person who does the action is marked with に.",
+      "noteZh": "做动作的人用「に」表示。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "長崎県佐世保市にある大きなリゾート施設、ハウステンボスが、入場チケットの値段を上げると発表しました。\n位于长崎县佐世保市的大型度假设施豪斯登堡宣布，将上调门票价格。\n施設 = facility\n発表する = to announce",
+    "来年2月1日に入る人から、新しい値段になります。\n从明年2月1日入园的游客开始，适用新价格。",
+    "1日パスポートは、大人の場合、今より300円高くなって、7900円になります。\n一日通票成人价比现在贵300日元，为7900日元。",
+    "値上げは、2年ぶりです。\n这是时隔两年再次涨价。\n値上げ = price rise",
+    "中学生と高校生は6900円、65歳以上の人は6200円になります。\n初中生和高中生为6900日元，65岁以上的人为6200日元。",
+    "小学生は5200円、小学校に入る前の子どもは4100円です。\n小学生为5200日元，上小学之前的儿童为4100日元。",
+    "どの料金も、今より200円から300円高くなります。\n所有票价都比现在贵200到300日元。",
+    "ハウステンボスは、値上げの理由について、新しいエリアやアトラクションがオープンするためだと説明しています。\n豪斯登堡解释说，涨价的原因是新的区域和游乐设施将要开放。\n説明する = to explain",
+    "来年の春には、園の中に、初めてのジェットコースターができる予定です。\n明年春天，园内预计将建成第一座过山车。\n予定 = plan; schedule",
+    "ハウステンボスにジェットコースターができるのは、1992年の開業から初めてです。\n这是豪斯登堡自1992年开业以来第一次有过山车。",
+    "ヨーロッパのような町並みを見ながら、高い所を走れるのが、このジェットコースターのいいところです。\n这座过山车的亮点是，可以一边眺望欧洲风格的街景，一边在高处飞驰。\n町並み = townscape; row of streets and houses",
+    "ジェットコースターのために使うお金は、今までで一番多くなります。\n用于这座过山车的资金将是迄今为止最多的。",
+    "ハウステンボスは、いろいろな年齢の人に来てもらうため、新しいエリアを少しずつ増やしています。\n为了吸引各个年龄段的游客，豪斯登堡正在一点点增加新的区域。\n年齢 = age\n増やす = to increase; to add more",
+    "去年の6月には、オランダの人気キャラクター「ミッフィー」のエリアができました。\n去年6月，建成了以荷兰人气角色米菲为主题的区域。",
+    "今年の4月には、人気アニメ「エヴァンゲリオン」をテーマにした、建物の中のアトラクションも始まりました。\n今年4月，以人气动画《新世纪福音战士》为主题的室内游乐设施也开始运营。"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today: a big theme park in Nagasaki raises its ticket prices. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "長崎県佐世保市にある大きなリゾート施設、ハウステンボスが、入場チケットの値段を上げると発表しました。",
+      "tts": "長崎県させぼしにある大きなリゾート施設、ハウステンボスが、入場チケットの値段を上げると発表しました。",
+      "zh": "位于长崎县佐世保市的大型度假设施豪斯登堡宣布，将上调门票价格。",
+      "en": "Huis Ten Bosch, a large resort in Sasebo, Nagasaki Prefecture, announced that it will raise its ticket prices.",
+      "ruby": "<ruby>長崎県<rt>ながさきけん</rt></ruby><ruby>佐世保市<rt>させぼし</rt></ruby>にある<ruby>大き<rt>おおき</rt></ruby>なリゾート<span class=\"vw\" data-ja=\"施設\" data-reading=\"しせつ\" data-en=\"facility\"><ruby>施設<rt>しせつ</rt></ruby></span>、ハウステンボスが、<ruby>入場<rt>にゅうじょう</rt></ruby>チケットの<ruby>値段<rt>ねだん</rt></ruby>を<ruby>上げ<rt>あげ</rt></ruby>ると<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "来年2月1日に入る人から、新しい値段になります。",
+      "zh": "从明年2月1日入园的游客开始，适用新价格。",
+      "en": "The new prices will apply to visitors entering from February 1 next year.",
+      "ruby": "<ruby>来年<rt>らいねん</rt></ruby>2<ruby>月<rt>がつ</rt></ruby>1<ruby>日<rt>ついたち</rt></ruby>に<ruby>入る<rt>はいる</rt></ruby><ruby>人<rt>ひと</rt></ruby>から、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>値段<rt>ねだん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "1日パスポートは、大人の場合、今より300円高くなって、7900円になります。",
+      "tts": "いちにちパスポートは、大人の場合、今より300えんたかくなって、7900円になります。",
+      "zh": "一日通票成人价比现在贵300日元，为7900日元。",
+      "en": "The one-day passport for adults will go up 300 yen from now, to 7,900 yen.",
+      "ruby": "<ruby>1日<rt>いちにち</rt></ruby>パスポートは、<ruby>大人<rt>おとな</rt></ruby>の<ruby>場合<rt>ばあい</rt></ruby>、<ruby>今<rt>いま</rt></ruby>より300<ruby>円<rt>えん</rt></ruby><ruby>高く<rt>たかく</rt></ruby>なって、7900<ruby>円<rt>えん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "値上げは、2年ぶりです。",
+      "zh": "这是时隔两年再次涨价。",
+      "en": "It is the first price rise in two years.",
+      "ruby": "<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price rise\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>は、2<ruby>年<rt>ねん</rt></ruby>ぶりです。"
+    },
+    {
+      "speaker": "news",
+      "text": "中学生と高校生は6900円、65歳以上の人は6200円になります。",
+      "zh": "初中生和高中生为6900日元，65岁以上的人为6200日元。",
+      "en": "Junior high and high school students will pay 6,900 yen, and people 65 and over 6,200 yen.",
+      "ruby": "<ruby>中学生<rt>ちゅうがくせい</rt></ruby>と<ruby>高校生<rt>こうこうせい</rt></ruby>は6900<ruby>円<rt>えん</rt></ruby>、65<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は6200<ruby>円<rt>えん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "小学生は5200円、小学校に入る前の子どもは4100円です。",
+      "zh": "小学生为5200日元，上小学之前的儿童为4100日元。",
+      "en": "Elementary school children will pay 5,200 yen, and children not yet in elementary school 4,100 yen.",
+      "ruby": "<ruby>小学生<rt>しょうがくせい</rt></ruby>は5200<ruby>円<rt>えん</rt></ruby>、<ruby>小学校<rt>しょうがっこう</rt></ruby>に<ruby>入る<rt>はいる</rt></ruby><ruby>前<rt>まえ</rt></ruby>の<ruby>子ども<rt>こども</rt></ruby>は4100<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "どの料金も、今より200円から300円高くなります。",
+      "zh": "所有票价都比现在贵200到300日元。",
+      "en": "Every fare will be 200 to 300 yen higher than now.",
+      "ruby": "どの<ruby>料金<rt>りょうきん</rt></ruby>も、<ruby>今<rt>いま</rt></ruby>より200<ruby>円<rt>えん</rt></ruby>から300<ruby>円<rt>えん</rt></ruby><ruby>高く<rt>たかく</rt></ruby>なります。",
+      "tts": "どの料金も、今より200円から300えんたかくなります。"
+    },
+    {
+      "speaker": "news",
+      "text": "ハウステンボスは、値上げの理由について、新しいエリアやアトラクションがオープンするためだと説明しています。",
+      "zh": "豪斯登堡解释说，涨价的原因是新的区域和游乐设施将要开放。",
+      "en": "Huis Ten Bosch explains that the reason for the rise is the opening of new areas and attractions.",
+      "ruby": "ハウステンボスは、<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price rise\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>の<ruby>理由<rt>りゆう</rt></ruby>について、<ruby>新しい<rt>あたらしい</rt></ruby>エリアやアトラクションがオープンするためだと<ruby>説明し<rt>せつめいし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "来年の春には、園の中に、初めてのジェットコースターができる予定です。",
+      "zh": "明年春天，园内预计将建成第一座过山车。",
+      "en": "Next spring, the park's first roller coaster is planned to open.",
+      "ruby": "<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>には、<ruby>園<rt>えん</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby>、<ruby>初めて<rt>はじめて</rt></ruby>のジェットコースターができる<span class=\"vw\" data-ja=\"予定\" data-reading=\"よてい\" data-en=\"plan; schedule\"><ruby>予定<rt>よてい</rt></ruby></span>です。",
+      "tts": "来年の春には、えんのなかに、初めてのジェットコースターができる予定です。"
+    },
+    {
+      "speaker": "news",
+      "text": "ハウステンボスにジェットコースターができるのは、1992年の開業から初めてです。",
+      "zh": "这是豪斯登堡自1992年开业以来第一次有过山车。",
+      "en": "It will be Huis Ten Bosch's first roller coaster since it opened in 1992.",
+      "ruby": "ハウステンボスにジェットコースターができるのは、1992<ruby>年<rt>ねん</rt></ruby>の<ruby>開業<rt>かいぎょう</rt></ruby>から<ruby>初めて<rt>はじめて</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "ヨーロッパのような町並みを見ながら、高い所を走れるのが、このジェットコースターのいいところです。",
+      "zh": "这座过山车的亮点是，可以一边眺望欧洲风格的街景，一边在高处飞驰。",
+      "en": "The selling point of this roller coaster is that it runs high up while riders look out over the European-style streets.",
+      "ruby": "ヨーロッパのような<span class=\"vw\" data-ja=\"町並み\" data-reading=\"まちなみ\" data-en=\"townscape; row of streets and houses\"><ruby>町並み<rt>まちなみ</rt></ruby></span>を<ruby>見<rt>み</rt></ruby>ながら、<ruby>高い<rt>たかい</rt></ruby><ruby>所<rt>ところ</rt></ruby>を<ruby>走れ<rt>はしれ</rt></ruby>るのが、このジェットコースターのいいところです。"
+    },
+    {
+      "speaker": "news",
+      "text": "ジェットコースターのために使うお金は、今までで一番多くなります。",
+      "zh": "用于这座过山车的资金将是迄今为止最多的。",
+      "en": "The money spent on the roller coaster will be the largest investment so far.",
+      "ruby": "ジェットコースターのために<ruby>使う<rt>つかう</rt></ruby>お<ruby>金<rt>かね</rt></ruby>は、<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>多く<rt>おおく</rt></ruby>なります。"
+    },
+    {
+      "speaker": "news",
+      "text": "ハウステンボスは、いろいろな年齢の人に来てもらうため、新しいエリアを少しずつ増やしています。",
+      "zh": "为了吸引各个年龄段的游客，豪斯登堡正在一点点增加新的区域。",
+      "en": "Huis Ten Bosch has been adding new areas little by little to bring in visitors of all ages.",
+      "ruby": "ハウステンボスは、いろいろな<span class=\"vw\" data-ja=\"年齢\" data-reading=\"ねんれい\" data-en=\"age\"><ruby>年齢<rt>ねんれい</rt></ruby></span>の<ruby>人<rt>ひと</rt></ruby>に<ruby>来て<rt>きて</rt></ruby>もらうため、<ruby>新しい<rt>あたらしい</rt></ruby>エリアを<ruby>少し<rt>すこし</rt></ruby>ずつ<ruby>増やし<rt>ふやし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "去年の6月には、オランダの人気キャラクター「ミッフィー」のエリアができました。",
+      "zh": "去年6月，建成了以荷兰人气角色米菲为主题的区域。",
+      "en": "Last June, an area featuring Miffy, the popular Dutch character, opened.",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>の6<ruby>月<rt>がつ</rt></ruby>には、オランダの<ruby>人気<rt>にんき</rt></ruby>キャラクター「ミッフィー」のエリアができました。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年の4月には、人気アニメ「エヴァンゲリオン」をテーマにした、建物の中のアトラクションも始まりました。",
+      "zh": "今年4月，以人气动画《新世纪福音战士》为主题的室内游乐设施也开始运营。",
+      "en": "This April, an indoor attraction themed on the popular anime Evangelion also opened.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby>には、<ruby>人気<rt>にんき</rt></ruby>アニメ「エヴァンゲリオン」をテーマにした、<ruby>建物<rt>たてもの</rt></ruby>の<ruby>中の<rt>なかの</rt></ruby>アトラクションも<ruby>始まり<rt>はじまり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "長崎県佐世保市にある大きなリゾート施設、ハウステンボスが、入場チケットの値段を上げると発表しました。",
+      "tts": "長崎県させぼしにある大きなリゾート施設、ハウステンボスが、入場チケットの値段を上げると発表しました。",
+      "ruby": "<ruby>長崎県<rt>ながさきけん</rt></ruby><ruby>佐世保市<rt>させぼし</rt></ruby>にある<ruby>大き<rt>おおき</rt></ruby>なリゾート<span class=\"vw\" data-ja=\"施設\" data-reading=\"しせつ\" data-en=\"facility\"><ruby>施設<rt>しせつ</rt></ruby></span>、ハウステンボスが、<ruby>入場<rt>にゅうじょう</rt></ruby>チケットの<ruby>値段<rt>ねだん</rt></ruby>を<ruby>上げ<rt>あげ</rt></ruby>ると<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Huis Ten Bosch, a big resort in Nagasaki, announced it will raise ticket prices."
+    },
+    {
+      "speaker": "vocab",
+      "text": "施設",
+      "ruby": "<span class=\"vw\" data-ja=\"施設\" data-reading=\"しせつ\" data-en=\"facility\"><ruby>施設<rt>しせつ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a facility, a place built for a purpose."
+    },
+    {
+      "speaker": "vocab",
+      "text": "発表する",
+      "ruby": "<span class=\"vw\" data-ja=\"発表する\" data-reading=\"はっぴょうする\" data-en=\"to announce\"><ruby>発表<rt>はっぴょう</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to announce."
+    },
+    {
+      "speaker": "slow",
+      "text": "来年2月1日に入る人から、新しい値段になります。",
+      "ruby": "<ruby>来年<rt>らいねん</rt></ruby>2<ruby>月<rt>がつ</rt></ruby>1<ruby>日<rt>ついたち</rt></ruby>に<ruby>入る<rt>はいる</rt></ruby><ruby>人<rt>ひと</rt></ruby>から、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>値段<rt>ねだん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "host",
+      "text": "The new prices start with visitors on February first next year."
+    },
+    {
+      "speaker": "slow",
+      "text": "1日パスポートは、大人の場合、今より300円高くなって、7900円になります。",
+      "tts": "いちにちパスポートは、大人の場合、今より300えんたかくなって、7900円になります。",
+      "ruby": "<ruby>1日<rt>いちにち</rt></ruby>パスポートは、<ruby>大人<rt>おとな</rt></ruby>の<ruby>場合<rt>ばあい</rt></ruby>、<ruby>今<rt>いま</rt></ruby>より300<ruby>円<rt>えん</rt></ruby><ruby>高く<rt>たかく</rt></ruby>なって、7900<ruby>円<rt>えん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "host",
+      "text": "An adult one-day pass goes up three hundred yen, to seven thousand nine hundred yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "値上げは、2年ぶりです。",
+      "ruby": "<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price rise\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>は、2<ruby>年<rt>ねん</rt></ruby>ぶりです。"
+    },
+    {
+      "speaker": "host",
+      "text": "It is the first price rise in two years."
+    },
+    {
+      "speaker": "vocab",
+      "text": "値上げ",
+      "ruby": "<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price rise\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a price rise."
+    },
+    {
+      "speaker": "slow",
+      "text": "中学生と高校生は6900円、65歳以上の人は6200円になります。",
+      "ruby": "<ruby>中学生<rt>ちゅうがくせい</rt></ruby>と<ruby>高校生<rt>こうこうせい</rt></ruby>は6900<ruby>円<rt>えん</rt></ruby>、65<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は6200<ruby>円<rt>えん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Junior high and high school students pay six thousand nine hundred yen; people sixty-five and over pay six thousand two hundred."
+    },
+    {
+      "speaker": "slow",
+      "text": "小学生は5200円、小学校に入る前の子どもは4100円です。",
+      "ruby": "<ruby>小学生<rt>しょうがくせい</rt></ruby>は5200<ruby>円<rt>えん</rt></ruby>、<ruby>小学校<rt>しょうがっこう</rt></ruby>に<ruby>入る<rt>はいる</rt></ruby><ruby>前<rt>まえ</rt></ruby>の<ruby>子ども<rt>こども</rt></ruby>は4100<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Elementary school kids pay five thousand two hundred yen, and younger children four thousand one hundred."
+    },
+    {
+      "speaker": "slow",
+      "text": "どの料金も、今より200円から300円高くなります。",
+      "ruby": "どの<ruby>料金<rt>りょうきん</rt></ruby>も、<ruby>今<rt>いま</rt></ruby>より200<ruby>円<rt>えん</rt></ruby>から300<ruby>円<rt>えん</rt></ruby><ruby>高く<rt>たかく</rt></ruby>なります。",
+      "tts": "どの料金も、今より200円から300えんたかくなります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Every fare rises by two hundred to three hundred yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "ハウステンボスは、値上げの理由について、新しいエリアやアトラクションがオープンするためだと説明しています。",
+      "ruby": "ハウステンボスは、<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price rise\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>の<ruby>理由<rt>りゆう</rt></ruby>について、<ruby>新しい<rt>あたらしい</rt></ruby>エリアやアトラクションがオープンするためだと<ruby>説明し<rt>せつめいし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The resort says the reason is new areas and rides that are opening."
+    },
+    {
+      "speaker": "vocab",
+      "text": "説明する",
+      "ruby": "<span class=\"vw\" data-ja=\"説明する\" data-reading=\"せつめいする\" data-en=\"to explain\"><ruby>説明す<rt>せつめいす</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to explain."
+    },
+    {
+      "speaker": "slow",
+      "text": "来年の春には、園の中に、初めてのジェットコースターができる予定です。",
+      "ruby": "<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>には、<ruby>園<rt>えん</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby>、<ruby>初めて<rt>はじめて</rt></ruby>のジェットコースターができる<span class=\"vw\" data-ja=\"予定\" data-reading=\"よてい\" data-en=\"plan; schedule\"><ruby>予定<rt>よてい</rt></ruby></span>です。",
+      "tts": "来年の春には、えんのなかに、初めてのジェットコースターができる予定です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Next spring, the park plans to open its first roller coaster."
+    },
+    {
+      "speaker": "vocab",
+      "text": "予定",
+      "ruby": "<span class=\"vw\" data-ja=\"予定\" data-reading=\"よてい\" data-en=\"plan; schedule\"><ruby>予定<rt>よてい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a plan, something scheduled."
+    },
+    {
+      "speaker": "slow",
+      "text": "ハウステンボスにジェットコースターができるのは、1992年の開業から初めてです。",
+      "ruby": "ハウステンボスにジェットコースターができるのは、1992<ruby>年<rt>ねん</rt></ruby>の<ruby>開業<rt>かいぎょう</rt></ruby>から<ruby>初めて<rt>はじめて</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "It is the first one since the park opened in nineteen ninety-two."
+    },
+    {
+      "speaker": "slow",
+      "text": "ヨーロッパのような町並みを見ながら、高い所を走れるのが、このジェットコースターのいいところです。",
+      "ruby": "ヨーロッパのような<span class=\"vw\" data-ja=\"町並み\" data-reading=\"まちなみ\" data-en=\"townscape; row of streets and houses\"><ruby>町並み<rt>まちなみ</rt></ruby></span>を<ruby>見<rt>み</rt></ruby>ながら、<ruby>高い<rt>たかい</rt></ruby><ruby>所<rt>ところ</rt></ruby>を<ruby>走れ<rt>はしれ</rt></ruby>るのが、このジェットコースターのいいところです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Its best point: you ride high above streets that look like Europe."
+    },
+    {
+      "speaker": "vocab",
+      "text": "町並み",
+      "ruby": "<span class=\"vw\" data-ja=\"町並み\" data-reading=\"まちなみ\" data-en=\"townscape; row of streets and houses\"><ruby>町並み<rt>まちなみ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means the rows of houses and shops along a street, a townscape."
+    },
+    {
+      "speaker": "slow",
+      "text": "ジェットコースターのために使うお金は、今までで一番多くなります。",
+      "ruby": "ジェットコースターのために<ruby>使う<rt>つかう</rt></ruby>お<ruby>金<rt>かね</rt></ruby>は、<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>多く<rt>おおく</rt></ruby>なります。"
+    },
+    {
+      "speaker": "host",
+      "text": "The money spent on it will be the most the park has ever invested."
+    },
+    {
+      "speaker": "slow",
+      "text": "ハウステンボスは、いろいろな年齢の人に来てもらうため、新しいエリアを少しずつ増やしています。",
+      "ruby": "ハウステンボスは、いろいろな<span class=\"vw\" data-ja=\"年齢\" data-reading=\"ねんれい\" data-en=\"age\"><ruby>年齢<rt>ねんれい</rt></ruby></span>の<ruby>人<rt>ひと</rt></ruby>に<ruby>来て<rt>きて</rt></ruby>もらうため、<ruby>新しい<rt>あたらしい</rt></ruby>エリアを<ruby>少し<rt>すこし</rt></ruby>ずつ<ruby>増やし<rt>ふやし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "To bring in people of all ages, the park is adding new areas little by little."
+    },
+    {
+      "speaker": "vocab",
+      "text": "年齢",
+      "ruby": "<span class=\"vw\" data-ja=\"年齢\" data-reading=\"ねんれい\" data-en=\"age\"><ruby>年齢<rt>ねんれい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means age."
+    },
+    {
+      "speaker": "vocab",
+      "text": "増やす",
+      "ruby": "<span class=\"vw\" data-ja=\"増やす\" data-reading=\"ふやす\" data-en=\"to increase; to add more\"><ruby>増やす<rt>ふやす</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to increase something, to add more."
+    },
+    {
+      "speaker": "slow",
+      "text": "去年の6月には、オランダの人気キャラクター「ミッフィー」のエリアができました。",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>の6<ruby>月<rt>がつ</rt></ruby>には、オランダの<ruby>人気<rt>にんき</rt></ruby>キャラクター「ミッフィー」のエリアができました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Last June, an area for the popular Dutch character Miffy opened."
+    },
+    {
+      "speaker": "slow",
+      "text": "今年の4月には、人気アニメ「エヴァンゲリオン」をテーマにした、建物の中のアトラクションも始まりました。",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby>には、<ruby>人気<rt>にんき</rt></ruby>アニメ「エヴァンゲリオン」をテーマにした、<ruby>建物<rt>たてもの</rt></ruby>の<ruby>中の<rt>なかの</rt></ruby>アトラクションも<ruby>始まり<rt>はじまり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "And this April, an indoor ride based on the popular anime Evangelion opened."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "長崎県佐世保市にある大きなリゾート施設、ハウステンボスが、入場チケットの値段を上げると発表しました。",
+      "tts": "長崎県させぼしにある大きなリゾート施設、ハウステンボスが、入場チケットの値段を上げると発表しました。",
+      "zh": "位于长崎县佐世保市的大型度假设施豪斯登堡宣布，将上调门票价格。",
+      "en": "Huis Ten Bosch, a large resort in Sasebo, Nagasaki Prefecture, announced that it will raise its ticket prices.",
+      "ruby": "<ruby>長崎県<rt>ながさきけん</rt></ruby><ruby>佐世保市<rt>させぼし</rt></ruby>にある<ruby>大き<rt>おおき</rt></ruby>なリゾート<span class=\"vw\" data-ja=\"施設\" data-reading=\"しせつ\" data-en=\"facility\"><ruby>施設<rt>しせつ</rt></ruby></span>、ハウステンボスが、<ruby>入場<rt>にゅうじょう</rt></ruby>チケットの<ruby>値段<rt>ねだん</rt></ruby>を<ruby>上げ<rt>あげ</rt></ruby>ると<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "来年2月1日に入る人から、新しい値段になります。",
+      "zh": "从明年2月1日入园的游客开始，适用新价格。",
+      "en": "The new prices will apply to visitors entering from February 1 next year.",
+      "ruby": "<ruby>来年<rt>らいねん</rt></ruby>2<ruby>月<rt>がつ</rt></ruby>1<ruby>日<rt>ついたち</rt></ruby>に<ruby>入る<rt>はいる</rt></ruby><ruby>人<rt>ひと</rt></ruby>から、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>値段<rt>ねだん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "1日パスポートは、大人の場合、今より300円高くなって、7900円になります。",
+      "tts": "いちにちパスポートは、大人の場合、今より300えんたかくなって、7900円になります。",
+      "zh": "一日通票成人价比现在贵300日元，为7900日元。",
+      "en": "The one-day passport for adults will go up 300 yen from now, to 7,900 yen.",
+      "ruby": "<ruby>1日<rt>いちにち</rt></ruby>パスポートは、<ruby>大人<rt>おとな</rt></ruby>の<ruby>場合<rt>ばあい</rt></ruby>、<ruby>今<rt>いま</rt></ruby>より300<ruby>円<rt>えん</rt></ruby><ruby>高く<rt>たかく</rt></ruby>なって、7900<ruby>円<rt>えん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "値上げは、2年ぶりです。",
+      "zh": "这是时隔两年再次涨价。",
+      "en": "It is the first price rise in two years.",
+      "ruby": "<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price rise\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>は、2<ruby>年<rt>ねん</rt></ruby>ぶりです。"
+    },
+    {
+      "speaker": "news",
+      "text": "中学生と高校生は6900円、65歳以上の人は6200円になります。",
+      "zh": "初中生和高中生为6900日元，65岁以上的人为6200日元。",
+      "en": "Junior high and high school students will pay 6,900 yen, and people 65 and over 6,200 yen.",
+      "ruby": "<ruby>中学生<rt>ちゅうがくせい</rt></ruby>と<ruby>高校生<rt>こうこうせい</rt></ruby>は6900<ruby>円<rt>えん</rt></ruby>、65<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は6200<ruby>円<rt>えん</rt></ruby>になります。"
+    },
+    {
+      "speaker": "news",
+      "text": "小学生は5200円、小学校に入る前の子どもは4100円です。",
+      "zh": "小学生为5200日元，上小学之前的儿童为4100日元。",
+      "en": "Elementary school children will pay 5,200 yen, and children not yet in elementary school 4,100 yen.",
+      "ruby": "<ruby>小学生<rt>しょうがくせい</rt></ruby>は5200<ruby>円<rt>えん</rt></ruby>、<ruby>小学校<rt>しょうがっこう</rt></ruby>に<ruby>入る<rt>はいる</rt></ruby><ruby>前<rt>まえ</rt></ruby>の<ruby>子ども<rt>こども</rt></ruby>は4100<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "どの料金も、今より200円から300円高くなります。",
+      "zh": "所有票价都比现在贵200到300日元。",
+      "en": "Every fare will be 200 to 300 yen higher than now.",
+      "ruby": "どの<ruby>料金<rt>りょうきん</rt></ruby>も、<ruby>今<rt>いま</rt></ruby>より200<ruby>円<rt>えん</rt></ruby>から300<ruby>円<rt>えん</rt></ruby><ruby>高く<rt>たかく</rt></ruby>なります。",
+      "tts": "どの料金も、今より200円から300えんたかくなります。"
+    },
+    {
+      "speaker": "news",
+      "text": "ハウステンボスは、値上げの理由について、新しいエリアやアトラクションがオープンするためだと説明しています。",
+      "zh": "豪斯登堡解释说，涨价的原因是新的区域和游乐设施将要开放。",
+      "en": "Huis Ten Bosch explains that the reason for the rise is the opening of new areas and attractions.",
+      "ruby": "ハウステンボスは、<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price rise\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>の<ruby>理由<rt>りゆう</rt></ruby>について、<ruby>新しい<rt>あたらしい</rt></ruby>エリアやアトラクションがオープンするためだと<ruby>説明し<rt>せつめいし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "来年の春には、園の中に、初めてのジェットコースターができる予定です。",
+      "zh": "明年春天，园内预计将建成第一座过山车。",
+      "en": "Next spring, the park's first roller coaster is planned to open.",
+      "ruby": "<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>には、<ruby>園<rt>えん</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby>、<ruby>初めて<rt>はじめて</rt></ruby>のジェットコースターができる<span class=\"vw\" data-ja=\"予定\" data-reading=\"よてい\" data-en=\"plan; schedule\"><ruby>予定<rt>よてい</rt></ruby></span>です。",
+      "tts": "来年の春には、えんのなかに、初めてのジェットコースターができる予定です。"
+    },
+    {
+      "speaker": "news",
+      "text": "ハウステンボスにジェットコースターができるのは、1992年の開業から初めてです。",
+      "zh": "这是豪斯登堡自1992年开业以来第一次有过山车。",
+      "en": "It will be Huis Ten Bosch's first roller coaster since it opened in 1992.",
+      "ruby": "ハウステンボスにジェットコースターができるのは、1992<ruby>年<rt>ねん</rt></ruby>の<ruby>開業<rt>かいぎょう</rt></ruby>から<ruby>初めて<rt>はじめて</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "ヨーロッパのような町並みを見ながら、高い所を走れるのが、このジェットコースターのいいところです。",
+      "zh": "这座过山车的亮点是，可以一边眺望欧洲风格的街景，一边在高处飞驰。",
+      "en": "The selling point of this roller coaster is that it runs high up while riders look out over the European-style streets.",
+      "ruby": "ヨーロッパのような<span class=\"vw\" data-ja=\"町並み\" data-reading=\"まちなみ\" data-en=\"townscape; row of streets and houses\"><ruby>町並み<rt>まちなみ</rt></ruby></span>を<ruby>見<rt>み</rt></ruby>ながら、<ruby>高い<rt>たかい</rt></ruby><ruby>所<rt>ところ</rt></ruby>を<ruby>走れ<rt>はしれ</rt></ruby>るのが、このジェットコースターのいいところです。"
+    },
+    {
+      "speaker": "news",
+      "text": "ジェットコースターのために使うお金は、今までで一番多くなります。",
+      "zh": "用于这座过山车的资金将是迄今为止最多的。",
+      "en": "The money spent on the roller coaster will be the largest investment so far.",
+      "ruby": "ジェットコースターのために<ruby>使う<rt>つかう</rt></ruby>お<ruby>金<rt>かね</rt></ruby>は、<ruby>今まで<rt>いままで</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>多く<rt>おおく</rt></ruby>なります。"
+    },
+    {
+      "speaker": "news",
+      "text": "ハウステンボスは、いろいろな年齢の人に来てもらうため、新しいエリアを少しずつ増やしています。",
+      "zh": "为了吸引各个年龄段的游客，豪斯登堡正在一点点增加新的区域。",
+      "en": "Huis Ten Bosch has been adding new areas little by little to bring in visitors of all ages.",
+      "ruby": "ハウステンボスは、いろいろな<span class=\"vw\" data-ja=\"年齢\" data-reading=\"ねんれい\" data-en=\"age\"><ruby>年齢<rt>ねんれい</rt></ruby></span>の<ruby>人<rt>ひと</rt></ruby>に<ruby>来て<rt>きて</rt></ruby>もらうため、<ruby>新しい<rt>あたらしい</rt></ruby>エリアを<ruby>少し<rt>すこし</rt></ruby>ずつ<ruby>増やし<rt>ふやし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "去年の6月には、オランダの人気キャラクター「ミッフィー」のエリアができました。",
+      "zh": "去年6月，建成了以荷兰人气角色米菲为主题的区域。",
+      "en": "Last June, an area featuring Miffy, the popular Dutch character, opened.",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>の6<ruby>月<rt>がつ</rt></ruby>には、オランダの<ruby>人気<rt>にんき</rt></ruby>キャラクター「ミッフィー」のエリアができました。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年の4月には、人気アニメ「エヴァンゲリオン」をテーマにした、建物の中のアトラクションも始まりました。",
+      "zh": "今年4月，以人气动画《新世纪福音战士》为主题的室内游乐设施也开始运营。",
+      "en": "This April, an indoor attraction themed on the popular anime Evangelion also opened.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby>には、<ruby>人気<rt>にんき</rt></ruby>アニメ「エヴァンゲリオン」をテーマにした、<ruby>建物<rt>たてもの</rt></ruby>の<ruby>中の<rt>なかの</rt></ruby>アトラクションも<ruby>始まり<rt>はじまり</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen to each question and try to answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "2月1日から、大人の1日パスポートは、いくらになりますか。",
+      "tts": "2月1日から、大人のいちにちパスポートは、いくらになりますか。",
+      "ruby": "2<ruby>月<rt>がつ</rt></ruby>1<ruby>日<rt>ついたち</rt></ruby>から、<ruby>大人<rt>おとな</rt></ruby>の<ruby>1日<rt>いちにち</rt></ruby>パスポートは、いくらになりますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Seven thousand nine hundred yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "値上げは、何年ぶりですか。",
+      "ruby": "<span class=\"vw\" data-ja=\"値上げ\" data-reading=\"ねあげ\" data-en=\"price rise\"><ruby>値上げ<rt>ねあげ</rt></ruby></span>は、<ruby>何年<rt>なんねん</rt></ruby>ぶりですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Two years."
+    },
+    {
+      "speaker": "slow",
+      "text": "来年の春、ハウステンボスに何ができる予定ですか。",
+      "ruby": "<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>、ハウステンボスに<ruby>何<rt>なに</rt></ruby>ができる<span class=\"vw\" data-ja=\"予定\" data-reading=\"よてい\" data-en=\"plan; schedule\"><ruby>予定<rt>よてい</rt></ruby></span>ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Its first roller coaster."
+    },
+    {
+      "speaker": "slow",
+      "text": "去年の6月には、どんなキャラクターのエリアができましたか。",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>の6<ruby>月<rt>がつ</rt></ruby>には、どんなキャラクターのエリアができましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Miffy, the Dutch character."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
