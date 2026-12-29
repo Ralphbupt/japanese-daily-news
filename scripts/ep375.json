@@ -1,0 +1,509 @@
+{
+  "episode": 375,
+  "title": "古いモバイルバッテリー、捨てる前に町のルールを確かめて",
+  "titleZh": "旧充电宝怎么扔？环境省提醒大扫除注意",
+  "titleEn": "Check local rules before throwing away old mobile batteries",
+  "date": "2026-12-30",
+  "source": "環境省 / INTERNET Watch / AppBank",
+  "level": "N5-N4",
+  "contentVersion": "2026123001",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "大掃除",
+      "reading": "おおそうじ",
+      "en": "big year-end cleaning",
+      "zh": "大扫除"
+    },
+    {
+      "ja": "捨てる",
+      "reading": "すてる",
+      "en": "to throw away",
+      "zh": "扔掉；丢弃"
+    },
+    {
+      "ja": "呼びかける",
+      "reading": "よびかける",
+      "en": "to call on; to appeal to",
+      "zh": "呼吁；号召"
+    },
+    {
+      "ja": "火事",
+      "reading": "かじ",
+      "en": "fire (in a building, etc.)",
+      "zh": "火灾"
+    },
+    {
+      "ja": "原因",
+      "reading": "げんいん",
+      "en": "cause",
+      "zh": "原因"
+    },
+    {
+      "ja": "消す",
+      "reading": "けす",
+      "en": "to put out (a fire); to turn off",
+      "zh": "扑灭；关掉"
+    },
+    {
+      "ja": "ふくらむ",
+      "reading": "ふくらむ",
+      "en": "to swell",
+      "zh": "鼓起；膨胀"
+    },
+    {
+      "ja": "確かめる",
+      "reading": "たしかめる",
+      "en": "to check; to make sure",
+      "zh": "确认；查清"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜てほしい",
+      "meaning": "want (someone) to ~",
+      "meaningZh": "希望（别人）……",
+      "formation": "Verb て-form + ほしい",
+      "example": "捨てる前に、町のルールを確かめてほしいと話しています。",
+      "translation": "They say they want people to check the town's rules before throwing it away.",
+      "note": "Says what the speaker wants someone else to do.",
+      "noteZh": "表示希望别人做某事。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ことがある",
+      "meaning": "sometimes ~; can ~",
+      "meaningZh": "有时会……",
+      "formation": "Verb dictionary form + ことがある",
+      "example": "ほかのごみといっしょに捨てると、火が出ることがあります。",
+      "translation": "If you throw it out with other rubbish, it can catch fire.",
+      "note": "Says something happens sometimes.",
+      "noteZh": "表示有时会发生某种情况。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜たり、〜たりしたら",
+      "meaning": "if ~ or ~ (for example)",
+      "meaningZh": "如果……或者……的话",
+      "formation": "Verb た-form + り, Verb た-form + り + したら",
+      "example": "電池がふくらんでいたり、とても熱くなったりしたら、使うのをやめてください。",
+      "translation": "If the battery has swollen or gets very hot, stop using it.",
+      "note": "Lists example situations, then gives a condition.",
+      "noteZh": "列举几种情况作为条件。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜なければならない",
+      "meaning": "must ~; have to ~",
+      "meaningZh": "必须……",
+      "formation": "Verb ない-form (drop い) + ければならない",
+      "example": "9456件は、火を消さなければなりませんでした。",
+      "translation": "In 9,456 cases, the fire had to be put out.",
+      "note": "Says something is necessary.",
+      "noteZh": "表示必须做某事。",
+      "level": "N4"
+    }
+  ],
+  "practiceZh": [
+    "年末の大掃除の季節になりました。\n年底大扫除的季节到了。\n大掃除 = big year-end cleaning",
+    "環境省は、古いモバイルバッテリーの捨て方に気をつけてほしいと呼びかけています。\n环境省呼吁大家注意旧充电宝的扔法。\n捨てる = to throw away\n呼びかける = to call on; to appeal to",
+    "モバイルバッテリーやスマートフォンには、「リチウムイオン電池」が入っています。\n充电宝和智能手机里装有“锂离子电池”。",
+    "この電池は、ほかのごみといっしょに捨てると、火が出ることがあります。\n这种电池如果和其他垃圾一起扔掉，可能会起火。",
+    "ごみを集める車や、ごみを燃やす工場で、火事になることもあります。\n垃圾车和焚烧垃圾的工厂也可能因此发生火灾。\n火事 = fire (in a building, etc.)",
+    "2025年度、全国のごみの処理で、この電池が原因の煙や火は、3万9282件ありました。\n2025年度，全国垃圾处理中由这种电池引起的冒烟和起火共有39282起。\n原因 = cause",
+    "そのうち9456件は、火を消さなければなりませんでした。\n其中9456起需要灭火。\n消す = to put out (a fire); to turn off",
+    "ワイヤレスイヤホンや電気の歯ブラシ、小さい扇風機などにも、この電池が入っています。\n无线耳机、电动牙刷、小风扇等产品里也装有这种电池。",
+    "環境省は、電池がふくらんでいたり、とても熱くなったりしたら、使うのをやめてほしいと話しています。\n环境省表示，如果电池鼓起来或者变得很烫，请停止使用。\nふくらむ = to swell",
+    "そして、捨てる前に、住んでいる町のルールを、ホームページなどで確かめてほしいと話しています。\n并且希望大家在扔之前，先在网站等处确认自己所住城镇的规定。\n確かめる = to check; to make sure"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today: as people clean their homes for the new year, the government warns about throwing away old mobile batteries. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "年末の大掃除の季節になりました。",
+      "zh": "年底大扫除的季节到了。",
+      "en": "It is now the season for the big year-end cleaning.",
+      "ruby": "<ruby>年末<rt>ねんまつ</rt></ruby>の<span class=\"vw\" data-ja=\"大掃除\" data-reading=\"おおそうじ\" data-en=\"big year-end cleaning\"><ruby>大掃除<rt>おおそうじ</rt></ruby></span>の<ruby>季節<rt>きせつ</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "環境省は、古いモバイルバッテリーの捨て方に気をつけてほしいと呼びかけています。",
+      "zh": "环境省呼吁大家注意旧充电宝的扔法。",
+      "en": "The Environment Ministry is asking people to be careful about how they throw away old mobile batteries.",
+      "ruby": "<ruby>環境<rt>かんきょう</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、<ruby>古い<rt>ふるい</rt></ruby>モバイルバッテリーの<ruby>捨て<rt>すて</rt></ruby><ruby>方<rt>かた</rt></ruby>に<ruby>気を<rt>きを</rt></ruby>つけてほしいと<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "news",
+      "text": "モバイルバッテリーやスマートフォンには、「リチウムイオン電池」が入っています。",
+      "zh": "充电宝和智能手机里装有“锂离子电池”。",
+      "en": "Mobile batteries and smartphones contain lithium-ion batteries.",
+      "ruby": "モバイルバッテリーやスマートフォンには、「リチウムイオン<ruby>電池<rt>でんち</rt></ruby>」が<ruby>入<rt>はい</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "この電池は、ほかのごみといっしょに捨てると、火が出ることがあります。",
+      "zh": "这种电池如果和其他垃圾一起扔掉，可能会起火。",
+      "en": "If this kind of battery is thrown away with other rubbish, it can catch fire.",
+      "ruby": "この<ruby>電池<rt>でんち</rt></ruby>は、ほかのごみといっしょに<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>ると</span>、<ruby>火<rt>ひ</rt></ruby>が<ruby>出る<rt>でる</rt></ruby>ことがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "ごみを集める車や、ごみを燃やす工場で、火事になることもあります。",
+      "zh": "垃圾车和焚烧垃圾的工厂也可能因此发生火灾。",
+      "en": "Fires can even break out in garbage trucks and at plants that burn rubbish.",
+      "ruby": "ごみを<ruby>集め<rt>あつめ</rt></ruby>る<ruby>車<rt>くるま</rt></ruby>や、ごみを<ruby>燃や<rt>もや</rt></ruby>す<ruby>工場<rt>こうじょう</rt></ruby>で、<span class=\"vw\" data-ja=\"火事\" data-reading=\"かじ\" data-en=\"fire (in a building, etc.)\"><ruby>火事<rt>かじ</rt></ruby></span>になることもあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "2025年度、全国のごみの処理で、この電池が原因の煙や火は、3万9282件ありました。",
+      "zh": "2025年度，全国垃圾处理中由这种电池引起的冒烟和起火共有39282起。",
+      "en": "In fiscal 2025, there were 39,282 cases of smoke or fire caused by these batteries in rubbish handling across Japan.",
+      "ruby": "2025<ruby>年度<rt>ねんど</rt></ruby>、<ruby>全国<rt>ぜんこく</rt></ruby>のごみの<ruby>処理<rt>しょり</rt></ruby>で、この<ruby>電池<rt>でんち</rt></ruby>が<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause\"><ruby>原因<rt>げんいん</rt></ruby></span>の<ruby>煙<rt>けむり</rt></ruby>や<ruby>火<rt>ひ</rt></ruby>は、3<ruby>万<rt>まん</rt></ruby>9282<ruby>件<rt>けん</rt></ruby>ありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "そのうち9456件は、火を消さなければなりませんでした。",
+      "zh": "其中9456起需要灭火。",
+      "en": "In 9,456 of those cases, the fire had to be put out.",
+      "ruby": "そのうち9456<ruby>件<rt>けん</rt></ruby>は、<ruby>火<rt>ひ</rt></ruby>を<ruby>消さ<rt>けさ</rt></ruby>なければなりませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "ワイヤレスイヤホンや電気の歯ブラシ、小さい扇風機などにも、この電池が入っています。",
+      "zh": "无线耳机、电动牙刷、小风扇等产品里也装有这种电池。",
+      "en": "Wireless earphones, electric toothbrushes, small handheld fans and other products also contain this battery.",
+      "ruby": "ワイヤレスイヤホンや<ruby>電気<rt>でんき</rt></ruby>の<ruby>歯ブラシ<rt>はぶらし</rt></ruby>、<ruby>小<rt>ちい</rt></ruby>さい<ruby>扇風機<rt>せんぷうき</rt></ruby>などにも、この<ruby>電池<rt>でんち</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "環境省は、電池がふくらんでいたり、とても熱くなったりしたら、使うのをやめてほしいと話しています。",
+      "zh": "环境省表示，如果电池鼓起来或者变得很烫，请停止使用。",
+      "en": "The ministry says that if a battery has swollen or gets very hot, people should stop using it.",
+      "ruby": "<ruby>環境<rt>かんきょう</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、<ruby>電池<rt>でんち</rt></ruby>がふくらんでいたり、とても<ruby>熱く<rt>あつく</rt></ruby>なったりしたら、<ruby>使う<rt>つかう</rt></ruby>のをやめてほしいと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "そして、捨てる前に、住んでいる町のルールを、ホームページなどで確かめてほしいと話しています。",
+      "zh": "并且希望大家在扔之前，先在网站等处确认自己所住城镇的规定。",
+      "en": "It also asks people to check their own town's rules, on its website or elsewhere, before throwing the batteries away.",
+      "ruby": "そして、<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>る</span><ruby>前<rt>まえ</rt></ruby>に、<ruby>住ん<rt>すん</rt></ruby>でいる<ruby>町<rt>まち</rt></ruby>のルールを、ホームページなどで<ruby>確か<rt>たしか</rt></ruby>めてほしいと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "年末の大掃除の季節になりました。",
+      "ruby": "<ruby>年末<rt>ねんまつ</rt></ruby>の<span class=\"vw\" data-ja=\"大掃除\" data-reading=\"おおそうじ\" data-en=\"big year-end cleaning\"><ruby>大掃除<rt>おおそうじ</rt></ruby></span>の<ruby>季節<rt>きせつ</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Japan is now in the season for the big year-end house cleaning."
+    },
+    {
+      "speaker": "vocab",
+      "text": "大掃除",
+      "ruby": "<span class=\"vw\" data-ja=\"大掃除\" data-reading=\"おおそうじ\" data-en=\"big year-end cleaning\"><ruby>大掃除<rt>おおそうじ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a big, thorough cleaning of the house, done at the end of the year in Japan."
+    },
+    {
+      "speaker": "slow",
+      "text": "環境省は、古いモバイルバッテリーの捨て方に気をつけてほしいと呼びかけています。",
+      "ruby": "<ruby>環境<rt>かんきょう</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、<ruby>古い<rt>ふるい</rt></ruby>モバイルバッテリーの<ruby>捨て<rt>すて</rt></ruby><ruby>方<rt>かた</rt></ruby>に<ruby>気を<rt>きを</rt></ruby>つけてほしいと<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The Environment Ministry is asking people to be careful when they throw away old mobile batteries."
+    },
+    {
+      "speaker": "vocab",
+      "text": "捨てる",
+      "ruby": "<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to throw away."
+    },
+    {
+      "speaker": "vocab",
+      "text": "呼びかける",
+      "ruby": "<span class=\"vw\" data-ja=\"呼びかける\" data-reading=\"よびかける\" data-en=\"to call on; to appeal to\"><ruby>呼び<rt>よび</rt></ruby>かける</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to call on people, to appeal to the public to do something."
+    },
+    {
+      "speaker": "slow",
+      "text": "モバイルバッテリーやスマートフォンには、「リチウムイオン電池」が入っています。",
+      "ruby": "モバイルバッテリーやスマートフォンには、「リチウムイオン<ruby>電池<rt>でんち</rt></ruby>」が<ruby>入<rt>はい</rt></ruby>っています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Mobile batteries and smartphones have lithium-ion batteries inside."
+    },
+    {
+      "speaker": "slow",
+      "text": "この電池は、ほかのごみといっしょに捨てると、火が出ることがあります。",
+      "ruby": "この<ruby>電池<rt>でんち</rt></ruby>は、ほかのごみといっしょに<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>ると</span>、<ruby>火<rt>ひ</rt></ruby>が<ruby>出る<rt>でる</rt></ruby>ことがあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "If you throw this battery out with other rubbish, it can start a fire."
+    },
+    {
+      "speaker": "slow",
+      "text": "ごみを集める車や、ごみを燃やす工場で、火事になることもあります。",
+      "ruby": "ごみを<ruby>集め<rt>あつめ</rt></ruby>る<ruby>車<rt>くるま</rt></ruby>や、ごみを<ruby>燃や<rt>もや</rt></ruby>す<ruby>工場<rt>こうじょう</rt></ruby>で、<span class=\"vw\" data-ja=\"火事\" data-reading=\"かじ\" data-en=\"fire (in a building, etc.)\"><ruby>火事<rt>かじ</rt></ruby></span>になることもあります。"
+    },
+    {
+      "speaker": "host",
+      "text": "Fires can even happen in garbage trucks and at plants that burn rubbish."
+    },
+    {
+      "speaker": "vocab",
+      "text": "火事",
+      "ruby": "<span class=\"vw\" data-ja=\"火事\" data-reading=\"かじ\" data-en=\"fire (in a building, etc.)\"><ruby>火事<rt>かじ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a fire, like a house or building on fire."
+    },
+    {
+      "speaker": "slow",
+      "text": "2025年度、全国のごみの処理で、この電池が原因の煙や火は、3万9282件ありました。",
+      "ruby": "2025<ruby>年度<rt>ねんど</rt></ruby>、<ruby>全国<rt>ぜんこく</rt></ruby>のごみの<ruby>処理<rt>しょり</rt></ruby>で、この<ruby>電池<rt>でんち</rt></ruby>が<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause\"><ruby>原因<rt>げんいん</rt></ruby></span>の<ruby>煙<rt>けむり</rt></ruby>や<ruby>火<rt>ひ</rt></ruby>は、3<ruby>万<rt>まん</rt></ruby>9282<ruby>件<rt>けん</rt></ruby>ありました。"
+    },
+    {
+      "speaker": "host",
+      "text": "In the year to March, there were thirty-nine thousand two hundred eighty-two cases of smoke or fire from these batteries."
+    },
+    {
+      "speaker": "vocab",
+      "text": "原因",
+      "ruby": "<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause\"><ruby>原因<rt>げんいん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means the cause, the reason something happened."
+    },
+    {
+      "speaker": "slow",
+      "text": "そのうち9456件は、火を消さなければなりませんでした。",
+      "ruby": "そのうち9456<ruby>件<rt>けん</rt></ruby>は、<ruby>火<rt>ひ</rt></ruby>を<ruby>消さ<rt>けさ</rt></ruby>なければなりませんでした。"
+    },
+    {
+      "speaker": "host",
+      "text": "In nine thousand four hundred fifty-six of them, the fire had to be put out."
+    },
+    {
+      "speaker": "vocab",
+      "text": "消す",
+      "ruby": "<span class=\"vw\" data-ja=\"消す\" data-reading=\"けす\" data-en=\"to put out (a fire); to turn off\"><ruby>消す<rt>けす</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to put out a fire, or to turn off a light."
+    },
+    {
+      "speaker": "slow",
+      "text": "ワイヤレスイヤホンや電気の歯ブラシ、小さい扇風機などにも、この電池が入っています。",
+      "ruby": "ワイヤレスイヤホンや<ruby>電気<rt>でんき</rt></ruby>の<ruby>歯ブラシ<rt>はぶらし</rt></ruby>、<ruby>小<rt>ちい</rt></ruby>さい<ruby>扇風機<rt>せんぷうき</rt></ruby>などにも、この<ruby>電池<rt>でんち</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Wireless earphones, electric toothbrushes and small fans also have this battery."
+    },
+    {
+      "speaker": "slow",
+      "text": "環境省は、電池がふくらんでいたり、とても熱くなったりしたら、使うのをやめてほしいと話しています。",
+      "ruby": "<ruby>環境<rt>かんきょう</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、<ruby>電池<rt>でんち</rt></ruby>がふくらんでいたり、とても<ruby>熱く<rt>あつく</rt></ruby>なったりしたら、<ruby>使う<rt>つかう</rt></ruby>のをやめてほしいと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "If a battery has swollen or gets very hot, stop using it."
+    },
+    {
+      "speaker": "vocab",
+      "text": "ふくらむ",
+      "ruby": "<span class=\"vw\" data-ja=\"ふくらむ\" data-reading=\"ふくらむ\" data-en=\"to swell\">ふくらむ</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to swell up, to get bigger and rounder."
+    },
+    {
+      "speaker": "slow",
+      "text": "そして、捨てる前に、住んでいる町のルールを、ホームページなどで確かめてほしいと話しています。",
+      "ruby": "そして、<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>る</span><ruby>前<rt>まえ</rt></ruby>に、<ruby>住ん<rt>すん</rt></ruby>でいる<ruby>町<rt>まち</rt></ruby>のルールを、ホームページなどで<ruby>確か<rt>たしか</rt></ruby>めてほしいと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Before throwing it away, check your town's rules, for example on its website."
+    },
+    {
+      "speaker": "vocab",
+      "text": "確かめる",
+      "ruby": "<span class=\"vw\" data-ja=\"確かめる\" data-reading=\"たしかめる\" data-en=\"to check; to make sure\"><ruby>確か<rt>たしか</rt></ruby>める</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to check, to make sure."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "年末の大掃除の季節になりました。",
+      "zh": "年底大扫除的季节到了。",
+      "en": "It is now the season for the big year-end cleaning.",
+      "ruby": "<ruby>年末<rt>ねんまつ</rt></ruby>の<span class=\"vw\" data-ja=\"大掃除\" data-reading=\"おおそうじ\" data-en=\"big year-end cleaning\"><ruby>大掃除<rt>おおそうじ</rt></ruby></span>の<ruby>季節<rt>きせつ</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "環境省は、古いモバイルバッテリーの捨て方に気をつけてほしいと呼びかけています。",
+      "zh": "环境省呼吁大家注意旧充电宝的扔法。",
+      "en": "The Environment Ministry is asking people to be careful about how they throw away old mobile batteries.",
+      "ruby": "<ruby>環境<rt>かんきょう</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、<ruby>古い<rt>ふるい</rt></ruby>モバイルバッテリーの<ruby>捨て<rt>すて</rt></ruby><ruby>方<rt>かた</rt></ruby>に<ruby>気を<rt>きを</rt></ruby>つけてほしいと<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "news",
+      "text": "モバイルバッテリーやスマートフォンには、「リチウムイオン電池」が入っています。",
+      "zh": "充电宝和智能手机里装有“锂离子电池”。",
+      "en": "Mobile batteries and smartphones contain lithium-ion batteries.",
+      "ruby": "モバイルバッテリーやスマートフォンには、「リチウムイオン<ruby>電池<rt>でんち</rt></ruby>」が<ruby>入<rt>はい</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "この電池は、ほかのごみといっしょに捨てると、火が出ることがあります。",
+      "zh": "这种电池如果和其他垃圾一起扔掉，可能会起火。",
+      "en": "If this kind of battery is thrown away with other rubbish, it can catch fire.",
+      "ruby": "この<ruby>電池<rt>でんち</rt></ruby>は、ほかのごみといっしょに<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>ると</span>、<ruby>火<rt>ひ</rt></ruby>が<ruby>出る<rt>でる</rt></ruby>ことがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "ごみを集める車や、ごみを燃やす工場で、火事になることもあります。",
+      "zh": "垃圾车和焚烧垃圾的工厂也可能因此发生火灾。",
+      "en": "Fires can even break out in garbage trucks and at plants that burn rubbish.",
+      "ruby": "ごみを<ruby>集め<rt>あつめ</rt></ruby>る<ruby>車<rt>くるま</rt></ruby>や、ごみを<ruby>燃や<rt>もや</rt></ruby>す<ruby>工場<rt>こうじょう</rt></ruby>で、<span class=\"vw\" data-ja=\"火事\" data-reading=\"かじ\" data-en=\"fire (in a building, etc.)\"><ruby>火事<rt>かじ</rt></ruby></span>になることもあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "2025年度、全国のごみの処理で、この電池が原因の煙や火は、3万9282件ありました。",
+      "zh": "2025年度，全国垃圾处理中由这种电池引起的冒烟和起火共有39282起。",
+      "en": "In fiscal 2025, there were 39,282 cases of smoke or fire caused by these batteries in rubbish handling across Japan.",
+      "ruby": "2025<ruby>年度<rt>ねんど</rt></ruby>、<ruby>全国<rt>ぜんこく</rt></ruby>のごみの<ruby>処理<rt>しょり</rt></ruby>で、この<ruby>電池<rt>でんち</rt></ruby>が<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause\"><ruby>原因<rt>げんいん</rt></ruby></span>の<ruby>煙<rt>けむり</rt></ruby>や<ruby>火<rt>ひ</rt></ruby>は、3<ruby>万<rt>まん</rt></ruby>9282<ruby>件<rt>けん</rt></ruby>ありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "そのうち9456件は、火を消さなければなりませんでした。",
+      "zh": "其中9456起需要灭火。",
+      "en": "In 9,456 of those cases, the fire had to be put out.",
+      "ruby": "そのうち9456<ruby>件<rt>けん</rt></ruby>は、<ruby>火<rt>ひ</rt></ruby>を<ruby>消さ<rt>けさ</rt></ruby>なければなりませんでした。"
+    },
+    {
+      "speaker": "news",
+      "text": "ワイヤレスイヤホンや電気の歯ブラシ、小さい扇風機などにも、この電池が入っています。",
+      "zh": "无线耳机、电动牙刷、小风扇等产品里也装有这种电池。",
+      "en": "Wireless earphones, electric toothbrushes, small handheld fans and other products also contain this battery.",
+      "ruby": "ワイヤレスイヤホンや<ruby>電気<rt>でんき</rt></ruby>の<ruby>歯ブラシ<rt>はぶらし</rt></ruby>、<ruby>小<rt>ちい</rt></ruby>さい<ruby>扇風機<rt>せんぷうき</rt></ruby>などにも、この<ruby>電池<rt>でんち</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "環境省は、電池がふくらんでいたり、とても熱くなったりしたら、使うのをやめてほしいと話しています。",
+      "zh": "环境省表示，如果电池鼓起来或者变得很烫，请停止使用。",
+      "en": "The ministry says that if a battery has swollen or gets very hot, people should stop using it.",
+      "ruby": "<ruby>環境<rt>かんきょう</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、<ruby>電池<rt>でんち</rt></ruby>がふくらんでいたり、とても<ruby>熱く<rt>あつく</rt></ruby>なったりしたら、<ruby>使う<rt>つかう</rt></ruby>のをやめてほしいと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "そして、捨てる前に、住んでいる町のルールを、ホームページなどで確かめてほしいと話しています。",
+      "zh": "并且希望大家在扔之前，先在网站等处确认自己所住城镇的规定。",
+      "en": "It also asks people to check their own town's rules, on its website or elsewhere, before throwing the batteries away.",
+      "ruby": "そして、<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>る</span><ruby>前<rt>まえ</rt></ruby>に、<ruby>住ん<rt>すん</rt></ruby>でいる<ruby>町<rt>まち</rt></ruby>のルールを、ホームページなどで<ruby>確か<rt>たしか</rt></ruby>めてほしいと<ruby>話し<rt>はなし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen to each question and try to answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "電池をほかのごみといっしょに捨てると、どうなることがありますか。",
+      "ruby": "<ruby>電池<rt>でんち</rt></ruby>をほかのごみといっしょに<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>ると</span>、どうなることがありますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "It can catch fire."
+    },
+    {
+      "speaker": "slow",
+      "text": "2025年度、電池が原因の煙や火は、何件ありましたか。",
+      "ruby": "2025<ruby>年度<rt>ねんど</rt></ruby>、<ruby>電池<rt>でんち</rt></ruby>が<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause\"><ruby>原因<rt>げんいん</rt></ruby></span>の<ruby>煙<rt>けむり</rt></ruby>や<ruby>火<rt>ひ</rt></ruby>は、<ruby>何件<rt>なんけん</rt></ruby>ありましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Thirty-nine thousand two hundred eighty-two."
+    },
+    {
+      "speaker": "slow",
+      "text": "電池がふくらんでいたら、どうしてほしいと話していますか。",
+      "ruby": "<ruby>電池<rt>でんち</rt></ruby>がふくらんでいたら、どうしてほしいと<ruby>話し<rt>はなし</rt></ruby>ていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Stop using it."
+    },
+    {
+      "speaker": "slow",
+      "text": "捨てる前に、何を確かめてほしいと話していますか。",
+      "ruby": "<span class=\"vw\" data-ja=\"捨てる\" data-reading=\"すてる\" data-en=\"to throw away\"><ruby>捨て<rt>すて</rt></ruby>る</span><ruby>前<rt>まえ</rt></ruby>に、<ruby>何を<rt>なにを</rt></ruby><ruby>確か<rt>たしか</rt></ruby>めてほしいと<ruby>話し<rt>はなし</rt></ruby>ていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "The rules of the town where you live."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
