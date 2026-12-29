@@ -1,0 +1,487 @@
+{
+  "episode": 54,
+  "title": "情報漏えい、今年8.7億件で去年の18倍　パスワードも3.7億件",
+  "titleZh": "今年信息泄露8.7亿条，达去年18倍",
+  "titleEn": "Data leaks in Japan hit 870 million items this year, 18 times 2025",
+  "date": "2026-12-29",
+  "source": "ケータイ Watch（Yahoo!ニュース） / ITmedia Mobile（Yahoo!ニュース） / MM総研 プレスリリース（国内サイバー攻撃による情報漏えい動向調査 2026年12月25日時点）",
+  "level": "N3-N2",
+  "contentVersion": "2026122901",
+  "grammar": [
+    {
+      "pattern": "〜にのぼる",
+      "meaning": "to reach, to amount to (a large number)",
+      "meaningZh": "达到……（强调数量多）",
+      "formation": "Number + にのぼる",
+      "example": "漏れたおそれがある情報が、今年は約8億7490万件にのぼったことが分かりました。",
+      "translation": "It emerged that information that may have leaked this year reached about 874.9 million items.",
+      "note": "Used in news to stress that a number is large.",
+      "noteZh": "新闻中常用，强调数量之大。",
+      "level": "N2"
+    },
+    {
+      "pattern": "〜おそれがある",
+      "meaning": "there is a risk that ~, may ~",
+      "meaningZh": "有……的危险，可能……",
+      "formation": "Verb dictionary form / Noun + の + おそれがある",
+      "example": "漏れた、または漏れたおそれがある情報",
+      "translation": "information that leaked, or may have leaked",
+      "note": "Used for possible bad outcomes; common in news and warnings.",
+      "noteZh": "用于可能发生的坏事，常见于新闻和警告。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜以降",
+      "meaning": "from ~ on, since ~",
+      "meaningZh": "……以后",
+      "formation": "Noun (time) + 以降",
+      "example": "漏れた情報の約97%は、7月以降に発表されたものです。",
+      "translation": "About 97% of the leaked information was announced from July onward.",
+      "note": "Marks a point in time and everything after it.",
+      "noteZh": "表示某个时间点及其之后。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜やすい",
+      "meaning": "easy to ~, likely to ~",
+      "meaningZh": "容易……",
+      "formation": "Verb ます-stem + やすい",
+      "example": "漏れたパスワードは、別のサービスにログインするために使われやすいと言われています。",
+      "translation": "Leaked passwords are said to be easily used to log in to other services.",
+      "note": "With a passive verb, it says something easily happens to the subject.",
+      "noteZh": "接被动形时，表示主语容易遭受某事。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜としています",
+      "meaning": "says that ~, takes the position that ~",
+      "meaningZh": "表示……，认为……",
+      "formation": "Plain form + としています",
+      "example": "MM総研は、パスワードを変えることが大切だとしています。",
+      "translation": "MM Research Institute says it is important to change passwords.",
+      "note": "News uses it to report an organization's stated view.",
+      "noteZh": "新闻中用来转述机构的观点或说法。",
+      "level": "N2"
+    }
+  ],
+  "practiceZh": [
+    "サイバー攻撃で漏れた、または漏れたおそれがある情報が、今年は約8億7490万件にのぼったことが分かりました。\n据了解，今年因网络攻击泄露或可能泄露的信息约达8亿7490万条。\n「漏（も）れる」＝泄露；「〜おそれがある」＝有……的可能；「〜にのぼる」＝达到（数量多）。",
+    "件数には、同じ人の情報が重なって数えられたものも含まれています。\n这一数字中也包括同一个人的信息被重复计算的部分。\n「重（かさ）なる」＝重叠；「含（ふく）まれる」＝被包括在内。",
+    "特に増えたのは今年の後半で、漏れた情報の約97%は、7月以降に発表されたものです。\n增长尤其集中在今年下半年，泄露信息中约97%是7月以后公布的。\n「後半（こうはん）」＝下半年，后半；「〜以降（いこう）」＝……以后。",
+    "ネット通販のサイトや、飲食店のアプリなど、身近なサービスで、大きな漏えいが続きました。\n网购网站、餐饮店应用等身边的服务接连发生大规模泄露。\n「身近（みぢか）」＝身边的，贴近生活的；「漏（ろう）えい」＝泄露。",
+    "9月から12月には、仕事を任せている委託先や、外のサービスを通って入り込むケースが24%になり、それまでの約3倍に増えました。\n9月到12月，通过受托方或外部服务入侵的案例占24%，约为此前的3倍。\n「委託先（いたくさき）」＝受托方，外包方；「入（はい）り込む」＝侵入，钻进。",
+    "MM総研は、パスワードを変えることや、ログインのときにSMSやアプリで本人確認を加える「多要素認証」が大切だとしています。\nMM总研表示，更改密码，以及登录时通过短信或应用追加身份验证的“多重认证”非常重要。\n「本人確認（ほんにんかくにん）」＝身份验证；「多要素認証（たようそにんしょう）」＝多重认证。"
+  ],
+  "characters": {
+    "guide": {
+      "voice": "Charon",
+      "role": "日本語の案内役",
+      "lang": "ja",
+      "rate": "+0%"
+    },
+    "news": {
+      "voice": "Leda",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "+0%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "漏えい",
+      "reading": "ろうえい",
+      "en": "leak (of information)",
+      "zh": "泄露"
+    },
+    {
+      "ja": "被害",
+      "reading": "ひがい",
+      "en": "damage, harm (suffered)",
+      "zh": "受害，损失"
+    },
+    {
+      "ja": "身近",
+      "reading": "みぢか",
+      "en": "close to one's daily life, familiar",
+      "zh": "身边的，贴近生活的"
+    },
+    {
+      "ja": "上回る",
+      "reading": "うわまわる",
+      "en": "to exceed, to be more than",
+      "zh": "超过"
+    },
+    {
+      "ja": "委託先",
+      "reading": "いたくさき",
+      "en": "contractor, outsourcing partner",
+      "zh": "受托方，外包方"
+    },
+    {
+      "ja": "本人確認",
+      "reading": "ほんにんかくにん",
+      "en": "identity verification",
+      "zh": "身份验证"
+    },
+    {
+      "ja": "使い回し",
+      "reading": "つかいまわし",
+      "en": "reusing (the same thing over and over)",
+      "zh": "重复使用"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "今年、サイバー攻撃で漏れた、または漏れたおそれがある情報は、約何件でしたか。",
+      "a": "約8億7490万件で、去年の17.7倍です。"
+    },
+    {
+      "q": "1回の攻撃で100万件以上の情報が漏れたケースは、今年は何件ありましたか。",
+      "a": "104件です。去年は12件でした。"
+    },
+    {
+      "q": "MM総研は、何が大切だとしていますか。",
+      "a": "パスワードを変えることや、多要素認証を使うことです。"
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "guide",
+      "text": "こんにちは。日本語で聞くニュースです。今日は12月29日、火曜日です。",
+      "zh": "你好，这里是“用日语听新闻”。今天是12月29日，星期二。",
+      "en": "Hello, this is Japanese News to Listen To. Today is Tuesday, December 29th.",
+      "tts": "こんにちは。日本語で聞くニュースです。きょうは、じゅうにがつ、にじゅうくにち、かようびです。",
+      "ruby": "こんにちは。<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>聞く<rt>きく</rt></ruby>ニュースです。<ruby>今日は<rt>こんにちは</rt></ruby>12<ruby>月<rt>がつ</rt></ruby>29<ruby>日<rt>にち</rt></ruby>、<ruby>火曜日<rt>かようび</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "今年、サイバー攻撃で漏れた情報は、去年の18倍になりました。あなたのパスワードは、大丈夫ですか。",
+      "zh": "今年因网络攻击泄露的信息达到去年的18倍。你的密码还安全吗？",
+      "en": "Information leaked in cyberattacks this year reached 18 times last year's level. Is your password safe?",
+      "tts": "今年、サイバー攻撃で漏れた情報は、去年の、じゅうはちばいになりました。あなたのパスワードは、大丈夫ですか。",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>、サイバー<ruby>攻撃<rt>こうげき</rt></ruby>で<ruby>漏れ<rt>もれ</rt></ruby>た<ruby>情報<rt>じょうほう</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の18<ruby>倍<rt>ばい</rt></ruby>になりました。あなたのパスワードは、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか。"
+    },
+    {
+      "speaker": "news",
+      "text": "サイバー攻撃で漏れた、または漏れたおそれがある情報が、今年は約8億7490万件にのぼったことが分かりました。",
+      "zh": "据了解，今年因网络攻击泄露或可能泄露的信息约达8亿7490万条。",
+      "en": "It has emerged that information leaked, or possibly leaked, in cyberattacks this year reached about 874.9 million items.",
+      "tts": "サイバー攻撃で漏れた、または漏れたおそれがある情報が、今年は、やく、はちおく、ななせんよんひゃくきゅうじゅうまんけんにのぼったことが分かりました。",
+      "ruby": "サイバー<ruby>攻撃<rt>こうげき</rt></ruby>で<ruby>漏れ<rt>もれ</rt></ruby>た、または<ruby>漏れ<rt>もれ</rt></ruby>たおそれがある<ruby>情報<rt>じょうほう</rt></ruby>が、<ruby>今年<rt>ことし</rt></ruby>は<ruby>約<rt>やく</rt></ruby>8<ruby>億<rt>おく</rt></ruby>7490<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>にのぼったことが<ruby>分か<rt>わか</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "調査会社のMM総研が28日、国内の企業や団体についての調査の結果を発表しました。",
+      "zh": "调查公司MM总研于28日发布了针对日本国内企业和团体的调查结果。",
+      "en": "The research firm MM Research Institute released the results of its survey of companies and organizations in Japan on the 28th.",
+      "tts": "調査会社の、エムエムそうけんが、にじゅうはちにち、国内の企業や団体についての調査の結果を発表しました。",
+      "ruby": "<ruby>調査<rt>ちょうさ</rt></ruby><ruby>会社<rt>がいしゃ</rt></ruby>のMM<ruby>総研<rt>そうけん</rt></ruby>が28<ruby>日<rt>にち</rt></ruby>、<ruby>国内<rt>こくない</rt></ruby>の<ruby>企業<rt>きぎょう</rt></ruby>や<ruby>団体<rt>だんたい</rt></ruby>についての<ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "去年は4953万件で、今年はその17.7倍に増えました。",
+      "zh": "去年为4953万条，今年增加到其17.7倍。",
+      "en": "Last year the figure was 49.53 million, and this year it grew 17.7 times.",
+      "tts": "去年は、よんせんきゅうひゃくごじゅうさんまんけんで、今年はその、じゅうななてんななばいに増えました。",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>は4953<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>で、<ruby>今年<rt>ことし</rt></ruby>はその17.7<ruby>倍<rt>ばい</rt></ruby>に<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "件数には、同じ人の情報が重なって数えられたものも含まれています。",
+      "zh": "这一数字中也包括同一个人的信息被重复计算的部分。",
+      "en": "The count also includes cases where the same person's information was counted more than once.",
+      "ruby": "<ruby>件数<rt>けんすう</rt></ruby>には、<ruby>同じ<rt>おなじ</rt></ruby><ruby>人<rt>ひと</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>重なっ<rt>かさなっ</rt></ruby>て<ruby>数え<rt>かぞえ</rt></ruby>られたものも<ruby>含ま<rt>ふくま</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "被害が起きた件数も、去年の428件から1290件と、約3倍に増えました。",
+      "zh": "发生受害的案件数也从去年的428起增加到1290起，约为3倍。",
+      "en": "The number of incidents also rose about threefold, from 428 last year to 1,290.",
+      "tts": "被害が起きた件数も、去年の、よんひゃくにじゅうはっけんから、せんにひゃくきゅうじゅっけんと、やくさんばいに増えました。",
+      "ruby": "<span class=\"vw\" data-ja=\"被害\" data-reading=\"ひがい\" data-en=\"damage, harm (suffered)\"><ruby>被害<rt>ひがい</rt></ruby></span>が<ruby>起き<rt>おき</rt></ruby>た<ruby>件数<rt>けんすう</rt></ruby>も、<ruby>去年<rt>きょねん</rt></ruby>の428<ruby>件<rt>けん</rt></ruby>から1290<ruby>件<rt>けん</rt></ruby>と、<ruby>約<rt>やく</rt></ruby>3<ruby>倍<rt>ばい</rt></ruby>に<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "特に増えたのは今年の後半で、漏れた情報の約97%は、7月以降に発表されたものです。",
+      "zh": "增长尤其集中在今年下半年，泄露信息中约97%是7月以后公布的。",
+      "en": "The rise came especially in the second half of the year: about 97% of the leaked information was announced from July onward.",
+      "tts": "特に増えたのは今年の後半で、漏れた情報の、やくきゅうじゅうななパーセントは、しちがつ以降に発表されたものです。",
+      "ruby": "<ruby>特に<rt>とくに</rt></ruby><ruby>増え<rt>ふえ</rt></ruby>たのは<ruby>今年<rt>ことし</rt></ruby>の<ruby>後半<rt>こうはん</rt></ruby>で、<ruby>漏れ<rt>もれ</rt></ruby>た<ruby>情報<rt>じょうほう</rt></ruby>の<ruby>約<rt>やく</rt></ruby>97%は、7<ruby>月<rt>がつ</rt></ruby><ruby>以降<rt>いこう</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>されたものです。"
+    },
+    {
+      "speaker": "news",
+      "text": "1回の攻撃で100万件以上の情報が漏れたケースは、去年の12件から104件に増えました。",
+      "zh": "一次攻击泄露100万条以上信息的案例，从去年的12起增加到104起。",
+      "en": "Cases where a single attack leaked one million or more items rose from 12 last year to 104.",
+      "tts": "いっかいの攻撃で、ひゃくまんけん以上の情報が漏れたケースは、去年の、じゅうにけんから、ひゃくよんけんに増えました。",
+      "ruby": "1<ruby>回<rt>かい</rt></ruby>の<ruby>攻撃<rt>こうげき</rt></ruby>で100<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たケースは、<ruby>去年<rt>きょねん</rt></ruby>の12<ruby>件<rt>けん</rt></ruby>から104<ruby>件<rt>けん</rt></ruby>に<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ネット通販のサイトや、飲食店のアプリなど、身近なサービスで、大きな漏えいが続きました。",
+      "zh": "网购网站、餐饮店应用等身边的服务接连发生大规模泄露。",
+      "en": "Large leaks kept happening at everyday services such as online shopping sites and restaurant apps.",
+      "ruby": "ネット<ruby>通販<rt>つうはん</rt></ruby>のサイトや、<ruby>飲食店<rt>いんしょくてん</rt></ruby>のアプリなど、<span class=\"vw\" data-ja=\"身近\" data-reading=\"みぢか\" data-en=\"close to one's daily life, familiar\"><ruby>身近<rt>みぢか</rt></ruby></span>なサービスで、<ruby>大き<rt>おおき</rt></ruby>な<span class=\"vw\" data-ja=\"漏えい\" data-reading=\"ろうえい\" data-en=\"leak (of information)\"><ruby>漏<rt>ろう</rt></ruby>えいが</span><ruby>続き<rt>つづき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "漏れた情報で多いのは、メールアドレスや電話番号などの連絡先で、約7億9900万件でした。",
+      "zh": "泄露的信息中最多的是邮箱地址、电话号码等联系方式，约7亿9900万条。",
+      "en": "The most common leaked information was contact details such as email addresses and phone numbers, about 799 million items.",
+      "tts": "漏れた情報で多いのは、メールアドレスや電話番号などの連絡先で、やく、ななおく、きゅうせんきゅうひゃくまんけんでした。",
+      "ruby": "<ruby>漏れ<rt>もれ</rt></ruby>た<ruby>情報<rt>じょうほう</rt></ruby>で<ruby>多い<rt>おおい</rt></ruby>のは、メールアドレスや<ruby>電話番号<rt>でんわばんごう</rt></ruby>などの<ruby>連絡先<rt>れんらくさき</rt></ruby>で、<ruby>約<rt>やく</rt></ruby>7<ruby>億<rt>おく</rt></ruby>9900<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "パスワードなどの情報は約3億6700万件で、去年の約71倍になりました。",
+      "zh": "密码等信息约3亿6700万条，约为去年的71倍。",
+      "en": "Passwords and similar information came to about 367 million items, about 71 times last year's figure.",
+      "tts": "パスワードなどの情報は、やく、さんおく、ろくせんななひゃくまんけんで、去年の、やくななじゅういちばいになりました。",
+      "ruby": "パスワードなどの<ruby>情報<rt>じょうほう</rt></ruby>は<ruby>約<rt>やく</rt></ruby>3<ruby>億<rt>おく</rt></ruby>6700<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>約<rt>やく</rt></ruby>71<ruby>倍<rt>ばい</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "これは、日本の人口を上回る数です。",
+      "zh": "这个数字超过了日本的人口。",
+      "en": "That is more than the population of Japan.",
+      "ruby": "これは、<ruby>日本<rt>にほん</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>を<span class=\"vw\" data-ja=\"上回る\" data-reading=\"うわまわる\" data-en=\"to exceed, to be more than\"><ruby>上回る<rt>うわまわる</rt></ruby></span><ruby>数<rt>かず</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "9月から12月には、仕事を任せている委託先や、外のサービスを通って入り込むケースが24%になり、それまでの約3倍に増えました。",
+      "zh": "9月到12月，通过受托方或外部服务入侵的案例占24%，约为此前的3倍。",
+      "en": "From September to December, intrusions through contractors or outside services made up 24%, about three times the share before that.",
+      "tts": "くがつから、じゅうにがつには、仕事を任せている委託先や、外のサービスを通って入り込むケースが、にじゅうよんパーセントになり、それまでの、やくさんばいに増えました。",
+      "ruby": "9<ruby>月<rt>がつ</rt></ruby>から12<ruby>月<rt>がつ</rt></ruby>には、<ruby>仕事<rt>しごと</rt></ruby>を<ruby>任せ<rt>まかせ</rt></ruby>ている<span class=\"vw\" data-ja=\"委託先\" data-reading=\"いたくさき\" data-en=\"contractor, outsourcing partner\"><ruby>委託<rt>いたく</rt></ruby><ruby>先<rt>さき</rt></ruby></span>や、<ruby>外<rt>そと</rt></ruby>のサービスを<ruby>通って<rt>とおって</rt></ruby><ruby>入り込む<rt>はいりこむ</rt></ruby>ケースが24%になり、それまでの<ruby>約<rt>やく</rt></ruby>3<ruby>倍<rt>ばい</rt></ruby>に<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "1か所が攻撃されると、そのサービスを使う多くの会社のお客さんの情報が、まとめて漏れることがあります。",
+      "zh": "一处遭到攻击，使用该服务的众多公司的客户信息就可能被一并泄露。",
+      "en": "When one place is attacked, customer information from many companies using that service can leak all at once.",
+      "tts": "いっかしょが攻撃されると、そのサービスを使う多くの会社のお客さんの情報が、まとめて漏れることがあります。",
+      "ruby": "1か<ruby>所<rt>ところ</rt></ruby>が<ruby>攻撃<rt>こうげき</rt></ruby>されると、そのサービスを<ruby>使う<rt>つかう</rt></ruby><ruby>多く<rt>おおく</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>のお<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>が、まとめて<ruby>漏れ<rt>もれ</rt></ruby>ることがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "MM総研は、パスワードを変えることや、ログインのときにSMSやアプリで本人確認を加える「多要素認証」が大切だとしています。",
+      "zh": "MM总研表示，更改密码，以及登录时通过短信或应用追加身份验证的“多重认证”非常重要。",
+      "en": "MM Research Institute says it is important to change passwords and to use multi-factor authentication, which adds an identity check by SMS or app when logging in.",
+      "tts": "エムエムそうけんは、パスワードを変えることや、ログインのときに、エスエムエスやアプリで本人確認を加える、たようそにんしょうが大切だとしています。",
+      "ruby": "MM<ruby>総研<rt>そうけん</rt></ruby>は、パスワードを<ruby>変え<rt>かえ</rt></ruby>ることや、ログインのときにSMSやアプリで<span class=\"vw\" data-ja=\"本人確認\" data-reading=\"ほんにんかくにん\" data-en=\"identity verification\"><ruby>本人<rt>ほんにん</rt></ruby><ruby>確認<rt>かくにん</rt></ruby></span>を<ruby>加え<rt>くわえ</rt></ruby>る「<ruby>多要素<rt>たようそ</rt></ruby><ruby>認証<rt>にんしょう</rt></ruby>」が<ruby>大切<rt>たいせつ</rt></ruby>だとしています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "8億7000万件。日本の人口よりも、ずっと多い数です。",
+      "zh": "8亿7000万条，比日本的人口多得多。",
+      "en": "870 million. That's far more than Japan's population.",
+      "tts": "はちおく、ななせんまんけん。日本の人口よりも、ずっと多い数です。",
+      "ruby": "8<ruby>億<rt>おく</rt></ruby>7000<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>。<ruby>日本<rt>にほん</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>よりも、ずっと<ruby>多い<rt>おおい</rt></ruby><ruby>数<rt>かず</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "ただ、これは8億人の情報が漏れた、という意味ではありません。同じ人の情報が、何回も数えられているからです。",
+      "zh": "不过，这并不是说有8亿人的信息被泄露，因为同一个人的信息被计算了好几次。",
+      "en": "But that doesn't mean 800 million people's information leaked, because the same person's information is counted several times.",
+      "tts": "ただ、これは、はちおくにんの情報が漏れた、という意味ではありません。同じ人の情報が、何回も数えられているからです。",
+      "ruby": "ただ、これは8<ruby>億<rt>おく</rt></ruby><ruby>人<rt>にん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>た、という<ruby>意味<rt>いみ</rt></ruby>ではありません。<ruby>同じ<rt>おなじ</rt></ruby><ruby>人<rt>ひと</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>が、<ruby>何回<rt>なんかい</rt></ruby>も<ruby>数え<rt>かぞえ</rt></ruby>られているからです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "それでも、去年の約18倍というのは、とても大きな変化です。",
+      "zh": "即便如此，约为去年的18倍，这是非常大的变化。",
+      "en": "Even so, about 18 times last year is a very big change.",
+      "tts": "それでも、去年の、やくじゅうはちばいというのは、とても大きな変化です。",
+      "ruby": "それでも、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>約<rt>やく</rt></ruby>18<ruby>倍<rt>ばい</rt></ruby>というのは、とても<ruby>大き<rt>おおき</rt></ruby>な<ruby>変化<rt>へんか</rt></ruby>です。"
+    },
+    {
+      "speaker": "guide",
+      "text": "特に、秋から急に増えました。9月から12月は、4か月続けて、1か月だけで去年1年分より多い情報が漏れています。",
+      "zh": "尤其是从秋天开始急剧增加。9月到12月，连续4个月，单月泄露的信息就超过了去年全年。",
+      "en": "It rose sharply from autumn. From September to December, for four months in a row, more information leaked in a single month than in all of last year.",
+      "tts": "特に、秋から急に増えました。くがつから、じゅうにがつは、よんかげつ続けて、いっかげつだけで、去年いちねんぶんより多い情報が漏れています。",
+      "ruby": "<ruby>特に<rt>とくに</rt></ruby>、<ruby>秋<rt>あき</rt></ruby>から<ruby>急に<rt>きゅうに</rt></ruby><ruby>増え<rt>ふえ</rt></ruby>ました。9<ruby>月<rt>がつ</rt></ruby>から12<ruby>月<rt>がつ</rt></ruby>は、4か<ruby>月<rt>げつ</rt></ruby><ruby>続け<rt>つづけ</rt></ruby>て、1か<ruby>月<rt>げつ</rt></ruby>だけで<ruby>去年<rt>きょねん</rt></ruby>1<ruby>年分<rt>ねんぶん</rt></ruby>より<ruby>多い<rt>おおい</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>ています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "身近なのは、ネットで買い物をするサイトや、お店のアプリです。私たちが毎日使うサービスが、狙われているんですね。",
+      "zh": "贴近我们生活的是网购网站和店铺的应用。我们每天使用的服务正成为攻击目标。",
+      "en": "What hits close to home are online shopping sites and store apps. The services we use every day are being targeted.",
+      "ruby": "<span class=\"vw\" data-ja=\"身近\" data-reading=\"みぢか\" data-en=\"close to one's daily life, familiar\"><ruby>身近<rt>みぢか</rt></ruby></span>なのは、ネットで<ruby>買い物<rt>かいもの</rt></ruby>をするサイトや、お<ruby>店<rt>みせ</rt></ruby>のアプリです。<ruby>私たち<rt>わたしたち</rt></ruby>が<ruby>毎日<rt>まいにち</rt></ruby><ruby>使う<rt>つかう</rt></ruby>サービスが、<ruby>狙わ<rt>ねらわ</rt></ruby>れているんですね。"
+    },
+    {
+      "speaker": "guide",
+      "text": "気になるのは、パスワードです。漏れたパスワードは、別のサービスにログインするために使われやすいと言われています。",
+      "zh": "令人担心的是密码。据说泄露的密码很容易被用来登录其他服务。",
+      "en": "The worry is passwords. Leaked passwords are said to be easily used to log in to other services.",
+      "ruby": "<ruby>気に<rt>きに</rt></ruby>なるのは、パスワードです。<ruby>漏れ<rt>もれ</rt></ruby>たパスワードは、<ruby>別の<rt>べつの</rt></ruby>サービスにログインするために<ruby>使わ<rt>つかわ</rt></ruby>れやすいと<ruby>言わ<rt>いわ</rt></ruby>れています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "パスワードの使い回しをしていると、一つのサービスで漏れただけで、ほかのサービスまで危なくなります。",
+      "zh": "如果重复使用同一个密码，只要一个服务泄露，其他服务也会变得危险。",
+      "en": "If you reuse a password, a leak at just one service puts your other services at risk too.",
+      "ruby": "パスワードの<span class=\"vw\" data-ja=\"使い回し\" data-reading=\"つかいまわし\" data-en=\"reusing (the same thing over and over)\"><ruby>使い<rt>つかい</rt></ruby><ruby>回し<rt>まわし</rt></ruby></span>をしていると、<ruby>一つ<rt>ひとつ</rt></ruby>のサービスで<ruby>漏れ<rt>もれ</rt></ruby>ただけで、ほかのサービスまで<ruby>危なく<rt>あぶなく</rt></ruby>なります。"
+    },
+    {
+      "speaker": "guide",
+      "text": "もう一つのポイントは、委託先です。会社が直接攻撃されなくても、仕事を頼んでいる先が攻撃されることがあります。",
+      "zh": "另一个重点是受托方。即使公司本身没有直接遭到攻击，受委托的合作方也可能遭到攻击。",
+      "en": "The other point is contractors. Even if a company isn't attacked directly, the firms it hires can be.",
+      "ruby": "もう<ruby>一つ<rt>ひとつ</rt></ruby>のポイントは、<span class=\"vw\" data-ja=\"委託先\" data-reading=\"いたくさき\" data-en=\"contractor, outsourcing partner\"><ruby>委託<rt>いたく</rt></ruby><ruby>先<rt>さき</rt></ruby></span>です。<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>攻撃<rt>こうげき</rt></ruby>されなくても、<ruby>仕事<rt>しごと</rt></ruby>を<ruby>頼ん<rt>たのん</rt></ruby>でいる<ruby>先<rt>さき</rt></ruby>が<ruby>攻撃<rt>こうげき</rt></ruby>されることがあります。"
+    },
+    {
+      "speaker": "guide",
+      "text": "そこから、たくさんの会社のお客さんの情報が、つながって漏れてしまうのです。",
+      "zh": "由此，众多公司的客户信息会连锁式地泄露出去。",
+      "en": "From there, customer information from many companies can leak in a chain.",
+      "ruby": "そこから、たくさんの<ruby>会社<rt>かいしゃ</rt></ruby>のお<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>が、つながって<ruby>漏れ<rt>もれ</rt></ruby>てしまうのです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "一方で、クレジットカードの情報は374万件で、その多くは、カード番号の一部と有効期限だということです。",
+      "zh": "另一方面，信用卡信息为374万条，其中大多只是卡号的一部分和有效期。",
+      "en": "On the other hand, credit card information came to 3.74 million items, and most of it was only part of the card number and the expiry date.",
+      "tts": "一方で、クレジットカードの情報は、さんびゃくななじゅうよんまんけんで、その多くは、カード番号の一部と有効期限だということです。",
+      "ruby": "<ruby>一方<rt>いっぽう</rt></ruby>で、クレジットカードの<ruby>情報<rt>じょうほう</rt></ruby>は374<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>で、その<ruby>多く<rt>おおく</rt></ruby>は、カード<ruby>番号<rt>ばんごう</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>と<ruby>有効期限<rt>ゆうこうきげん</rt></ruby>だということです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "私たちにできることは、同じパスワードを使わないこと。そして、ログインのときに、もう一度確認する仕組みを使うことです。",
+      "zh": "我们能做的，是不使用相同的密码，以及在登录时使用再次确认身份的机制。",
+      "en": "What we can do is not use the same password, and use a system that checks again when we log in.",
+      "ruby": "<ruby>私たち<rt>わたしたち</rt></ruby>にできることは、<ruby>同じ<rt>おなじ</rt></ruby>パスワードを<ruby>使わ<rt>つかわ</rt></ruby>ないこと。そして、ログインのときに、もう<ruby>一度<rt>いちど</rt></ruby><ruby>確認す<rt>かくにんす</rt></ruby>る<ruby>仕組み<rt>しくみ</rt></ruby>を<ruby>使う<rt>つかう</rt></ruby>ことです。"
+    },
+    {
+      "speaker": "guide",
+      "text": "年末年始は、ネットで買い物をすることも増えます。休みの間に、パスワードを見直してみるのもいいかもしれません。",
+      "zh": "年末年初网购的机会也会增多。趁着假期重新检查一下密码，或许也不错。",
+      "en": "Over the New Year holidays, people shop online more. It might be a good idea to review your passwords during the break.",
+      "ruby": "<ruby>年末年始<rt>ねんまつねんし</rt></ruby>は、ネットで<ruby>買い物<rt>かいもの</rt></ruby>をすることも<ruby>増え<rt>ふえ</rt></ruby>ます。<ruby>休み<rt>やすみ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>に、パスワードを<ruby>見直し<rt>みなおし</rt></ruby>てみるのもいいかもしれません。"
+    },
+    {
+      "speaker": "guide",
+      "text": "それでは、もう一度、ニュースを聞いてみましょう。今度は、さっきより分かるはずです。",
+      "zh": "那么，我们再听一遍新闻吧。这次应该比刚才更容易听懂。",
+      "en": "Now let's listen to the news once more. It should be easier to follow this time.",
+      "break": true,
+      "ruby": "それでは、もう<ruby>一度<rt>いちど</rt></ruby>、ニュースを<ruby>聞い<rt>きい</rt></ruby>てみましょう。<ruby>今度<rt>こんど</rt></ruby>は、さっきより<ruby>分か<rt>わか</rt></ruby>るはずです。"
+    },
+    {
+      "speaker": "news",
+      "text": "サイバー攻撃で漏れた、または漏れたおそれがある情報が、今年は約8億7490万件にのぼったことが分かりました。",
+      "zh": "据了解，今年因网络攻击泄露或可能泄露的信息约达8亿7490万条。",
+      "en": "It has emerged that information leaked, or possibly leaked, in cyberattacks this year reached about 874.9 million items.",
+      "tts": "サイバー攻撃で漏れた、または漏れたおそれがある情報が、今年は、やく、はちおく、ななせんよんひゃくきゅうじゅうまんけんにのぼったことが分かりました。",
+      "ruby": "サイバー<ruby>攻撃<rt>こうげき</rt></ruby>で<ruby>漏れ<rt>もれ</rt></ruby>た、または<ruby>漏れ<rt>もれ</rt></ruby>たおそれがある<ruby>情報<rt>じょうほう</rt></ruby>が、<ruby>今年<rt>ことし</rt></ruby>は<ruby>約<rt>やく</rt></ruby>8<ruby>億<rt>おく</rt></ruby>7490<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>にのぼったことが<ruby>分か<rt>わか</rt></ruby>りました。"
+    },
+    {
+      "speaker": "news",
+      "text": "調査会社のMM総研が28日、国内の企業や団体についての調査の結果を発表しました。",
+      "zh": "调查公司MM总研于28日发布了针对日本国内企业和团体的调查结果。",
+      "en": "The research firm MM Research Institute released the results of its survey of companies and organizations in Japan on the 28th.",
+      "tts": "調査会社の、エムエムそうけんが、にじゅうはちにち、国内の企業や団体についての調査の結果を発表しました。",
+      "ruby": "<ruby>調査<rt>ちょうさ</rt></ruby><ruby>会社<rt>がいしゃ</rt></ruby>のMM<ruby>総研<rt>そうけん</rt></ruby>が28<ruby>日<rt>にち</rt></ruby>、<ruby>国内<rt>こくない</rt></ruby>の<ruby>企業<rt>きぎょう</rt></ruby>や<ruby>団体<rt>だんたい</rt></ruby>についての<ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "去年は4953万件で、今年はその17.7倍に増えました。",
+      "zh": "去年为4953万条，今年增加到其17.7倍。",
+      "en": "Last year the figure was 49.53 million, and this year it grew 17.7 times.",
+      "tts": "去年は、よんせんきゅうひゃくごじゅうさんまんけんで、今年はその、じゅうななてんななばいに増えました。",
+      "ruby": "<ruby>去年<rt>きょねん</rt></ruby>は4953<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>で、<ruby>今年<rt>ことし</rt></ruby>はその17.7<ruby>倍<rt>ばい</rt></ruby>に<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "件数には、同じ人の情報が重なって数えられたものも含まれています。",
+      "zh": "这一数字中也包括同一个人的信息被重复计算的部分。",
+      "en": "The count also includes cases where the same person's information was counted more than once.",
+      "ruby": "<ruby>件数<rt>けんすう</rt></ruby>には、<ruby>同じ<rt>おなじ</rt></ruby><ruby>人<rt>ひと</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>重なっ<rt>かさなっ</rt></ruby>て<ruby>数え<rt>かぞえ</rt></ruby>られたものも<ruby>含ま<rt>ふくま</rt></ruby>れています。"
+    },
+    {
+      "speaker": "news",
+      "text": "被害が起きた件数も、去年の428件から1290件と、約3倍に増えました。",
+      "zh": "发生受害的案件数也从去年的428起增加到1290起，约为3倍。",
+      "en": "The number of incidents also rose about threefold, from 428 last year to 1,290.",
+      "tts": "被害が起きた件数も、去年の、よんひゃくにじゅうはっけんから、せんにひゃくきゅうじゅっけんと、やくさんばいに増えました。",
+      "ruby": "<span class=\"vw\" data-ja=\"被害\" data-reading=\"ひがい\" data-en=\"damage, harm (suffered)\"><ruby>被害<rt>ひがい</rt></ruby></span>が<ruby>起き<rt>おき</rt></ruby>た<ruby>件数<rt>けんすう</rt></ruby>も、<ruby>去年<rt>きょねん</rt></ruby>の428<ruby>件<rt>けん</rt></ruby>から1290<ruby>件<rt>けん</rt></ruby>と、<ruby>約<rt>やく</rt></ruby>3<ruby>倍<rt>ばい</rt></ruby>に<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "特に増えたのは今年の後半で、漏れた情報の約97%は、7月以降に発表されたものです。",
+      "zh": "增长尤其集中在今年下半年，泄露信息中约97%是7月以后公布的。",
+      "en": "The rise came especially in the second half of the year: about 97% of the leaked information was announced from July onward.",
+      "tts": "特に増えたのは今年の後半で、漏れた情報の、やくきゅうじゅうななパーセントは、しちがつ以降に発表されたものです。",
+      "ruby": "<ruby>特に<rt>とくに</rt></ruby><ruby>増え<rt>ふえ</rt></ruby>たのは<ruby>今年<rt>ことし</rt></ruby>の<ruby>後半<rt>こうはん</rt></ruby>で、<ruby>漏れ<rt>もれ</rt></ruby>た<ruby>情報<rt>じょうほう</rt></ruby>の<ruby>約<rt>やく</rt></ruby>97%は、7<ruby>月<rt>がつ</rt></ruby><ruby>以降<rt>いこう</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>されたものです。"
+    },
+    {
+      "speaker": "news",
+      "text": "1回の攻撃で100万件以上の情報が漏れたケースは、去年の12件から104件に増えました。",
+      "zh": "一次攻击泄露100万条以上信息的案例，从去年的12起增加到104起。",
+      "en": "Cases where a single attack leaked one million or more items rose from 12 last year to 104.",
+      "tts": "いっかいの攻撃で、ひゃくまんけん以上の情報が漏れたケースは、去年の、じゅうにけんから、ひゃくよんけんに増えました。",
+      "ruby": "1<ruby>回<rt>かい</rt></ruby>の<ruby>攻撃<rt>こうげき</rt></ruby>で100<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>漏れ<rt>もれ</rt></ruby>たケースは、<ruby>去年<rt>きょねん</rt></ruby>の12<ruby>件<rt>けん</rt></ruby>から104<ruby>件<rt>けん</rt></ruby>に<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ネット通販のサイトや、飲食店のアプリなど、身近なサービスで、大きな漏えいが続きました。",
+      "zh": "网购网站、餐饮店应用等身边的服务接连发生大规模泄露。",
+      "en": "Large leaks kept happening at everyday services such as online shopping sites and restaurant apps.",
+      "ruby": "ネット<ruby>通販<rt>つうはん</rt></ruby>のサイトや、<ruby>飲食店<rt>いんしょくてん</rt></ruby>のアプリなど、<span class=\"vw\" data-ja=\"身近\" data-reading=\"みぢか\" data-en=\"close to one's daily life, familiar\"><ruby>身近<rt>みぢか</rt></ruby></span>なサービスで、<ruby>大き<rt>おおき</rt></ruby>な<span class=\"vw\" data-ja=\"漏えい\" data-reading=\"ろうえい\" data-en=\"leak (of information)\"><ruby>漏<rt>ろう</rt></ruby>えいが</span><ruby>続き<rt>つづき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "漏れた情報で多いのは、メールアドレスや電話番号などの連絡先で、約7億9900万件でした。",
+      "zh": "泄露的信息中最多的是邮箱地址、电话号码等联系方式，约7亿9900万条。",
+      "en": "The most common leaked information was contact details such as email addresses and phone numbers, about 799 million items.",
+      "tts": "漏れた情報で多いのは、メールアドレスや電話番号などの連絡先で、やく、ななおく、きゅうせんきゅうひゃくまんけんでした。",
+      "ruby": "<ruby>漏れ<rt>もれ</rt></ruby>た<ruby>情報<rt>じょうほう</rt></ruby>で<ruby>多い<rt>おおい</rt></ruby>のは、メールアドレスや<ruby>電話番号<rt>でんわばんごう</rt></ruby>などの<ruby>連絡先<rt>れんらくさき</rt></ruby>で、<ruby>約<rt>やく</rt></ruby>7<ruby>億<rt>おく</rt></ruby>9900<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "パスワードなどの情報は約3億6700万件で、去年の約71倍になりました。",
+      "zh": "密码等信息约3亿6700万条，约为去年的71倍。",
+      "en": "Passwords and similar information came to about 367 million items, about 71 times last year's figure.",
+      "tts": "パスワードなどの情報は、やく、さんおく、ろくせんななひゃくまんけんで、去年の、やくななじゅういちばいになりました。",
+      "ruby": "パスワードなどの<ruby>情報<rt>じょうほう</rt></ruby>は<ruby>約<rt>やく</rt></ruby>3<ruby>億<rt>おく</rt></ruby>6700<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>約<rt>やく</rt></ruby>71<ruby>倍<rt>ばい</rt></ruby>になりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "これは、日本の人口を上回る数です。",
+      "zh": "这个数字超过了日本的人口。",
+      "en": "That is more than the population of Japan.",
+      "ruby": "これは、<ruby>日本<rt>にほん</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>を<span class=\"vw\" data-ja=\"上回る\" data-reading=\"うわまわる\" data-en=\"to exceed, to be more than\"><ruby>上回る<rt>うわまわる</rt></ruby></span><ruby>数<rt>かず</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "9月から12月には、仕事を任せている委託先や、外のサービスを通って入り込むケースが24%になり、それまでの約3倍に増えました。",
+      "zh": "9月到12月，通过受托方或外部服务入侵的案例占24%，约为此前的3倍。",
+      "en": "From September to December, intrusions through contractors or outside services made up 24%, about three times the share before that.",
+      "tts": "くがつから、じゅうにがつには、仕事を任せている委託先や、外のサービスを通って入り込むケースが、にじゅうよんパーセントになり、それまでの、やくさんばいに増えました。",
+      "ruby": "9<ruby>月<rt>がつ</rt></ruby>から12<ruby>月<rt>がつ</rt></ruby>には、<ruby>仕事<rt>しごと</rt></ruby>を<ruby>任せ<rt>まかせ</rt></ruby>ている<span class=\"vw\" data-ja=\"委託先\" data-reading=\"いたくさき\" data-en=\"contractor, outsourcing partner\"><ruby>委託<rt>いたく</rt></ruby><ruby>先<rt>さき</rt></ruby></span>や、<ruby>外<rt>そと</rt></ruby>のサービスを<ruby>通って<rt>とおって</rt></ruby><ruby>入り込む<rt>はいりこむ</rt></ruby>ケースが24%になり、それまでの<ruby>約<rt>やく</rt></ruby>3<ruby>倍<rt>ばい</rt></ruby>に<ruby>増え<rt>ふえ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "1か所が攻撃されると、そのサービスを使う多くの会社のお客さんの情報が、まとめて漏れることがあります。",
+      "zh": "一处遭到攻击，使用该服务的众多公司的客户信息就可能被一并泄露。",
+      "en": "When one place is attacked, customer information from many companies using that service can leak all at once.",
+      "tts": "いっかしょが攻撃されると、そのサービスを使う多くの会社のお客さんの情報が、まとめて漏れることがあります。",
+      "ruby": "1か<ruby>所<rt>ところ</rt></ruby>が<ruby>攻撃<rt>こうげき</rt></ruby>されると、そのサービスを<ruby>使う<rt>つかう</rt></ruby><ruby>多く<rt>おおく</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>のお<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>が、まとめて<ruby>漏れ<rt>もれ</rt></ruby>ることがあります。"
+    },
+    {
+      "speaker": "news",
+      "text": "MM総研は、パスワードを変えることや、ログインのときにSMSやアプリで本人確認を加える「多要素認証」が大切だとしています。",
+      "zh": "MM总研表示，更改密码，以及登录时通过短信或应用追加身份验证的“多重认证”非常重要。",
+      "en": "MM Research Institute says it is important to change passwords and to use multi-factor authentication, which adds an identity check by SMS or app when logging in.",
+      "tts": "エムエムそうけんは、パスワードを変えることや、ログインのときに、エスエムエスやアプリで本人確認を加える、たようそにんしょうが大切だとしています。",
+      "ruby": "MM<ruby>総研<rt>そうけん</rt></ruby>は、パスワードを<ruby>変え<rt>かえ</rt></ruby>ることや、ログインのときにSMSやアプリで<span class=\"vw\" data-ja=\"本人確認\" data-reading=\"ほんにんかくにん\" data-en=\"identity verification\"><ruby>本人<rt>ほんにん</rt></ruby><ruby>確認<rt>かくにん</rt></ruby></span>を<ruby>加え<rt>くわえ</rt></ruby>る「<ruby>多要素<rt>たようそ</rt></ruby><ruby>認証<rt>にんしょう</rt></ruby>」が<ruby>大切<rt>たいせつ</rt></ruby>だとしています。"
+    },
+    {
+      "speaker": "guide",
+      "text": "あなたは、同じパスワードを、いくつのサービスで使っていますか。今日、一つだけでも変えてみませんか。今日も聞いてくださって、ありがとうございました。また明日。",
+      "zh": "你在多少个服务中使用同一个密码？今天要不要至少改掉一个？感谢你今天的收听。明天见。",
+      "en": "How many services do you use the same password for? Why not change at least one today? Thank you for listening today. See you tomorrow.",
+      "ruby": "あなたは、<ruby>同じ<rt>おなじ</rt></ruby>パスワードを、いくつのサービスで<ruby>使って<rt>つかって</rt></ruby>いますか。<ruby>今日<rt>きょう</rt></ruby>、<ruby>一つ<rt>ひとつ</rt></ruby>だけでも<ruby>変え<rt>かえ</rt></ruby>てみませんか。<ruby>今日<rt>きょう</rt></ruby>も<ruby>聞い<rt>きい</rt></ruby>てくださって、ありがとうございました。また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
