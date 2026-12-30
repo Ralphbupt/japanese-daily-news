@@ -3,7 +3,7 @@
 #   Usage: tools/auto-episode.sh n5|n4|nh   (nh = the all-Japanese show, nhNNN)
 #   Env:   JDN_DRY=1  -> generate everything but do NOT commit/push (for testing)
 #
-# Drives a headless Claude Code (Fable 5) session that finds real Japanese
+# Drives a headless Claude Code (Opus 5.6) session that finds real Japanese
 # news, writes scripts/epNNN.json, runs the full pipeline (furigana, validate,
 # audit, audio, subtitles, copy assets) and pushes -> GitHub Actions deploys to Cloudflare.
 #
@@ -186,12 +186,18 @@ $DRYLINE
 EOF
 fi
 
-echo "[$STAMP] level=$LEVEL dry=${JDN_DRY:-0} -> $LOG"
+# Opus 5.6; if it does not answer here (old CLI, model not on the account), the episode is still made, with 5.5.
+MODEL=claude-opus-5-6
+if ! timeout 120 claude -p "Reply with the single word ok" --model "$MODEL" </dev/null >>"$LOG" 2>&1; then
+  echo "$MODEL did not answer; using claude-opus-5-5" >>"$LOG"
+  MODEL=claude-opus-5-5
+fi
+echo "[$STAMP] level=$LEVEL model=$MODEL dry=${JDN_DRY:-0} -> $LOG" | tee -a "$LOG"
 RC=0
 CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=1 \
 BASH_DEFAULT_TIMEOUT_MS=1200000 BASH_MAX_TIMEOUT_MS=1800000 \
 claude -p "$PROMPT" \
-  --model claude-opus-5-5 \
+  --model "$MODEL" \
   --dangerously-skip-permissions \
   >>"$LOG" 2>&1 || RC=$?
 
