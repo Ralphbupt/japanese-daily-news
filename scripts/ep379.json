@@ -1,0 +1,512 @@
+{
+  "episode": 379,
+  "title": "お年玉は平均2929円、電子マネーは3％だけ",
+  "titleZh": "日本压岁钱平均2929日元，用电子货币给的仅3%",
+  "titleEn": "New Year's money for kids averages 2,929 yen; only 3% use e-money",
+  "date": "2027-01-01",
+  "source": "いこーよ総研（アクトインディ） / PR TIMES",
+  "level": "N5-N4",
+  "contentVersion": "2027010101",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "お年玉",
+      "reading": "おとしだま",
+      "en": "New Year's gift money for children",
+      "zh": "压岁钱"
+    },
+    {
+      "ja": "調べる",
+      "reading": "しらべる",
+      "en": "to look into; to check",
+      "zh": "调查；查"
+    },
+    {
+      "ja": "予定",
+      "reading": "よてい",
+      "en": "plan; schedule",
+      "zh": "预定；计划"
+    },
+    {
+      "ja": "金額",
+      "reading": "きんがく",
+      "en": "amount of money",
+      "zh": "金额"
+    },
+    {
+      "ja": "平均",
+      "reading": "へいきん",
+      "en": "average",
+      "zh": "平均"
+    },
+    {
+      "ja": "年齢",
+      "reading": "ねんれい",
+      "en": "age",
+      "zh": "年龄"
+    },
+    {
+      "ja": "決める",
+      "reading": "きめる",
+      "en": "to decide",
+      "zh": "决定"
+    },
+    {
+      "ja": "成長する",
+      "reading": "せいちょうする",
+      "en": "to grow; to grow up",
+      "zh": "成长；长大"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜と言います",
+      "meaning": "is called ~",
+      "meaningZh": "叫做……",
+      "formation": "Noun + と言います",
+      "example": "お正月に、大人が子どもにあげるお金を「お年玉」と言います。",
+      "translation": "The money that adults give children at New Year is called otoshidama.",
+      "note": "Gives the name of something.",
+      "noteZh": "用于介绍事物的名称。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜と",
+      "meaning": "when ~; if ~, then ~",
+      "meaningZh": "一……就……",
+      "formation": "Verb dictionary form + と",
+      "example": "子どもの年齢が上がると、お年玉の金額も上がります。",
+      "translation": "As children get older, the amount of otoshidama goes up too.",
+      "note": "When the first thing happens, the second naturally follows.",
+      "noteZh": "表示前项发生时，后项自然随之发生。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜と同じ",
+      "meaning": "the same as ~",
+      "meaningZh": "和……一样",
+      "formation": "Noun + と同じ (+ Noun)",
+      "example": "70％の人は、去年と同じ金額をあげる予定です。",
+      "translation": "70% of people plan to give the same amount as last year.",
+      "note": "と marks what something is the same as.",
+      "noteZh": "と前面是比较的对象，表示两者相同。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜だけ",
+      "meaning": "only ~",
+      "meaningZh": "只有……",
+      "formation": "Noun / Number + だけ",
+      "example": "スマホなどで払う「電子マネー」でお年玉をあげる予定の人は、3％だけでした。",
+      "translation": "Only 3% plan to give otoshidama as e-money, the kind used to pay with a smartphone.",
+      "note": "Placed after a word to limit it; here it stresses how small the number is.",
+      "noteZh": "接在词后表示限定，这里强调数量很少。",
+      "level": "N5"
+    }
+  ],
+  "practiceZh": [
+    "お正月に、大人が子どもにあげるお金を「お年玉」と言います。\n过年时，大人给孩子的钱叫做“压岁钱”。\nお年玉 = New Year's gift money for children",
+    "子どものお出かけ情報サイト「いこーよ」が、12月に740人に聞いて、お年玉について調べました。\n亲子出行信息网站“Iko-yo”在12月询问了740人，对压岁钱进行了调查。\n調べる = to look into; to check",
+    "今年のお正月に、子どもにお年玉をあげる予定の親は、62％でした。\n今年过年打算给孩子压岁钱的父母占62%。\n予定 = plan; schedule",
+    "お年玉の金額は、平均で2929円です。\n压岁钱的金额平均为2929日元。\n金額 = amount of money\n平均 = average",
+    "いちばん多い答えは「1000円」で、31％でした。\n最多的回答是“1000日元”，占31%。",
+    "子どもの年齢が上がると、お年玉の金額も上がります。\n孩子的年龄越大，压岁钱的金额也越高。\n年齢 = age",
+    "2歳までの子どもは平均2144円ですが、12歳以上の子どもは平均5265円です。\n2岁以下的孩子平均为2144日元，而12岁以上的孩子平均为5265日元。",
+    "70％の人は、去年と同じ金額をあげる予定です。\n70%的人打算给和去年一样的金额。",
+    "金額を決めた理由は、「子どもが成長したから」がいちばん多くて、39％でした。\n决定金额的理由中，“因为孩子长大了”最多，占39%。\n決める = to decide\n成長する = to grow; to grow up",
+    "スマホなどで払う「電子マネー」でお年玉をあげる予定の人は、3％だけでした。\n打算用手机等支付的“电子货币”给压岁钱的人只有3%。"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Happy New Year, and welcome to Japanese Daily News. I'm Maya. Today: how much New Year's money do children in Japan get from their parents? Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "お正月に、大人が子どもにあげるお金を「お年玉」と言います。",
+      "zh": "过年时，大人给孩子的钱叫做“压岁钱”。",
+      "en": "The money that adults give children at New Year is called otoshidama.",
+      "ruby": "お<ruby>正月<rt>しょうがつ</rt></ruby>に、<ruby>大人<rt>おとな</rt></ruby>が<ruby>子ども<rt>こども</rt></ruby>にあげるお<ruby>金<rt>かね</rt></ruby>を「<span class=\"vw\" data-ja=\"お年玉\" data-reading=\"おとしだま\" data-en=\"New Year's gift money for children\">お<ruby>年玉<rt>としだま</rt></ruby></span>」と<ruby>言い<rt>いい</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "子どものお出かけ情報サイト「いこーよ」が、12月に740人に聞いて、お年玉について調べました。",
+      "tts": "子どものお出かけ情報サイト「いこうよ」が、12月に740人に聞いて、お年玉について調べました。",
+      "zh": "亲子出行信息网站“Iko-yo”在12月询问了740人，对压岁钱进行了调查。",
+      "en": "Iko-yo, a website about outings for children, asked 740 people in December about otoshidama.",
+      "ruby": "<ruby>子ども<rt>こども</rt></ruby>のお<ruby>出か<rt>でか</rt></ruby>け<ruby>情報<rt>じょうほう</rt></ruby>サイト「いこーよ」が、12<ruby>月<rt>がつ</rt></ruby>に740<ruby>人<rt>にん</rt></ruby>に<ruby>聞い<rt>きい</rt></ruby>て、<span class=\"vw\" data-ja=\"お年玉\" data-reading=\"おとしだま\" data-en=\"New Year's gift money for children\">お<ruby>年玉<rt>としだま</rt></ruby></span>について<ruby>調べ<rt>しらべ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年のお正月に、子どもにお年玉をあげる予定の親は、62％でした。",
+      "zh": "今年过年打算给孩子压岁钱的父母占62%。",
+      "en": "62% of parents plan to give their children otoshidama this New Year.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>のお<ruby>正月<rt>しょうがつ</rt></ruby>に、<ruby>子ども<rt>こども</rt></ruby>にお<ruby>年玉<rt>としだま</rt></ruby>をあげる<span class=\"vw\" data-ja=\"予定\" data-reading=\"よてい\" data-en=\"plan; schedule\"><ruby>予定<rt>よてい</rt></ruby></span>の<ruby>親<rt>おや</rt></ruby>は、62％でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "お年玉の金額は、平均で2929円です。",
+      "zh": "压岁钱的金额平均为2929日元。",
+      "en": "The average amount is 2,929 yen.",
+      "ruby": "<span class=\"vw\" data-ja=\"お年玉\" data-reading=\"おとしだま\" data-en=\"New Year's gift money for children\">お<ruby>年玉<rt>としだま</rt></ruby></span>の<span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"amount of money\"><ruby>金額<rt>きんがく</rt></ruby></span>は、<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>で2929<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "いちばん多い答えは「1000円」で、31％でした。",
+      "zh": "最多的回答是“1000日元”，占31%。",
+      "en": "The most common answer was 1,000 yen, at 31%.",
+      "ruby": "いちばん<ruby>多い<rt>おおい</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>は「1000<ruby>円<rt>えん</rt></ruby>」で、31％でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "子どもの年齢が上がると、お年玉の金額も上がります。",
+      "zh": "孩子的年龄越大，压岁钱的金额也越高。",
+      "en": "As children get older, the amount of otoshidama goes up too.",
+      "ruby": "<ruby>子ども<rt>こども</rt></ruby>の<span class=\"vw\" data-ja=\"年齢\" data-reading=\"ねんれい\" data-en=\"age\"><ruby>年齢<rt>ねんれい</rt></ruby></span>が<ruby>上が<rt>あが</rt></ruby>ると、<span class=\"vw\" data-ja=\"お年玉\" data-reading=\"おとしだま\" data-en=\"New Year's gift money for children\">お<ruby>年玉<rt>としだま</rt></ruby></span>の<span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"amount of money\"><ruby>金額<rt>きんがく</rt></ruby></span>も<ruby>上が<rt>あが</rt></ruby>ります。"
+    },
+    {
+      "speaker": "news",
+      "text": "2歳までの子どもは平均2144円ですが、12歳以上の子どもは平均5265円です。",
+      "zh": "2岁以下的孩子平均为2144日元，而12岁以上的孩子平均为5265日元。",
+      "en": "Children up to age 2 get 2,144 yen on average, but children 12 and over get 5,265 yen.",
+      "ruby": "2<ruby>歳<rt>さい</rt></ruby>までの<ruby>子ども<rt>こども</rt></ruby>は<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>2144<ruby>円<rt>えん</rt></ruby>ですが、12<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>子ども<rt>こども</rt></ruby>は<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>5265<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "70％の人は、去年と同じ金額をあげる予定です。",
+      "zh": "70%的人打算给和去年一样的金额。",
+      "en": "70% plan to give the same amount as last year.",
+      "ruby": "70％の<ruby>人<rt>ひと</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>と<ruby>同じ<rt>おなじ</rt></ruby><span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"amount of money\"><ruby>金額<rt>きんがく</rt></ruby></span>をあげる<span class=\"vw\" data-ja=\"予定\" data-reading=\"よてい\" data-en=\"plan; schedule\"><ruby>予定<rt>よてい</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "金額を決めた理由は、「子どもが成長したから」がいちばん多くて、39％でした。",
+      "zh": "决定金额的理由中，“因为孩子长大了”最多，占39%。",
+      "en": "The most common reason for deciding the amount was \"because my child has grown,\" at 39%.",
+      "ruby": "<span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"amount of money\"><ruby>金額<rt>きんがく</rt></ruby></span>を<ruby>決め<rt>きめ</rt></ruby>た<ruby>理由<rt>りゆう</rt></ruby>は、「<ruby>子ども<rt>こども</rt></ruby>が<ruby>成長し<rt>せいちょうし</rt></ruby>たから」がいちばん<ruby>多く<rt>おおく</rt></ruby>て、39％でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "スマホなどで払う「電子マネー」でお年玉をあげる予定の人は、3％だけでした。",
+      "zh": "打算用手机等支付的“电子货币”给压岁钱的人只有3%。",
+      "en": "Only 3% plan to give otoshidama as e-money, the kind used to pay with a smartphone.",
+      "ruby": "スマホなどで<ruby>払う<rt>はらう</rt></ruby>「<ruby>電子<rt>でんし</rt></ruby>マネー」でお<ruby>年玉<rt>としだま</rt></ruby>をあげる<span class=\"vw\" data-ja=\"予定\" data-reading=\"よてい\" data-en=\"plan; schedule\"><ruby>予定<rt>よてい</rt></ruby></span>の<ruby>人<rt>ひと</rt></ruby>は、3％だけでした。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "お正月に、大人が子どもにあげるお金を「お年玉」と言います。",
+      "ruby": "お<ruby>正月<rt>しょうがつ</rt></ruby>に、<ruby>大人<rt>おとな</rt></ruby>が<ruby>子ども<rt>こども</rt></ruby>にあげるお<ruby>金<rt>かね</rt></ruby>を「<span class=\"vw\" data-ja=\"お年玉\" data-reading=\"おとしだま\" data-en=\"New Year's gift money for children\">お<ruby>年玉<rt>としだま</rt></ruby></span>」と<ruby>言い<rt>いい</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "The money adults give to children at New Year has a special name."
+    },
+    {
+      "speaker": "vocab",
+      "text": "お年玉",
+      "ruby": "<span class=\"vw\" data-ja=\"お年玉\" data-reading=\"おとしだま\" data-en=\"New Year's gift money for children\">お<ruby>年玉<rt>としだま</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means New Year's gift money for children."
+    },
+    {
+      "speaker": "slow",
+      "text": "子どものお出かけ情報サイト「いこーよ」が、12月に740人に聞いて、お年玉について調べました。",
+      "tts": "子どものお出かけ情報サイト「いこうよ」が、12月に740人に聞いて、お年玉について調べました。",
+      "ruby": "<ruby>子ども<rt>こども</rt></ruby>のお<ruby>出か<rt>でか</rt></ruby>け<ruby>情報<rt>じょうほう</rt></ruby>サイト「いこーよ」が、12<ruby>月<rt>がつ</rt></ruby>に740<ruby>人<rt>にん</rt></ruby>に<ruby>聞い<rt>きい</rt></ruby>て、<span class=\"vw\" data-ja=\"お年玉\" data-reading=\"おとしだま\" data-en=\"New Year's gift money for children\">お<ruby>年玉<rt>としだま</rt></ruby></span>について<ruby>調べ<rt>しらべ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "A website about outings for children asked seven hundred forty people about it in December."
+    },
+    {
+      "speaker": "vocab",
+      "text": "調べる",
+      "ruby": "<span class=\"vw\" data-ja=\"調べる\" data-reading=\"しらべる\" data-en=\"to look into; to check\"><ruby>調べ<rt>しらべ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to look into something, or to check."
+    },
+    {
+      "speaker": "slow",
+      "text": "今年のお正月に、子どもにお年玉をあげる予定の親は、62％でした。",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>のお<ruby>正月<rt>しょうがつ</rt></ruby>に、<ruby>子ども<rt>こども</rt></ruby>にお<ruby>年玉<rt>としだま</rt></ruby>をあげる<span class=\"vw\" data-ja=\"予定\" data-reading=\"よてい\" data-en=\"plan; schedule\"><ruby>予定<rt>よてい</rt></ruby></span>の<ruby>親<rt>おや</rt></ruby>は、62％でした。"
+    },
+    {
+      "speaker": "host",
+      "text": "Sixty-two percent of parents plan to give their children New Year's money this year."
+    },
+    {
+      "speaker": "vocab",
+      "text": "予定",
+      "ruby": "<span class=\"vw\" data-ja=\"予定\" data-reading=\"よてい\" data-en=\"plan; schedule\"><ruby>予定<rt>よてい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a plan."
+    },
+    {
+      "speaker": "slow",
+      "text": "お年玉の金額は、平均で2929円です。",
+      "ruby": "<span class=\"vw\" data-ja=\"お年玉\" data-reading=\"おとしだま\" data-en=\"New Year's gift money for children\">お<ruby>年玉<rt>としだま</rt></ruby></span>の<span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"amount of money\"><ruby>金額<rt>きんがく</rt></ruby></span>は、<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>で2929<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "The average amount is two thousand nine hundred twenty-nine yen."
+    },
+    {
+      "speaker": "vocab",
+      "text": "金額",
+      "ruby": "<span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"amount of money\"><ruby>金額<rt>きんがく</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means an amount of money."
+    },
+    {
+      "speaker": "vocab",
+      "text": "平均",
+      "ruby": "<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means average."
+    },
+    {
+      "speaker": "slow",
+      "text": "いちばん多い答えは「1000円」で、31％でした。",
+      "ruby": "いちばん<ruby>多い<rt>おおい</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>は「1000<ruby>円<rt>えん</rt></ruby>」で、31％でした。"
+    },
+    {
+      "speaker": "host",
+      "text": "The most common answer was one thousand yen, at thirty-one percent."
+    },
+    {
+      "speaker": "slow",
+      "text": "子どもの年齢が上がると、お年玉の金額も上がります。",
+      "ruby": "<ruby>子ども<rt>こども</rt></ruby>の<span class=\"vw\" data-ja=\"年齢\" data-reading=\"ねんれい\" data-en=\"age\"><ruby>年齢<rt>ねんれい</rt></ruby></span>が<ruby>上が<rt>あが</rt></ruby>ると、<span class=\"vw\" data-ja=\"お年玉\" data-reading=\"おとしだま\" data-en=\"New Year's gift money for children\">お<ruby>年玉<rt>としだま</rt></ruby></span>の<span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"amount of money\"><ruby>金額<rt>きんがく</rt></ruby></span>も<ruby>上が<rt>あが</rt></ruby>ります。"
+    },
+    {
+      "speaker": "host",
+      "text": "As children get older, the amount goes up too."
+    },
+    {
+      "speaker": "vocab",
+      "text": "年齢",
+      "ruby": "<span class=\"vw\" data-ja=\"年齢\" data-reading=\"ねんれい\" data-en=\"age\"><ruby>年齢<rt>ねんれい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means age."
+    },
+    {
+      "speaker": "slow",
+      "text": "2歳までの子どもは平均2144円ですが、12歳以上の子どもは平均5265円です。",
+      "ruby": "2<ruby>歳<rt>さい</rt></ruby>までの<ruby>子ども<rt>こども</rt></ruby>は<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>2144<ruby>円<rt>えん</rt></ruby>ですが、12<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>子ども<rt>こども</rt></ruby>は<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>5265<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Children up to age two get about two thousand one hundred yen, but those twelve and over get more than five thousand two hundred."
+    },
+    {
+      "speaker": "slow",
+      "text": "70％の人は、去年と同じ金額をあげる予定です。",
+      "ruby": "70％の<ruby>人<rt>ひと</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>と<ruby>同じ<rt>おなじ</rt></ruby><span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"amount of money\"><ruby>金額<rt>きんがく</rt></ruby></span>をあげる<span class=\"vw\" data-ja=\"予定\" data-reading=\"よてい\" data-en=\"plan; schedule\"><ruby>予定<rt>よてい</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "Seventy percent plan to give the same amount as last year."
+    },
+    {
+      "speaker": "slow",
+      "text": "金額を決めた理由は、「子どもが成長したから」がいちばん多くて、39％でした。",
+      "ruby": "<span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"amount of money\"><ruby>金額<rt>きんがく</rt></ruby></span>を<ruby>決め<rt>きめ</rt></ruby>た<ruby>理由<rt>りゆう</rt></ruby>は、「<ruby>子ども<rt>こども</rt></ruby>が<ruby>成長し<rt>せいちょうし</rt></ruby>たから」がいちばん<ruby>多く<rt>おおく</rt></ruby>て、39％でした。"
+    },
+    {
+      "speaker": "host",
+      "text": "The top reason for choosing the amount was that the child has grown, at thirty-nine percent."
+    },
+    {
+      "speaker": "vocab",
+      "text": "決める",
+      "ruby": "<span class=\"vw\" data-ja=\"決める\" data-reading=\"きめる\" data-en=\"to decide\"><ruby>決め<rt>きめ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to decide."
+    },
+    {
+      "speaker": "vocab",
+      "text": "成長する",
+      "ruby": "<span class=\"vw\" data-ja=\"成長する\" data-reading=\"せいちょうする\" data-en=\"to grow; to grow up\"><ruby>成長す<rt>せいちょうす</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to grow, or to grow up."
+    },
+    {
+      "speaker": "slow",
+      "text": "スマホなどで払う「電子マネー」でお年玉をあげる予定の人は、3％だけでした。",
+      "ruby": "スマホなどで<ruby>払う<rt>はらう</rt></ruby>「<ruby>電子<rt>でんし</rt></ruby>マネー」でお<ruby>年玉<rt>としだま</rt></ruby>をあげる<span class=\"vw\" data-ja=\"予定\" data-reading=\"よてい\" data-en=\"plan; schedule\"><ruby>予定<rt>よてい</rt></ruby></span>の<ruby>人<rt>ひと</rt></ruby>は、3％だけでした。"
+    },
+    {
+      "speaker": "host",
+      "text": "Only three percent plan to give it as electronic money, the kind you pay with on a phone."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "お正月に、大人が子どもにあげるお金を「お年玉」と言います。",
+      "zh": "过年时，大人给孩子的钱叫做“压岁钱”。",
+      "en": "The money that adults give children at New Year is called otoshidama.",
+      "ruby": "お<ruby>正月<rt>しょうがつ</rt></ruby>に、<ruby>大人<rt>おとな</rt></ruby>が<ruby>子ども<rt>こども</rt></ruby>にあげるお<ruby>金<rt>かね</rt></ruby>を「<span class=\"vw\" data-ja=\"お年玉\" data-reading=\"おとしだま\" data-en=\"New Year's gift money for children\">お<ruby>年玉<rt>としだま</rt></ruby></span>」と<ruby>言い<rt>いい</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "子どものお出かけ情報サイト「いこーよ」が、12月に740人に聞いて、お年玉について調べました。",
+      "tts": "子どものお出かけ情報サイト「いこうよ」が、12月に740人に聞いて、お年玉について調べました。",
+      "zh": "亲子出行信息网站“Iko-yo”在12月询问了740人，对压岁钱进行了调查。",
+      "en": "Iko-yo, a website about outings for children, asked 740 people in December about otoshidama.",
+      "ruby": "<ruby>子ども<rt>こども</rt></ruby>のお<ruby>出か<rt>でか</rt></ruby>け<ruby>情報<rt>じょうほう</rt></ruby>サイト「いこーよ」が、12<ruby>月<rt>がつ</rt></ruby>に740<ruby>人<rt>にん</rt></ruby>に<ruby>聞い<rt>きい</rt></ruby>て、<span class=\"vw\" data-ja=\"お年玉\" data-reading=\"おとしだま\" data-en=\"New Year's gift money for children\">お<ruby>年玉<rt>としだま</rt></ruby></span>について<ruby>調べ<rt>しらべ</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "今年のお正月に、子どもにお年玉をあげる予定の親は、62％でした。",
+      "zh": "今年过年打算给孩子压岁钱的父母占62%。",
+      "en": "62% of parents plan to give their children otoshidama this New Year.",
+      "ruby": "<ruby>今年<rt>ことし</rt></ruby>のお<ruby>正月<rt>しょうがつ</rt></ruby>に、<ruby>子ども<rt>こども</rt></ruby>にお<ruby>年玉<rt>としだま</rt></ruby>をあげる<span class=\"vw\" data-ja=\"予定\" data-reading=\"よてい\" data-en=\"plan; schedule\"><ruby>予定<rt>よてい</rt></ruby></span>の<ruby>親<rt>おや</rt></ruby>は、62％でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "お年玉の金額は、平均で2929円です。",
+      "zh": "压岁钱的金额平均为2929日元。",
+      "en": "The average amount is 2,929 yen.",
+      "ruby": "<span class=\"vw\" data-ja=\"お年玉\" data-reading=\"おとしだま\" data-en=\"New Year's gift money for children\">お<ruby>年玉<rt>としだま</rt></ruby></span>の<span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"amount of money\"><ruby>金額<rt>きんがく</rt></ruby></span>は、<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>で2929<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "いちばん多い答えは「1000円」で、31％でした。",
+      "zh": "最多的回答是“1000日元”，占31%。",
+      "en": "The most common answer was 1,000 yen, at 31%.",
+      "ruby": "いちばん<ruby>多い<rt>おおい</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>は「1000<ruby>円<rt>えん</rt></ruby>」で、31％でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "子どもの年齢が上がると、お年玉の金額も上がります。",
+      "zh": "孩子的年龄越大，压岁钱的金额也越高。",
+      "en": "As children get older, the amount of otoshidama goes up too.",
+      "ruby": "<ruby>子ども<rt>こども</rt></ruby>の<span class=\"vw\" data-ja=\"年齢\" data-reading=\"ねんれい\" data-en=\"age\"><ruby>年齢<rt>ねんれい</rt></ruby></span>が<ruby>上が<rt>あが</rt></ruby>ると、<span class=\"vw\" data-ja=\"お年玉\" data-reading=\"おとしだま\" data-en=\"New Year's gift money for children\">お<ruby>年玉<rt>としだま</rt></ruby></span>の<span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"amount of money\"><ruby>金額<rt>きんがく</rt></ruby></span>も<ruby>上が<rt>あが</rt></ruby>ります。"
+    },
+    {
+      "speaker": "news",
+      "text": "2歳までの子どもは平均2144円ですが、12歳以上の子どもは平均5265円です。",
+      "zh": "2岁以下的孩子平均为2144日元，而12岁以上的孩子平均为5265日元。",
+      "en": "Children up to age 2 get 2,144 yen on average, but children 12 and over get 5,265 yen.",
+      "ruby": "2<ruby>歳<rt>さい</rt></ruby>までの<ruby>子ども<rt>こども</rt></ruby>は<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>2144<ruby>円<rt>えん</rt></ruby>ですが、12<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>子ども<rt>こども</rt></ruby>は<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>5265<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "70％の人は、去年と同じ金額をあげる予定です。",
+      "zh": "70%的人打算给和去年一样的金额。",
+      "en": "70% plan to give the same amount as last year.",
+      "ruby": "70％の<ruby>人<rt>ひと</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>と<ruby>同じ<rt>おなじ</rt></ruby><span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"amount of money\"><ruby>金額<rt>きんがく</rt></ruby></span>をあげる<span class=\"vw\" data-ja=\"予定\" data-reading=\"よてい\" data-en=\"plan; schedule\"><ruby>予定<rt>よてい</rt></ruby></span>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "金額を決めた理由は、「子どもが成長したから」がいちばん多くて、39％でした。",
+      "zh": "决定金额的理由中，“因为孩子长大了”最多，占39%。",
+      "en": "The most common reason for deciding the amount was \"because my child has grown,\" at 39%.",
+      "ruby": "<span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"amount of money\"><ruby>金額<rt>きんがく</rt></ruby></span>を<ruby>決め<rt>きめ</rt></ruby>た<ruby>理由<rt>りゆう</rt></ruby>は、「<ruby>子ども<rt>こども</rt></ruby>が<ruby>成長し<rt>せいちょうし</rt></ruby>たから」がいちばん<ruby>多く<rt>おおく</rt></ruby>て、39％でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "スマホなどで払う「電子マネー」でお年玉をあげる予定の人は、3％だけでした。",
+      "zh": "打算用手机等支付的“电子货币”给压岁钱的人只有3%。",
+      "en": "Only 3% plan to give otoshidama as e-money, the kind used to pay with a smartphone.",
+      "ruby": "スマホなどで<ruby>払う<rt>はらう</rt></ruby>「<ruby>電子<rt>でんし</rt></ruby>マネー」でお<ruby>年玉<rt>としだま</rt></ruby>をあげる<span class=\"vw\" data-ja=\"予定\" data-reading=\"よてい\" data-en=\"plan; schedule\"><ruby>予定<rt>よてい</rt></ruby></span>の<ruby>人<rt>ひと</rt></ruby>は、3％だけでした。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen to each question and try to answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "お年玉の金額は、平均でいくらですか。",
+      "ruby": "<span class=\"vw\" data-ja=\"お年玉\" data-reading=\"おとしだま\" data-en=\"New Year's gift money for children\">お<ruby>年玉<rt>としだま</rt></ruby></span>の<span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"amount of money\"><ruby>金額<rt>きんがく</rt></ruby></span>は、<span class=\"vw\" data-ja=\"平均\" data-reading=\"へいきん\" data-en=\"average\"><ruby>平均<rt>へいきん</rt></ruby></span>でいくらですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Two thousand nine hundred twenty-nine yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "いちばん多い答えは、いくらでしたか。",
+      "ruby": "いちばん<ruby>多い<rt>おおい</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>は、いくらでしたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "One thousand yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "子どもの年齢が上がると、お年玉の金額はどうなりますか。",
+      "ruby": "<ruby>子ども<rt>こども</rt></ruby>の<span class=\"vw\" data-ja=\"年齢\" data-reading=\"ねんれい\" data-en=\"age\"><ruby>年齢<rt>ねんれい</rt></ruby></span>が<ruby>上が<rt>あが</rt></ruby>ると、<span class=\"vw\" data-ja=\"お年玉\" data-reading=\"おとしだま\" data-en=\"New Year's gift money for children\">お<ruby>年玉<rt>としだま</rt></ruby></span>の<span class=\"vw\" data-ja=\"金額\" data-reading=\"きんがく\" data-en=\"amount of money\"><ruby>金額<rt>きんがく</rt></ruby></span>はどうなりますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "It goes up too."
+    },
+    {
+      "speaker": "slow",
+      "text": "電子マネーでお年玉をあげる予定の人は、何％ですか。",
+      "ruby": "<ruby>電子<rt>でんし</rt></ruby>マネーでお<ruby>年玉<rt>としだま</rt></ruby>をあげる<span class=\"vw\" data-ja=\"予定\" data-reading=\"よてい\" data-en=\"plan; schedule\"><ruby>予定<rt>よてい</rt></ruby></span>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>何<rt>なん</rt></ruby>％ですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Only three percent."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
