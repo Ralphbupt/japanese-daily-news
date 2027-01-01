@@ -1,0 +1,512 @@
+{
+  "episode": 381,
+  "title": "元日の初売りに2200人の列、お米入りの「福カート」も",
+  "titleZh": "日本元旦“初卖”2200人排队，还有装大米的“福车”",
+  "titleEn": "2,200 line up for New Year's Day sale with lucky bags and \"lucky carts\"",
+  "date": "2027-01-02",
+  "source": "日本経済新聞 / イオンリテール / グルメ Watch",
+  "level": "N5-N4",
+  "contentVersion": "2027010201",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "初売り",
+      "reading": "はつうり",
+      "en": "first sale of the New Year",
+      "zh": "新年首次开卖；新年首卖"
+    },
+    {
+      "ja": "並ぶ",
+      "reading": "ならぶ",
+      "en": "to line up; to stand in line",
+      "zh": "排队"
+    },
+    {
+      "ja": "福袋",
+      "reading": "ふくぶくろ",
+      "en": "lucky bag (a New Year bag of goods sold at a low price)",
+      "zh": "福袋"
+    },
+    {
+      "ja": "商品",
+      "reading": "しょうひん",
+      "en": "product; goods",
+      "zh": "商品"
+    },
+    {
+      "ja": "売り場",
+      "reading": "うりば",
+      "en": "sales area; counter",
+      "zh": "卖场；柜台"
+    },
+    {
+      "ja": "用意する",
+      "reading": "よういする",
+      "en": "to prepare; to get ready",
+      "zh": "准备"
+    },
+    {
+      "ja": "値段",
+      "reading": "ねだん",
+      "en": "price",
+      "zh": "价格"
+    },
+    {
+      "ja": "少しでも",
+      "reading": "すこしでも",
+      "en": "even a little",
+      "zh": "哪怕一点点"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜に来ます",
+      "meaning": "to come to do ~",
+      "meaningZh": "来做……",
+      "formation": "Verb ます-stem + に来ます",
+      "example": "多くの人が、「福袋」などを買いに来ました。",
+      "translation": "Many people came to buy things like fukubukuro, or lucky bags.",
+      "note": "に marks the purpose of coming.",
+      "noteZh": "に表示来的目的。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜て、〜",
+      "meaning": "do ~ and (then) ~",
+      "meaningZh": "……然后……",
+      "formation": "Verb て-form + 、",
+      "example": "福袋は、いろいろな商品を一つの袋に入れて、安く売るものです。",
+      "translation": "A lucky bag is a set of various products put in one bag and sold at a low price.",
+      "note": "Connects actions in order.",
+      "noteZh": "用て形按顺序连接动作。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜とき",
+      "meaning": "when ~",
+      "meaningZh": "……的时候",
+      "formation": "Verb plain form + とき",
+      "example": "店が開いたとき、福カートの売り場には約300人が並んでいました。",
+      "translation": "When the store opened, about 300 people were in line at the lucky cart sales area.",
+      "note": "Says when something happened. With the past form, the first action is already complete.",
+      "noteZh": "表示时间；前面用过去式时，表示前项动作已完成。",
+      "level": "N5"
+    },
+    {
+      "pattern": "〜たかった",
+      "meaning": "wanted to ~",
+      "meaningZh": "（当时）想……",
+      "formation": "Verb ます-stem + たかった",
+      "example": "店に来た人は、「毎日使う物を、少しでも安く買いたかった」と話しました。",
+      "translation": "A shopper said they wanted to buy everyday items as cheaply as they could.",
+      "note": "The past form of 〜たい, for something you wanted to do.",
+      "noteZh": "「〜たい」的过去式，表示当时想做某事。",
+      "level": "N5"
+    }
+  ],
+  "practiceZh": [
+    "日本では、新しい年の最初のセールを「初売り」と言います。\n在日本，新年的第一次促销叫做“初卖”。\n初売り = first sale of the New Year",
+    "1月1日の朝、千葉県にあるイオンの大きなショッピングモールに、約2200人が並びました。\n1月1日早上，约2200人在千叶县的一家永旺大型购物中心排起了队。\n並ぶ = to line up; to stand in line",
+    "多くの人が、「福袋」などを買いに来ました。\n很多人是来买“福袋”等商品的。\n福袋 = lucky bag (a New Year bag of goods sold at a low price)",
+    "福袋は、いろいろな商品を一つの袋に入れて、安く売るものです。\n福袋是把各种商品装进一个袋子里，便宜出售的东西。\n商品 = product; goods",
+    "このモールでは、買い物カートに商品を入れて売る「福カート」もありました。\n这家购物中心还有把商品装在购物车里出售的“福车”。",
+    "例えば、お米やお菓子など11の商品が入った福カートは、5400円です。\n例如，装有大米、点心等11件商品的福车售价为5400日元。",
+    "店が開いたとき、福カートの売り場には約300人が並んでいました。\n开店时，福车的卖场前已有约300人在排队。\n売り場 = sales area; counter",
+    "イオンは今年、福カートなどを4万セット用意しました。去年の約2倍です。\n永旺今年准备了4万套福车等商品，约为去年的2倍。\n用意する = to prepare; to get ready",
+    "今、日本では、いろいろな物の値段が上がっています。\n现在，日本各种东西的价格都在上涨。\n値段 = price",
+    "店に来た人は、「毎日使う物を、少しでも安く買いたかった」と話しました。\n来店的顾客说：“每天用的东西，哪怕便宜一点点也好，想买得便宜些。”\n少しでも = even a little"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today: it's the first shopping day of the year, and thousands of people are waiting in line. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "日本では、新しい年の最初のセールを「初売り」と言います。",
+      "zh": "在日本，新年的第一次促销叫做“初卖”。",
+      "en": "In Japan, the first sale of the new year is called hatsuuri.",
+      "ruby": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>年<rt>とし</rt></ruby>の<ruby>最初<rt>さいしょ</rt></ruby>のセールを「<span class=\"vw\" data-ja=\"初売り\" data-reading=\"はつうり\" data-en=\"first sale of the New Year\"><ruby>初売り<rt>はつうり</rt></ruby></span>」と<ruby>言い<rt>いい</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "1月1日の朝、千葉県にあるイオンの大きなショッピングモールに、約2200人が並びました。",
+      "zh": "1月1日早上，约2200人在千叶县的一家永旺大型购物中心排起了队。",
+      "en": "On the morning of January 1, about 2,200 people lined up at a large Aeon shopping mall in Chiba Prefecture.",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>千葉県<rt>ちばけん</rt></ruby>にあるイオンの<ruby>大き<rt>おおき</rt></ruby>なショッピングモールに、<ruby>約<rt>やく</rt></ruby>2200<ruby>人<rt>にん</rt></ruby>が<ruby>並び<rt>ならび</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "多くの人が、「福袋」などを買いに来ました。",
+      "zh": "很多人是来买“福袋”等商品的。",
+      "en": "Many people came to buy things like fukubukuro, or lucky bags.",
+      "ruby": "<ruby>多く<rt>おおく</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が、「<span class=\"vw\" data-ja=\"福袋\" data-reading=\"ふくぶくろ\" data-en=\"lucky bag (a New Year bag of goods sold at a low price)\"><ruby>福袋<rt>ふくぶくろ</rt></ruby></span>」などを<ruby>買い<rt>かい</rt></ruby>に<ruby>来ま<rt>きま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "福袋は、いろいろな商品を一つの袋に入れて、安く売るものです。",
+      "zh": "福袋是把各种商品装进一个袋子里，便宜出售的东西。",
+      "en": "A lucky bag is a set of various products put in one bag and sold at a low price.",
+      "ruby": "<span class=\"vw\" data-ja=\"福袋\" data-reading=\"ふくぶくろ\" data-en=\"lucky bag (a New Year bag of goods sold at a low price)\"><ruby>福袋<rt>ふくぶくろ</rt></ruby></span>は、いろいろな<span class=\"vw\" data-ja=\"商品\" data-reading=\"しょうひん\" data-en=\"product; goods\"><ruby>商品<rt>しょうひん</rt></ruby></span>を<ruby>一つ<rt>ひとつ</rt></ruby>の<ruby>袋<rt>ふくろ</rt></ruby>に<ruby>入れ<rt>いれ</rt></ruby>て、<ruby>安く<rt>やすく</rt></ruby><ruby>売る<rt>うる</rt></ruby>ものです。"
+    },
+    {
+      "speaker": "news",
+      "text": "このモールでは、買い物カートに商品を入れて売る「福カート」もありました。",
+      "zh": "这家购物中心还有把商品装在购物车里出售的“福车”。",
+      "en": "The mall also had \"lucky carts,\" which are shopping carts sold with products inside.",
+      "ruby": "このモールでは、<ruby>買い物<rt>かいもの</rt></ruby>カートに<span class=\"vw\" data-ja=\"商品\" data-reading=\"しょうひん\" data-en=\"product; goods\"><ruby>商品<rt>しょうひん</rt></ruby></span>を<ruby>入れ<rt>いれ</rt></ruby>て<ruby>売る<rt>うる</rt></ruby>「<ruby>福<rt>ふく</rt></ruby>カート」もありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "例えば、お米やお菓子など11の商品が入った福カートは、5400円です。",
+      "zh": "例如，装有大米、点心等11件商品的福车售价为5400日元。",
+      "en": "For example, a lucky cart with 11 products, such as rice and sweets, costs 5,400 yen.",
+      "ruby": "<ruby>例えば<rt>たとえば</rt></ruby>、お<ruby>米<rt>こめ</rt></ruby>やお<ruby>菓子<rt>かし</rt></ruby>など11の<span class=\"vw\" data-ja=\"商品\" data-reading=\"しょうひん\" data-en=\"product; goods\"><ruby>商品<rt>しょうひん</rt></ruby></span>が<ruby>入っ<rt>はいっ</rt></ruby>た<ruby>福<rt>ふく</rt></ruby>カートは、5400<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "店が開いたとき、福カートの売り場には約300人が並んでいました。",
+      "zh": "开店时，福车的卖场前已有约300人在排队。",
+      "en": "When the store opened, about 300 people were in line at the lucky cart sales area.",
+      "ruby": "<ruby>店<rt>みせ</rt></ruby>が<ruby>開い<rt>あい</rt></ruby>たとき、<ruby>福<rt>ふく</rt></ruby>カートの<span class=\"vw\" data-ja=\"売り場\" data-reading=\"うりば\" data-en=\"sales area; counter\"><ruby>売り場<rt>うりば</rt></ruby></span>には<ruby>約<rt>やく</rt></ruby>300<ruby>人<rt>にん</rt></ruby>が<ruby>並ん<rt>ならん</rt></ruby>でいました。",
+      "tts": "店があいたとき、福カートの売り場には約300人が並んでいました。"
+    },
+    {
+      "speaker": "news",
+      "text": "イオンは今年、福カートなどを4万セット用意しました。去年の約2倍です。",
+      "zh": "永旺今年准备了4万套福车等商品，约为去年的2倍。",
+      "en": "Aeon prepared 40,000 sets of lucky carts and similar items this year. That is about twice as many as last year.",
+      "ruby": "イオンは<ruby>今年<rt>ことし</rt></ruby>、<ruby>福<rt>ふく</rt></ruby>カートなどを4<ruby>万<rt>まん</rt></ruby>セット<ruby>用意し<rt>よういし</rt></ruby>ました。<ruby>去年<rt>きょねん</rt></ruby>の<ruby>約<rt>やく</rt></ruby>2<ruby>倍<rt>ばい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "今、日本では、いろいろな物の値段が上がっています。",
+      "zh": "现在，日本各种东西的价格都在上涨。",
+      "en": "Prices of many things are going up in Japan now.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>では、いろいろな<ruby>物<rt>もの</rt></ruby>の<span class=\"vw\" data-ja=\"値段\" data-reading=\"ねだん\" data-en=\"price\"><ruby>値段<rt>ねだん</rt></ruby></span>が<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "店に来た人は、「毎日使う物を、少しでも安く買いたかった」と話しました。",
+      "zh": "来店的顾客说：“每天用的东西，哪怕便宜一点点也好，想买得便宜些。”",
+      "en": "A shopper said they wanted to buy everyday items as cheaply as they could.",
+      "ruby": "<ruby>店<rt>みせ</rt></ruby>に<ruby>来た<rt>きた</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、「<ruby>毎日<rt>まいにち</rt></ruby><ruby>使う<rt>つかう</rt></ruby><ruby>物<rt>もの</rt></ruby>を、<span class=\"vw\" data-ja=\"少しでも\" data-reading=\"すこしでも\" data-en=\"even a little\"><ruby>少し<rt>すこし</rt></ruby>でも</span><ruby>安く<rt>やすく</rt></ruby><ruby>買い<rt>かい</rt></ruby>たかった」と<ruby>話し<rt>はなし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "日本では、新しい年の最初のセールを「初売り」と言います。",
+      "ruby": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>年<rt>とし</rt></ruby>の<ruby>最初<rt>さいしょ</rt></ruby>のセールを「<span class=\"vw\" data-ja=\"初売り\" data-reading=\"はつうり\" data-en=\"first sale of the New Year\"><ruby>初売り<rt>はつうり</rt></ruby></span>」と<ruby>言い<rt>いい</rt></ruby>ます。"
+    },
+    {
+      "speaker": "host",
+      "text": "In Japan, the first sale of the new year has a special name."
+    },
+    {
+      "speaker": "vocab",
+      "text": "初売り",
+      "ruby": "<span class=\"vw\" data-ja=\"初売り\" data-reading=\"はつうり\" data-en=\"first sale of the New Year\"><ruby>初売り<rt>はつうり</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means the first sale of the New Year."
+    },
+    {
+      "speaker": "slow",
+      "text": "1月1日の朝、千葉県にあるイオンの大きなショッピングモールに、約2200人が並びました。",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>千葉県<rt>ちばけん</rt></ruby>にあるイオンの<ruby>大き<rt>おおき</rt></ruby>なショッピングモールに、<ruby>約<rt>やく</rt></ruby>2200<ruby>人<rt>にん</rt></ruby>が<ruby>並び<rt>ならび</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the morning of January first, about two thousand two hundred people lined up at a large Aeon shopping mall in Chiba, near Tokyo."
+    },
+    {
+      "speaker": "vocab",
+      "text": "並ぶ",
+      "ruby": "<span class=\"vw\" data-ja=\"並ぶ\" data-reading=\"ならぶ\" data-en=\"to line up; to stand in line\"><ruby>並ぶ<rt>ならぶ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to stand in line."
+    },
+    {
+      "speaker": "slow",
+      "text": "多くの人が、「福袋」などを買いに来ました。",
+      "ruby": "<ruby>多く<rt>おおく</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が、「<span class=\"vw\" data-ja=\"福袋\" data-reading=\"ふくぶくろ\" data-en=\"lucky bag (a New Year bag of goods sold at a low price)\"><ruby>福袋<rt>ふくぶくろ</rt></ruby></span>」などを<ruby>買い<rt>かい</rt></ruby>に<ruby>来ま<rt>きま</rt></ruby>した。"
+    },
+    {
+      "speaker": "host",
+      "text": "Many of them came to buy lucky bags and other things."
+    },
+    {
+      "speaker": "vocab",
+      "text": "福袋",
+      "ruby": "<span class=\"vw\" data-ja=\"福袋\" data-reading=\"ふくぶくろ\" data-en=\"lucky bag (a New Year bag of goods sold at a low price)\"><ruby>福袋<rt>ふくぶくろ</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means lucky bag. Shops in Japan sell them at New Year."
+    },
+    {
+      "speaker": "slow",
+      "text": "福袋は、いろいろな商品を一つの袋に入れて、安く売るものです。",
+      "ruby": "<span class=\"vw\" data-ja=\"福袋\" data-reading=\"ふくぶくろ\" data-en=\"lucky bag (a New Year bag of goods sold at a low price)\"><ruby>福袋<rt>ふくぶくろ</rt></ruby></span>は、いろいろな<span class=\"vw\" data-ja=\"商品\" data-reading=\"しょうひん\" data-en=\"product; goods\"><ruby>商品<rt>しょうひん</rt></ruby></span>を<ruby>一つ<rt>ひとつ</rt></ruby>の<ruby>袋<rt>ふくろ</rt></ruby>に<ruby>入れ<rt>いれ</rt></ruby>て、<ruby>安く<rt>やすく</rt></ruby><ruby>売る<rt>うる</rt></ruby>ものです。"
+    },
+    {
+      "speaker": "host",
+      "text": "A lucky bag has various products in one bag, sold at a low price."
+    },
+    {
+      "speaker": "vocab",
+      "text": "商品",
+      "ruby": "<span class=\"vw\" data-ja=\"商品\" data-reading=\"しょうひん\" data-en=\"product; goods\"><ruby>商品<rt>しょうひん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means product, or goods."
+    },
+    {
+      "speaker": "slow",
+      "text": "このモールでは、買い物カートに商品を入れて売る「福カート」もありました。",
+      "ruby": "このモールでは、<ruby>買い物<rt>かいもの</rt></ruby>カートに<span class=\"vw\" data-ja=\"商品\" data-reading=\"しょうひん\" data-en=\"product; goods\"><ruby>商品<rt>しょうひん</rt></ruby></span>を<ruby>入れ<rt>いれ</rt></ruby>て<ruby>売る<rt>うる</rt></ruby>「<ruby>福<rt>ふく</rt></ruby>カート」もありました。"
+    },
+    {
+      "speaker": "host",
+      "text": "The mall also had lucky carts. These are sets of products sold in a shopping cart."
+    },
+    {
+      "speaker": "slow",
+      "text": "例えば、お米やお菓子など11の商品が入った福カートは、5400円です。",
+      "ruby": "<ruby>例えば<rt>たとえば</rt></ruby>、お<ruby>米<rt>こめ</rt></ruby>やお<ruby>菓子<rt>かし</rt></ruby>など11の<span class=\"vw\" data-ja=\"商品\" data-reading=\"しょうひん\" data-en=\"product; goods\"><ruby>商品<rt>しょうひん</rt></ruby></span>が<ruby>入っ<rt>はいっ</rt></ruby>た<ruby>福<rt>ふく</rt></ruby>カートは、5400<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "For example, a cart with eleven products, such as rice and sweets, costs five thousand four hundred yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "店が開いたとき、福カートの売り場には約300人が並んでいました。",
+      "ruby": "<ruby>店<rt>みせ</rt></ruby>が<ruby>開い<rt>あい</rt></ruby>たとき、<ruby>福<rt>ふく</rt></ruby>カートの<span class=\"vw\" data-ja=\"売り場\" data-reading=\"うりば\" data-en=\"sales area; counter\"><ruby>売り場<rt>うりば</rt></ruby></span>には<ruby>約<rt>やく</rt></ruby>300<ruby>人<rt>にん</rt></ruby>が<ruby>並ん<rt>ならん</rt></ruby>でいました。",
+      "tts": "店があいたとき、福カートの売り場には約300人が並んでいました。"
+    },
+    {
+      "speaker": "host",
+      "text": "When the store opened, about three hundred people were waiting in line for the lucky carts."
+    },
+    {
+      "speaker": "vocab",
+      "text": "売り場",
+      "ruby": "<span class=\"vw\" data-ja=\"売り場\" data-reading=\"うりば\" data-en=\"sales area; counter\"><ruby>売り場<rt>うりば</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means the place in a store where something is sold."
+    },
+    {
+      "speaker": "slow",
+      "text": "イオンは今年、福カートなどを4万セット用意しました。去年の約2倍です。",
+      "ruby": "イオンは<ruby>今年<rt>ことし</rt></ruby>、<ruby>福<rt>ふく</rt></ruby>カートなどを4<ruby>万<rt>まん</rt></ruby>セット<ruby>用意し<rt>よういし</rt></ruby>ました。<ruby>去年<rt>きょねん</rt></ruby>の<ruby>約<rt>やく</rt></ruby>2<ruby>倍<rt>ばい</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "This year, Aeon prepared forty thousand sets of lucky carts and similar items. That's about twice as many as last year."
+    },
+    {
+      "speaker": "vocab",
+      "text": "用意する",
+      "ruby": "<span class=\"vw\" data-ja=\"用意する\" data-reading=\"よういする\" data-en=\"to prepare; to get ready\"><ruby>用意す<rt>よういす</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to prepare, or to get something ready."
+    },
+    {
+      "speaker": "slow",
+      "text": "今、日本では、いろいろな物の値段が上がっています。",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>では、いろいろな<ruby>物<rt>もの</rt></ruby>の<span class=\"vw\" data-ja=\"値段\" data-reading=\"ねだん\" data-en=\"price\"><ruby>値段<rt>ねだん</rt></ruby></span>が<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "host",
+      "text": "Right now in Japan, the prices of many things are going up."
+    },
+    {
+      "speaker": "vocab",
+      "text": "値段",
+      "ruby": "<span class=\"vw\" data-ja=\"値段\" data-reading=\"ねだん\" data-en=\"price\"><ruby>値段<rt>ねだん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means price."
+    },
+    {
+      "speaker": "slow",
+      "text": "店に来た人は、「毎日使う物を、少しでも安く買いたかった」と話しました。",
+      "ruby": "<ruby>店<rt>みせ</rt></ruby>に<ruby>来た<rt>きた</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、「<ruby>毎日<rt>まいにち</rt></ruby><ruby>使う<rt>つかう</rt></ruby><ruby>物<rt>もの</rt></ruby>を、<span class=\"vw\" data-ja=\"少しでも\" data-reading=\"すこしでも\" data-en=\"even a little\"><ruby>少し<rt>すこし</rt></ruby>でも</span><ruby>安く<rt>やすく</rt></ruby><ruby>買い<rt>かい</rt></ruby>たかった」と<ruby>話し<rt>はなし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "One shopper wanted to buy everyday items as cheaply as possible."
+    },
+    {
+      "speaker": "vocab",
+      "text": "少しでも",
+      "ruby": "<span class=\"vw\" data-ja=\"少しでも\" data-reading=\"すこしでも\" data-en=\"even a little\"><ruby>少し<rt>すこし</rt></ruby>でも</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means even a little."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "日本では、新しい年の最初のセールを「初売り」と言います。",
+      "zh": "在日本，新年的第一次促销叫做“初卖”。",
+      "en": "In Japan, the first sale of the new year is called hatsuuri.",
+      "ruby": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>新しい<rt>あたらしい</rt></ruby><ruby>年<rt>とし</rt></ruby>の<ruby>最初<rt>さいしょ</rt></ruby>のセールを「<span class=\"vw\" data-ja=\"初売り\" data-reading=\"はつうり\" data-en=\"first sale of the New Year\"><ruby>初売り<rt>はつうり</rt></ruby></span>」と<ruby>言い<rt>いい</rt></ruby>ます。"
+    },
+    {
+      "speaker": "news",
+      "text": "1月1日の朝、千葉県にあるイオンの大きなショッピングモールに、約2200人が並びました。",
+      "zh": "1月1日早上，约2200人在千叶县的一家永旺大型购物中心排起了队。",
+      "en": "On the morning of January 1, about 2,200 people lined up at a large Aeon shopping mall in Chiba Prefecture.",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>千葉県<rt>ちばけん</rt></ruby>にあるイオンの<ruby>大き<rt>おおき</rt></ruby>なショッピングモールに、<ruby>約<rt>やく</rt></ruby>2200<ruby>人<rt>にん</rt></ruby>が<ruby>並び<rt>ならび</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "多くの人が、「福袋」などを買いに来ました。",
+      "zh": "很多人是来买“福袋”等商品的。",
+      "en": "Many people came to buy things like fukubukuro, or lucky bags.",
+      "ruby": "<ruby>多く<rt>おおく</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が、「<span class=\"vw\" data-ja=\"福袋\" data-reading=\"ふくぶくろ\" data-en=\"lucky bag (a New Year bag of goods sold at a low price)\"><ruby>福袋<rt>ふくぶくろ</rt></ruby></span>」などを<ruby>買い<rt>かい</rt></ruby>に<ruby>来ま<rt>きま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "福袋は、いろいろな商品を一つの袋に入れて、安く売るものです。",
+      "zh": "福袋是把各种商品装进一个袋子里，便宜出售的东西。",
+      "en": "A lucky bag is a set of various products put in one bag and sold at a low price.",
+      "ruby": "<span class=\"vw\" data-ja=\"福袋\" data-reading=\"ふくぶくろ\" data-en=\"lucky bag (a New Year bag of goods sold at a low price)\"><ruby>福袋<rt>ふくぶくろ</rt></ruby></span>は、いろいろな<span class=\"vw\" data-ja=\"商品\" data-reading=\"しょうひん\" data-en=\"product; goods\"><ruby>商品<rt>しょうひん</rt></ruby></span>を<ruby>一つ<rt>ひとつ</rt></ruby>の<ruby>袋<rt>ふくろ</rt></ruby>に<ruby>入れ<rt>いれ</rt></ruby>て、<ruby>安く<rt>やすく</rt></ruby><ruby>売る<rt>うる</rt></ruby>ものです。"
+    },
+    {
+      "speaker": "news",
+      "text": "このモールでは、買い物カートに商品を入れて売る「福カート」もありました。",
+      "zh": "这家购物中心还有把商品装在购物车里出售的“福车”。",
+      "en": "The mall also had \"lucky carts,\" which are shopping carts sold with products inside.",
+      "ruby": "このモールでは、<ruby>買い物<rt>かいもの</rt></ruby>カートに<span class=\"vw\" data-ja=\"商品\" data-reading=\"しょうひん\" data-en=\"product; goods\"><ruby>商品<rt>しょうひん</rt></ruby></span>を<ruby>入れ<rt>いれ</rt></ruby>て<ruby>売る<rt>うる</rt></ruby>「<ruby>福<rt>ふく</rt></ruby>カート」もありました。"
+    },
+    {
+      "speaker": "news",
+      "text": "例えば、お米やお菓子など11の商品が入った福カートは、5400円です。",
+      "zh": "例如，装有大米、点心等11件商品的福车售价为5400日元。",
+      "en": "For example, a lucky cart with 11 products, such as rice and sweets, costs 5,400 yen.",
+      "ruby": "<ruby>例えば<rt>たとえば</rt></ruby>、お<ruby>米<rt>こめ</rt></ruby>やお<ruby>菓子<rt>かし</rt></ruby>など11の<span class=\"vw\" data-ja=\"商品\" data-reading=\"しょうひん\" data-en=\"product; goods\"><ruby>商品<rt>しょうひん</rt></ruby></span>が<ruby>入っ<rt>はいっ</rt></ruby>た<ruby>福<rt>ふく</rt></ruby>カートは、5400<ruby>円<rt>えん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "店が開いたとき、福カートの売り場には約300人が並んでいました。",
+      "zh": "开店时，福车的卖场前已有约300人在排队。",
+      "en": "When the store opened, about 300 people were in line at the lucky cart sales area.",
+      "ruby": "<ruby>店<rt>みせ</rt></ruby>が<ruby>開い<rt>あい</rt></ruby>たとき、<ruby>福<rt>ふく</rt></ruby>カートの<span class=\"vw\" data-ja=\"売り場\" data-reading=\"うりば\" data-en=\"sales area; counter\"><ruby>売り場<rt>うりば</rt></ruby></span>には<ruby>約<rt>やく</rt></ruby>300<ruby>人<rt>にん</rt></ruby>が<ruby>並ん<rt>ならん</rt></ruby>でいました。",
+      "tts": "店があいたとき、福カートの売り場には約300人が並んでいました。"
+    },
+    {
+      "speaker": "news",
+      "text": "イオンは今年、福カートなどを4万セット用意しました。去年の約2倍です。",
+      "zh": "永旺今年准备了4万套福车等商品，约为去年的2倍。",
+      "en": "Aeon prepared 40,000 sets of lucky carts and similar items this year. That is about twice as many as last year.",
+      "ruby": "イオンは<ruby>今年<rt>ことし</rt></ruby>、<ruby>福<rt>ふく</rt></ruby>カートなどを4<ruby>万<rt>まん</rt></ruby>セット<ruby>用意し<rt>よういし</rt></ruby>ました。<ruby>去年<rt>きょねん</rt></ruby>の<ruby>約<rt>やく</rt></ruby>2<ruby>倍<rt>ばい</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "今、日本では、いろいろな物の値段が上がっています。",
+      "zh": "现在，日本各种东西的价格都在上涨。",
+      "en": "Prices of many things are going up in Japan now.",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>では、いろいろな<ruby>物<rt>もの</rt></ruby>の<span class=\"vw\" data-ja=\"値段\" data-reading=\"ねだん\" data-en=\"price\"><ruby>値段<rt>ねだん</rt></ruby></span>が<ruby>上が<rt>あが</rt></ruby>っています。"
+    },
+    {
+      "speaker": "news",
+      "text": "店に来た人は、「毎日使う物を、少しでも安く買いたかった」と話しました。",
+      "zh": "来店的顾客说：“每天用的东西，哪怕便宜一点点也好，想买得便宜些。”",
+      "en": "A shopper said they wanted to buy everyday items as cheaply as they could.",
+      "ruby": "<ruby>店<rt>みせ</rt></ruby>に<ruby>来た<rt>きた</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、「<ruby>毎日<rt>まいにち</rt></ruby><ruby>使う<rt>つかう</rt></ruby><ruby>物<rt>もの</rt></ruby>を、<span class=\"vw\" data-ja=\"少しでも\" data-reading=\"すこしでも\" data-en=\"even a little\"><ruby>少し<rt>すこし</rt></ruby>でも</span><ruby>安く<rt>やすく</rt></ruby><ruby>買い<rt>かい</rt></ruby>たかった」と<ruby>話し<rt>はなし</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen to each question and try to answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "1月1日の朝、ショッピングモールに約何人が並びましたか。",
+      "ruby": "1<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、ショッピングモールに<ruby>約<rt>やく</rt></ruby><ruby>何人<rt>なんにん</rt></ruby>が<ruby>並び<rt>ならび</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "About two thousand two hundred people."
+    },
+    {
+      "speaker": "slow",
+      "text": "お米やお菓子が入った福カートは、いくらですか。",
+      "ruby": "お<ruby>米<rt>こめ</rt></ruby>やお<ruby>菓子<rt>かし</rt></ruby>が<ruby>入っ<rt>はいっ</rt></ruby>た<ruby>福<rt>ふく</rt></ruby>カートは、いくらですか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Five thousand four hundred yen."
+    },
+    {
+      "speaker": "slow",
+      "text": "イオンは今年、福カートなどを何セット用意しましたか。",
+      "ruby": "イオンは<ruby>今年<rt>ことし</rt></ruby>、<ruby>福<rt>ふく</rt></ruby>カートなどを<ruby>何<rt>なん</rt></ruby>セット<ruby>用意し<rt>よういし</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Forty thousand sets, about twice as many as last year."
+    },
+    {
+      "speaker": "slow",
+      "text": "今、日本では、物の値段はどうなっていますか。",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>では、<ruby>物<rt>もの</rt></ruby>の<span class=\"vw\" data-ja=\"値段\" data-reading=\"ねだん\" data-en=\"price\"><ruby>値段<rt>ねだん</rt></ruby></span>はどうなっていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Prices are going up."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
