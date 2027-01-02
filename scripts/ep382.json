@@ -1,0 +1,639 @@
+{
+  "episode": 382,
+  "title": "羽田空港でJALの荷物システムに不具合、12便が欠航",
+  "titleZh": "羽田机场日航行李系统故障，12个航班取消",
+  "titleEn": "JAL baggage system trouble at Haneda cancels 12 flights",
+  "date": "2027-01-02",
+  "source": "NHK / FNN / Aviation Wire / テレビ朝日",
+  "level": "N4-N3",
+  "contentVersion": "2027010201",
+  "characters": {
+    "host": {
+      "voice": "en-US-AvaNeural",
+      "role": "English host",
+      "lang": "en",
+      "rate": "-5%"
+    },
+    "news": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "News reader",
+      "lang": "ja",
+      "rate": "-25%"
+    },
+    "slow": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Slow repeat",
+      "lang": "ja",
+      "rate": "-30%"
+    },
+    "vocab": {
+      "voice": "ja-JP-NanamiNeural",
+      "role": "Vocabulary word",
+      "lang": "ja",
+      "rate": "-30%"
+    }
+  },
+  "vocabulary": [
+    {
+      "ja": "不具合",
+      "reading": "ふぐあい",
+      "en": "malfunction; defect",
+      "zh": "故障；毛病"
+    },
+    {
+      "ja": "預ける",
+      "reading": "あずける",
+      "en": "to check in (a bag); to leave with someone",
+      "zh": "托运；寄存"
+    },
+    {
+      "ja": "混雑する",
+      "reading": "こんざつする",
+      "en": "to be crowded",
+      "zh": "拥挤；混杂"
+    },
+    {
+      "ja": "復旧する",
+      "reading": "ふっきゅうする",
+      "en": "to be restored; to recover",
+      "zh": "恢复；修复"
+    },
+    {
+      "ja": "欠航",
+      "reading": "けっこう",
+      "en": "flight or ferry cancellation",
+      "zh": "（航班、船班）停航，取消"
+    },
+    {
+      "ja": "原因",
+      "reading": "げんいん",
+      "en": "cause",
+      "zh": "原因"
+    },
+    {
+      "ja": "勝手に",
+      "reading": "かってに",
+      "en": "without permission; as one pleases",
+      "zh": "擅自；随意"
+    },
+    {
+      "ja": "呼びかける",
+      "reading": "よびかける",
+      "en": "to urge; to call on",
+      "zh": "呼吁"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜のは〜です",
+      "meaning": "the one that ~ is ~; it is ~ that ~",
+      "meaningZh": "……的是……",
+      "formation": "Plain form + のは + Noun + です",
+      "example": "欠航になったのは、羽田と札幌や福岡などを結ぶ便です。",
+      "translation": "The canceled flights were ones linking Haneda with cities such as Sapporo and Fukuoka.",
+      "note": "Moves the key information to the end of the sentence for emphasis.",
+      "noteZh": "把重点信息放到句末加以强调。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ごとに",
+      "meaning": "by each ~; every ~",
+      "meaningZh": "每……；按……",
+      "formation": "Noun + ごとに",
+      "example": "このシステムは、預かった荷物を便ごとに分けて、飛行機に積むために運ぶものです。",
+      "translation": "The system sorts checked bags by flight and carries them to be loaded onto planes.",
+      "note": "Shows that something is done separately for each unit.",
+      "noteZh": "表示以每个单位分别进行。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜ても",
+      "meaning": "even if ~",
+      "meaningZh": "即使……也",
+      "formation": "Verb て-form + も",
+      "example": "日本航空は、自分で頼んでいないパスワードが届いても、入力しないように呼びかけています。",
+      "translation": "Japan Airlines is urging people not to enter a password they did not request, even if one arrives.",
+      "note": "What follows holds true regardless of the condition.",
+      "noteZh": "表示无论前项条件如何，后项都成立。",
+      "level": "N4"
+    },
+    {
+      "pattern": "〜ように呼びかける",
+      "meaning": "to urge people to ~",
+      "meaningZh": "呼吁……",
+      "formation": "Verb dictionary form / ない-form + ように + 呼びかける",
+      "example": "日本航空は、自分で頼んでいないパスワードが届いても、入力しないように呼びかけています。",
+      "translation": "Japan Airlines is urging people not to enter a password they did not request, even if one arrives.",
+      "note": "ように gives the content of a request; common in news with 呼びかける, 言う and 頼む.",
+      "noteZh": "ように表示请求的内容，新闻中常与「呼びかける」等动词连用。",
+      "level": "N3"
+    },
+    {
+      "pattern": "〜ということです",
+      "meaning": "it is said that ~; reportedly",
+      "meaningZh": "据说……",
+      "formation": "Plain form + ということです",
+      "example": "荷物のシステムの不具合とは、関係がないということです。",
+      "translation": "It is said to have nothing to do with the baggage system malfunction.",
+      "note": "Used to pass on information from a source, very common in news.",
+      "noteZh": "用于转述从某处得到的信息，新闻中很常见。",
+      "level": "N3"
+    }
+  ],
+  "practiceZh": [
+    "正月休みの2日、羽田空港で、日本航空の荷物を預かるシステムに不具合が起きました。\n元旦假期中的2日，羽田机场日本航空的行李托运系统发生故障。\n不具合 = malfunction; defect",
+    "不具合が起きたのは、午前8時ごろです。\n故障发生在上午8点左右。",
+    "このシステムは、預かった荷物を便ごとに分けて、飛行機に積むために運ぶものです。\n该系统负责把收到的行李按航班分拣，并运送以便装上飞机。",
+    "乗客が自分で荷物を預ける機械も、一時、使えなくなりました。\n乘客自助托运行李的机器也一度无法使用。\n預ける = to check in (a bag); to leave with someone",
+    "カウンターの前には長い列ができ、出発ロビーは混雑しました。\n柜台前排起长队，出发大厅十分拥挤。\n混雑する = to be crowded",
+    "ちょうど、ふるさとなどで正月を過ごした人たちが戻る、「Uターンラッシュ」の時期でした。\n当时正值在家乡等地过完新年的人们返程的“返程高峰”。",
+    "システムは、およそ6時間後の午後2時15分ごろに復旧しました。\n系统在大约6小时后的下午2点15分左右恢复。\n復旧する = to be restored; to recover",
+    "しかし、国内線の12便が欠航になり、3154人に影響が出ました。\n但国内航线有12个航班取消，3154人受到影响。\n欠航 = flight or ferry cancellation",
+    "欠航になったのは、羽田と札幌や福岡などを結ぶ便です。\n取消的是连接羽田与札幌、福冈等地的航班。",
+    "また、29便に遅れが出ました。\n此外，还有29个航班延误。",
+    "日本航空は原因を調べていますが、サイバー攻撃ではないと説明しています。\n日本航空正在调查原因，但表示并非网络攻击。\n原因 = cause",
+    "一方、同じ2日、日本航空の会員サービスでは、別のトラブルも起きました。\n另一方面，同在2日，日本航空的会员服务还发生了另一起问题。",
+    "誰かが会員番号などを勝手に入力し、会員にワンタイムパスワードが送られました。\n有人擅自输入会员号码等信息，导致一次性密码被发送给会员。\n勝手に = without permission; as one pleases",
+    "日本航空は、自分で頼んでいないパスワードが届いても、入力しないように呼びかけています。\n日本航空呼吁，即使收到并非自己申请的密码，也不要输入。\n呼びかける = to urge; to call on",
+    "荷物のシステムの不具合とは、関係がないということです。\n据称，此事与行李系统的故障无关。"
+  ],
+  "segments": [
+    {
+      "speaker": "host",
+      "text": "Welcome to Japanese Daily News. I'm Maya. Today: baggage trouble at a Tokyo airport during the New Year travel rush. Let's listen."
+    },
+    {
+      "speaker": "news",
+      "text": "正月休みの2日、羽田空港で、日本航空の荷物を預かるシステムに不具合が起きました。",
+      "tts": "正月休みのふつか、羽田空港で、日本航空の荷物をあずかるシステムにふぐあいが起きました。",
+      "zh": "元旦假期中的2日，羽田机场日本航空的行李托运系统发生故障。",
+      "en": "On the 2nd, during the New Year holidays, Japan Airlines' system for taking checked baggage at Haneda Airport malfunctioned.",
+      "ruby": "<ruby>正月休み<rt>しょうがつやすみ</rt></ruby>の<ruby>2日<rt>ふつか</rt></ruby>、<ruby>羽田空港<rt>はねだくうこう</rt></ruby>で、<ruby>日本航空<rt>にほんこうくう</rt></ruby>の<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>預か<rt>あずか</rt></ruby>るシステムに<span class=\"vw\" data-ja=\"不具合\" data-reading=\"ふぐあい\" data-en=\"malfunction; defect\"><ruby>不具合<rt>ふぐあい</rt></ruby></span>が<ruby>起き<rt>おき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "不具合が起きたのは、午前8時ごろです。",
+      "tts": "ふぐあいが起きたのは、午前8時ごろです。",
+      "zh": "故障发生在上午8点左右。",
+      "en": "The malfunction happened at around 8 a.m.",
+      "ruby": "<span class=\"vw\" data-ja=\"不具合\" data-reading=\"ふぐあい\" data-en=\"malfunction; defect\"><ruby>不具合<rt>ふぐあい</rt></ruby></span>が<ruby>起き<rt>おき</rt></ruby>たのは、<ruby>午前<rt>ごぜん</rt></ruby>8<ruby>時<rt>じ</rt></ruby>ごろです。"
+    },
+    {
+      "speaker": "news",
+      "text": "このシステムは、預かった荷物を便ごとに分けて、飛行機に積むために運ぶものです。",
+      "tts": "このシステムは、あずかった荷物をびんごとに分けて、飛行機につむために運ぶものです。",
+      "zh": "该系统负责把收到的行李按航班分拣，并运送以便装上飞机。",
+      "en": "The system sorts checked bags by flight and carries them to be loaded onto planes.",
+      "ruby": "このシステムは、<ruby>預か<rt>あずか</rt></ruby>った<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>便<rt>びん</rt></ruby>ごとに<ruby>分け<rt>わけ</rt></ruby>て、<ruby>飛行機<rt>ひこうき</rt></ruby>に<ruby>積む<rt>つむ</rt></ruby>ために<ruby>運ぶ<rt>はこぶ</rt></ruby>ものです。"
+    },
+    {
+      "speaker": "news",
+      "text": "乗客が自分で荷物を預ける機械も、一時、使えなくなりました。",
+      "tts": "乗客が自分で荷物をあずける機械も、いちじ、使えなくなりました。",
+      "zh": "乘客自助托运行李的机器也一度无法使用。",
+      "en": "The machines that let passengers check in their own bags were also out of use for a time.",
+      "ruby": "<ruby>乗客<rt>じょうきゃく</rt></ruby>が<ruby>自分<rt>じぶん</rt></ruby>で<ruby>荷物<rt>にもつ</rt></ruby>を<span class=\"vw\" data-ja=\"預ける\" data-reading=\"あずける\" data-en=\"to check in (a bag); to leave with someone\"><ruby>預け<rt>あずけ</rt></ruby>る</span><ruby>機械<rt>きかい</rt></ruby>も、<ruby>一時<rt>いちじ</rt></ruby>、<ruby>使え<rt>つかえ</rt></ruby>なくなりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "カウンターの前には長い列ができ、出発ロビーは混雑しました。",
+      "zh": "柜台前排起长队，出发大厅十分拥挤。",
+      "en": "Long lines formed in front of the counters, and the departure lobby was crowded.",
+      "ruby": "カウンターの<ruby>前<rt>まえ</rt></ruby>には<ruby>長い<rt>ながい</rt></ruby><ruby>列<rt>れつ</rt></ruby>ができ、<ruby>出発<rt>しゅっぱつ</rt></ruby>ロビーは<ruby>混雑<rt>こんざつ</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ちょうど、ふるさとなどで正月を過ごした人たちが戻る、「Uターンラッシュ」の時期でした。",
+      "tts": "ちょうど、ふるさとなどで正月をすごした人たちが戻る、「ユーターンラッシュ」の時期でした。",
+      "zh": "当时正值在家乡等地过完新年的人们返程的“返程高峰”。",
+      "en": "It was just the time of the \"U-turn rush,\" when people return after spending New Year's in their hometowns and elsewhere.",
+      "ruby": "ちょうど、ふるさとなどで<ruby>正月<rt>しょうがつ</rt></ruby>を<ruby>過ご<rt>すご</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>たちが<ruby>戻る<rt>もどる</rt></ruby>、「Uターンラッシュ」の<ruby>時期<rt>じき</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "システムは、およそ6時間後の午後2時15分ごろに復旧しました。",
+      "zh": "系统在大约6小时后的下午2点15分左右恢复。",
+      "en": "The system was restored about six hours later, at around 2:15 p.m.",
+      "ruby": "システムは、およそ6<ruby>時間後<rt>じかんご</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>2<ruby>時<rt>じ</rt></ruby>15<ruby>分<rt>ふん</rt></ruby>ごろに<ruby>復旧<rt>ふっきゅう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "しかし、国内線の12便が欠航になり、3154人に影響が出ました。",
+      "tts": "しかし、国内線のじゅうにびんが欠航になり、3154人に影響が出ました。",
+      "zh": "但国内航线有12个航班取消，3154人受到影响。",
+      "en": "However, 12 domestic flights were canceled, affecting 3,154 people.",
+      "ruby": "しかし、<ruby>国内線<rt>こくないせん</rt></ruby>の12<ruby>便<rt>びん</rt></ruby>が<span class=\"vw\" data-ja=\"欠航\" data-reading=\"けっこう\" data-en=\"flight or ferry cancellation\"><ruby>欠航<rt>けっこう</rt></ruby></span>になり、3154<ruby>人<rt>にん</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "欠航になったのは、羽田と札幌や福岡などを結ぶ便です。",
+      "tts": "欠航になったのは、羽田と札幌や福岡などを結ぶびんです。",
+      "zh": "取消的是连接羽田与札幌、福冈等地的航班。",
+      "en": "The canceled flights were ones linking Haneda with cities such as Sapporo and Fukuoka.",
+      "ruby": "<span class=\"vw\" data-ja=\"欠航\" data-reading=\"けっこう\" data-en=\"flight or ferry cancellation\"><ruby>欠航<rt>けっこう</rt></ruby></span>になったのは、<ruby>羽田<rt>はねだ</rt></ruby>と<ruby>札幌<rt>さっぽろ</rt></ruby>や<ruby>福岡<rt>ふくおか</rt></ruby>などを<ruby>結ぶ<rt>むすぶ</rt></ruby><ruby>便<rt>びん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "また、29便に遅れが出ました。",
+      "tts": "また、にじゅうきゅうびんに遅れが出ました。",
+      "zh": "此外，还有29个航班延误。",
+      "en": "In addition, 29 flights were delayed.",
+      "ruby": "また、29<ruby>便<rt>びん</rt></ruby>に<ruby>遅れ<rt>おくれ</rt></ruby>が<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "日本航空は原因を調べていますが、サイバー攻撃ではないと説明しています。",
+      "zh": "日本航空正在调查原因，但表示并非网络攻击。",
+      "en": "Japan Airlines is looking into the cause, but says it was not a cyberattack.",
+      "ruby": "<ruby>日本航空<rt>にほんこうくう</rt></ruby>は<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause\"><ruby>原因<rt>げんいん</rt></ruby></span>を<ruby>調べ<rt>しらべ</rt></ruby>ていますが、サイバー<ruby>攻撃<rt>こうげき</rt></ruby>ではないと<ruby>説明し<rt>せつめいし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "一方、同じ2日、日本航空の会員サービスでは、別のトラブルも起きました。",
+      "tts": "一方、おなじふつか、日本航空の会員サービスでは、別のトラブルも起きました。",
+      "zh": "另一方面，同在2日，日本航空的会员服务还发生了另一起问题。",
+      "en": "Meanwhile, on the same day, a separate problem hit Japan Airlines' membership service.",
+      "ruby": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>同じ<rt>おなじ</rt></ruby><ruby>2日<rt>ふつか</rt></ruby>、<ruby>日本航空<rt>にほんこうくう</rt></ruby>の<ruby>会員<rt>かいいん</rt></ruby>サービスでは、<ruby>別の<rt>べつの</rt></ruby>トラブルも<ruby>起き<rt>おき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "誰かが会員番号などを勝手に入力し、会員にワンタイムパスワードが送られました。",
+      "tts": "だれかが会員番号などをかってに入力し、会員にワンタイムパスワードが送られました。",
+      "zh": "有人擅自输入会员号码等信息，导致一次性密码被发送给会员。",
+      "en": "Someone entered membership numbers and other details without permission, and one-time passwords were sent to members.",
+      "ruby": "<ruby>誰か<rt>だれか</rt></ruby>が<ruby>会員番号<rt>かいいんばんごう</rt></ruby>などを<span class=\"vw\" data-ja=\"勝手に\" data-reading=\"かってに\" data-en=\"without permission; as one pleases\"><ruby>勝手<rt>かって</rt></ruby>に</span><ruby>入力<rt>にゅうりょく</rt></ruby>し、<ruby>会員<rt>かいいん</rt></ruby>にワンタイムパスワードが<ruby>送ら<rt>おくら</rt></ruby>れました。"
+    },
+    {
+      "speaker": "news",
+      "text": "日本航空は、自分で頼んでいないパスワードが届いても、入力しないように呼びかけています。",
+      "zh": "日本航空呼吁，即使收到并非自己申请的密码，也不要输入。",
+      "en": "Japan Airlines is urging people not to enter a password they did not request, even if one arrives.",
+      "ruby": "<ruby>日本航空<rt>にほんこうくう</rt></ruby>は、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>頼ん<rt>たのん</rt></ruby>でいないパスワードが<ruby>届い<rt>とどい</rt></ruby>ても、<ruby>入力<rt>にゅうりょく</rt></ruby>しないように<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "news",
+      "text": "荷物のシステムの不具合とは、関係がないということです。",
+      "tts": "荷物のシステムのふぐあいとは、関係がないということです。",
+      "zh": "据称，此事与行李系统的故障无关。",
+      "en": "It is said to have nothing to do with the baggage system malfunction.",
+      "ruby": "<ruby>荷物<rt>にもつ</rt></ruby>のシステムの<span class=\"vw\" data-ja=\"不具合\" data-reading=\"ふぐあい\" data-en=\"malfunction; defect\"><ruby>不具合<rt>ふぐあい</rt></ruby></span>とは、<ruby>関係<rt>かんけい</rt></ruby>がないということです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Now let's break it down."
+    },
+    {
+      "speaker": "slow",
+      "text": "正月休みの2日、羽田空港で、日本航空の荷物を預かるシステムに不具合が起きました。",
+      "tts": "正月休みのふつか、羽田空港で、日本航空の荷物をあずかるシステムにふぐあいが起きました。",
+      "ruby": "<ruby>正月休み<rt>しょうがつやすみ</rt></ruby>の<ruby>2日<rt>ふつか</rt></ruby>、<ruby>羽田空港<rt>はねだくうこう</rt></ruby>で、<ruby>日本航空<rt>にほんこうくう</rt></ruby>の<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>預か<rt>あずか</rt></ruby>るシステムに<span class=\"vw\" data-ja=\"不具合\" data-reading=\"ふぐあい\" data-en=\"malfunction; defect\"><ruby>不具合<rt>ふぐあい</rt></ruby></span>が<ruby>起き<rt>おき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On January second, Japan Airlines had trouble with its baggage system at a major Tokyo airport."
+    },
+    {
+      "speaker": "vocab",
+      "text": "不具合",
+      "tts": "ふぐあい",
+      "ruby": "<span class=\"vw\" data-ja=\"不具合\" data-reading=\"ふぐあい\" data-en=\"malfunction; defect\"><ruby>不具合<rt>ふぐあい</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a malfunction, when something isn't working properly."
+    },
+    {
+      "speaker": "slow",
+      "text": "このシステムは、預かった荷物を便ごとに分けて、飛行機に積むために運ぶものです。",
+      "tts": "このシステムは、あずかった荷物をびんごとに分けて、飛行機につむために運ぶものです。",
+      "ruby": "このシステムは、<ruby>預か<rt>あずか</rt></ruby>った<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>便<rt>びん</rt></ruby>ごとに<ruby>分け<rt>わけ</rt></ruby>て、<ruby>飛行機<rt>ひこうき</rt></ruby>に<ruby>積む<rt>つむ</rt></ruby>ために<ruby>運ぶ<rt>はこぶ</rt></ruby>ものです。"
+    },
+    {
+      "speaker": "host",
+      "text": "The system sorts bags by flight and moves them for loading."
+    },
+    {
+      "speaker": "slow",
+      "text": "乗客が自分で荷物を預ける機械も、一時、使えなくなりました。",
+      "tts": "乗客が自分で荷物をあずける機械も、いちじ、使えなくなりました。",
+      "ruby": "<ruby>乗客<rt>じょうきゃく</rt></ruby>が<ruby>自分<rt>じぶん</rt></ruby>で<ruby>荷物<rt>にもつ</rt></ruby>を<span class=\"vw\" data-ja=\"預ける\" data-reading=\"あずける\" data-en=\"to check in (a bag); to leave with someone\"><ruby>預け<rt>あずけ</rt></ruby>る</span><ruby>機械<rt>きかい</rt></ruby>も、<ruby>一時<rt>いちじ</rt></ruby>、<ruby>使え<rt>つかえ</rt></ruby>なくなりました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Self-service bag drop machines also stopped working for a while."
+    },
+    {
+      "speaker": "vocab",
+      "text": "預ける",
+      "tts": "あずける",
+      "ruby": "<span class=\"vw\" data-ja=\"預ける\" data-reading=\"あずける\" data-en=\"to check in (a bag); to leave with someone\"><ruby>預け<rt>あずけ</rt></ruby>る</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to check in a bag, or to leave something with someone."
+    },
+    {
+      "speaker": "slow",
+      "text": "カウンターの前には長い列ができ、出発ロビーは混雑しました。",
+      "ruby": "カウンターの<ruby>前<rt>まえ</rt></ruby>には<ruby>長い<rt>ながい</rt></ruby><ruby>列<rt>れつ</rt></ruby>ができ、<ruby>出発<rt>しゅっぱつ</rt></ruby>ロビーは<ruby>混雑<rt>こんざつ</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Long lines formed, and the departure lobby was packed."
+    },
+    {
+      "speaker": "vocab",
+      "text": "混雑する",
+      "ruby": "<span class=\"vw\" data-ja=\"混雑する\" data-reading=\"こんざつする\" data-en=\"to be crowded\"><ruby>混雑<rt>こんざつ</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to be crowded."
+    },
+    {
+      "speaker": "slow",
+      "text": "ちょうど、ふるさとなどで正月を過ごした人たちが戻る、「Uターンラッシュ」の時期でした。",
+      "tts": "ちょうど、ふるさとなどで正月をすごした人たちが戻る、「ユーターンラッシュ」の時期でした。",
+      "ruby": "ちょうど、ふるさとなどで<ruby>正月<rt>しょうがつ</rt></ruby>を<ruby>過ご<rt>すご</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>たちが<ruby>戻る<rt>もどる</rt></ruby>、「Uターンラッシュ」の<ruby>時期<rt>じき</rt></ruby>でした。"
+    },
+    {
+      "speaker": "host",
+      "text": "It was the season when people travel back after the New Year holidays."
+    },
+    {
+      "speaker": "slow",
+      "text": "システムは、およそ6時間後の午後2時15分ごろに復旧しました。",
+      "ruby": "システムは、およそ6<ruby>時間後<rt>じかんご</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>2<ruby>時<rt>じ</rt></ruby>15<ruby>分<rt>ふん</rt></ruby>ごろに<ruby>復旧<rt>ふっきゅう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "host",
+      "text": "About six hours later, at around two fifteen, the system was working again."
+    },
+    {
+      "speaker": "vocab",
+      "text": "復旧する",
+      "ruby": "<span class=\"vw\" data-ja=\"復旧する\" data-reading=\"ふっきゅうする\" data-en=\"to be restored; to recover\"><ruby>復旧<rt>ふっきゅう</rt></ruby>する</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to be restored, to get back to normal."
+    },
+    {
+      "speaker": "slow",
+      "text": "しかし、国内線の12便が欠航になり、3154人に影響が出ました。",
+      "tts": "しかし、国内線のじゅうにびんが欠航になり、3154人に影響が出ました。",
+      "ruby": "しかし、<ruby>国内線<rt>こくないせん</rt></ruby>の12<ruby>便<rt>びん</rt></ruby>が<span class=\"vw\" data-ja=\"欠航\" data-reading=\"けっこう\" data-en=\"flight or ferry cancellation\"><ruby>欠航<rt>けっこう</rt></ruby></span>になり、3154<ruby>人<rt>にん</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "host",
+      "text": "But twelve domestic flights were canceled, affecting more than three thousand people."
+    },
+    {
+      "speaker": "vocab",
+      "text": "欠航",
+      "ruby": "<span class=\"vw\" data-ja=\"欠航\" data-reading=\"けっこう\" data-en=\"flight or ferry cancellation\"><ruby>欠航<rt>けっこう</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means a flight or ferry cancellation."
+    },
+    {
+      "speaker": "slow",
+      "text": "欠航になったのは、羽田と札幌や福岡などを結ぶ便です。",
+      "tts": "欠航になったのは、羽田と札幌や福岡などを結ぶびんです。",
+      "ruby": "<span class=\"vw\" data-ja=\"欠航\" data-reading=\"けっこう\" data-en=\"flight or ferry cancellation\"><ruby>欠航<rt>けっこう</rt></ruby></span>になったのは、<ruby>羽田<rt>はねだ</rt></ruby>と<ruby>札幌<rt>さっぽろ</rt></ruby>や<ruby>福岡<rt>ふくおか</rt></ruby>などを<ruby>結ぶ<rt>むすぶ</rt></ruby><ruby>便<rt>びん</rt></ruby>です。"
+    },
+    {
+      "speaker": "host",
+      "text": "They were flights between Tokyo and cities in the north and the west."
+    },
+    {
+      "speaker": "slow",
+      "text": "日本航空は原因を調べていますが、サイバー攻撃ではないと説明しています。",
+      "ruby": "<ruby>日本航空<rt>にほんこうくう</rt></ruby>は<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause\"><ruby>原因<rt>げんいん</rt></ruby></span>を<ruby>調べ<rt>しらべ</rt></ruby>ていますが、サイバー<ruby>攻撃<rt>こうげき</rt></ruby>ではないと<ruby>説明し<rt>せつめいし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The airline is still looking into the cause, but says it was not a cyberattack."
+    },
+    {
+      "speaker": "vocab",
+      "text": "原因",
+      "ruby": "<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause\"><ruby>原因<rt>げんいん</rt></ruby></span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means cause."
+    },
+    {
+      "speaker": "slow",
+      "text": "一方、同じ2日、日本航空の会員サービスでは、別のトラブルも起きました。",
+      "tts": "一方、おなじふつか、日本航空の会員サービスでは、別のトラブルも起きました。",
+      "ruby": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>同じ<rt>おなじ</rt></ruby><ruby>2日<rt>ふつか</rt></ruby>、<ruby>日本航空<rt>にほんこうくう</rt></ruby>の<ruby>会員<rt>かいいん</rt></ruby>サービスでは、<ruby>別の<rt>べつの</rt></ruby>トラブルも<ruby>起き<rt>おき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "host",
+      "text": "On the same day, there was a separate problem with the airline's membership service."
+    },
+    {
+      "speaker": "slow",
+      "text": "誰かが会員番号などを勝手に入力し、会員にワンタイムパスワードが送られました。",
+      "tts": "だれかが会員番号などをかってに入力し、会員にワンタイムパスワードが送られました。",
+      "ruby": "<ruby>誰か<rt>だれか</rt></ruby>が<ruby>会員番号<rt>かいいんばんごう</rt></ruby>などを<span class=\"vw\" data-ja=\"勝手に\" data-reading=\"かってに\" data-en=\"without permission; as one pleases\"><ruby>勝手<rt>かって</rt></ruby>に</span><ruby>入力<rt>にゅうりょく</rt></ruby>し、<ruby>会員<rt>かいいん</rt></ruby>にワンタイムパスワードが<ruby>送ら<rt>おくら</rt></ruby>れました。"
+    },
+    {
+      "speaker": "host",
+      "text": "Someone entered membership numbers, and members were sent one-time passwords they never asked for."
+    },
+    {
+      "speaker": "vocab",
+      "text": "勝手に",
+      "tts": "かってに",
+      "ruby": "<span class=\"vw\" data-ja=\"勝手に\" data-reading=\"かってに\" data-en=\"without permission; as one pleases\"><ruby>勝手<rt>かって</rt></ruby>に</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means without permission."
+    },
+    {
+      "speaker": "slow",
+      "text": "日本航空は、自分で頼んでいないパスワードが届いても、入力しないように呼びかけています。",
+      "ruby": "<ruby>日本航空<rt>にほんこうくう</rt></ruby>は、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>頼ん<rt>たのん</rt></ruby>でいないパスワードが<ruby>届い<rt>とどい</rt></ruby>ても、<ruby>入力<rt>にゅうりょく</rt></ruby>しないように<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "host",
+      "text": "The airline is asking people not to enter any password they didn't request."
+    },
+    {
+      "speaker": "vocab",
+      "text": "呼びかける",
+      "ruby": "<span class=\"vw\" data-ja=\"呼びかける\" data-reading=\"よびかける\" data-en=\"to urge; to call on\"><ruby>呼び<rt>よび</rt></ruby>かける</span>"
+    },
+    {
+      "speaker": "host",
+      "text": "It means to urge, or to call on people to do something."
+    },
+    {
+      "speaker": "host",
+      "text": "Now listen to the whole story again."
+    },
+    {
+      "speaker": "news",
+      "text": "正月休みの2日、羽田空港で、日本航空の荷物を預かるシステムに不具合が起きました。",
+      "tts": "正月休みのふつか、羽田空港で、日本航空の荷物をあずかるシステムにふぐあいが起きました。",
+      "zh": "元旦假期中的2日，羽田机场日本航空的行李托运系统发生故障。",
+      "en": "On the 2nd, during the New Year holidays, Japan Airlines' system for taking checked baggage at Haneda Airport malfunctioned.",
+      "ruby": "<ruby>正月休み<rt>しょうがつやすみ</rt></ruby>の<ruby>2日<rt>ふつか</rt></ruby>、<ruby>羽田空港<rt>はねだくうこう</rt></ruby>で、<ruby>日本航空<rt>にほんこうくう</rt></ruby>の<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>預か<rt>あずか</rt></ruby>るシステムに<span class=\"vw\" data-ja=\"不具合\" data-reading=\"ふぐあい\" data-en=\"malfunction; defect\"><ruby>不具合<rt>ふぐあい</rt></ruby></span>が<ruby>起き<rt>おき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "不具合が起きたのは、午前8時ごろです。",
+      "tts": "ふぐあいが起きたのは、午前8時ごろです。",
+      "zh": "故障发生在上午8点左右。",
+      "en": "The malfunction happened at around 8 a.m.",
+      "ruby": "<span class=\"vw\" data-ja=\"不具合\" data-reading=\"ふぐあい\" data-en=\"malfunction; defect\"><ruby>不具合<rt>ふぐあい</rt></ruby></span>が<ruby>起き<rt>おき</rt></ruby>たのは、<ruby>午前<rt>ごぜん</rt></ruby>8<ruby>時<rt>じ</rt></ruby>ごろです。"
+    },
+    {
+      "speaker": "news",
+      "text": "このシステムは、預かった荷物を便ごとに分けて、飛行機に積むために運ぶものです。",
+      "tts": "このシステムは、あずかった荷物をびんごとに分けて、飛行機につむために運ぶものです。",
+      "zh": "该系统负责把收到的行李按航班分拣，并运送以便装上飞机。",
+      "en": "The system sorts checked bags by flight and carries them to be loaded onto planes.",
+      "ruby": "このシステムは、<ruby>預か<rt>あずか</rt></ruby>った<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>便<rt>びん</rt></ruby>ごとに<ruby>分け<rt>わけ</rt></ruby>て、<ruby>飛行機<rt>ひこうき</rt></ruby>に<ruby>積む<rt>つむ</rt></ruby>ために<ruby>運ぶ<rt>はこぶ</rt></ruby>ものです。"
+    },
+    {
+      "speaker": "news",
+      "text": "乗客が自分で荷物を預ける機械も、一時、使えなくなりました。",
+      "tts": "乗客が自分で荷物をあずける機械も、いちじ、使えなくなりました。",
+      "zh": "乘客自助托运行李的机器也一度无法使用。",
+      "en": "The machines that let passengers check in their own bags were also out of use for a time.",
+      "ruby": "<ruby>乗客<rt>じょうきゃく</rt></ruby>が<ruby>自分<rt>じぶん</rt></ruby>で<ruby>荷物<rt>にもつ</rt></ruby>を<span class=\"vw\" data-ja=\"預ける\" data-reading=\"あずける\" data-en=\"to check in (a bag); to leave with someone\"><ruby>預け<rt>あずけ</rt></ruby>る</span><ruby>機械<rt>きかい</rt></ruby>も、<ruby>一時<rt>いちじ</rt></ruby>、<ruby>使え<rt>つかえ</rt></ruby>なくなりました。"
+    },
+    {
+      "speaker": "news",
+      "text": "カウンターの前には長い列ができ、出発ロビーは混雑しました。",
+      "zh": "柜台前排起长队，出发大厅十分拥挤。",
+      "en": "Long lines formed in front of the counters, and the departure lobby was crowded.",
+      "ruby": "カウンターの<ruby>前<rt>まえ</rt></ruby>には<ruby>長い<rt>ながい</rt></ruby><ruby>列<rt>れつ</rt></ruby>ができ、<ruby>出発<rt>しゅっぱつ</rt></ruby>ロビーは<ruby>混雑<rt>こんざつ</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "ちょうど、ふるさとなどで正月を過ごした人たちが戻る、「Uターンラッシュ」の時期でした。",
+      "tts": "ちょうど、ふるさとなどで正月をすごした人たちが戻る、「ユーターンラッシュ」の時期でした。",
+      "zh": "当时正值在家乡等地过完新年的人们返程的“返程高峰”。",
+      "en": "It was just the time of the \"U-turn rush,\" when people return after spending New Year's in their hometowns and elsewhere.",
+      "ruby": "ちょうど、ふるさとなどで<ruby>正月<rt>しょうがつ</rt></ruby>を<ruby>過ご<rt>すご</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>たちが<ruby>戻る<rt>もどる</rt></ruby>、「Uターンラッシュ」の<ruby>時期<rt>じき</rt></ruby>でした。"
+    },
+    {
+      "speaker": "news",
+      "text": "システムは、およそ6時間後の午後2時15分ごろに復旧しました。",
+      "zh": "系统在大约6小时后的下午2点15分左右恢复。",
+      "en": "The system was restored about six hours later, at around 2:15 p.m.",
+      "ruby": "システムは、およそ6<ruby>時間後<rt>じかんご</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>2<ruby>時<rt>じ</rt></ruby>15<ruby>分<rt>ふん</rt></ruby>ごろに<ruby>復旧<rt>ふっきゅう</rt></ruby>しました。"
+    },
+    {
+      "speaker": "news",
+      "text": "しかし、国内線の12便が欠航になり、3154人に影響が出ました。",
+      "tts": "しかし、国内線のじゅうにびんが欠航になり、3154人に影響が出ました。",
+      "zh": "但国内航线有12个航班取消，3154人受到影响。",
+      "en": "However, 12 domestic flights were canceled, affecting 3,154 people.",
+      "ruby": "しかし、<ruby>国内線<rt>こくないせん</rt></ruby>の12<ruby>便<rt>びん</rt></ruby>が<span class=\"vw\" data-ja=\"欠航\" data-reading=\"けっこう\" data-en=\"flight or ferry cancellation\"><ruby>欠航<rt>けっこう</rt></ruby></span>になり、3154<ruby>人<rt>にん</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "欠航になったのは、羽田と札幌や福岡などを結ぶ便です。",
+      "tts": "欠航になったのは、羽田と札幌や福岡などを結ぶびんです。",
+      "zh": "取消的是连接羽田与札幌、福冈等地的航班。",
+      "en": "The canceled flights were ones linking Haneda with cities such as Sapporo and Fukuoka.",
+      "ruby": "<span class=\"vw\" data-ja=\"欠航\" data-reading=\"けっこう\" data-en=\"flight or ferry cancellation\"><ruby>欠航<rt>けっこう</rt></ruby></span>になったのは、<ruby>羽田<rt>はねだ</rt></ruby>と<ruby>札幌<rt>さっぽろ</rt></ruby>や<ruby>福岡<rt>ふくおか</rt></ruby>などを<ruby>結ぶ<rt>むすぶ</rt></ruby><ruby>便<rt>びん</rt></ruby>です。"
+    },
+    {
+      "speaker": "news",
+      "text": "また、29便に遅れが出ました。",
+      "tts": "また、にじゅうきゅうびんに遅れが出ました。",
+      "zh": "此外，还有29个航班延误。",
+      "en": "In addition, 29 flights were delayed.",
+      "ruby": "また、29<ruby>便<rt>びん</rt></ruby>に<ruby>遅れ<rt>おくれ</rt></ruby>が<ruby>出ま<rt>でま</rt></ruby>した。"
+    },
+    {
+      "speaker": "news",
+      "text": "日本航空は原因を調べていますが、サイバー攻撃ではないと説明しています。",
+      "zh": "日本航空正在调查原因，但表示并非网络攻击。",
+      "en": "Japan Airlines is looking into the cause, but says it was not a cyberattack.",
+      "ruby": "<ruby>日本航空<rt>にほんこうくう</rt></ruby>は<span class=\"vw\" data-ja=\"原因\" data-reading=\"げんいん\" data-en=\"cause\"><ruby>原因<rt>げんいん</rt></ruby></span>を<ruby>調べ<rt>しらべ</rt></ruby>ていますが、サイバー<ruby>攻撃<rt>こうげき</rt></ruby>ではないと<ruby>説明し<rt>せつめいし</rt></ruby>ています。"
+    },
+    {
+      "speaker": "news",
+      "text": "一方、同じ2日、日本航空の会員サービスでは、別のトラブルも起きました。",
+      "tts": "一方、おなじふつか、日本航空の会員サービスでは、別のトラブルも起きました。",
+      "zh": "另一方面，同在2日，日本航空的会员服务还发生了另一起问题。",
+      "en": "Meanwhile, on the same day, a separate problem hit Japan Airlines' membership service.",
+      "ruby": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>同じ<rt>おなじ</rt></ruby><ruby>2日<rt>ふつか</rt></ruby>、<ruby>日本航空<rt>にほんこうくう</rt></ruby>の<ruby>会員<rt>かいいん</rt></ruby>サービスでは、<ruby>別の<rt>べつの</rt></ruby>トラブルも<ruby>起き<rt>おき</rt></ruby>ました。"
+    },
+    {
+      "speaker": "news",
+      "text": "誰かが会員番号などを勝手に入力し、会員にワンタイムパスワードが送られました。",
+      "tts": "だれかが会員番号などをかってに入力し、会員にワンタイムパスワードが送られました。",
+      "zh": "有人擅自输入会员号码等信息，导致一次性密码被发送给会员。",
+      "en": "Someone entered membership numbers and other details without permission, and one-time passwords were sent to members.",
+      "ruby": "<ruby>誰か<rt>だれか</rt></ruby>が<ruby>会員番号<rt>かいいんばんごう</rt></ruby>などを<span class=\"vw\" data-ja=\"勝手に\" data-reading=\"かってに\" data-en=\"without permission; as one pleases\"><ruby>勝手<rt>かって</rt></ruby>に</span><ruby>入力<rt>にゅうりょく</rt></ruby>し、<ruby>会員<rt>かいいん</rt></ruby>にワンタイムパスワードが<ruby>送ら<rt>おくら</rt></ruby>れました。"
+    },
+    {
+      "speaker": "news",
+      "text": "日本航空は、自分で頼んでいないパスワードが届いても、入力しないように呼びかけています。",
+      "zh": "日本航空呼吁，即使收到并非自己申请的密码，也不要输入。",
+      "en": "Japan Airlines is urging people not to enter a password they did not request, even if one arrives.",
+      "ruby": "<ruby>日本航空<rt>にほんこうくう</rt></ruby>は、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>頼ん<rt>たのん</rt></ruby>でいないパスワードが<ruby>届い<rt>とどい</rt></ruby>ても、<ruby>入力<rt>にゅうりょく</rt></ruby>しないように<ruby>呼び<rt>よび</rt></ruby>かけています。"
+    },
+    {
+      "speaker": "news",
+      "text": "荷物のシステムの不具合とは、関係がないということです。",
+      "tts": "荷物のシステムのふぐあいとは、関係がないということです。",
+      "zh": "据称，此事与行李系统的故障无关。",
+      "en": "It is said to have nothing to do with the baggage system malfunction.",
+      "ruby": "<ruby>荷物<rt>にもつ</rt></ruby>のシステムの<span class=\"vw\" data-ja=\"不具合\" data-reading=\"ふぐあい\" data-en=\"malfunction; defect\"><ruby>不具合<rt>ふぐあい</rt></ruby></span>とは、<ruby>関係<rt>かんけい</rt></ruby>がないということです。"
+    },
+    {
+      "speaker": "host",
+      "text": "Quiz time. Listen to each question and try to answer."
+    },
+    {
+      "speaker": "slow",
+      "text": "羽田空港で、何のシステムに不具合が起きましたか。",
+      "tts": "羽田空港で、なんのシステムにふぐあいが起きましたか。",
+      "ruby": "<ruby>羽田空港<rt>はねだくうこう</rt></ruby>で、<ruby>何の<rt>なんの</rt></ruby>システムに<span class=\"vw\" data-ja=\"不具合\" data-reading=\"ふぐあい\" data-en=\"malfunction; defect\"><ruby>不具合<rt>ふぐあい</rt></ruby></span>が<ruby>起き<rt>おき</rt></ruby>ましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "The system for checked baggage."
+    },
+    {
+      "speaker": "slow",
+      "text": "国内線は、何便が欠航になりましたか。",
+      "tts": "国内線は、なんびんが欠航になりましたか。",
+      "ruby": "<ruby>国内線<rt>こくないせん</rt></ruby>は、<ruby>何<rt>なん</rt></ruby><ruby>便<rt>びん</rt></ruby>が<span class=\"vw\" data-ja=\"欠航\" data-reading=\"けっこう\" data-en=\"flight or ferry cancellation\"><ruby>欠航<rt>けっこう</rt></ruby></span>になりましたか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Twelve flights."
+    },
+    {
+      "speaker": "slow",
+      "text": "日本航空は、自分で頼んでいないパスワードが届いたら、どうするように呼びかけていますか。",
+      "ruby": "<ruby>日本航空<rt>にほんこうくう</rt></ruby>は、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>頼ん<rt>たのん</rt></ruby>でいないパスワードが<ruby>届い<rt>とどい</rt></ruby>たら、どうするように<ruby>呼び<rt>よび</rt></ruby>かけていますか。"
+    },
+    {
+      "speaker": "host",
+      "text": "Don't enter it."
+    },
+    {
+      "speaker": "host",
+      "text": "That's all for today. If you're enjoying the show, follow it in your podcast app so you never miss an episode. See you tomorrow."
+    },
+    {
+      "speaker": "news",
+      "text": "また明日。",
+      "ruby": "また<ruby>明日<rt>あした</rt></ruby>。"
+    }
+  ]
+}
